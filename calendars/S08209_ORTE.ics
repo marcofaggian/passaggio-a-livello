@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:26c51320b0e6eb28a7bc76f871ba896b20e2a8a6dc75323df2dbd06e8143
- fb05
+X-CONTENT-HASH:92e0ec1216dfd665a6af25e728e98c7a0b0f505c31ae79fd7046b91d651d
+ 8f6c
 BEGIN:VEVENT
 UID:train-20395--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
 DTSTART:20261129T035430Z
 DTEND:20261129T035900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 04:54 - 04:59 (primo: REG 20395) (+2 
@@ -35,88 +35,151 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20397--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T042830Z
-DTEND:20261129T043514Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 05:28 - 05:35 (primo: REG 20397) (+5 
- min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 05:28:30 - 05:35:14\nTreni coinvolti n
- ella chiusura:\n  - REG 20397 (ORTE -> ROMA OSTIENSE) (+5m)\n  - REG 20397
-  (ORTE -> ROMA OSTIENSE) (+5m)\n  - TRENO 9504 (ROMA TERMINI -> MILANO CEN
- TRALE) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 7
- 8%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+UID:train-9504--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T040922Z
+DTEND:20261129T041452Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9504 (ROMA TERMINI -> MILANO CENTRALE) ore 
+ 05:13
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 05:09:22 - 05:14:52\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 9504 (ROMA TERMINI -> MILANO CENTRALE) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (52% tratta ROMA TERMINI -> ROMA TIBURTIN
+ A\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:5
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20397--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T042830Z
+DTEND:20261129T043300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:28 - 05:33 (primo: REG 20397) (+5 
+ min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 05:28:30 - 05:33:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 20397 (ORTE -> ROMA OSTIENSE) (+5m)\n  - REG 20397
+  (ORTE -> ROMA OSTIENSE) (+5m)\nRitardo massimo rilevato: 5 min\nAffidabil
+ ità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9400--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T050002Z
-DTEND:20261129T050711Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:00 - 06:07 (primo: TRENO 9400) (+2
-  min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 06:00:02 - 06:07:11\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9400 (ROMA TERMINI -> VENEZIA S.LUCIA) (+2m) [Tr
- ansito]\n  - TRENO 9400 (ROMA TERMINI -> VENEZIA S.LUCIA) (+2m) [Transito]
- \n  - REG 4151 (ANCONA -> ROMA TERMINI) [Transito]\nRitardo massimo rileva
- to: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
- ntinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T043951Z
+DTEND:20261129T044521Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9400 (ROMA TERMINI -> VENEZIA S.LUCIA) ore 
+ 05:44 (+2 min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 05:39:51 - 05:45:21\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 9400 (ROMA TERMINI -> VENEZIA S.LUCIA) (+2m) [Transito]\nRit
+ ardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (52% tratta ROMA TERMINI -> ROMA TI
+ BURTINA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20411--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T052230Z
-DTEND:20261129T053300Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 06:22 - 06:33 (primo: REG 20411) (+2 
- min)
+UID:train-9400--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T045957Z
+DTEND:20261129T050711Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:59 - 06:07 (primo: TRENO 9400) (+2
+  min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 06:22:30 - 06:33:00\nTreni coinvolti n
- ella chiusura:\n  - REG 20411 (ORTE -> ROMA OSTIENSE) (+2m)\n  - REG 20411
-  (ORTE -> ROMA OSTIENSE) (+2m)\n  - IC 580 (TERNI -> MILANO CENTRALE) [Tra
- nsito]\n  - IC 580 (TERNI -> MILANO CENTRALE) [Transito]\n  - REG 4151 (AN
- CONA -> ROMA TERMINI)\nRitardo massimo rilevato: 2 min\nAffidabilità stim
- a: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 05:59:57 - 06:07:11\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9400 (ROMA TERMINI -> VENEZIA S.LUCIA) (+2m) [Tr
+ ansito]\n  - REG 4151 (ANCONA -> ROMA TERMINI) [Transito]\nRitardo massimo
+  rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4096--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T051254Z
+DTEND:20261129T051824Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:12 - 06:18 (primo: REG 4096)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 06:12:54 - 06:18:24\nTreni coinvolti n
+ ella chiusura:\n  - REG 4096 (ROMA TERMINI -> FIRENZE SANTA MARIA NOVELLA)
+  [Transito]\n  - REG 4096 (ROMA TERMINI -> FIRENZE SANTA MARIA NOVELLA) [T
+ ransito]\nRitardo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20411--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T052230Z
+DTEND:20261129T053300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:22 - 06:33 (primo: REG 20411) (+2 
+ min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 06:22:30 - 06:33:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 20411 (ORTE -> ROMA OSTIENSE) (+2m)\n  - REG 20411
+  (ORTE -> ROMA OSTIENSE) (+2m)\n  - IC 580 (TERNI -> MILANO CENTRALE) [Tra
+ nsito]\n  - REG 4151 (ANCONA -> ROMA TERMINI)\nRitardo massimo rilevato: 2
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9508--20261128-S08209@pl-tracker.local-arr
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
 DTSTART:20261129T053900Z
-DTEND:20261129T054932Z
+DTEND:20261129T054930Z
 SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 06:39 - 06:49 (primo: TRENO 9508) (+5
   min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 7 TRENI\nChiusura sbarre stimata: 06:39:00 - 06:49:32\nTreni coinvolti n
+ - 7 TRENI\nChiusura sbarre stimata: 06:39:00 - 06:49:30\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9508 (ROMA TERMINI -> TORINO PORTA NUOVA) (+5m) 
  [Arrivo]\n  - TRENO 9508 (ROMA TERMINI -> TORINO PORTA NUOVA) (+5m) [Arriv
  o]\n  - TRENO 8588 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) [Transito]\n  
@@ -137,13 +200,13 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9404--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T055638Z
-DTEND:20261129T060208Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T055632Z
+DTEND:20261129T060202Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:56 - 07:02 (primo: TRENO 9404)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 06:56:38 - 07:02:08\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 06:56:32 - 07:02:02\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9404 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito
  ]\n  - TRENO 9404 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\nRitardo ma
  ssimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normativa/euristica
@@ -159,8 +222,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4096--20261128-S08209@pl-tracker.local-arr
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
 DTSTART:20261129T061530Z
 DTEND:20261129T062000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:15 - 07:20 (primo: REG 4096) (+2 m
@@ -183,14 +246,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9512--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T063351Z
-DTEND:20261129T065014Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T063345Z
+DTEND:20261129T065008Z
 SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 07:33 - 07:50 (primo: TRENO 9512) (+1
  6 min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 8 TRENI\nChiusura sbarre stimata: 07:33:51 - 07:50:14\nTreni coinvolti n
+ - 8 TRENI\nChiusura sbarre stimata: 07:33:45 - 07:50:08\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9512 (ROMA TERMINI -> MILANO CENTRALE) (+16m) [T
  ransito]\n  - TRENO 9512 (ROMA TERMINI -> MILANO CENTRALE) (+16m) [Transit
  o]\n  - TRENO 9406 (ROMA TERMINI -> VENEZIA S.LUCIA) (+2m) [Transito]\n  -
@@ -212,14 +275,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20571--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
 DTSTART:20261129T065917Z
-DTEND:20261129T070614Z
+DTEND:20261129T070612Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:59 - 08:06 (primo: REG 20571) (+2 
  min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 07:59:17 - 08:06:14\nTreni coinvolti n
+ - 4 TRENI\nChiusura sbarre stimata: 07:59:17 - 08:06:12\nTreni coinvolti n
  ella chiusura:\n  - REG 20571 (ROMA OSTIENSE -> ORTE) (+1m) [Transito]\n  
  - REG 20571 (ROMA OSTIENSE -> ORTE) (+1m) [Transito]\n  - TRENO 9406 (ROMA
   TERMINI -> VENEZIA S.LUCIA) (+2m) [Transito]\n  - TRENO 9612 (NAPOLI CENT
@@ -237,8 +300,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20571--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
 DTSTART:20261129T070900Z
 DTEND:20261129T071930Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:09 - 08:19 (primo: REG 20571) (+1 
@@ -261,14 +324,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4098--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T072330Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T072327Z
 DTEND:20261129T073830Z
 SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 08:23 - 08:38 (primo: REG 4098) (+3 m
  in)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 7 TRENI\nChiusura sbarre stimata: 08:23:30 - 08:38:30\nTreni coinvolti n
+ - 7 TRENI\nChiusura sbarre stimata: 08:23:27 - 08:38:30\nTreni coinvolti n
  ella chiusura:\n  - REG 4098 (ROMA TERMINI -> FIRENZE SANTA MARIA NOVELLA)
   (+3m) [Transito]\n  - IC 534 (ROMA TERMINI -> ANCONA) (+1m) [Partenza]\n 
   - IC 534 (ROMA TERMINI -> ANCONA) (+1m) [Partenza]\n  - TRENO 9505 (MILAN
@@ -288,14 +351,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9401--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T074939Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T074918Z
 DTEND:20261129T082300Z
 SUMMARY:[CHIUSURA CONTINUA - 14 TRENI] 08:49 - 09:23 (primo: TRENO 9401) (+
  2 min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 14 TRENI\nChiusura sbarre stimata: 08:49:39 - 09:23:00\nTreni coinvolti 
+ - 14 TRENI\nChiusura sbarre stimata: 08:49:18 - 09:23:00\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9401 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transit
  o]\n  - REG 4726 (ROMA TERMINI -> PERUGIA) (+2m) [Partenza]\n  - REG 4726 
  (ROMA TERMINI -> PERUGIA) (+2m) [Partenza]\n  - TRENO 8506 (NAPOLI CENTRAL
@@ -320,80 +383,77 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8505--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T083254Z
-DTEND:20261129T084227Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 09:32 - 09:42 (primo: TRENO 8505) (+
- 1 min)
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T083236Z
+DTEND:20261129T084219Z
+SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 09:32 - 09:42 (primo: TRENO 8505) (+1
+  min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 10 TRENI\nChiusura sbarre stimata: 09:32:54 - 09:42:27\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8505 (BOLZANO -> ROMA TERMINI) [Transito]\n  - 
- TRENO 8505 (BOLZANO -> ROMA TERMINI) [Transito]\n  - REG 20451 (POGGIO MIR
- TETO -> ROMA OSTIENSE) [Transito]\n  - REG 20451 (POGGIO MIRTETO -> ROMA O
- STIENSE) [Transito]\n  - REG 4098 (ROMA TERMINI -> FIRENZE SANTA MARIA NOV
- ELLA) (+1m) [Arrivo]\n  - REG 4098 (ROMA TERMINI -> FIRENZE SANTA MARIA NO
- VELLA) (+1m) [Arrivo]\n  - REG 34221 (FIRENZE SANTA MARIA NOVELLA -> ROMA 
- TIBURTINA) (+1m)\n  - REG 34221 (FIRENZE SANTA MARIA NOVELLA -> ROMA TIBUR
- TINA) (+1m)\n  - TRENO 9607 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito
- ]\n  - TRENO 9607 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\nRitardo
-  massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 10 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ - 9 TRENI\nChiusura sbarre stimata: 09:32:36 - 09:42:19\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 8505 (BOLZANO -> ROMA TERMINI) [Transito]\n  - T
+ RENO 8505 (BOLZANO -> ROMA TERMINI) [Transito]\n  - REG 20451 (POGGIO MIRT
+ ETO -> ROMA OSTIENSE) [Transito]\n  - REG 20451 (POGGIO MIRTETO -> ROMA OS
+ TIENSE) [Transito]\n  - REG 4098 (ROMA TERMINI -> FIRENZE SANTA MARIA NOVE
+ LLA) (+1m) [Arrivo]\n  - REG 34221 (FIRENZE SANTA MARIA NOVELLA -> ROMA TI
+ BURTINA) (+1m)\n  - REG 34221 (FIRENZE SANTA MARIA NOVELLA -> ROMA TIBURTI
+ NA) (+1m)\n  - TRENO 9607 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\
+ n  - TRENO 9607 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\nRitardo m
+ assimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 9 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4098--20261128-S08209@pl-tracker.local-dep
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
 DTSTART:20261129T084600Z
-DTEND:20261129T085358Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:46 - 09:53 (primo: REG 4098) (+3 m
+DTEND:20261129T085357Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:46 - 09:53 (primo: REG 4098) (+3 m
  in)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 09:46:00 - 09:53:58\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 09:46:00 - 09:53:57\nTreni coinvolti n
  ella chiusura:\n  - REG 4098 (ROMA TERMINI -> FIRENZE SANTA MARIA NOVELLA)
-  (+1m) [Partenza]\n  - REG 4098 (ROMA TERMINI -> FIRENZE SANTA MARIA NOVEL
- LA) (+1m) [Partenza]\n  - TRENO 9620 (FOGGIA -> MILANO CENTRALE) (+3m) [Tr
- ansito]\n  - TRENO 9620 (FOGGIA -> MILANO CENTRALE) (+3m) [Transito]\nRita
- rdo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+  (+1m) [Partenza]\n  - TRENO 9620 (FOGGIA -> MILANO CENTRALE) (+3m) [Trans
+ ito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9524--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T092815Z
-DTEND:20261129T094421Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T092813Z
+DTEND:20261129T094420Z
 SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 10:28 - 10:44 (primo: TRENO 9524) (+3
  1 min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 8 TRENI\nChiusura sbarre stimata: 10:28:15 - 10:44:21\nTreni coinvolti n
+ - 8 TRENI\nChiusura sbarre stimata: 10:28:13 - 10:44:20\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9524 (NAPOLI CENTRALE -> MILANO CENTRALE) (+5m) 
- [Transito]\n  - TRENO 9524 (NAPOLI CENTRALE -> MILANO CENTRALE) (+5m) [Tra
- nsito]\n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) (+31m) [Transito]
- \n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) (+31m) [Transito]\n  - 
- REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Transito]\n  - REG 4073
-  (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Transito]\n  - TRENO 9611 (TORI
- NO PORTA NUOVA -> ROMA TERMINI) [Transito]\n  - TRENO 9624 (ROMA TERMINI -
- > MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 31 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 8 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+ [Transito]\n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) (+31m) [Trans
+ ito]\n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) (+31m) [Transito]\n
+   - TRENO 9416 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\n  - REG 4073 
+ (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Transito]\n  - REG 4073 (FIRENZE
+  SANTA MARIA NOVELLA -> FOLIGNO) [Transito]\n  - TRENO 9611 (TORINO PORTA 
+ NUOVA -> ROMA TERMINI) [Transito]\n  - TRENO 9624 (ROMA TERMINI -> MILANO 
+ CENTRALE) [Transito]\nRitardo massimo rilevato: 31 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Chiusura continua per 8 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -404,390 +464,365 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9405--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T094922Z
-DTEND:20261129T100155Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:49 - 11:01 (primo: TRENO 9405)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 10:49:22 - 11:01:55\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9405 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Trans
- ito]\n  - TRENO 9416 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\n  - TRE
- NO 9416 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T094914Z
+DTEND:20261129T095444Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9405 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) o
+ re 10:53
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 10:49:14 - 10:54:44\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 9405 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (72% tratta FIRENZE SANTA MARIA NOVELL
+ A -> ROMA TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9626--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T100851Z
-DTEND:20261129T101915Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:08 - 11:19 (primo: TRENO 9626) (+3
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T100850Z
+DTEND:20261129T101907Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:08 - 11:19 (primo: TRENO 9626) (+3
   min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 11:08:51 - 11:19:15\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 11:08:50 - 11:19:07\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9626 (ROMA TERMINI -> TORINO PORTA NUOVA) [Trans
  ito]\n  - TRENO 9613 (MILANO CENTRALE -> NAPOLI CENTRALE) (+3m) [Transito]
- \n  - TRENO 9613 (MILANO CENTRALE -> NAPOLI CENTRALE) (+3m) [Transito]\nRi
- tardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+ \nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4510--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T102921Z
-DTEND:20261129T103502Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:29 - 11:35 (primo: REG 4510) (+10 
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T102920Z
+DTEND:20261129T103455Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:29 - 11:34 (primo: REG 4510) (+10 
  min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 11:29:21 - 11:35:02\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 11:29:20 - 11:34:55\nTreni coinvolti n
  ella chiusura:\n  - REG 4510 (ROMA TERMINI -> ASSISI) (+1m) [Transito]\n  
- - TRENO 9519 (TORINO PORTA NUOVA -> SALERNO) (+10m) [Transito]\n  - TRENO 
- 9519 (TORINO PORTA NUOVA -> SALERNO) (+10m) [Transito]\nRitardo massimo ri
- levato: 10 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ - TRENO 9519 (TORINO PORTA NUOVA -> SALERNO) (+10m) [Transito]\nRitardo ma
+ ssimo rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4100--20261128-S08209@pl-tracker.local-arr
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
 DTSTART:20261129T103800Z
 DTEND:20261129T104352Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:38 - 11:43 (primo: REG 4100) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:38 - 11:43 (primo: REG 4100) (+1 m
  in)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 11:38:00 - 11:43:52\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 11:38:00 - 11:43:52\nTreni coinvolti n
  ella chiusura:\n  - REG 4100 (ROMA TIBURTINA -> FIRENZE SANTA MARIA NOVELL
- A) (+1m) [Arrivo]\n  - REG 4100 (ROMA TIBURTINA -> FIRENZE SANTA MARIA NOV
- ELLA) (+1m) [Arrivo]\n  - REG 4153 (ANCONA -> ROMA TERMINI) [Transito]\n  
- - REG 4153 (ANCONA -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 
- 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4100--20261128-S08209@pl-tracker.local-dep
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T104600Z
-DTEND:20261129T110435Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 11:46 - 12:04 (primo: REG 4100) (+12 
- min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 9 TRENI\nChiusura sbarre stimata: 11:46:00 - 12:04:35\nTreni coinvolti n
- ella chiusura:\n  - REG 4100 (ROMA TIBURTINA -> FIRENZE SANTA MARIA NOVELL
- A) (+1m) [Partenza]\n  - REG 4100 (ROMA TIBURTINA -> FIRENZE SANTA MARIA N
- OVELLA) (+1m) [Partenza]\n  - TRENO 8507 (BOLZANO -> ROMA TERMINI) (+12m) 
- [Transito]\n  - TRENO 8507 (BOLZANO -> ROMA TERMINI) (+12m) [Transito]\n  
- - TRENO 9409 (GORIZIA CENTRALE -> NAPOLI CENTRALE) [Transito]\n  - TRENO 8
- 418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA S.LUCIA) (+6m) [Transito]\n  -
-  TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA S.LUCIA) (+6m) [Transi
- to]\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  
- - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Transito]\nRitardo m
- assimo rilevato: 12 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 9 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
-X-PL-DELAY-MIN:12
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4510--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T110830Z
-DTEND:20261129T111500Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:08 - 12:15 (primo: REG 4510) (+1 m
- in)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 12:08:30 - 12:15:00\nTreni coinvolti n
- ella chiusura:\n  - REG 4510 (ROMA TERMINI -> ASSISI) (+1m)\n  - REG 4510 
- (ROMA TERMINI -> ASSISI) (+1m)\n  - REG 4153 (ANCONA -> ROMA TERMINI)\n  -
-  REG 4153 (ANCONA -> ROMA TERMINI)\nRitardo massimo rilevato: 1 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 4 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9532--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T112244Z
-DTEND:20261129T112814Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA
- ) ore 12:26
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 12:22:44 - 12:28:14\nTreni coinvolti nella chiusur
- a:\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRit
- ardo massimo rilevato: -7 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Transito stimato senza fermata (19% tratta ROMA TIBURTINA -> FIRE
- NZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:-7
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9583--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T113451Z
-DTEND:20261129T114512Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:34 - 12:45 (primo: TRENO 9583) (+1
- 8 min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 12:34:51 - 12:45:12\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA C
- ENTRALE) (+18m) [Transito]\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO D
- I CALABRIA CENTRALE) (+18m) [Transito]\n  - TRENO 9420 (NAPOLI CENTRALE ->
-  VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 18 min\nAffidabili
- tà stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:18
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8503--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T114953Z
-DTEND:20261129T115523Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:49 - 12:55 (primo: TRENO 8503) (+1
- 1 min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 12:49:53 - 12:55:23\nTreni coinvolti n
- ella chiusura:\n  - TRENO 8503 (BRESCIA -> ROMA TERMINI) (+11m) [Transito]
- \n  - TRENO 8503 (BRESCIA -> ROMA TERMINI) (+11m) [Transito]\nRitardo mass
- imo rilevato: 11 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:11
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9311--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T115819Z
-DTEND:20261129T121025Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 12:58 - 13:10 (primo: TRENO 9311) (+9
-  min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 7 TRENI\nChiusura sbarre stimata: 12:58:19 - 13:10:25\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Tr
- ansito]\n  - REG 20635 (ROMA OSTIENSE -> ORTE) (+1m) [Transito]\n  - REG 2
- 0635 (ROMA OSTIENSE -> ORTE) (+1m) [Transito]\n  - TRENO 9411 (VENEZIA S.L
- UCIA -> ROMA TERMINI) (+9m) [Transito]\n  - TRENO 9411 (VENEZIA S.LUCIA ->
-  ROMA TERMINI) (+9m) [Transito]\n  - TRENO 9634 (NAPOLI CENTRALE -> MILANO
-  CENTRALE) (+5m) [Transito]\n  - TRENO 9634 (NAPOLI CENTRALE -> MILANO CEN
- TRALE) (+5m) [Transito]\nRitardo massimo rilevato: 9 min\nAffidabilità st
- ima: 78%\nNota normativa/euristica: Chiusura continua per 7 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
-X-PL-DELAY-MIN:9
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20635--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T121530Z
-DTEND:20261129T122700Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 13:15 - 13:27 (primo: REG 20635) (+14
-  min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 13:15:30 - 13:27:00\nTreni coinvolti n
- ella chiusura:\n  - REG 20635 (ROMA OSTIENSE -> ORTE) (+1m)\n  - REG 20635
-  (ROMA OSTIENSE -> ORTE) (+1m)\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRAL
- E -> TORINO PORTA NUOVA) [Transito]\n  - IC 590 (SALERNO -> MILANO CENTRAL
- E) (+14m)\n  - IC 590 (SALERNO -> MILANO CENTRALE) (+14m)\nRitardo massimo
-  rilevato: 14 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 5 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:14
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4103--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T122914Z
-DTEND:20261129T123444Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:29 - 13:34 (primo: REG 4103)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 13:29:14 - 13:34:44\nTreni coinvolti n
- ella chiusura:\n  - REG 4103 (FIRENZE SANTA MARIA NOVELLA -> ORTE) [Transi
- to]\n  - REG 4103 (FIRENZE SANTA MARIA NOVELLA -> ORTE) [Transito]\nRitard
- o massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euris
+ A) (+1m) [Arrivo]\n  - REG 4153 (ANCONA -> ROMA TERMINI) [Transito]\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euris
  tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
  inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4100--20261128-S08209@pl-tracker.local-dep
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T104600Z
+DTEND:20261129T110415Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 11:46 - 12:04 (primo: REG 4100) (+12 
+ min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 6 TRENI\nChiusura sbarre stimata: 11:46:00 - 12:04:15\nTreni coinvolti n
+ ella chiusura:\n  - REG 4100 (ROMA TIBURTINA -> FIRENZE SANTA MARIA NOVELL
+ A) (+1m) [Partenza]\n  - TRENO 8507 (BOLZANO -> ROMA TERMINI) (+12m) [Tran
+ sito]\n  - TRENO 9409 (GORIZIA CENTRALE -> NAPOLI CENTRALE) [Transito]\n  
+ - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA S.LUCIA) (+6m) [Trans
+ ito]\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]\n 
+  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Transito]\nRitardo 
+ massimo rilevato: 12 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4510--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T110830Z
+DTEND:20261129T111500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:08 - 12:15 (primo: REG 4510) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 12:08:30 - 12:15:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 4510 (ROMA TERMINI -> ASSISI) (+1m)\n  - REG 4153 
+ (ANCONA -> ROMA TERMINI)\nRitardo massimo rilevato: 1 min\nAffidabilità s
+ tima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9583--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T113432Z
+DTEND:20261129T114510Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:34 - 12:45 (primo: TRENO 9583) (+1
+ 8 min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 12:34:32 - 12:45:10\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA C
+ ENTRALE) (+18m) [Transito]\n  - TRENO 9420 (NAPOLI CENTRALE -> VENEZIA S.L
+ UCIA) [Transito]\nRitardo massimo rilevato: 18 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:18
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8503--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T114945Z
+DTEND:20261129T115515Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8503 (BRESCIA -> ROMA TERMINI) ore 12:54 (+
+ 11 min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 12:49:45 - 12:55:15\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 8503 (BRESCIA -> ROMA TERMINI) (+11m) [Transito]\nRitardo ma
+ ssimo rilevato: 11 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (72% tratta FIRENZE SANTA MARIA NOVELLA -
+ > ROMA TERMINI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:11
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9311--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T115758Z
+DTEND:20261129T121024Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:57 - 13:10 (primo: TRENO 9311) (+9
+  min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 12:57:58 - 13:10:24\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Tr
+ ansito]\n  - REG 20635 (ROMA OSTIENSE -> ORTE) (+1m) [Transito]\n  - TRENO
+  9411 (VENEZIA S.LUCIA -> ROMA TERMINI) (+9m) [Transito]\n  - TRENO 9634 (
+ NAPOLI CENTRALE -> MILANO CENTRALE) (+5m) [Transito]\nRitardo massimo rile
+ vato: 9 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20635--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T121530Z
+DTEND:20261129T122700Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:15 - 13:27 (primo: REG 20635) (+14
+  min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 3 TRENI\nChiusura sbarre stimata: 13:15:30 - 13:27:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 20635 (ROMA OSTIENSE -> ORTE) (+1m)\n  - TRENO 958
+ 4 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - IC 5
+ 90 (SALERNO -> MILANO CENTRALE) (+14m)\nRitardo massimo rilevato: 14 min\n
+ Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
+ 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:14
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4103--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T122920Z
+DTEND:20261129T123450Z
+SUMMARY:[TRANSITO VELOCE] REG 4103 (FIRENZE SANTA MARIA NOVELLA -> ORTE) or
+ e 13:33
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 13:29:20 - 13:34:50\nTreni coinvolti nella chiusur
+ a:\n  - REG 4103 (FIRENZE SANTA MARIA NOVELLA -> ORTE) [Transito]\nRitardo
+  massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (61% tratta ORVIETO -> ALVIANO\; pedal
+ e annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9413--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T125132Z
-DTEND:20261129T132009Z
-SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 13:51 - 14:20 (primo: TRENO 9413)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T125124Z
+DTEND:20261129T131948Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 13:51 - 14:19 (primo: TRENO 9413)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 11 TRENI\nChiusura sbarre stimata: 13:51:32 - 14:20:09\nTreni coinvolti 
- nella chiusura:\n  - TRENO 9413 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Tran
- sito]\n  - TRENO 9422 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\n  - RE
- G 4154 (ROMA TERMINI -> ANCONA)\n  - REG 4154 (ROMA TERMINI -> ANCONA)\n  
- - TRENO 9638 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\n  - TRENO 96
- 38 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\n  - REG 4729 (PERUGIA 
- -> ROMA TERMINI) [Transito]\n  - REG 4729 (PERUGIA -> ROMA TERMINI) [Trans
- ito]\n  - REG 4103 (FIRENZE SANTA MARIA NOVELLA -> ORTE)\n  - REG 4103 (FI
- RENZE SANTA MARIA NOVELLA -> ORTE)\n  - TRENO 9587 (TORINO PORTA NUOVA -> 
- REGGIO DI CALABRIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 11 treni: intervallo utile tra i passaggi (99s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20493--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T132330Z
-DTEND:20261129T134000Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 14:23 - 14:40 (primo: REG 20493)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 8 TRENI\nChiusura sbarre stimata: 14:23:30 - 14:40:00\nTreni coinvolti n
- ella chiusura:\n  - REG 20493 (ORTE -> ROMA OSTIENSE)\n  - REG 20493 (ORTE
-  -> ROMA OSTIENSE)\n  - TRENO 9540 (NAPOLI CENTRALE -> MILANO CENTRALE) [T
- ransito]\n  - TRENO 9540 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\n
-   - REG 20497 (POGGIO MIRTETO -> ROMA OSTIENSE) [Transito]\n  - REG 20497 
- (POGGIO MIRTETO -> ROMA OSTIENSE) [Transito]\n  - IC 584 (TRIESTE CENTRALE
-  -> ROMA TERMINI)\n  - IC 584 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 8 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+ - 8 TRENI\nChiusura sbarre stimata: 13:51:24 - 14:19:48\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9413 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Trans
+ ito]\n  - TRENO 9422 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\n  - REG
+  4154 (ROMA TERMINI -> ANCONA)\n  - TRENO 9638 (NAPOLI CENTRALE -> MILANO 
+ CENTRALE) [Transito]\n  - TRENO 9540 (NAPOLI CENTRALE -> MILANO CENTRALE) 
+ [Transito]\n  - REG 4729 (PERUGIA -> ROMA TERMINI) [Transito]\n  - REG 410
+ 3 (FIRENZE SANTA MARIA NOVELLA -> ORTE)\n  - TRENO 9587 (TORINO PORTA NUOV
+ A -> REGGIO DI CALABRIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 8 treni: intervallo utile tra i passaggi (78s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20493--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T132330Z
+DTEND:20261129T132800Z
+SUMMARY:[FERMATA] REG 20493 (ORTE -> ROMA OSTIENSE) ore 14:27
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 14:23:30 - 14:28:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 20493 (ORTE -> ROMA OSTIENSE)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
+  regolare
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20497--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T133340Z
+DTEND:20261129T134000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:33 - 14:40 (primo: REG 20497)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 14:33:40 - 14:40:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 20497 (POGGIO MIRTETO -> ROMA OSTIENSE) [Transito]
+ \n  - IC 584 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8520--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T134924Z
-DTEND:20261129T135738Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 14:49 - 14:57 (primo: TRENO 8520) (+1
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T134922Z
+DTEND:20261129T135736Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:49 - 14:57 (primo: TRENO 8520) (+1
   min)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 14:49:24 - 14:57:38\nTreni coinvolti n
+ - 3 TRENI\nChiusura sbarre stimata: 14:49:22 - 14:57:36\nTreni coinvolti n
  ella chiusura:\n  - TRENO 8520 (ROMA TERMINI -> BOLZANO) [Transito]\n  - T
- RENO 8520 (ROMA TERMINI -> BOLZANO) [Transito]\n  - TRENO 9415 (VENEZIA S.
- LUCIA -> ROMA TERMINI) (+1m) [Transito]\n  - TRENO 9415 (VENEZIA S.LUCIA -
- > ROMA TERMINI) (+1m) [Transito]\n  - TRENO 9423 (ROMA TERMINI -> VENEZIA 
- S.LUCIA) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+ RENO 9415 (VENEZIA S.LUCIA -> ROMA TERMINI) (+1m) [Transito]\n  - TRENO 94
+ 23 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato:
+  1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9642--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T140044Z
-DTEND:20261129T140614Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T140042Z
+DTEND:20261129T140612Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO
   PORTA NUOVA) ore 15:04
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 15:00:44 - 15:06:14\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 15:00:42 - 15:06:12\nTreni coinvolti nella chiusur
  a:\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) [Tr
  ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
  ormativa/euristica: Transito stimato senza fermata (19% tratta ROMA TERMIN
@@ -802,193 +837,43 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9535--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T141539Z
-DTEND:20261129T142109Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:15 - 15:21 (primo: TRENO 9535) (+1
-  min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 15:15:39 - 15:21:09\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9535 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+1
- m) [Transito]\n  - TRENO 9535 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+1m
- ) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T141518Z
+DTEND:20261129T142048Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9535 (TORINO PORTA NUOVA -> NAPOLI CENTRALE
+ ) ore 15:19 (+1 min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 15:15:18 - 15:20:48\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 9535 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+1m) [Transito
+ ]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Transito stimato senza fermata (78% tratta FIRENZE SANTA MAR
+ IA NOVELLA -> ROMA TIBURTINA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9320--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T142635Z
-DTEND:20261129T144630Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 15:26 - 15:46 (primo: TRENO 9320)
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T142633Z
+DTEND:20261129T144621Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 15:26 - 15:46 (primo: TRENO 9320)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 8 TRENI\nChiusura sbarre stimata: 15:26:35 - 15:46:30\nTreni coinvolti n
+ - 5 TRENI\nChiusura sbarre stimata: 15:26:33 - 15:46:21\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9320 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Tr
- ansito]\n  - TRENO 9320 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]
- \n  - REG 4105 (FIRENZE SANTA MARIA NOVELLA -> ROMA TERMINI) [Transito]\n 
-  - REG 4105 (FIRENZE SANTA MARIA NOVELLA -> ROMA TERMINI) [Transito]\n  - 
- REG 20509 (POGGIO MIRTETO -> ROMA OSTIENSE) [Transito]\n  - TRENO 9426 (NA
- POLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 9631 (MILANO CENTR
- ALE -> NAPOLI CENTRALE) [Transito]\n  - TRENO 9631 (MILANO CENTRALE -> NAP
- OLI CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità s
- tima: 78%\nNota normativa/euristica: Chiusura continua per 8 treni: interv
- allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
- radale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4729--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T144930Z
-DTEND:20261129T145619Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:49 - 15:56 (primo: REG 4729)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 15:49:30 - 15:56:19\nTreni coinvolti n
- ella chiusura:\n  - REG 4729 (PERUGIA -> ROMA TERMINI)\n  - REG 4729 (PERU
- GIA -> ROMA TERMINI)\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRI
- A CENTRALE) [Transito]\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALAB
- RIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità s
- tima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: interv
- allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
- radale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4156--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T145853Z
-DTEND:20261129T151200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:58 - 16:12 (primo: REG 4156)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 15:58:53 - 16:12:00\nTreni coinvolti n
- ella chiusura:\n  - REG 4156 (ROMA TERMINI -> ANCONA) [Transito]\n  - REG 
- 4105 (FIRENZE SANTA MARIA NOVELLA -> ROMA TERMINI)\n  - REG 4105 (FIRENZE 
- SANTA MARIA NOVELLA -> ROMA TERMINI)\n  - IC 592 (ROMA TERMINI -> TRIESTE 
- CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9539--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T151439Z
-DTEND:20261129T152009Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:14 - 16:20 (primo: TRENO 9539)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 16:14:39 - 16:20:09\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9539 (MILANO CENTRALE -> NAPOLI CENTRALE) [Trans
- ito]\n  - TRENO 9539 (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9648--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T153328Z
-DTEND:20261129T154814Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 16:33 - 16:48 (primo: TRENO 9648) (+1
- 3 min)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 8 TRENI\nChiusura sbarre stimata: 16:33:28 - 16:48:14\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9648 (NAPOLI CENTRALE -> MILANO CENTRALE) [Trans
- ito]\n  - TRENO 9648 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\n  - 
- TRENO 8556 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) [Transito]\n  - TRENO 
- 8556 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) [Transito]\n  - REG 4156 (RO
- MA TERMINI -> ANCONA)\n  - REG 4156 (ROMA TERMINI -> ANCONA)\n  - TRENO 95
- 88 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) (+13m) [Transito]\n
-   - TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) (+13m) 
- [Transito]\nRitardo massimo rilevato: 13 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 8 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:13
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9428--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T155444Z
-DTEND:20261129T160400Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:54 - 17:04 (primo: TRENO 9428)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 16:54:44 - 17:04:00\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9428 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Trans
- ito]\n  - TRENO 9428 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - 
- IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE)\n  - IC 596 (NAPOLI CENTRALE -
- > MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8524--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T160956Z
-DTEND:20261129T162600Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:09 - 17:26 (primo: TRENO 8524)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 17:09:56 - 17:26:00\nTreni coinvolti n
- ella chiusura:\n  - TRENO 8524 (ROMA TERMINI -> BOLZANO) [Transito]\n  - T
- RENO 8524 (ROMA TERMINI -> BOLZANO) [Transito]\n  - TRENO 9650 (ROMA TERMI
- NI -> MILANO CENTRALE) [Transito]\n  - TRENO 9543 (TORINO PORTA NUOVA -> S
- ALERNO) [Transito]\n  - REG 20677 (ROMA TUSCOLANA -> ORTE)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 5 treni: intervallo utile tra i passaggi (10s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ ansito]\n  - REG 4105 (FIRENZE SANTA MARIA NOVELLA -> ROMA TERMINI) [Trans
+ ito]\n  - REG 20509 (POGGIO MIRTETO -> ROMA OSTIENSE) [Transito]\n  - TREN
+ O 9426 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 9631 (MI
+ LANO CENTRALE -> NAPOLI CENTRALE) [Transito]\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -998,115 +883,247 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9652--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T163044Z
-DTEND:20261129T164559Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 17:30 - 17:45 (primo: TRENO 9652)
+UID:train-4729--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T144930Z
+DTEND:20261129T145610Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:49 - 15:56 (primo: REG 4729)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 10 TRENI\nChiusura sbarre stimata: 17:30:44 - 17:45:59\nTreni coinvolti 
- nella chiusura:\n  - TRENO 9652 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tran
- sito]\n  - TRENO 9652 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\n  -
-  TRENO 8519 (BOLZANO -> SIBARI) [Transito]\n  - TRENO 8519 (BOLZANO -> SIB
- ARI) [Transito]\n  - REG 4736 (ROMA TERMINI -> PERUGIA)\n  - REG 4736 (ROM
- A TERMINI -> PERUGIA)\n  - TRENO 9641 (TORINO PORTA NUOVA -> ROMA TERMINI)
-  [Transito]\n  - TRENO 9641 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito
- ]\n  - TRENO 9430 (NAPOLI CENTRALE -> GORIZIA CENTRALE) [Transito]\n  - TR
- ENO 9430 (NAPOLI CENTRALE -> GORIZIA CENTRALE) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 10 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 15:49:30 - 15:56:10\nTreni coinvolti n
+ ella chiusura:\n  - REG 4729 (PERUGIA -> ROMA TERMINI)\n  - TRENO 8419 (VE
+ NEZIA S.LUCIA -> REGGIO DI CALABRIA CENTRALE) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4105--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T150530Z
+DTEND:20261129T151200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:05 - 16:12 (primo: REG 4105)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 16:05:30 - 16:12:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 4105 (FIRENZE SANTA MARIA NOVELLA -> ROMA TERMINI)
+ \n  - IC 592 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9539--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T151418Z
+DTEND:20261129T152040Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:14 - 16:20 (primo: TRENO 9539) (+1
+ 3 min)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 16:14:18 - 16:20:40\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9539 (MILANO CENTRALE -> NAPOLI CENTRALE) [Trans
+ ito]\n  - TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) (
+ +13m) [Transito]\nRitardo massimo rilevato: 13 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:13
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9425--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
+UID:train-4736--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
 SEQUENCE:0
-DTSTART:20261129T165132Z
-DTEND:20261129T165702Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9425 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) o
- re 17:55
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 17:51:32 - 17:57:02\nTreni coinvolti nella chiusur
- a:\n  - TRENO 9425 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (72% tratta FIRENZE SANTA MARIA NOVELL
- A -> ROMA TERMINI\; pedale annuncio fisso Vmax)
+DTSTART:20261129T153051Z
+DTEND:20261129T154300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:30 - 16:43 (primo: REG 4736)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 16:30:51 - 16:43:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 4736 (ROMA TERMINI -> PERUGIA) [Transito]\n  - TRE
+ NO 9648 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\n  - TRENO 8556 (R
+ OMA TERMINI -> GENOVA PIAZZA PRINCIPE) [Transito]\n  - REG 4156 (ROMA TERM
+ INI -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Chiusura continua per 4 treni: intervallo utile
+  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9658--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T170044Z
-DTEND:20261129T170719Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:00 - 18:07 (primo: TRENO 9658)
+UID:train-8524--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T154922Z
+DTEND:20261129T160400Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:49 - 17:04 (primo: TRENO 8524)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 18:00:44 - 18:07:19\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE -> MILANO CENT
- RALE) [Transito]\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE -> MILANO CE
- NTRALE) [Transito]\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ - 3 TRENI\nChiusura sbarre stimata: 16:49:22 - 17:04:00\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 8524 (ROMA TERMINI -> BOLZANO) [Transito]\n  - T
+ RENO 9428 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - IC 596 (NAP
+ OLI CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9650--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T161138Z
+DTEND:20261129T162600Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:11 - 17:26 (primo: TRENO 9650)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 3 TRENI\nChiusura sbarre stimata: 17:11:38 - 17:26:00\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9650 (ROMA TERMINI -> MILANO CENTRALE) [Transito
+ ]\n  - TRENO 9543 (TORINO PORTA NUOVA -> SALERNO) [Transito]\n  - REG 2067
+ 7 (ROMA TUSCOLANA -> ORTE)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: inte
+ rvallo utile tra i passaggi (19s) inferiore alla soglia minima di sgombero
+  stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9652--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T163042Z
+DTEND:20261129T164557Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:30 - 17:45 (primo: TRENO 9652)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 5 TRENI\nChiusura sbarre stimata: 17:30:42 - 17:45:57\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9652 (NAPOLI CENTRALE -> MILANO CENTRALE) [Trans
+ ito]\n  - TRENO 8519 (BOLZANO -> SIBARI) [Transito]\n  - REG 4736 (ROMA TE
+ RMINI -> PERUGIA)\n  - TRENO 9641 (TORINO PORTA NUOVA -> ROMA TERMINI) [Tr
+ ansito]\n  - TRENO 9430 (NAPOLI CENTRALE -> GORIZIA CENTRALE) [Transito]\n
+ Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 5 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8526--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T170956Z
-DTEND:20261129T172059Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:09 - 18:20 (primo: TRENO 8526)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T164922Z
+DTEND:20261129T165654Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:49 - 17:56 (primo: TRENO 8526)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 18:09:56 - 18:20:59\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 17:49:22 - 17:56:54\nTreni coinvolti n
  ella chiusura:\n  - TRENO 8526 (ROMA TERMINI -> BOLZANO) [Transito]\n  - T
- RENO 9547 (MILANO CENTRALE -> SALERNO) [Transito]\n  - TRENO 9556 (NAPOLI 
- CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+ RENO 9425 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9660--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T172641Z
-DTEND:20261129T173211Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:26 - 18:32 (primo: TRENO 9660)
+UID:train-9658--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T170042Z
+DTEND:20261129T170710Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:00 - 18:07 (primo: TRENO 9658)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 18:26:41 - 18:32:11\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9660 (NAPOLI CENTRALE -> BRESCIA) [Transito]\n  
- - TRENO 9660 (NAPOLI CENTRALE -> BRESCIA) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 18:00:42 - 18:07:10\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE -> MILANO CENT
+ RALE) [Transito]\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) [Tra
+ nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9547--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T171418Z
+DTEND:20261129T172057Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:14 - 18:20 (primo: TRENO 9547)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 18:14:18 - 18:20:57\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9547 (MILANO CENTRALE -> SALERNO) [Transito]\n  
+ - TRENO 9556 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9432--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T172548Z
+DTEND:20261129T173209Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:25 - 18:32 (primo: TRENO 9432)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 18:25:48 - 18:32:09\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9432 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Trans
+ ito]\n  - TRENO 9660 (NAPOLI CENTRALE -> BRESCIA) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1117,150 +1134,157 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4081--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T173954Z
-DTEND:20261129T180300Z
-SUMMARY:[CHIUSURA CONTINUA - 14 TRENI] 18:39 - 19:03 (primo: REG 4081)
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T173956Z
+DTEND:20261129T180209Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 18:39 - 19:02 (primo: REG 4081)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 14 TRENI\nChiusura sbarre stimata: 18:39:54 - 19:03:00\nTreni coinvolti 
- nella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Tr
- ansito]\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Transito]\
- n  - TRENO 9645 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\n  - TRENO
-  9645 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\n  - IC 541 (ANCONA 
- -> ROMA TERMINI) [Transito]\n  - IC 541 (ANCONA -> ROMA TERMINI) [Transito
- ]\n  - TRENO 9326 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - TRE
- NO 9326 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9427 (V
- ENEZIA S.LUCIA -> SALERNO) [Transito]\n  - TRENO 9427 (VENEZIA S.LUCIA -> 
- SALERNO) [Transito]\n  - TRENO 9662 (NAPOLI CENTRALE -> MILANO CENTRALE) [
- Transito]\n  - TRENO 9662 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\
- n  - TRENO 9432 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - TRENO
-  9432 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 14 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ - 7 TRENI\nChiusura sbarre stimata: 18:39:56 - 19:02:09\nTreni coinvolti n
+ ella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Tra
+ nsito]\n  - TRENO 9645 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\n  
+ - IC 541 (ANCONA -> ROMA TERMINI) [Transito]\n  - TRENO 9326 (ROMA TERMINI
+  -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 8528 (ROMA TERMINI -> BRESCI
+ A) [Transito]\n  - TRENO 9427 (VENEZIA S.LUCIA -> SALERNO) [Transito]\n  -
+  TRENO 9662 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 7 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 14 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9647--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T180708Z
-DTEND:20261129T182500Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 19:07 - 19:25 (primo: TRENO 9647)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T180659Z
+DTEND:20261129T181300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:06 - 19:13 (primo: TRENO 9647)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 9 TRENI\nChiusura sbarre stimata: 19:07:08 - 19:25:00\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 19:06:59 - 19:13:00\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9647 (MILANO CENTRALE -> FOGGIA) [Transito]\n  -
-  TRENO 9647 (MILANO CENTRALE -> FOGGIA) [Transito]\n  - IC 541 (ANCONA -> 
- ROMA TERMINI)\n  - IC 541 (ANCONA -> ROMA TERMINI)\n  - TRENO 8528 (ROMA T
- ERMINI -> BRESCIA) [Transito]\n  - TRENO 8528 (ROMA TERMINI -> BRESCIA) [T
- ransito]\n  - TRENO 9551 (MILANO CENTRALE -> SALERNO) [Transito]\n  - REG 
- 20547 (ORTE -> ROMA OSTIENSE)\n  - REG 20547 (ORTE -> ROMA OSTIENSE)\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 9 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+  IC 541 (ANCONA -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9551--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T181624Z
+DTEND:20261129T182500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:16 - 19:25 (primo: TRENO 9551)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 19:16:24 - 19:25:00\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9551 (MILANO CENTRALE -> SALERNO) [Transito]\n  
+ - REG 20547 (ORTE -> ROMA OSTIENSE)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9560--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T182944Z
-DTEND:20261129T183514Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:29 - 19:35 (primo: TRENO 9560)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 19:29:44 - 19:35:14\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\n  - 
- TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T182938Z
+DTEND:20261129T183508Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9560 (LECCE -> MILANO CENTRALE) ore 19:33
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 19:29:38 - 19:35:08\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
+ ito stimato senza fermata (19% tratta ROMA TIBURTINA -> FIRENZE SANTA MARI
+ A NOVELLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8525--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T183759Z
-DTEND:20261129T185702Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 19:37 - 19:57 (primo: TRENO 8525)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T183750Z
+DTEND:20261129T185654Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 19:37 - 19:56 (primo: TRENO 8525)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 10 TRENI\nChiusura sbarre stimata: 19:37:59 - 19:57:02\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8525 (BOLZANO -> NAPOLI CENTRALE) [Transito]\n 
-  - TRENO 8525 (BOLZANO -> NAPOLI CENTRALE) [Transito]\n  - TRENO 9434 (NAP
- OLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 9434 (NAPOLI CENTRA
- LE -> VENEZIA S.LUCIA) [Transito]\n  - REG 20551 (FARA SABINA-MONTELIBRETT
- I -> ROMA OSTIENSE) [Transito]\n  - REG 20551 (FARA SABINA-MONTELIBRETTI -
- > ROMA OSTIENSE) [Transito]\n  - IC 597 (MILANO CENTRALE -> SALERNO)\n  - 
- REG 18715 (CHIUSI-CHIANCIANO TERME -> ROMA TERMINI) [Transito]\n  - REG 18
- 715 (CHIUSI-CHIANCIANO TERME -> ROMA TERMINI) [Transito]\n  - TRENO 9431 (
- VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Transito]\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 10 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ - 6 TRENI\nChiusura sbarre stimata: 19:37:50 - 19:56:54\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 8525 (BOLZANO -> NAPOLI CENTRALE) [Transito]\n  
+ - TRENO 9434 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - REG 2055
+ 1 (FARA SABINA-MONTELIBRETTI -> ROMA OSTIENSE) [Transito]\n  - IC 597 (MIL
+ ANO CENTRALE -> SALERNO)\n  - REG 18715 (CHIUSI-CHIANCIANO TERME -> ROMA T
+ ERMINI) [Transito]\n  - TRENO 9431 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 6 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9668--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T190044Z
-DTEND:20261129T190614Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:00 - 20:06 (primo: TRENO 9668)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 20:00:44 - 20:06:14\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9668 (NAPOLI CENTRALE -> MILANO CENTRALE) [Trans
- ito]\n  - TRENO 9668 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T190042Z
+DTEND:20261129T190612Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9668 (NAPOLI CENTRALE -> MILANO CENTRALE) o
+ re 20:04
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 20:00:42 - 20:06:12\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 9668 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (19% tratta ROMA TERMINI -> BOLOGNA C.
+ LE/AV\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18715--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
 DTSTART:20261129T191530Z
-DTEND:20261129T192246Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:15 - 20:22 (primo: REG 18715)
+DTEND:20261129T192752Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:15 - 20:27 (primo: REG 18715)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 20:15:30 - 20:22:46\nTreni coinvolti n
+ - 3 TRENI\nChiusura sbarre stimata: 20:15:30 - 20:27:52\nTreni coinvolti n
  ella chiusura:\n  - REG 18715 (CHIUSI-CHIANCIANO TERME -> ROMA TERMINI)\n 
-  - REG 18715 (CHIUSI-CHIANCIANO TERME -> ROMA TERMINI)\n  - TRENO 9555 (MI
- LANO CENTRALE -> NAPOLI CENTRALE) [Transito]\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+  - TRENO 9555 (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\n  - TRENO 8
+ 596 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1271,67 +1295,18 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8527--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T193352Z
-DTEND:20261129T195100Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 20:33 - 20:51 (primo: TRENO 8527)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T193332Z
+DTEND:20261129T194229Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:33 - 20:42 (primo: TRENO 8527)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 20:33:52 - 20:51:00\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 20:33:32 - 20:42:29\nTreni coinvolti n
  ella chiusura:\n  - TRENO 8527 (BRESCIA -> ROMA TERMINI) [Transito]\n  - T
- RENO 9653 (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\n  - TRENO 8596 
- (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) [Transito]\n  - TRENO 8596 (ROMA 
- TERMINI -> GENOVA PIAZZA PRINCIPE) [Transito]\n  - IC 594 (TRIESTE CENTRAL
- E -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20557--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T195814Z
-DTEND:20261129T201238Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:58 - 21:12 (primo: REG 20557)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 20:58:14 - 21:12:38\nTreni coinvolti n
- ella chiusura:\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> ROMA OSTIENSE)
-  [Transito]\n  - REG 20559 (POGGIO MIRTETO -> ROMA OSTIENSE) [Transito]\n 
-  - REG 20559 (POGGIO MIRTETO -> ROMA OSTIENSE) [Transito]\n  - TRENO 9657 
- (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9559--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261129T201439Z
-DTEND:20261129T202009Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:14 - 21:20 (primo: TRENO 9559)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 21:14:39 - 21:20:09\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9559 (TORINO PORTA NUOVA -> ROMA TERMINI) [Trans
- ito]\n  - TRENO 9559 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+ RENO 9653 (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1341,20 +1316,41 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4108--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
+UID:train-594--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
 SEQUENCE:0
-DTSTART:20261129T204801Z
-DTEND:20261129T210100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:48 - 22:01 (primo: REG 4108)
+DTSTART:20261129T194615Z
+DTEND:20261129T195100Z
+SUMMARY:[FERMATA] IC 594 (TRIESTE CENTRALE -> ROMA TERMINI) ore 20:50
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 20:46:15 - 20:51:00\nTreni coinvolti nella chiusura:\n  - 
+ IC 594 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20557--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T195812Z
+DTEND:20261129T201948Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:58 - 21:19 (primo: REG 20557)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 21:48:01 - 22:01:00\nTreni coinvolti n
- ella chiusura:\n  - REG 4108 (ROMA TERMINI -> CHIUSI-CHIANCIANO TERME) [Tr
- ansito]\n  - TRENO 9435 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\n  - 
- REG 4160 (ROMA TERMINI -> ANCONA)\n  - REG 4160 (ROMA TERMINI -> ANCONA)\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ - 4 TRENI\nChiusura sbarre stimata: 20:58:12 - 21:19:48\nTreni coinvolti n
+ ella chiusura:\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> ROMA OSTIENSE)
+  [Transito]\n  - REG 20559 (POGGIO MIRTETO -> ROMA OSTIENSE) [Transito]\n 
+  - TRENO 9657 (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\n  - TRENO 9
+ 559 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 4 treni: intervallo utile tra i passaggi (108s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1365,18 +1361,18 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9674--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T210433Z
-DTEND:20261129T211003Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T204100Z
+DTEND:20261129T204630Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9674 (NAPOLI CENTRALE -> FIRENZE SANTA MARI
- A NOVELLA) ore 22:08
+ A NOVELLA) ore 21:45
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 22:04:33 - 22:10:03\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 21:41:00 - 21:46:30\nTreni coinvolti nella chiusur
  a:\n  - TRENO 9674 (NAPOLI CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Trans
  ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Transito stimato senza fermata (19% tratta ROMA TIBURTINA
-  -> FIRENZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
+ ativa/euristica: Transito stimato senza fermata (52% tratta ROMA TERMINI -
+ > ROMA TIBURTINA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1386,62 +1382,81 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8591--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T212455Z
-DTEND:20261129T213500Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:24 - 22:35 (primo: TRENO 8591)
+UID:train-9435--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:0
+DTSTART:20261129T205124Z
+DTEND:20261129T210100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:51 - 22:01 (primo: TRENO 9435)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 22:24:55 - 22:35:00\nTreni coinvolti n
- ella chiusura:\n  - TRENO 8591 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) [T
- ransito]\n  - REG 4108 (ROMA TERMINI -> CHIUSI-CHIANCIANO TERME)\n  - REG 
- 4108 (ROMA TERMINI -> CHIUSI-CHIANCIANO TERME)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 21:51:24 - 22:01:00\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 9435 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito
+ ]\n  - REG 4160 (ROMA TERMINI -> ANCONA)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
+  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8591--20261128-S08209@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T212450Z
+DTEND:20261129T213500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:24 - 22:35 (primo: TRENO 8591)
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 22:24:50 - 22:35:00\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 8591 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) [T
+ ransito]\n  - REG 4108 (ROMA TERMINI -> CHIUSI-CHIANCIANO TERME)\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (9s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9437--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T214852Z
-DTEND:20261129T215656Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:48 - 22:56 (primo: TRENO 9437)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T214832Z
+DTEND:20261129T215648Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:48 - 22:56 (primo: TRENO 9437)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 22:48:52 - 22:56:56\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 22:48:32 - 22:56:48\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito
- ]\n  - TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\n  - TRENO 
- 9681 (MILANO CENTRALE -> ROMA TERMINI) [Transito]\n  - TRENO 9681 (MILANO 
- CENTRALE -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+ ]\n  - TRENO 9681 (MILANO CENTRALE -> ROMA TERMINI) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-774--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T220702Z
-DTEND:20261129T221132Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T220658Z
+DTEND:20261129T221128Z
 SUMMARY:[TRANSITO VELOCE] ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) ore 23
  :10
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 23:07:02 - 23:11:32\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 23:06:58 - 23:11:28\nTreni coinvolti nella chiusur
  a:\n  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
  Transito stimato senza fermata (39% tratta ROMA TERMINI -> CHIUSI-CHIANCIA
@@ -1456,146 +1471,143 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9567--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T221439Z
-DTEND:20261129T222335Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 23:14 - 23:23 (primo: TRENO 9567)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T221418Z
+DTEND:20261129T222337Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 23:14 - 23:23 (primo: TRENO 9567)
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 23:14:39 - 23:23:35\nTreni coinvolti n
+ - 3 TRENI\nChiusura sbarre stimata: 23:14:18 - 23:23:37\nTreni coinvolti n
  ella chiusura:\n  - TRENO 9567 (TORINO PORTA NUOVA -> ROMA TERMINI) [Trans
- ito]\n  - REG 20739 (ROMA OSTIENSE -> ORTE) [Transito]\n  - REG 20739 (ROM
- A OSTIENSE -> ORTE) [Transito]\n  - IC 599 (MILANO CENTRALE -> TERNI) [Tra
- nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i p
- assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ito]\n  - REG 20739 (ROMA OSTIENSE -> ORTE) [Transito]\n  - IC 599 (MILANO
+  CENTRALE -> TERNI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20739--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
 DTSTART:20261129T222830Z
 DTEND:20261129T223300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:28 - 23:33 (primo: REG 20739)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 23:28:30 - 23:33:00\nTreni coinvolti n
- ella chiusura:\n  - REG 20739 (ROMA OSTIENSE -> ORTE)\n  - REG 20739 (ROMA
-  OSTIENSE -> ORTE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
+SUMMARY:[FERMATA] REG 20739 (ROMA OSTIENSE -> ORTE) ore 23:32
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 23:28:30 - 23:33:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 20739 (ROMA OSTIENSE -> ORTE)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
+  regolare
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4113--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T225505Z
-DTEND:20261129T230035Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:55 - 00:00 (primo: REG 4113)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 23:55:05 - 00:00:35\nTreni coinvolti n
- ella chiusura:\n  - REG 4113 (FIRENZE SANTA MARIA NOVELLA -> ROMA TERMINI)
-  [Transito]\n  - REG 4113 (FIRENZE SANTA MARIA NOVELLA -> ROMA TERMINI) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T225459Z
+DTEND:20261129T230029Z
+SUMMARY:[TRANSITO VELOCE] REG 4113 (FIRENZE SANTA MARIA NOVELLA -> ROMA TER
+ MINI) ore 23:59
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 23:54:59 - 00:00:29\nTreni coinvolti nella chiusur
+ a:\n  - REG 4113 (FIRENZE SANTA MARIA NOVELLA -> ROMA TERMINI) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (47% tratta ORVIETO -> ROMA TIB
+ URTINA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-798--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T232103Z
-DTEND:20261129T232533Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 00:21 - 00:25 (primo: ICN 798)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 00:21:03 - 00:25:33\nTreni coinvolti n
- ella chiusura:\n  - ICN 798 (SALERNO -> TORINO PORTA NUOVA) [Transito]\n  
- - ICN 798 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T232054Z
+DTEND:20261129T232524Z
+SUMMARY:[TRANSITO VELOCE] ICN 798 (SALERNO -> TORINO PORTA NUOVA) ore 00:24
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 00:20:54 - 00:25:24\nTreni coinvolti nella chiusur
+ a:\n  - ICN 798 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
+ nsito stimato senza fermata (49% tratta ROMA TIBURTINA -> ORVIETO\; pedale
+  annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1963--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261130T011640Z
-DTEND:20261130T012110Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 02:16 - 02:21 (primo: IC 1963)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 02:16:40 - 02:21:10\nTreni coinvolti n
- ella chiusura:\n  - IC 1963 (MILANO CENTRALE -> CATANIA CENTRALE) [Transit
- o]\n  - IC 1963 (MILANO CENTRALE -> CATANIA CENTRALE) [Transito]\nRitardo 
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261130T011628Z
+DTEND:20261130T012058Z
+SUMMARY:[TRANSITO VELOCE] IC 1963 (MILANO CENTRALE -> CATANIA CENTRALE) ore
+  02:19
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 02:16:28 - 02:20:58\nTreni coinvolti nella chiusur
+ a:\n  - IC 1963 (MILANO CENTRALE -> CATANIA CENTRALE) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+ a: Transito stimato senza fermata (77% tratta FIRENZE CAMPO MARTE -> ROMA 
+ TIBURTINA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261130T021016Z
-DTEND:20261130T021601Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 03:10 - 03:16 (primo: IC 1962)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 03:10:16 - 03:16:01\nTreni coinvolti n
- ella chiusura:\n  - IC 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Transit
- o]\n  - IC 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo 
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261130T021001Z
+DTEND:20261130T021431Z
+SUMMARY:[TRANSITO VELOCE] IC 1962 (CATANIA CENTRALE -> MILANO CENTRALE) ore
+  03:13
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 03:10:01 - 03:14:31\nTreni coinvolti nella chiusur
+ a:\n  - IC 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+ a: Transito stimato senza fermata (18% tratta ROMA TIBURTINA -> FIRENZE CA
+ MPO MARTE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-797--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261130T041353Z
-DTEND:20261130T041823Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261130T041348Z
+DTEND:20261130T041818Z
 SUMMARY:[TRANSITO VELOCE] ICN 797 (TORINO PORTA NUOVA -> SALERNO) ore 05:17
 DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 05:13:53 - 05:18:23\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 05:13:48 - 05:18:18\nTreni coinvolti nella chiusur
  a:\n  - ICN 797 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
  nsito stimato senza fermata (47% tratta ORVIETO -> ROMA TIBURTINA\; pedale
@@ -1610,22 +1622,22 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-770--20261128-S08209@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
-DTSTART:20261130T051404Z
-DTEND:20261130T051834Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:14 - 06:18 (primo: ICN 770)
-DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 06:14:04 - 06:18:34\nTreni coinvolti n
- ella chiusura:\n  - ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI) [Transito]\
- n  - ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261130T051413Z
+DTEND:20261130T051843Z
+SUMMARY:[TRANSITO VELOCE] ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI) ore 06
+ :17
+DESCRIPTION:Stazione/PL: ORTE (S08209)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 06:14:13 - 06:18:43\nTreni coinvolti nella chiusur
+ a:\n  - ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (53% tratta CHIUSI-CHIANCIANO TERME -> ROMA
+  TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN

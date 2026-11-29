@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a6064e2843248019061b54a7cbbe445d458b88bf579df5e906bfc339723c
- 7c25
+X-CONTENT-HASH:fc61619673e494294e1cb579d3e54bc8a7821782d6ede424dc4daed27544
+ daea
 BEGIN:VEVENT
 UID:train-23842--20261128-S07207@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
 DTSTART:20261129T062830Z
 DTEND:20261129T063300Z
 SUMMARY:[FERMATA] REG 23842 (FABRIANO -> CIVITANOVA MARCHE-MONTEGRANARO) or
@@ -33,62 +33,78 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19995--20261128-S07207@pl-tracker.local
-DTSTAMP:20261129T105147Z
+UID:train-4153--20261128-S07207@pl-tracker.local
+DTSTAMP:20261129T190321Z
 SEQUENCE:0
-DTSTART:20261129T105930Z
-DTEND:20261129T110400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:59 - 12:04 (primo: REG 19995) (+2 
- min)
-DESCRIPTION:Stazione/PL: ALBACINA (S07207)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 11:59:30 - 12:04:00\nTreni coinvol
- ti nella chiusura:\n  - REG 19995 (ANCONA -> FABRIANO) (+2m)\n  - REG 1999
- 5 (ANCONA -> FABRIANO) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+DTSTART:20261129T085401Z
+DTEND:20261129T085931Z
+SUMMARY:[TRANSITO VELOCE] REG 4153 (ANCONA -> ROMA TERMINI) ore 09:58
+DESCRIPTION:Stazione/PL: ALBACINA (S07207)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 09:54:01 - 09:59:31\nTreni coinvolti nella chi
+ usura:\n  - REG 4153 (ANCONA -> ROMA TERMINI) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
+ ito stimato senza fermata (40% tratta GENGA S.VITTORE TERME -> FABRIANO\; 
+ pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ALBACINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19995--20261128-S07207@pl-tracker.local
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
+DTSTART:20261129T105930Z
+DTEND:20261129T110400Z
+SUMMARY:[FERMATA] REG 19995 (ANCONA -> FABRIANO) ore 12:03 (+2 min)
+DESCRIPTION:Stazione/PL: ALBACINA (S07207)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 11:59:30 - 12:04:00\nTreni coinvolti nella chiusura:\n
+   - REG 19995 (ANCONA -> FABRIANO) (+2m)\nRitardo massimo rilevato: 2 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con ritard
+ o propagato (+2 min)
+LOCATION:Passaggio a Livello / Stazione ALBACINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4154--20261128-S07207@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:0
+DTSTAMP:20261129T190321Z
+SEQUENCE:1
 DTSTART:20261129T151830Z
 DTEND:20261129T152300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:18 - 16:23 (primo: REG 4154)
-DESCRIPTION:Stazione/PL: ALBACINA (S07207)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 16:18:30 - 16:23:00\nTreni coinvol
- ti nella chiusura:\n  - REG 4154 (ROMA TERMINI -> ANCONA)\n  - REG 4154 (R
- OMA TERMINI -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
- ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+SUMMARY:[FERMATA] REG 4154 (ROMA TERMINI -> ANCONA) ore 16:22
+DESCRIPTION:Stazione/PL: ALBACINA (S07207)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 16:18:30 - 16:23:00\nTreni coinvolti nella chiusura:\n
+   - REG 4154 (ROMA TERMINI -> ANCONA)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
+ aria regolare
 LOCATION:Passaggio a Livello / Stazione ALBACINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4156--20261128-S07207@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
-DTSTART:20261129T174839Z
-DTEND:20261129T175409Z
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
+DTSTART:20261129T174831Z
+DTEND:20261129T175401Z
 SUMMARY:[TRANSITO VELOCE] REG 4156 (ROMA TERMINI -> ANCONA) ore 18:52
 DESCRIPTION:Stazione/PL: ALBACINA (S07207)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 18:48:39 - 18:54:09\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 18:48:31 - 18:54:01\nTreni coinvolti nella chi
  usura:\n  - REG 4156 (ROMA TERMINI -> ANCONA) [Transito]\nRitardo massimo 
  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (45% tratta FABRIANO -> GENGA S.VITTORE TERME\; 
+ ito stimato senza fermata (44% tratta FABRIANO -> GENGA S.VITTORE TERME\; 
  pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ALBACINA
 STATUS:CONFIRMED
@@ -100,8 +116,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19823--20261128-S07207@pl-tracker.local
-DTSTAMP:20261129T105147Z
-SEQUENCE:1
+DTSTAMP:20261129T190321Z
+SEQUENCE:2
 DTSTART:20261129T212230Z
 DTEND:20261129T212700Z
 SUMMARY:[FERMATA] REG 19823 (ANCONA -> FOLIGNO) ore 22:26
