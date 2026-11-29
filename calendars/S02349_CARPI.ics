@@ -9,26 +9,52 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:17ee1996ec162223eba8ce94328a1d9f8c95bb52fc822cb2360c0260cf7e
- d25e
+X-CONTENT-HASH:2ade482b192293ca2bee1fe1118bff67d3599dab38d144be9836757d75d5
+ 4abd
 BEGIN:VEVENT
-UID:train-9301--20261126-S02349@pl-tracker.local
-DTSTAMP:20261127T223343Z
-SEQUENCE:2
-DTSTART:20261127T052530Z
-DTEND:20261127T053000Z
-SUMMARY:[FERMATA] TRENO 9301 (MANTOVA -> ROMA TERMINI) ore 06:29
-DESCRIPTION:Stazione/PL: CARPI (S02349)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 06:25:30 - 06:30:00\nTreni coinvolti nella chiusura:\n  -
-  TRENO 9301 (MANTOVA -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
- aria regolare
+UID:train-9301--20261128-S02349@pl-tracker.local-arr
+DTSTAMP:20261129T105147Z
+SEQUENCE:0
+DTSTART:20261129T052400Z
+DTEND:20261129T052830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:24 - 06:28 (primo: TRENO 9301) (+4
+  min)
+DESCRIPTION:Stazione/PL: CARPI (S02349)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 06:24:00 - 06:28:30\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9301 (MANTOVA -> ROMA TERMINI) (+4m) [Arrivo]\n
+   - TRENO 9301 (MANTOVA -> ROMA TERMINI) (+4m) [Arrivo]\nRitardo massimo r
+ ilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CARPI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9301--20261128-S02349@pl-tracker.local-dep
+DTSTAMP:20261129T105147Z
+SEQUENCE:0
+DTSTART:20261129T053100Z
+DTEND:20261129T053530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:31 - 06:35 (primo: TRENO 9301) (+4
+  min)
+DESCRIPTION:Stazione/PL: CARPI (S02349)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 06:31:00 - 06:35:30\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9301 (MANTOVA -> ROMA TERMINI) (+4m) [Partenza]
+ \n  - TRENO 9301 (MANTOVA -> ROMA TERMINI) (+4m) [Partenza]\nRitardo massi
+ mo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CARPI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 END:VCALENDAR
