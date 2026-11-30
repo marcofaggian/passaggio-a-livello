@@ -9,40 +9,20 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:67c671a6d9af132b2c3a819e2e86f95b6488ab4573ea8aca11eb88c2a04f
- 0103
+X-CONTENT-HASH:fbcc88a4853e0ed3c99016e4ae1017f3ce18276f1996dd145d4d924ead08
+ 3fe0
 BEGIN:VEVENT
-UID:train-22454--20261115-S02019@pl-tracker.local
-DTSTAMP:20261116T000017Z
-SEQUENCE:1
-DTSTART:20261116T190400Z
-DTEND:20261116T190830Z
-SUMMARY:[FERMATA] REG 22454 (BOLOGNA CENTRALE -> MANTOVA) ore 20:07
-DESCRIPTION:Stazione/PL: LEVATA (S02019)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 20:04:00 - 20:08:30\nTreni coinvolti nella chiusura:\n  
- - REG 22454 (BOLOGNA CENTRALE -> MANTOVA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
- a oraria regolare
-LOCATION:Passaggio a Livello / Stazione LEVATA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9328--20261115-S02019@pl-tracker.local
-DTSTAMP:20261116T000017Z
-SEQUENCE:1
-DTSTART:20261116T215252Z
-DTEND:20261116T215822Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9328 (ROMA TERMINI -> MANTOVA) ore 22:57
+UID:train-9301--20261129-S02019@pl-tracker.local
+DTSTAMP:20261130T102400Z
+SEQUENCE:0
+DTSTART:20261130T045913Z
+DTEND:20261130T050443Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9301 (MANTOVA -> ROMA TERMINI) ore 06:03
 DESCRIPTION:Stazione/PL: LEVATA (S02019)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 22:52:52 - 22:58:22\nTreni coinvolti nella chius
- ura:\n  - TRENO 9328 (ROMA TERMINI -> MANTOVA) [Transito]\nRitardo massimo
+ nChiusura sbarre stimata: 05:59:13 - 06:04:43\nTreni coinvolti nella chius
+ ura:\n  - TRENO 9301 (MANTOVA -> ROMA TERMINI) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (83% tratta CARPI -> MANTOVA\; pedale annuncio 
+ sito stimato senza fermata (12% tratta MANTOVA -> CARPI\; pedale annuncio 
  fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LEVATA
 STATUS:CONFIRMED
@@ -51,5 +31,28 @@ CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-22453--20261129-S02019@pl-tracker.local
+DTSTAMP:20261130T102400Z
+SEQUENCE:0
+DTSTART:20261130T083230Z
+DTEND:20261130T083700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:32 - 09:37 (primo: REG 22453) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LEVATA (S02019)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 09:32:30 - 09:37:00\nTreni coinvolti
+  nella chiusura:\n  - REG 22453 (MANTOVA -> BOLOGNA CENTRALE) (+1m)\n  - R
+ EG 22453 (MANTOVA -> BOLOGNA CENTRALE) (+1m)\nRitardo massimo rilevato: 1 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LEVATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR
