@@ -9,27 +9,51 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6cd9c5886cbbbead6808cc3dca730c71bfe76ddedd61971404816636397a
- e2fc
+X-CONTENT-HASH:71fe2d4c2b910d531708aed5946d6b712ad9c76dd1a70c3a86ad8550ea22
+ 6037
 BEGIN:VEVENT
-UID:train-18308--20261128-S06032@pl-tracker.local
-DTSTAMP:20261129T190321Z
-SEQUENCE:2
-DTSTART:20261129T132230Z
-DTEND:20261129T132700Z
-SUMMARY:[FERMATA] REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 1
- 4:26
-DESCRIPTION:Stazione/PL: VIGNALE RIOTORTO (S06032)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 14:22:30 - 14:27:00\nTreni coinvolti nella chi
- usura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Previsione da traccia oraria regolare
+UID:train-18308--20261202-S06032@pl-tracker.local
+DTSTAMP:20261203T132905Z
+SEQUENCE:0
+DTSTART:20261203T132730Z
+DTEND:20261203T133300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:27 - 14:33 (primo: REG 18308) (+5 
+ min)
+DESCRIPTION:Stazione/PL: VIGNALE RIOTORTO (S06032)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:27:30 - 14:33:00\nTreni
+  coinvolti nella chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA
+  NOVELLA) (+5m)\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) (
+ +5m)\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 99%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VIGNALE RIOTORTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-684--20261202-S06032@pl-tracker.local
+DTSTAMP:20261203T132905Z
+SEQUENCE:0
+DTSTART:20261203T153113Z
+DTEND:20261203T153543Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:31 - 16:35 (primo: IC 684)
+DESCRIPTION:Stazione/PL: VIGNALE RIOTORTO (S06032)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:31:13 - 16:35:43\nTreni
+  coinvolti nella chiusura:\n  - IC 684 (GROSSETO -> MILANO CENTRALE) [Tran
+ sito]\n  - IC 684 (GROSSETO -> MILANO CENTRALE) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VIGNALE RIOTORTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 END:VCALENDAR
