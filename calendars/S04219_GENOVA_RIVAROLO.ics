@@ -9,45 +9,64 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:bf0abaab8f4470be0996000aa8b0fde31ff5ada6d1d4245c5c0e2d737989
- 7d18
+X-CONTENT-HASH:0ea1c1eca30d697a82dd24ffd070da085d62ba225596b6610d16bcfc0164
+ a95a
 BEGIN:VEVENT
 UID:train-12025--20261203-S04219@pl-tracker.local
-DTSTAMP:20261204T082209Z
-SEQUENCE:0
-DTSTART:20261204T072510Z
-DTEND:20261204T073040Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:25 - 08:30 (primo: REG 12025)
-DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:25:10 - 08:30:40\nTreni 
- coinvolti nella chiusura:\n  - REG 12025 (BUSALLA -> GENOVA BRIGNOLE) [Tra
- nsito]\n  - REG 12025 (BUSALLA -> GENOVA BRIGNOLE) [Transito]\nRitardo mas
- simo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261204T171659Z
+SEQUENCE:1
+DTSTART:20261204T072522Z
+DTEND:20261204T073052Z
+SUMMARY:[TRANSITO VELOCE] REG 12025 (BUSALLA -> GENOVA BRIGNOLE) ore 08:29
+DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 08:25:22 - 08:30:52\nTreni coinvolti ne
+ lla chiusura:\n  - REG 12025 (BUSALLA -> GENOVA BRIGNOLE) [Transito]\nRita
+ rdo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (80% tratta BUSALLA -> PIANO ORIZZO
+ NTALE DEI GIOVI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12025--20261203-S04219@pl-tracker.local
-DTSTAMP:20261204T082209Z
-SEQUENCE:0
+DTSTAMP:20261204T171659Z
+SEQUENCE:1
 DTSTART:20261204T074500Z
 DTEND:20261204T075100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:45 - 08:51 (primo: REG 12025) (+1 
+SUMMARY:[FERMATA] REG 12025 (BUSALLA -> GENOVA BRIGNOLE) ore 08:50 (+1 min)
+DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 08:45:00 - 08:51:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 12025 (BUSALLA -> GENOVA BRIGNOLE) (+1m)\nRitardo massimo r
+ ilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rileva
+ mento reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12032--20261203-S04219@pl-tracker.local
+DTSTAMP:20261204T171659Z
+SEQUENCE:1
+DTSTART:20261204T093500Z
+DTEND:20261204T094200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:35 - 10:42 (primo: REG 12032) (+1 
  min)
 DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:45:00 - 08:51:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12025 (BUSALLA -> GENOVA BRIGNOLE) (+1m
- )\n  - REG 12025 (BUSALLA -> GENOVA BRIGNOLE) (+1m)\nRitardo massimo rilev
- ato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:35:00 - 10:42:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12032 (GENOVA PIAZZA PRINCIPE -> ARQUAT
+ A SCRIVIA) (+1m)\n  - REG 12032 (GENOVA PIAZZA PRINCIPE -> ARQUATA SCRIVIA
+ ) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota n
+ ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -57,112 +76,154 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12032--20261203-S04219@pl-tracker.local
-DTSTAMP:20261204T082209Z
-SEQUENCE:0
-DTSTART:20261204T093530Z
-DTEND:20261204T094000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:35 - 10:40 (primo: REG 12032)
-DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:35:30 - 10:40:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12032 (GENOVA PIAZZA PRINCIPE -> ARQUAT
- A SCRIVIA)\n  - REG 12032 (GENOVA PIAZZA PRINCIPE -> ARQUATA SCRIVIA)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-12037--20261203-S04219@pl-tracker.local
-DTSTAMP:20261204T082209Z
-SEQUENCE:0
-DTSTART:20261204T102056Z
-DTEND:20261204T102626Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:20 - 11:26 (primo: REG 12037)
-DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:20:56 - 11:26:26\nTreni 
- coinvolti nella chiusura:\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNO
- LE) [Transito]\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE) [Transi
- to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261204T171659Z
+SEQUENCE:1
+DTSTART:20261204T102110Z
+DTEND:20261204T102640Z
+SUMMARY:[TRANSITO VELOCE] REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE) or
+ e 11:25
+DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 11:21:10 - 11:26:40\nTreni coinvolti ne
+ lla chiusura:\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (80% tratta BUSALLA -> PIANO
+  ORIZZONTALE DEI GIOVI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12037--20261203-S04219@pl-tracker.local
-DTSTAMP:20261204T082209Z
-SEQUENCE:0
+DTSTAMP:20261204T171659Z
+SEQUENCE:1
 DTSTART:20261204T104130Z
 DTEND:20261204T104600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:41 - 11:46 (primo: REG 12037)
-DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:41:30 - 11:46:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNO
- LE)\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE) ore 11:45
+DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 11:41:30 - 11:46:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12057--20261203-S04219@pl-tracker.local
-DTSTAMP:20261204T082209Z
+UID:train-12052--20261203-S04219@pl-tracker.local
+DTSTAMP:20261204T171659Z
 SEQUENCE:0
-DTSTART:20261204T152056Z
-DTEND:20261204T152626Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:20 - 16:26 (primo: REG 12057)
+DTSTART:20261204T143500Z
+DTEND:20261204T144200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:35 - 15:42 (primo: REG 12052) (+1 
+ min)
 DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:20:56 - 16:26:26\nTreni 
- coinvolti nella chiusura:\n  - REG 12057 (ARQUATA SCRIVIA -> GENOVA BRIGNO
- LE) [Transito]\n  - REG 12057 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE) [Transi
- to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:35:00 - 15:42:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12052 (GENOVA BRIGNOLE -> ARQUATA SCRIV
+ IA) (+1m)\n  - REG 12052 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA) (+1m)\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12057--20261203-S04219@pl-tracker.local
+DTSTAMP:20261204T171659Z
+SEQUENCE:1
+DTSTART:20261204T152110Z
+DTEND:20261204T152640Z
+SUMMARY:[TRANSITO VELOCE] REG 12057 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE) or
+ e 16:25
+DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 16:21:10 - 16:26:40\nTreni coinvolti ne
+ lla chiusura:\n  - REG 12057 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (80% tratta BUSALLA -> PIANO
+  ORIZZONTALE DEI GIOVI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12056--20261203-S04219@pl-tracker.local
-DTSTAMP:20261204T082209Z
-SEQUENCE:0
+DTSTAMP:20261204T171659Z
+SEQUENCE:1
 DTSTART:20261204T153530Z
 DTEND:20261204T154600Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:35 - 16:46 (primo: REG 12056)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:35 - 16:46 (primo: REG 12056)
 DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:35:30 - 16:46:00\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:35:30 - 16:46:00\nTreni 
  coinvolti nella chiusura:\n  - REG 12056 (GENOVA BRIGNOLE -> ARQUATA SCRIV
- IA)\n  - REG 12056 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA)\n  - REG 12057 (AR
- QUATA SCRIVIA -> GENOVA BRIGNOLE)\n  - REG 12057 (ARQUATA SCRIVIA -> GENOV
- A BRIGNOLE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 4 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ IA)\n  - REG 12057 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (90s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12067--20261203-S04219@pl-tracker.local
+DTSTAMP:20261204T171659Z
+SEQUENCE:0
+DTSTART:20261204T175122Z
+DTEND:20261204T175652Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:51 - 18:56 (primo: REG 12067)
+DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:51:22 - 18:56:52\nTreni 
+ coinvolti nella chiusura:\n  - REG 12067 (BUSALLA -> GENOVA BRIGNOLE) [Tra
+ nsito]\n  - REG 12067 (BUSALLA -> GENOVA BRIGNOLE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12067--20261203-S04219@pl-tracker.local
+DTSTAMP:20261204T171659Z
+SEQUENCE:0
+DTSTART:20261204T181130Z
+DTEND:20261204T181600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:11 - 19:16 (primo: REG 12067)
+DESCRIPTION:Stazione/PL: GENOVA RIVAROLO (S04219)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:11:30 - 19:16:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12067 (BUSALLA -> GENOVA BRIGNOLE)\n  -
+  REG 12067 (BUSALLA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA RIVAROLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
