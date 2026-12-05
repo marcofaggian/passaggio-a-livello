@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6c513346c352da8d748f676894ae2a45b56308166914a26c0478b38f4a43
- 55ae
+X-CONTENT-HASH:bbc0fd18f7da5bd850bb724f647001b9db46cc351055e647e377c80bb245
+ 3cf3
 BEGIN:VEVENT
 UID:train-4125--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T064230Z
 DTEND:20261205T064700Z
 SUMMARY:[FERMATA] REG 4125 (PISA CENTRALE -> ROMA TERMINI) ore 07:46
@@ -33,14 +33,104 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4124--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T065530Z
-DTEND:20261205T070000Z
-SUMMARY:[FERMATA] REG 4124 (ROMA TERMINI -> PISA CENTRALE) ore 07:59
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T070030Z
+DTEND:20261205T071313Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:00 - 08:13 (primo: REG 4124) (+6 m
+ in)
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: FERMATA\nChiusura sbarre stimata: 07:55:30 - 08:00:00\nTreni coinvolti
-  nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE)\nRitardo ma
+ ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:00:30 - 08:13
+ :13\nTreni coinvolti nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA C
+ ENTRALE) (+6m)\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+6m)\n  - TR
+ ENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 8606 (
+ ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 
+ 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8601--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T074742Z
+DTEND:20261205T075312Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8601 (GENOVA PIAZZA PRINCIPE -> ROMA TERMIN
+ I) ore 08:51 (+12 min)
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 08:47:42 - 08:53:12\nTreni c
+ oinvolti nella chiusura:\n  - TRENO 8601 (GENOVA PIAZZA PRINCIPE -> ROMA T
+ ERMINI) (+12m) [Transito]\nRitardo massimo rilevato: 12 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Transito stimato senza fermata (33%
+  tratta GROSSETO -> CIVITAVECCHIA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4129--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T084930Z
+DTEND:20261205T085400Z
+SUMMARY:[FERMATA] REG 4129 (PISA CENTRALE -> ROMA TERMINI) ore 09:53 (+1 mi
+ n)
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: FERMATA\nChiusura sbarre stimata: 09:49:30 - 09:54:00\nTreni coinvolti
+  nella chiusura:\n  - REG 4129 (PISA CENTRALE -> ROMA TERMINI) (+1m)\nRita
+ rdo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euri
+ stica: Previsione con ritardo propagato (+1 min)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-510--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T102643Z
+DTEND:20261205T103113Z
+SUMMARY:[TRANSITO VELOCE] IC 510 (SALERNO -> TORINO PORTA NUOVA) ore 11:30 
+ (+12 min)
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 11:26:43 - 11:31:13\nTreni c
+ oinvolti nella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) (+12m
+ ) [Transito]\nRitardo massimo rilevato: 12 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Transito stimato senza fermata (65% tratta CIVIT
+ AVECCHIA -> GROSSETO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4128--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T105630Z
+DTEND:20261205T110100Z
+SUMMARY:[FERMATA] REG 4128 (ROMA TERMINI -> PISA CENTRALE) ore 12:00
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: FERMATA\nChiusura sbarre stimata: 11:56:30 - 12:01:00\nTreni coinvolti
+  nella chiusura:\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE)\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
   Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
@@ -52,132 +142,17 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8606--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T070328Z
-DTEND:20261205T070858Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) o
- re 08:07
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: TRANSITO VELOCE\nChiusura sbarre stimata: 08:03:28 - 08:08:58\nTreni c
- oinvolti nella chiusura:\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUO
- VA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Transito stimato senza fermata (64% tratta CIVI
- TAVECCHIA -> GROSSETO\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8601--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T074718Z
-DTEND:20261205T075248Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:47 - 08:52 (primo: TRENO 8601) (+1
- 2 min)
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:47:18 - 08:52
- :48\nTreni coinvolti nella chiusura:\n  - TRENO 8601 (GENOVA PIAZZA PRINCI
- PE -> ROMA TERMINI) (+12m) [Transito]\n  - TRENO 8601 (GENOVA PIAZZA PRINC
- IPE -> ROMA TERMINI) (+12m) [Transito]\nRitardo massimo rilevato: 12 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:12
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4129--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T084930Z
-DTEND:20261205T085400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:49 - 09:54 (primo: REG 4129) (+1 m
- in)
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:49:30 - 09:54
- :00\nTreni coinvolti nella chiusura:\n  - REG 4129 (PISA CENTRALE -> ROMA 
- TERMINI) (+1m)\n  - REG 4129 (PISA CENTRALE -> ROMA TERMINI) (+1m)\nRitard
- o massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-510--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T102618Z
-DTEND:20261205T103048Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:26 - 11:30 (primo: IC 510) (+12 mi
- n)
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:26:18 - 11:30
- :48\nTreni coinvolti nella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA 
- NUOVA) (+12m) [Transito]\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) (+12m
- ) [Transito]\nRitardo massimo rilevato: 12 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:12
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4128--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T105630Z
-DTEND:20261205T110100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:56 - 12:01 (primo: REG 4128)
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:56:30 - 12:01
- :00\nTreni coinvolti nella chiusura:\n  - REG 4128 (ROMA TERMINI -> PISA C
- ENTRALE)\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-505--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T114602Z
-DTEND:20261205T115032Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T114627Z
+DTEND:20261205T115057Z
 SUMMARY:[TRANSITO VELOCE] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 12:49
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: TRANSITO VELOCE\nChiusura sbarre stimata: 12:46:02 - 12:50:32\nTreni c
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 12:46:27 - 12:50:57\nTreni c
  oinvolti nella chiusura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) [Transi
  to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Transito stimato senza fermata (32% tratta GROSSETO -> CIV
+ tiva/euristica: Transito stimato senza fermata (33% tratta GROSSETO -> CIV
  ITAVECCHIA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED
@@ -189,8 +164,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4132--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T125530Z
 DTEND:20261205T130000Z
 SUMMARY:[FERMATA] REG 4132 (ROMA TERMINI -> PISA CENTRALE) ore 13:59
@@ -209,168 +184,60 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8620--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T141428Z
-DTEND:20261205T141958Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:14 - 15:19 (primo: TRENO 8620)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T141922Z
+DTEND:20261205T142452Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:19 - 15:24 (primo: TRENO 8620) (+4
+  min)
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:14:28 - 15:19
- :58\nTreni coinvolti nella chiusura:\n  - TRENO 8620 (ROMA TERMINI -> MILA
- NO CENTRALE) [Transito]\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENTRALE) 
- [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:19:22 - 15:24
+ :52\nTreni coinvolti nella chiusura:\n  - TRENO 8620 (ROMA TERMINI -> MILA
+ NO CENTRALE) (+4m) [Transito]\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENT
+ RALE) (+4m) [Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità sti
+ ma: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8613--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T143437Z
-DTEND:20261205T144007Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:34 - 15:40 (primo: TRENO 8613)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T143502Z
+DTEND:20261205T144032Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8613 (GENOVA PIAZZA PRINCIPE -> ROMA TERMIN
+ I) ore 15:39
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:34:37 - 15:40
- :07\nTreni coinvolti nella chiusura:\n  - TRENO 8613 (GENOVA PIAZZA PRINCI
- PE -> ROMA TERMINI) [Transito]\n  - TRENO 8613 (GENOVA PIAZZA PRINCIPE -> 
- ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità s
- tima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
- allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
- radale (120s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4133--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T144830Z
-DTEND:20261205T145300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:48 - 15:53 (primo: REG 4133)
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:48:30 - 15:53
- :00\nTreni coinvolti nella chiusura:\n  - REG 4133 (PISA CENTRALE -> ROMA 
- TERMINI)\n  - REG 4133 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4134--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T145630Z
-DTEND:20261205T150100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:56 - 16:01 (primo: REG 4134)
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:56:30 - 16:01
- :00\nTreni coinvolti nella chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA C
- ENTRALE)\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-511--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T152641Z
-DTEND:20261205T153111Z
-SUMMARY:[TRANSITO VELOCE] IC 511 (TORINO PORTA NUOVA -> SALERNO) ore 16:30
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: TRANSITO VELOCE\nChiusura sbarre stimata: 16:26:41 - 16:31:11\nTreni c
- oinvolti nella chiusura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) [Tran
- sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
- mativa/euristica: Transito stimato senza fermata (32% tratta GROSSETO -> C
- IVITAVECCHIA\; pedale annuncio fisso Vmax)
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 15:35:02 - 15:40:32\nTreni c
+ oinvolti nella chiusura:\n  - TRENO 8613 (GENOVA PIAZZA PRINCIPE -> ROMA T
+ ERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Transito stimato senza fermata (33% tratta 
+ GROSSETO -> CIVITAVECCHIA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-518--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-4133--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:1
-DTSTART:20261205T161418Z
-DTEND:20261205T161848Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:14 - 17:18 (primo: IC 518)
+DTSTART:20261205T144830Z
+DTEND:20261205T145300Z
+SUMMARY:[FERMATA] REG 4133 (PISA CENTRALE -> ROMA TERMINI) ore 15:52
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:14:18 - 17:18
- :48\nTreni coinvolti nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIG
- LIA) [Transito]\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4135--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T164830Z
-DTEND:20261205T165300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:48 - 17:53 (primo: REG 4135)
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:48:30 - 17:53
- :00\nTreni coinvolti nella chiusura:\n  - REG 4135 (PISA CENTRALE -> ROMA 
- TERMINI)\n  - REG 4135 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4136--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T165730Z
-DTEND:20261205T170200Z
-SUMMARY:[FERMATA] REG 4136 (ROMA TERMINI -> PISA CENTRALE) ore 18:01
-DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: FERMATA\nChiusura sbarre stimata: 17:57:30 - 18:02:00\nTreni coinvolti
-  nella chiusura:\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE)\nRitardo ma
+ ra: FERMATA\nChiusura sbarre stimata: 15:48:30 - 15:53:00\nTreni coinvolti
+  nella chiusura:\n  - REG 4133 (PISA CENTRALE -> ROMA TERMINI)\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
   Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
@@ -382,18 +249,149 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8626--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-4134--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:1
-DTSTART:20261205T171311Z
-DTEND:20261205T171841Z
+DTSTART:20261205T150330Z
+DTEND:20261205T150900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:03 - 16:09 (primo: REG 4134) (+7 m
+ in)
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:03:30 - 16:09
+ :00\nTreni coinvolti nella chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA C
+ ENTRALE) (+7m)\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) (+7m)\nRitard
+ o massimo rilevato: 7 min\nAffidabilità stima: 99%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-511--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T152707Z
+DTEND:20261205T153137Z
+SUMMARY:[TRANSITO VELOCE] IC 511 (TORINO PORTA NUOVA -> SALERNO) ore 16:30
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 16:27:07 - 16:31:37\nTreni c
+ oinvolti nella chiusura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (33% tratta GROSSETO -> C
+ IVITAVECCHIA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4511--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T155030Z
+DTEND:20261205T155700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:50 - 16:57 (primo: REG 4511) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:50:30 - 16:57
+ :00\nTreni coinvolti nella chiusura:\n  - REG 4511 (GROSSETO -> ROMA TERMI
+ NI) (+1m)\n  - REG 4511 (GROSSETO -> ROMA TERMINI) (+1m)\nRitardo massimo 
+ rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-518--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T161443Z
+DTEND:20261205T161913Z
+SUMMARY:[TRANSITO VELOCE] IC 518 (ROMA TERMINI -> VENTIMIGLIA) ore 17:18
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 17:14:43 - 17:19:13\nTreni c
+ oinvolti nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) [Transi
+ to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (65% tratta CIVITAVECCHIA -
+ > GROSSETO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4135--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T164830Z
+DTEND:20261205T165300Z
+SUMMARY:[FERMATA] REG 4135 (PISA CENTRALE -> ROMA TERMINI) ore 17:52
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: FERMATA\nChiusura sbarre stimata: 17:48:30 - 17:53:00\nTreni coinvolti
+  nella chiusura:\n  - REG 4135 (PISA CENTRALE -> ROMA TERMINI)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4136--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T165830Z
+DTEND:20261205T170300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:58 - 18:03 (primo: REG 4136) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:58:30 - 18:03
+ :00\nTreni coinvolti nella chiusura:\n  - REG 4136 (ROMA TERMINI -> PISA C
+ ENTRALE) (+1m)\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE) (+1m)\nRitard
+ o massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8626--20261204-S08004@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T171337Z
+DTEND:20261205T171907Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8626 (ROMA TERMINI -> GENOVA PIAZZA PRINCIP
  E) ore 18:17
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: TRANSITO VELOCE\nChiusura sbarre stimata: 18:13:11 - 18:18:41\nTreni c
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 18:13:37 - 18:19:07\nTreni c
  oinvolti nella chiusura:\n  - TRENO 8626 (ROMA TERMINI -> GENOVA PIAZZA PR
  INCIPE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Transito stimato senza fermata (64% tratta 
+ 78%\nNota normativa/euristica: Transito stimato senza fermata (65% tratta 
  CIVITAVECCHIA -> GROSSETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED
@@ -405,30 +403,30 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8619--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T173437Z
-DTEND:20261205T174007Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:34 - 18:40 (primo: TRENO 8619)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T173502Z
+DTEND:20261205T174032Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8619 (MILANO CENTRALE -> ROMA TERMINI) ore 
+ 18:39
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:34:37 - 18:40
- :07\nTreni coinvolti nella chiusura:\n  - TRENO 8619 (MILANO CENTRALE -> R
- OMA TERMINI) [Transito]\n  - TRENO 8619 (MILANO CENTRALE -> ROMA TERMINI) 
- [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 18:35:02 - 18:40:32\nTreni c
+ oinvolti nella chiusura:\n  - TRENO 8619 (MILANO CENTRALE -> ROMA TERMINI)
+  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (33% tratta GROSSET
+ O -> CIVITAVECCHIA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4502--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T180330Z
 DTEND:20261205T180800Z
 SUMMARY:[FERMATA] REG 4502 (ROMA TERMINI -> GROSSETO) ore 19:07
@@ -447,75 +445,71 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4137--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T184830Z
 DTEND:20261205T185300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:48 - 19:53 (primo: REG 4137)
+SUMMARY:[FERMATA] REG 4137 (PISA CENTRALE -> TARQUINIA) ore 19:52
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:48:30 - 19:53
- :00\nTreni coinvolti nella chiusura:\n  - REG 4137 (PISA CENTRALE -> TARQU
- INIA)\n  - REG 4137 (PISA CENTRALE -> TARQUINIA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ ra: FERMATA\nChiusura sbarre stimata: 19:48:30 - 19:53:00\nTreni coinvolti
+  nella chiusura:\n  - REG 4137 (PISA CENTRALE -> TARQUINIA)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8623--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T190840Z
-DTEND:20261205T191410Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:08 - 20:14 (primo: TRENO 8623)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T190802Z
+DTEND:20261205T191332Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:08 - 20:13 (primo: TRENO 8623)
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:08:40 - 20:14
- :10\nTreni coinvolti nella chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:08:02 - 20:13
+ :32\nTreni coinvolti nella chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -
  > ROMA TERMINI) [Transito]\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TER
- MINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+ MINI) [Transito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4504--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T201430Z
 DTEND:20261205T201900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:14 - 21:19 (primo: REG 4504)
+SUMMARY:[FERMATA] REG 4504 (ROMA TERMINI -> GROSSETO) ore 21:18
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:14:30 - 21:19
- :00\nTreni coinvolti nella chiusura:\n  - REG 4504 (ROMA TERMINI -> GROSSE
- TO)\n  - REG 4504 (ROMA TERMINI -> GROSSETO)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua
-  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+ ra: FERMATA\nChiusura sbarre stimata: 21:14:30 - 21:19:00\nTreni coinvolti
+  nella chiusura:\n  - REG 4504 (ROMA TERMINI -> GROSSETO)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4140--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T205630Z
 DTEND:20261205T210100Z
 SUMMARY:[FERMATA] REG 4140 (TARQUINIA -> PISA CENTRALE) ore 22:00
@@ -534,17 +528,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-794--20261204-S08004@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261206T071422Z
-DTEND:20261206T071852Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261206T071452Z
+DTEND:20261206T071922Z
 SUMMARY:[TRANSITO VELOCE] ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PO
- RTA NUOVA) ore 08:17
+ RTA NUOVA) ore 08:18
 DESCRIPTION:Stazione/PL: ORBETELLO-MONTE ARGENTARIO (S08004)\nRegime chiusu
- ra: TRANSITO VELOCE\nChiusura sbarre stimata: 08:14:22 - 08:18:52\nTreni c
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 08:14:52 - 08:19:22\nTreni c
  oinvolti nella chiusura:\n  - ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORI
  NO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 78%\nNota normativa/euristica: Transito stimato senza fermata (64%
+  stima: 78%\nNota normativa/euristica: Transito stimato senza fermata (65%
   tratta CIVITAVECCHIA -> GROSSETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ORBETELLO-MONTE ARGENTARIO
 STATUS:CONFIRMED

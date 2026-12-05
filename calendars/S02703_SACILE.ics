@@ -9,53 +9,59 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:2f10636d45a7857b84d7258b33e766ea022ed06d7efd12e6306fb3861047
- 8ee5
+X-CONTENT-HASH:9a0d2fa7af7bc6a58e89b65c91059767360a3683c4273afaee002a69c607
+ 224b
 BEGIN:VEVENT
 UID:train-16759--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T050803Z
-DTEND:20261205T051333Z
-SUMMARY:[TRANSITO VELOCE] REG 16759 (UDINE -> VENEZIA S.LUCIA) ore 06:12
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 06:08:03 - 06:13:33\nTreni coinvolti nella chius
- ura:\n  - REG 16759 (UDINE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (62% tratta PORDENONE -> FONTANAFREDDA\; pedale
-  annuncio fisso Vmax)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T050722Z
+DTEND:20261205T051252Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:07 - 06:12 (primo: REG 16759)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 06:07:22 - 06:12:52\nTreni coinvolti
+  nella chiusura:\n  - REG 16759 (UDINE -> VENEZIA S.LUCIA) [Transito]\n  -
+  REG 16759 (UDINE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato
+ : -3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16759--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T051930Z
-DTEND:20261205T052400Z
-SUMMARY:[FERMATA] REG 16759 (UDINE -> VENEZIA S.LUCIA) ore 06:23
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 06:19:30 - 06:24:00\nTreni coinvolti nella chiusura:\n  
- - REG 16759 (UDINE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
- raria regolare
+UID:train-16759--20261204-S02703@pl-tracker.local-arr
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T051700Z
+DTEND:20261205T052630Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:17 - 06:26 (primo: REG 16759) (+2 
+ min)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 4 TRENI\nChiusura sbarre stimata: 06:17:00 - 06:26:30\nTreni coinvolti
+  nella chiusura:\n  - REG 16759 (UDINE -> VENEZIA S.LUCIA) (+2m) [Arrivo]\
+ n  - REG 16759 (UDINE -> VENEZIA S.LUCIA) (+2m) [Arrivo]\n  - REG 16759 (U
+ DINE -> VENEZIA S.LUCIA) (+2m) [Partenza]\n  - REG 16759 (UDINE -> VENEZIA
+  S.LUCIA) (+2m) [Partenza]\nRitardo massimo rilevato: 2 min\nAffidabilità
+  stima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3865--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T054230Z
 DTEND:20261205T054700Z
 SUMMARY:[FERMATA] REG 3865 (UDINE -> VENEZIA S.LUCIA) ore 06:46
@@ -74,31 +80,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9713--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T055332Z
-DTEND:20261205T055902Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:53 - 06:59 (primo: TRENO 9713) (+6
-  min)
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 06:53:32 - 06:59:02\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9713 (UDINE -> MILANO CENTRALE) (+6m) [Transit
- o]\n  - TRENO 9713 (UDINE -> MILANO CENTRALE) (+6m) [Transito]\nRitardo ma
- ssimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T055334Z
+DTEND:20261205T055904Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9713 (UDINE -> MILANO CENTRALE) ore 06:57 (
+ +6 min)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 06:53:34 - 06:59:04\nTreni coinvolti nella chius
+ ura:\n  - TRENO 9713 (UDINE -> MILANO CENTRALE) (+6m) [Transito]\nRitardo 
+ massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (49% tratta PORDENONE -> CONEGLIANO\; pe
+ dale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3641--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T061530Z
 DTEND:20261205T062425Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:15 - 07:24 (primo: REG 3641) (+2 m
@@ -121,20 +126,21 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16811--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T062630Z
-DTEND:20261205T063600Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:26 - 07:36 (primo: REG 16811) (+7 
+DTEND:20261205T064115Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:26 - 07:41 (primo: REG 16811) (+7 
  min)
 DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 07:26:30 - 07:36:00\nTreni coinvolti
+ A - 4 TRENI\nChiusura sbarre stimata: 07:26:30 - 07:41:15\nTreni coinvolti
   nella chiusura:\n  - REG 16811 (UDINE -> VENEZIA S.LUCIA) (+7m)\n  - REG 
- 16811 (UDINE -> VENEZIA S.LUCIA) (+7m)\n  - TRENO 9409 (GORIZIA CENTRALE -
- > NAPOLI CENTRALE) [Transito]\n  - REG 16758 (VENEZIA S.LUCIA -> UDINE)\nR
- itardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+ 16758 (VENEZIA S.LUCIA -> UDINE)\n  - TRENO 9409 (GORIZIA CENTRALE -> NAPO
+ LI CENTRALE) (+5m) [Transito]\n  - TRENO 9409 (GORIZIA CENTRALE -> NAPOLI 
+ CENTRALE) (+5m) [Transito]\nRitardo massimo rilevato: 7 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -145,33 +151,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3872--20261204-S02703@pl-tracker.local-arr
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T065800Z
 DTEND:20261205T070630Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:58 - 08:06 (primo: REG 3872) (+3 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:58 - 08:06 (primo: REG 3872) (+3 m
  in)
 DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 07:58:00 - 08:06:30\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 07:58:00 - 08:06:30\nTreni coinvolti
   nella chiusura:\n  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+3m)
-  [Arrivo]\n  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+3m) [Arriv
- o]\n  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+3m) [Partenza]\n 
-  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+3m) [Partenza]\nRitard
- o massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/eurist
- ica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+  [Arrivo]\n  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+3m) [Parte
+ nza]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16764--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T071855Z
 DTEND:20261205T072425Z
 SUMMARY:[TRANSITO VELOCE] REG 16764 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) o
@@ -192,8 +196,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16764--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T073130Z
 DTEND:20261205T073600Z
 SUMMARY:[FERMATA] REG 16764 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 08:35
@@ -212,32 +216,54 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3858--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T075330Z
 DTEND:20261205T080300Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:53 - 09:03 (primo: REG 3858) (+3 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:53 - 09:03 (primo: REG 3858) (+3 m
  in)
 DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 08:53:30 - 09:03:00\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 08:53:30 - 09:03:00\nTreni coinvolti
   nella chiusura:\n  - REG 3858 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+3m)
- \n  - REG 3858 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+3m)\n  - REG 3604 (
- VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 3 min\nAffidabilità 
- stima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: inter
- vallo utile tra i passaggi (30s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+ \n  - REG 3604 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 3 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (30s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-17277--20261204-S02703@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T082730Z
+DTEND:20261205T083430Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:27 - 09:34 (primo: REG 17277) (+11
+  min)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 09:27:30 - 09:34:30\nTreni coinvolti
+  nella chiusura:\n  - REG 17277 (UDINE -> VENEZIA S.LUCIA) (+11m)\n  - REG
+  17277 (UDINE -> VENEZIA S.LUCIA) (+11m)\nRitardo massimo rilevato: 11 min
+ \nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SACILE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3400--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T095030Z
 DTEND:20261205T095500Z
 SUMMARY:[FERMATA] REG 3400 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 10:54
@@ -255,52 +281,33 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3876--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T095830Z
-DTEND:20261205T100300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:58 - 11:03 (primo: REG 3876)
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 10:58:30 - 11:03:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\n  - 
- REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SACILE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-16777--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T100703Z
-DTEND:20261205T101233Z
-SUMMARY:[TRANSITO VELOCE] REG 16777 (UDINE -> VENEZIA S.LUCIA) ore 11:11
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 11:07:03 - 11:12:33\nTreni coinvolti nella chius
- ura:\n  - REG 16777 (UDINE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (62% tratta PORDENONE -> FONTANAFREDDA\; pedale
-  annuncio fisso Vmax)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T100705Z
+DTEND:20261205T101235Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:07 - 11:12 (primo: REG 16777) (+9 
+ min)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 3 TRENI\nChiusura sbarre stimata: 11:07:05 - 11:12:35\nTreni coinvolti
+  nella chiusura:\n  - REG 16777 (UDINE -> VENEZIA S.LUCIA) [Transito]\n  -
+  REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+9m)\n  - REG 3876 (VENEZ
+ IA S.LUCIA -> TRIESTE CENTRALE) (+9m)\nRitardo massimo rilevato: 9 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16777--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T101830Z
 DTEND:20261205T102300Z
 SUMMARY:[FERMATA] REG 16777 (UDINE -> VENEZIA S.LUCIA) ore 11:22
@@ -319,8 +326,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16748--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T111855Z
 DTEND:20261205T112425Z
 SUMMARY:[TRANSITO VELOCE] REG 16748 (VENEZIA S.LUCIA -> UDINE) ore 12:23
@@ -340,8 +347,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16748--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T113130Z
 DTEND:20261205T113600Z
 SUMMARY:[FERMATA] REG 16748 (VENEZIA S.LUCIA -> UDINE) ore 12:35
@@ -360,8 +367,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3438--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T115830Z
 DTEND:20261205T120300Z
 SUMMARY:[FERMATA] REG 3438 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 13:02
@@ -380,8 +387,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16220--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T121655Z
 DTEND:20261205T122225Z
 SUMMARY:[TRANSITO VELOCE] REG 16220 (VENEZIA S.LUCIA -> UDINE) ore 13:21
@@ -401,8 +408,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16220--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T122930Z
 DTEND:20261205T123400Z
 SUMMARY:[FERMATA] REG 16220 (VENEZIA S.LUCIA -> UDINE) ore 13:33
@@ -420,9 +427,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3653--20261204-S02703@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T131530Z
+DTEND:20261205T132000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:15 - 14:20 (primo: REG 3653) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 14:15:30 - 14:20:00\nTreni coinvolti
+  nella chiusura:\n  - REG 3653 (SACILE -> VENEZIA S.LUCIA) (+2m)\n  - REG 
+ 3653 (SACILE -> VENEZIA S.LUCIA) (+2m)\nRitardo massimo rilevato: 2 min\nA
+ ffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SACILE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3886--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T135030Z
 DTEND:20261205T135500Z
 SUMMARY:[FERMATA] REG 3886 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 14:54
@@ -441,13 +471,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16801--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T140903Z
-DTEND:20261205T141433Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T140905Z
+DTEND:20261205T141435Z
 SUMMARY:[TRANSITO VELOCE] REG 16801 (UDINE -> VENEZIA S.LUCIA) ore 15:13
 DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 15:09:03 - 15:14:33\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 15:09:05 - 15:14:35\nTreni coinvolti nella chius
  ura:\n  - REG 16801 (UDINE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
  sito stimato senza fermata (62% tratta PORDENONE -> FONTANAFREDDA\; pedale
@@ -462,8 +492,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16801--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T142030Z
 DTEND:20261205T142500Z
 SUMMARY:[FERMATA] REG 16801 (UDINE -> VENEZIA S.LUCIA) ore 15:24
@@ -482,30 +512,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3888--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T155830Z
 DTEND:20261205T160300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:58 - 17:03 (primo: REG 3888)
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 16:58:30 - 17:03:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3888 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\n  - 
- REG 3888 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3888 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 17:02
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 16:58:30 - 17:03:00\nTreni coinvolti nella chiusura:\n  
+ - REG 3888 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3666--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T164030Z
 DTEND:20261205T164500Z
 SUMMARY:[FERMATA] REG 3666 (VENEZIA S.LUCIA -> SACILE) ore 17:44
@@ -523,9 +551,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3669--20261204-S02703@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T171130Z
+DTEND:20261205T171600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:11 - 18:16 (primo: REG 3669)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 18:11:30 - 18:16:00\nTreni coinvolti
+  nella chiusura:\n  - REG 3669 (SACILE -> VENEZIA S.LUCIA)\n  - REG 3669 (
+ SACILE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SACILE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3894--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T175030Z
 DTEND:20261205T175500Z
 SUMMARY:[FERMATA] REG 3894 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 18:54
@@ -544,18 +594,59 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16825--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T180905Z
+DTEND:20261205T181435Z
+SUMMARY:[TRANSITO VELOCE] REG 16825 (UDINE -> VENEZIA S.LUCIA) ore 19:13
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 19:09:05 - 19:14:35\nTreni coinvolti nella chius
+ ura:\n  - REG 16825 (UDINE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (62% tratta PORDENONE -> FONTANAFREDDA\; pedale
+  annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SACILE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16825--20261204-S02703@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T182030Z
+DTEND:20261205T182500Z
+SUMMARY:[FERMATA] REG 16825 (UDINE -> VENEZIA S.LUCIA) ore 19:24
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 19:20:30 - 19:25:00\nTreni coinvolti nella chiusura:\n  
+ - REG 16825 (UDINE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
+LOCATION:Passaggio a Livello / Stazione SACILE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-7987--20261204-S02703@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T180903Z
-DTEND:20261205T181433Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:09 - 19:14 (primo: REG 16825)
+DTSTART:20261205T183759Z
+DTEND:20261205T184329Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:37 - 19:43 (primo: REG 7987)
 DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 19:09:03 - 19:14:33\nTreni coinvolti
-  nella chiusura:\n  - REG 16825 (UDINE -> VENEZIA S.LUCIA) [Transito]\n  -
-  REG 16825 (UDINE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ A - 2 TRENI\nChiusura sbarre stimata: 19:37:59 - 19:43:29\nTreni coinvolti
+  nella chiusura:\n  - REG 7987 (NOVA GORICA -> VENEZIA MESTRE) [Transito]\
+ n  - REG 7987 (NOVA GORICA -> VENEZIA MESTRE) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -565,16 +656,16 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16825--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-3515--20261204-S02703@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T182030Z
-DTEND:20261205T182500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:20 - 19:25 (primo: REG 16825)
+DTSTART:20261205T191130Z
+DTEND:20261205T191600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:11 - 20:16 (primo: REG 3515)
 DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 19:20:30 - 19:25:00\nTreni coinvolti
-  nella chiusura:\n  - REG 16825 (UDINE -> VENEZIA S.LUCIA)\n  - REG 16825 
- (UDINE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nAffidabilità
+ A - 2 TRENI\nChiusura sbarre stimata: 20:11:30 - 20:16:00\nTreni coinvolti
+  nella chiusura:\n  - REG 3515 (SACILE -> VENEZIA S.LUCIA)\n  - REG 3515 (
+ SACILE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nAffidabilità
   stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
  rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
  stradale (120s)
@@ -588,8 +679,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-770--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T193715Z
 DTEND:20261205T194200Z
 SUMMARY:[FERMATA] ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI) ore 20:41
@@ -608,35 +699,15 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3898--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T195030Z
 DTEND:20261205T195500Z
-SUMMARY:[FERMATA] REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 20:54
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 20:50:30 - 20:55:00\nTreni coinvolti nella chiusura:\n  
- - REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione SACILE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3896--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T195830Z
-DTEND:20261205T200300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:58 - 21:03 (primo: REG 3896)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:50 - 20:55 (primo: REG 3898)
 DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 20:58:30 - 21:03:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\n  - 
- REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 
+ A - 2 TRENI\nChiusura sbarre stimata: 20:50:30 - 20:55:00\nTreni coinvolti
+  nella chiusura:\n  - REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  - 
+ REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 
  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
  ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
   minima di sgombero stradale (120s)
@@ -649,84 +720,107 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9755--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-3896--20261204-S02703@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:1
-DTSTART:20261205T205214Z
-DTEND:20261205T205744Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9755 (MILANO CENTRALE -> UDINE) ore 21:56
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 21:52:14 - 21:57:44\nTreni coinvolti nella chius
- ura:\n  - TRENO 9755 (MILANO CENTRALE -> UDINE) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (52% tratta CONEGLIANO -> PORDENONE\; pedale a
- nnuncio fisso Vmax)
+DTSTART:20261205T195830Z
+DTEND:20261205T200300Z
+SUMMARY:[FERMATA] REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 21:02
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 20:58:30 - 21:03:00\nTreni coinvolti nella chiusura:\n  
+ - REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9755--20261204-S02703@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T205230Z
+DTEND:20261205T205800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:52 - 21:58 (primo: TRENO 9755)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 21:52:30 - 21:58:00\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9755 (MILANO CENTRALE -> UDINE) [Transito]\n  
+ - TRENO 9755 (MILANO CENTRALE -> UDINE) [Transito]\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SACILE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16022--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T214930Z
 DTEND:20261205T215400Z
-SUMMARY:[FERMATA] REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 22:53
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 22:49:30 - 22:54:00\nTreni coinvolti nella chiusura:\n  
- - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
- a traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:49 - 22:54 (primo: REG 16022)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 22:49:30 - 22:54:00\nTreni coinvolti
+  nella chiusura:\n  - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  -
+  REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16016--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T215930Z
 DTEND:20261205T220400Z
-SUMMARY:[FERMATA] REG 16016 (VENEZIA S.LUCIA -> UDINE) ore 23:03
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 22:59:30 - 23:04:00\nTreni coinvolti nella chiusura:\n  
- - REG 16016 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
- raria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:59 - 23:04 (primo: REG 16016)
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 22:59:30 - 23:04:00\nTreni coinvolti
+  nella chiusura:\n  - REG 16016 (VENEZIA S.LUCIA -> UDINE)\n  - REG 16016 
+ (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-774--20261204-S02703@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261206T064515Z
 DTEND:20261206T065000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:45 - 07:50 (primo: ICN 774)
-DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 07:45:15 - 07:50:00\nTreni coinvolti
-  nella chiusura:\n  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE)\n  - ICN 
- 774 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[FERMATA] ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) ore 07:49
+DESCRIPTION:Stazione/PL: SACILE (S02703)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 07:45:15 - 07:50:00\nTreni coinvolti nella chiusura:\n  
+ - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SACILE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN

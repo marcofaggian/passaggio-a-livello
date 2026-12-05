@@ -9,34 +9,34 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6f2bc4cebf66b2333f9b8b50c3d40a8c1ef1d5b2cd7f92519db491a343c9
- a186
+X-CONTENT-HASH:f6f2ad3c8ed2060047d19bb7e0f7380bfef1762070aaa70b5b06ab545204
+ 8c52
 BEGIN:VEVENT
 UID:train-4124--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T052035Z
-DTEND:20261205T052605Z
-SUMMARY:[TRANSITO VELOCE] REG 4124 (ROMA TERMINI -> PISA CENTRALE) ore 06:2
- 4
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 06:20:35 - 06:26:05\nTreni coinvolt
- i nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (71% tratta ROMA OSTIENSE -> R
- OMA TRASTEVERE\; pedale annuncio fisso Vmax)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T052101Z
+DTEND:20261205T052631Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:21 - 06:26 (primo: REG 4124)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:21:01 - 06:26:31\nTr
+ eni coinvolti nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE
+ ) [Transito]\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRit
+ ardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20156--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T053801Z
 DTEND:20261205T054331Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:38 - 06:43 (primo: REG 20156)
@@ -57,37 +57,40 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4124--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T054630Z
-DTEND:20261205T055810Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:46 - 06:58 (primo: REG 4124)
+UID:train-20395--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T054631Z
+DTEND:20261205T055809Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 06:46 - 06:58 (primo: REG 20395) (+3 
+ min)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 06:46:30 - 06:58:10\nTr
- eni coinvolti nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE
- )\n  - REG 23294 (ROMA TIBURTINA -> CESANO DI ROMA) [Transito]\n  - REG 23
- 294 (ROMA TIBURTINA -> CESANO DI ROMA) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+ USURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 06:46:31 - 06:58:09\nTr
+ eni coinvolti nella chiusura:\n  - REG 20395 (ORTE -> FIUMICINO AEROPORTO)
+  (+3m) [Transito]\n  - REG 20395 (ORTE -> FIUMICINO AEROPORTO) (+3m) [Tran
+ sito]\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+3m)\n  - REG 4124 (R
+ OMA TERMINI -> PISA CENTRALE) (+3m)\n  - REG 23294 (ROMA TIBURTINA -> CESA
+ NO DI ROMA) [Transito]\n  - REG 23294 (ROMA TIBURTINA -> CESANO DI ROMA) [
+ Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 6 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12614--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T060410Z
-DTEND:20261205T060940Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T060409Z
+DTEND:20261205T060939Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:04 - 07:09 (primo: REG 12614)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:04:10 - 07:09:40\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:04:09 - 07:09:39\nTr
  eni coinvolti nella chiusura:\n  - REG 12614 (ROMA TERMINI -> CIVITAVECCHI
  A) [Transito]\n  - REG 12614 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
@@ -103,14 +106,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12502--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T062035Z
-DTEND:20261205T062605Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T062034Z
+DTEND:20261205T062604Z
 SUMMARY:[TRANSITO VELOCE] REG 12502 (ROMA TERMINI -> CIVITAVECCHIA) ore 07:
  24
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 07:20:35 - 07:26:05\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 07:20:34 - 07:26:04\nTreni coinvolt
  i nella chiusura:\n  - REG 12502 (ROMA TERMINI -> CIVITAVECCHIA) [Transito
  ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
  va/euristica: Transito stimato senza fermata (71% tratta ROMA OSTIENSE -> 
@@ -125,281 +128,275 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12504--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T063535Z
-DTEND:20261205T064930Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:35 - 07:49 (primo: REG 12504) (+4 
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T063534Z
+DTEND:20261205T065800Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 07:35 - 07:58 (primo: REG 12504) (+4 
  min)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 07:35:35 - 07:49:30\nTr
+ USURA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 07:35:34 - 07:58:00\nTr
  eni coinvolti nella chiusura:\n  - REG 12504 (ROMA TERMINI -> CIVITAVECCHI
  A) [Transito]\n  - REG 12614 (ROMA TERMINI -> CIVITAVECCHIA) (+4m) [Arrivo
  ]\n  - REG 12614 (ROMA TERMINI -> CIVITAVECCHIA) (+4m) [Arrivo]\n  - REG 1
  2614 (ROMA TERMINI -> CIVITAVECCHIA) (+4m) [Partenza]\n  - REG 12614 (ROMA
-  TERMINI -> CIVITAVECCHIA) (+4m) [Partenza]\nRitardo massimo rilevato: 4 m
- in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
- per 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
+  TERMINI -> CIVITAVECCHIA) (+4m) [Partenza]\n  - REG 20405 (ORTE -> FIUMIC
+ INO AEROPORTO) (+3m) [Transito]\n  - REG 20405 (ORTE -> FIUMICINO AEROPORT
+ O) (+3m) [Transito]\n  - REG 12502 (ROMA TERMINI -> CIVITAVECCHIA)\nRitard
+ o massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Chiusura continua per 8 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12502--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T065330Z
-DTEND:20261205T065800Z
-SUMMARY:[FERMATA] REG 12502 (ROMA TERMINI -> CIVITAVECCHIA) ore 07:57
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: FER
- MATA\nChiusura sbarre stimata: 07:53:30 - 07:58:00\nTreni coinvolti nella 
- chiusura:\n  - REG 12502 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
- sione da traccia oraria regolare
+UID:train-20421--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T070213Z
+DTEND:20261205T070743Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:02 - 08:07 (primo: REG 20421) (+3 
+ min)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:02:13 - 08:07:43\nTr
+ eni coinvolti nella chiusura:\n  - REG 20421 (POGGIO MIRTETO -> FIUMICINO 
+ AEROPORTO) (+3m) [Transito]\n  - REG 20421 (POGGIO MIRTETO -> FIUMICINO AE
+ ROPORTO) (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12504--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T071030Z
-DTEND:20261205T072640Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 08:10 - 08:26 (primo: REG 12504)
+DTEND:20261205T072639Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 08:10 - 08:26 (primo: REG 12504) (+1 
+ min)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 08:10:30 - 08:26:40\nTr
+ USURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 08:10:30 - 08:26:39\nTr
  eni coinvolti nella chiusura:\n  - REG 12504 (ROMA TERMINI -> CIVITAVECCHI
  A)\n  - REG 20411 (ORTE -> FIUMICINO AEROPORTO) [Transito]\n  - REG 12506 
  (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\n  - REG 20694 (ROMA TIBURTINA 
- -> BRACCIANO) [Transito]\n  - REG 20694 (ROMA TIBURTINA -> BRACCIANO) [Tra
- nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i p
- assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ -> BRACCIANO) (+1m) [Transito]\n  - REG 20694 (ROMA TIBURTINA -> BRACCIANO
+ ) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12508--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T075035Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T075034Z
 DTEND:20261205T075900Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 08:50 - 08:59 (primo: REG 12508) (+2 
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:50 - 08:59 (primo: REG 12508) (+2 
  min)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 08:50:35 - 08:59:00\nTr
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:50:34 - 08:59:00\nTr
  eni coinvolti nella chiusura:\n  - REG 12508 (ROMA TERMINI -> CIVITAVECCHI
- A) [Transito]\n  - REG 12508 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\n 
-  - REG 23280 (ROMA TIBURTINA -> VITERBO PORTA ROMANA) (+2m) [Transito]\n  
- - REG 23280 (ROMA TIBURTINA -> VITERBO PORTA ROMANA) (+2m) [Transito]\n  -
-  REG 12506 (ROMA TERMINI -> CIVITAVECCHIA)\n  - REG 4125 (PISA CENTRALE ->
-  ROMA TERMINI)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Chiusura continua per 6 treni: intervallo utile
-  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
- 0s)
+ A) [Transito]\n  - REG 23280 (ROMA TIBURTINA -> VITERBO PORTA ROMANA) (+2m
+ ) [Transito]\n  - REG 12506 (ROMA TERMINI -> CIVITAVECCHIA)\n  - REG 4125 
+ (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 2 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12508--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T082530Z
-DTEND:20261205T083531Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:25 - 09:35 (primo: REG 12508) (+1 
+DTEND:20261205T083529Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:25 - 09:35 (primo: REG 12508) (+1 
  min)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 09:25:30 - 09:35:31\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:25:30 - 09:35:29\nTr
  eni coinvolti nella chiusura:\n  - REG 12508 (ROMA TERMINI -> CIVITAVECCHI
- A)\n  - REG 12508 (ROMA TERMINI -> CIVITAVECCHIA)\n  - REG 20443 (FARA SAB
- INA-MONTELIBRETTI -> FIUMICINO AEROPORTO) (+1m) [Transito]\n  - REG 20443 
- (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO) (+1m) [Transito]\nRitar
- do massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ A)\n  - REG 20443 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO) (+1m)
+  [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8601--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T083818Z
-DTEND:20261205T084348Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:38 - 09:43 (primo: TRENO 8601) (+1
- 2 min)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:38:18 - 09:43:48\nTr
- eni coinvolti nella chiusura:\n  - TRENO 8601 (GENOVA PIAZZA PRINCIPE -> R
- OMA TERMINI) (+12m) [Transito]\n  - TRENO 8601 (GENOVA PIAZZA PRINCIPE -> 
- ROMA TERMINI) (+12m) [Transito]\nRitardo massimo rilevato: 12 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T083805Z
+DTEND:20261205T084335Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8601 (GENOVA PIAZZA PRINCIPE -> ROMA TERMIN
+ I) ore 09:42 (+12 min)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 09:38:05 - 09:43:35\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8601 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI)
+  (+12m) [Transito]\nRitardo massimo rilevato: 12 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Transito stimato senza fermata (35% tratta
+  CIVITAVECCHIA -> ROMA TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:12
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23282--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T084935Z
-DTEND:20261205T085605Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:49 - 09:56 (primo: REG 23282)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T084934Z
+DTEND:20261205T085604Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:49 - 09:56 (primo: REG 23282)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 09:49:35 - 09:56:05\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:49:34 - 09:56:04\nTr
  eni coinvolti nella chiusura:\n  - REG 23282 (ROMA TIBURTINA -> VITERBO PO
- RTA ROMANA) [Transito]\n  - REG 23282 (ROMA TIBURTINA -> VITERBO PORTA ROM
- ANA) [Transito]\n  - REG 12512 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\
- n  - REG 12512 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+ RTA ROMANA) [Transito]\n  - REG 12512 (ROMA TERMINI -> CIVITAVECCHIA) [Tra
+ nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20439--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T091601Z
-DTEND:20261205T093828Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 10:16 - 10:38 (primo: REG 20439) (+12
-  min)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T091559Z
+DTEND:20261205T093200Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:15 - 10:32 (primo: REG 20439) (+2 
+ min)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 10:16:01 - 10:38:28\nTr
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 10:15:59 - 10:32:00\nTr
  eni coinvolti nella chiusura:\n  - REG 20439 (ORTE -> FIUMICINO AEROPORTO)
-  (+2m) [Transito]\n  - REG 20439 (ORTE -> FIUMICINO AEROPORTO) (+2m) [Tran
- sito]\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE) [Transito]\n  - REG 41
- 28 (ROMA TERMINI -> PISA CENTRALE) [Transito]\n  - REG 12512 (ROMA TERMINI
-  -> CIVITAVECCHIA)\n  - REG 12512 (ROMA TERMINI -> CIVITAVECCHIA)\n  - IC 
- 510 (SALERNO -> TORINO PORTA NUOVA) (+12m) [Transito]\n  - IC 510 (SALERNO
-  -> TORINO PORTA NUOVA) (+12m) [Transito]\nRitardo massimo rilevato: 12 mi
- n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
- er 8 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+  (+2m) [Transito]\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE) [Transito]
+ \n  - REG 12512 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato:
+  2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 3 treni: intervallo utile tra i passaggi (85s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:12
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20451--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T094401Z
-DTEND:20261205T095505Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:44 - 10:55 (primo: REG 20451)
+UID:train-4128--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T094630Z
+DTEND:20261205T095504Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:46 - 10:55 (primo: REG 4128) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:44:01 - 10:55:05\nTr
- eni coinvolti nella chiusura:\n  - REG 20451 (POGGIO MIRTETO -> FIUMICINO 
- AEROPORTO) [Transito]\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE)\n  - R
- EG 4128 (ROMA TERMINI -> PISA CENTRALE)\n  - REG 20372 (ROMA TIBURTINA -> 
- VITERBO PORTA ROMANA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:46:30 - 10:55:04\nTr
+ eni coinvolti nella chiusura:\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE
+ )\n  - REG 20451 (POGGIO MIRTETO -> FIUMICINO AEROPORTO) (+2m) [Transito]\
+ n  - REG 20451 (POGGIO MIRTETO -> FIUMICINO AEROPORTO) (+2m) [Transito]\n 
+  - REG 20372 (ROMA TIBURTINA -> VITERBO PORTA ROMANA) [Transito]\nRitardo 
+ massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4129--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T100130Z
 DTEND:20261205T100600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:01 - 11:06 (primo: REG 4129) (+1 m
- in)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:01:30 - 11:06:00\nTr
- eni coinvolti nella chiusura:\n  - REG 4129 (PISA CENTRALE -> ROMA TERMINI
- ) (+1m)\n  - REG 4129 (PISA CENTRALE -> ROMA TERMINI) (+1m)\nRitardo massi
- mo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4129 (PISA CENTRALE -> ROMA TERMINI) ore 11:05 (+1 mi
+ n)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 11:01:30 - 11:06:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 4129 (PISA CENTRALE -> ROMA TERMINI) (+1m)\nRitardo mas
+ simo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Previsione con ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20455--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T101401Z
-DTEND:20261205T101931Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:14 - 11:19 (primo: REG 20455)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:14:01 - 11:19:31\nTr
- eni coinvolti nella chiusura:\n  - REG 20455 (ROMA TIBURTINA -> FIUMICINO 
- AEROPORTO) [Transito]\n  - REG 20455 (ROMA TIBURTINA -> FIUMICINO AEROPORT
- O) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T101359Z
+DTEND:20261205T101929Z
+SUMMARY:[TRANSITO VELOCE] REG 20455 (ROMA TIBURTINA -> FIUMICINO AEROPORTO)
+  ore 11:18
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 11:13:59 - 11:19:29\nTreni coinvolt
+ i nella chiusura:\n  - REG 20455 (ROMA TIBURTINA -> FIUMICINO AEROPORTO) [
+ Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (71% tratta ROMA OSTI
+ ENSE -> ROMA TRASTEVERE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20459--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T104401Z
-DTEND:20261205T105705Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:44 - 11:57 (primo: REG 20459)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T104359Z
+DTEND:20261205T105704Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:43 - 11:57 (primo: REG 20459)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:44:01 - 11:57:05\nTr
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:43:59 - 11:57:04\nTr
  eni coinvolti nella chiusura:\n  - REG 20459 (ROMA TIBURTINA -> FIUMICINO 
  AEROPORTO) [Transito]\n  - REG 23284 (ROMA TIBURTINA -> VITERBO PORTA ROMA
  NA) [Transito]\n  - REG 12560 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\n
@@ -416,19 +413,19 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5138--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T111401Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T111359Z
 DTEND:20261205T113100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:14 - 12:31 (primo: REG 5138)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:13 - 12:31 (primo: REG 5138)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:14:01 - 12:31:00\nTr
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:13:59 - 12:31:00\nTr
  eni coinvolti nella chiusura:\n  - REG 5138 (ROMA TIBURTINA -> FIUMICINO A
  EROPORTO) [Transito]\n  - REG 23260 (ROMA TIBURTINA -> BRACCIANO) [Transit
  o]\n  - REG 4132 (ROMA TERMINI -> PISA CENTRALE) [Transito]\n  - REG 12560
   (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato: 0 min\nAffidab
  ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
- : intervallo utile tra i passaggi (24s) inferiore alla soglia minima di sg
+ : intervallo utile tra i passaggi (25s) inferiore alla soglia minima di sg
  ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
@@ -440,8 +437,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4132--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T114630Z
 DTEND:20261205T115100Z
 SUMMARY:[FERMATA] REG 4132 (ROMA TERMINI -> PISA CENTRALE) ore 12:50
@@ -460,13 +457,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T124445Z
-DTEND:20261205T124915Z
-SUMMARY:[TRANSITO VELOCE] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 13:48
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T124420Z
+DTEND:20261205T124850Z
+SUMMARY:[TRANSITO VELOCE] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 13:47
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 13:44:45 - 13:49:15\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 13:44:20 - 13:48:50\nTreni coinvolt
  i nella chiusura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) [Transito]\nRi
  tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
  ristica: Transito stimato senza fermata (43% tratta CIVITAVECCHIA -> ROMA 
@@ -481,162 +478,68 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4134--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T132035Z
-DTEND:20261205T132605Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:20 - 14:26 (primo: REG 4134)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T132601Z
+DTEND:20261205T133131Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:26 - 14:31 (primo: REG 4134) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:20:35 - 14:26:05\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:26:01 - 14:31:31\nTr
  eni coinvolti nella chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE
- ) [Transito]\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+ ) (+1m) [Transito]\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) (+1m) [Tr
+ ansito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4134--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-4134--20261204-S08021@pl-tracker.local-arr
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T134630Z
-DTEND:20261205T135100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:46 - 14:51 (primo: REG 4134)
+DTSTART:20261205T135230Z
+DTEND:20261205T140100Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:52 - 15:01 (primo: REG 4134) (+9 m
+ in)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:46:30 - 14:51:00\nTr
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 14:52:30 - 15:01:00\nTr
  eni coinvolti nella chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE
- )\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ ) (+9m) [Arrivo]\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) (+9m) [Arri
+ vo]\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) (+9m) [Partenza]\n  - RE
+ G 4134 (ROMA TERMINI -> PISA CENTRALE) (+9m) [Partenza]\nRitardo massimo r
+ ilevato: 9 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20497--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T144401Z
-DTEND:20261205T145605Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 15:44 - 15:56 (primo: REG 20497)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T144359Z
+DTEND:20261205T145631Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:43 - 15:56 (primo: REG 20497)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 15:44:01 - 15:56:05\nTr
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:43:59 - 15:56:31\nTr
  eni coinvolti nella chiusura:\n  - REG 20497 (POGGIO MIRTETO -> FIUMICINO 
- AEROPORTO) [Transito]\n  - REG 20497 (POGGIO MIRTETO -> FIUMICINO AEROPORT
- O) [Transito]\n  - REG 20408 (ROMA TIBURTINA -> VITERBO PORTA FIORENTINA) 
- [Transito]\n  - REG 20408 (ROMA TIBURTINA -> VITERBO PORTA FIORENTINA) [Tr
- ansito]\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\n  - REG
-  12530 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4136--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T152035Z
-DTEND:20261205T153227Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 16:20 - 16:32 (primo: REG 4136)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 16:20:35 - 16:32:27\nTr
- eni coinvolti nella chiusura:\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE
- ) [Transito]\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) [Transito]\n  - IC 
- 518 (ROMA TERMINI -> VENTIMIGLIA) [Transito]\n  - REG 12530 (ROMA TERMINI 
- -> CIVITAVECCHIA)\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA)\n  - TREN
- O 8613 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) [Transito]\n  - TRENO 8613
-  (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 7 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20509--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T154401Z
-DTEND:20261205T155100Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:44 - 16:51 (primo: REG 20509)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:44:01 - 16:51:00\nTr
- eni coinvolti nella chiusura:\n  - REG 20509 (POGGIO MIRTETO -> FIUMICINO 
- AEROPORTO) [Transito]\n  - REG 20509 (POGGIO MIRTETO -> FIUMICINO AEROPORT
- O) [Transito]\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20513--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T155901Z
-DTEND:20261205T160500Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:59 - 17:05 (primo: REG 20513)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:59:01 - 17:05:00\nTr
- eni coinvolti nella chiusura:\n  - REG 20513 (FARA SABINA-MONTELIBRETTI ->
-  FIUMICINO AEROPORTO) [Transito]\n  - REG 4133 (PISA CENTRALE -> ROMA TERM
- INI)\n  - REG 4133 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
- ntinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20503--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T161401Z
-DTEND:20261205T162655Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:14 - 17:26 (primo: REG 20503)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:14:01 - 17:26:55\nTr
- eni coinvolti nella chiusura:\n  - REG 20503 (ORTE -> FIUMICINO AEROPORTO)
-  [Transito]\n  - REG 20503 (ORTE -> FIUMICINO AEROPORTO) [Transito]\n  - R
- EG 4502 (ROMA TERMINI -> GROSSETO) [Transito]\n  - IC 511 (TORINO PORTA NU
- OVA -> SALERNO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+ AEROPORTO) [Transito]\n  - REG 20408 (ROMA TIBURTINA -> VITERBO PORTA FIOR
+ ENTINA) [Transito]\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) [Transit
+ o]\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -646,9 +549,108 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4502--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-4136--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T152101Z
+DTEND:20261205T154100Z
+SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 16:21 - 16:41 (primo: REG 4136) (+8 m
+ in)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
+ USURA CONTINUA - 9 TRENI\nChiusura sbarre stimata: 16:21:01 - 16:41:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE
+ ) (+1m) [Transito]\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE) (+1m) [Tr
+ ansito]\n  - REG 23268 (ROMA TIBURTINA -> BRACCIANO) [Transito]\n  - REG 2
+ 3268 (ROMA TIBURTINA -> BRACCIANO) [Transito]\n  - TRENO 8613 (GENOVA PIAZ
+ ZA PRINCIPE -> ROMA TERMINI) [Transito]\n  - REG 12530 (ROMA TERMINI -> CI
+ VITAVECCHIA) (+8m) [Arrivo]\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA)
+  (+8m) [Arrivo]\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) (+8m) [Part
+ enza]\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) (+8m) [Partenza]\nRit
+ ardo massimo rilevato: 8 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Chiusura continua per 9 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20509--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:1
+DTSTART:20261205T154601Z
+DTEND:20261205T155400Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:46 - 16:54 (primo: REG 20509) (+4 
+ min)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:46:01 - 16:54:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 20509 (POGGIO MIRTETO -> FIUMICINO 
+ AEROPORTO) (+4m) [Transito]\n  - REG 20509 (POGGIO MIRTETO -> FIUMICINO AE
+ ROPORTO) (+4m) [Transito]\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE) (+
+ 2m)\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE) (+2m)\nRitardo massimo r
+ ilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20513--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T155859Z
+DTEND:20261205T160500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:58 - 17:05 (primo: REG 20513)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:58:59 - 17:05:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 20513 (FARA SABINA-MONTELIBRETTI ->
+  FIUMICINO AEROPORTO) [Transito]\n  - REG 4133 (PISA CENTRALE -> ROMA TERM
+ INI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20503--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T161359Z
+DTEND:20261205T162634Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:13 - 17:26 (primo: REG 20503)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:13:59 - 17:26:34\nTr
+ eni coinvolti nella chiusura:\n  - REG 20503 (ORTE -> FIUMICINO AEROPORTO)
+  [Transito]\n  - REG 4502 (ROMA TERMINI -> GROSSETO) [Transito]\n  - IC 51
+ 1 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4502--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T165030Z
 DTEND:20261205T165500Z
 SUMMARY:[FERMATA] REG 4502 (ROMA TERMINI -> GROSSETO) ore 17:54
@@ -666,43 +668,132 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4135--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-4511--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T180030Z
-DTEND:20261205T180500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:00 - 19:05 (primo: REG 4135)
+DTSTART:20261205T170330Z
+DTEND:20261205T170800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:03 - 18:08 (primo: REG 4511) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:00:30 - 19:05:00\nTr
- eni coinvolti nella chiusura:\n  - REG 4135 (PISA CENTRALE -> ROMA TERMINI
- )\n  - REG 4135 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:03:30 - 18:08:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 4511 (GROSSETO -> ROMA TERMINI) (+2
+ m)\n  - REG 4511 (GROSSETO -> ROMA TERMINI) (+2m)\nRitardo massimo rilevat
+ o: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20424--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T174934Z
+DTEND:20261205T175504Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:49 - 18:55 (primo: REG 20424)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:49:34 - 18:55:04\nTr
+ eni coinvolti nella chiusura:\n  - REG 20424 (ROMA TIBURTINA -> VITERBO PO
+ RTA FIORENTINA) [Transito]\n  - REG 20424 (ROMA TIBURTINA -> VITERBO PORTA
+  FIORENTINA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità st
+ ima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4135--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T180030Z
+DTEND:20261205T180500Z
+SUMMARY:[FERMATA] REG 4135 (PISA CENTRALE -> ROMA TERMINI) ore 19:04
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 19:00:30 - 19:05:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 4135 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4504--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-20529--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T182035Z
-DTEND:20261205T183227Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:20 - 19:32 (primo: REG 4504)
+DTSTART:20261205T181459Z
+DTEND:20261205T183214Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:14 - 19:32 (primo: REG 20529) (+1 
+ min)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:20:35 - 19:32:27\nTr
- eni coinvolti nella chiusura:\n  - REG 4504 (ROMA TERMINI -> GROSSETO) [Tr
- ansito]\n  - REG 4504 (ROMA TERMINI -> GROSSETO) [Transito]\n  - TRENO 861
- 9 (MILANO CENTRALE -> ROMA TERMINI) [Transito]\n  - TRENO 8619 (MILANO CEN
- TRALE -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:14:59 - 19:32:14\nTr
+ eni coinvolti nella chiusura:\n  - REG 20529 (ORTE -> FIUMICINO AEROPORTO)
+  (+1m) [Transito]\n  - REG 20529 (ORTE -> FIUMICINO AEROPORTO) (+1m) [Tran
+ sito]\n  - REG 4504 (ROMA TERMINI -> GROSSETO) [Transito]\n  - TRENO 8619 
+ (MILANO CENTRALE -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 1 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 4 treni: intervallo utile tra i passaggi (39s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4504--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T185630Z
+DTEND:20261205T190100Z
+SUMMARY:[FERMATA] REG 4504 (ROMA TERMINI -> GROSSETO) ore 20:00
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 19:56:30 - 20:01:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 4504 (ROMA TERMINI -> GROSSETO)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20551--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T194359Z
+DTEND:20261205T195604Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:43 - 20:56 (primo: REG 20551)
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:43:59 - 20:56:04\nTr
+ eni coinvolti nella chiusura:\n  - REG 20551 (FARA SABINA-MONTELIBRETTI ->
+  FIUMICINO AEROPORTO) [Transito]\n  - REG 23292 (ROMA TIBURTINA -> VITERBO
+  PORTA FIORENTINA) [Transito]\n  - REG 12550 (ROMA TERMINI -> LADISPOLI-CE
+ RVETERI) [Transito]\n  - REG 12550 (ROMA TERMINI -> LADISPOLI-CERVETERI) [
+ Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -712,100 +803,54 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4504--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T185630Z
-DTEND:20261205T190100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:56 - 20:01 (primo: REG 4504)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:56:30 - 20:01:00\nTr
- eni coinvolti nella chiusura:\n  - REG 4504 (ROMA TERMINI -> GROSSETO)\n  
- - REG 4504 (ROMA TERMINI -> GROSSETO)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20551--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T194401Z
-DTEND:20261205T195605Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 20:44 - 20:56 (primo: REG 20551)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 20:44:01 - 20:56:05\nTr
- eni coinvolti nella chiusura:\n  - REG 20551 (FARA SABINA-MONTELIBRETTI ->
-  FIUMICINO AEROPORTO) [Transito]\n  - REG 23292 (ROMA TIBURTINA -> VITERBO
-  PORTA FIORENTINA) [Transito]\n  - REG 23292 (ROMA TIBURTINA -> VITERBO PO
- RTA FIORENTINA) [Transito]\n  - REG 12550 (ROMA TERMINI -> LADISPOLI-CERVE
- TERI) [Transito]\n  - REG 12550 (ROMA TERMINI -> LADISPOLI-CERVETERI) [Tra
- nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i p
- assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-8623--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T200110Z
-DTEND:20261205T200640Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:01 - 21:06 (primo: TRENO 8623)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T195953Z
+DTEND:20261205T200523Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:59 - 21:05 (primo: TRENO 8623)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:01:10 - 21:06:40\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:59:53 - 21:05:23\nTr
  eni coinvolti nella chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA 
  TERMINI) [Transito]\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ Transito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-88612--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-20547--20261204-S08021@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T202035Z
-DTEND:20261205T202605Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:20 - 21:26 (primo: REG 88612)
+DTSTART:20261205T201359Z
+DTEND:20261205T202604Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:13 - 21:26 (primo: REG 20547)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:20:35 - 21:26:05\nTr
- eni coinvolti nella chiusura:\n  - REG 88612 (ROMA TERMINI -> LADISPOLI-CE
- RVETERI) [Transito]\n  - REG 88612 (ROMA TERMINI -> LADISPOLI-CERVETERI) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:13:59 - 21:26:04\nTr
+ eni coinvolti nella chiusura:\n  - REG 20547 (ORTE -> FIUMICINO AEROPORTO)
+  [Transito]\n  - REG 20547 (ORTE -> FIUMICINO AEROPORTO) [Transito]\n  - R
+ EG 88612 (ROMA TERMINI -> LADISPOLI-CERVETERI) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 3 treni: intervallo utile tra i passaggi (65s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12550--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T202830Z
 DTEND:20261205T203300Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:28 - 21:33 (primo: REG 12550)
@@ -826,20 +871,20 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-88612--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T205530Z
-DTEND:20261205T210805Z
+DTEND:20261205T210804Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:55 - 22:08 (primo: REG 88612)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:55:30 - 22:08:05\nTr
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:55:30 - 22:08:04\nTr
  eni coinvolti nella chiusura:\n  - REG 88612 (ROMA TERMINI -> LADISPOLI-CE
- RVETERI)\n  - REG 88612 (ROMA TERMINI -> LADISPOLI-CERVETERI)\n  - REG 205
- 57 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO) [Transito]\n  - REG 
- 20388 (ROMA TIBURTINA -> CESANO DI ROMA) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ RVETERI)\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO)
+  [Transito]\n  - REG 20388 (ROMA TIBURTINA -> CESANO DI ROMA) [Transito]\n
+   - REG 20388 (ROMA TIBURTINA -> CESANO DI ROMA) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -850,70 +895,45 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20559--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T211401Z
-DTEND:20261205T212605Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:14 - 22:26 (primo: REG 20559)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T211359Z
+DTEND:20261205T212604Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:13 - 22:26 (primo: REG 20559)
 DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 22:14:01 - 22:26:05\nTr
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 22:13:59 - 22:26:04\nTr
  eni coinvolti nella chiusura:\n  - REG 20559 (POGGIO MIRTETO -> FIUMICINO 
  AEROPORTO) [Transito]\n  - REG 20559 (POGGIO MIRTETO -> FIUMICINO AEROPORT
  O) [Transito]\n  - REG 12668 (ROMA TERMINI -> LADISPOLI-CERVETERI) [Transi
- to]\n  - REG 12668 (ROMA TERMINI -> LADISPOLI-CERVETERI) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 3 treni: intervallo utile tra i pass
+ aggi (65s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12668--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T215830Z
 DTEND:20261205T220300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:58 - 23:03 (primo: REG 12668)
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:58:30 - 23:03:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12668 (ROMA TERMINI -> LADISPOLI-CE
- RVETERI)\n  - REG 12668 (ROMA TERMINI -> LADISPOLI-CERVETERI)\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12668 (ROMA TERMINI -> LADISPOLI-CERVETERI) ore 23:02
+DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 22:58:30 - 23:03:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12668 (ROMA TERMINI -> LADISPOLI-CERVETERI)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-794--20261204-S08021@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261206T060936Z
-DTEND:20261206T061406Z
-SUMMARY:[TRANSITO VELOCE] ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PO
- RTA NUOVA) ore 07:13
-DESCRIPTION:Stazione/PL: LADISPOLI-CERVETERI (S08021)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 07:09:36 - 07:14:06\nTreni coinvolt
- i nella chiusura:\n  - ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PORT
- A NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Transito stimato senza fermata (51% tratta
-  ROMA OSTIENSE -> CIVITAVECCHIA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione LADISPOLI-CERVETERI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 END:VCALENDAR

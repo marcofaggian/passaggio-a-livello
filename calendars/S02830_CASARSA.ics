@@ -9,32 +9,35 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:379978ed154632031db5922fac58b608d9f180ab6533f6bbcd1d06640c25
- ceb5
+X-CONTENT-HASH:d0086bc334e04fa9cc36735845ff6f4d8e357216e0d3048048887f412cd8
+ 69fe
 BEGIN:VEVENT
 UID:train-16759--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T044930Z
-DTEND:20261205T045400Z
-SUMMARY:[FERMATA] REG 16759 (UDINE -> VENEZIA S.LUCIA) ore 05:53
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 05:49:30 - 05:54:00\nTreni coinvolti nella chiusura:\n 
-  - REG 16759 (UDINE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
- oraria regolare
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T045000Z
+DTEND:20261205T045700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:50 - 05:57 (primo: REG 16759) (+2 
+ min)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 05:50:00 - 05:57:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 16759 (UDINE -> VENEZIA S.LUCIA) (+2m)\n  - REG
+  16759 (UDINE -> VENEZIA S.LUCIA) (+2m)\nRitardo massimo rilevato: 2 min\n
+ Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3865--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T051830Z
 DTEND:20261205T052300Z
 SUMMARY:[FERMATA] REG 3865 (UDINE -> VENEZIA S.LUCIA) ore 06:22
@@ -53,63 +56,81 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9713--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T053139Z
-DTEND:20261205T053709Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:31 - 06:37 (primo: TRENO 9713) (+6
-  min)
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 06:31:39 - 06:37:09\nTreni coinvolt
- i nella chiusura:\n  - TRENO 9713 (UDINE -> MILANO CENTRALE) (+6m) [Transi
- to]\n  - TRENO 9713 (UDINE -> MILANO CENTRALE) (+6m) [Transito]\nRitardo m
- assimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T053157Z
+DTEND:20261205T053727Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9713 (UDINE -> MILANO CENTRALE) ore 06:36 (
+ +6 min)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 06:31:57 - 06:37:27\nTreni coinvolti nella chiu
+ sura:\n  - TRENO 9713 (UDINE -> MILANO CENTRALE) (+6m) [Transito]\nRitardo
+  massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (70% tratta UDINE -> PORDENONE\; pedale
+  annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16811--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T055900Z
-DTEND:20261205T060935Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:59 - 07:09 (primo: REG 16811) (+10
-  min)
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 06:59:00 - 07:09:35\nTreni coinvolt
- i nella chiusura:\n  - REG 16811 (UDINE -> VENEZIA S.LUCIA) (+10m)\n  - RE
- G 16811 (UDINE -> VENEZIA S.LUCIA) (+10m)\n  - TRENO 9409 (GORIZIA CENTRAL
- E -> NAPOLI CENTRALE) [Transito]\nRitardo massimo rilevato: 10 min\nAffida
- bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+DTEND:20261205T060530Z
+SUMMARY:[FERMATA] REG 16811 (UDINE -> VENEZIA S.LUCIA) ore 07:04 (+10 min)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 06:59:00 - 07:05:30\nTreni coinvolti nella chiusura:\n 
+  - REG 16811 (UDINE -> VENEZIA S.LUCIA) (+10m)\nRitardo massimo rilevato: 
+ 10 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento re
+ ale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:10
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-9409--20261204-S02830@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T060808Z
+DTEND:20261205T061338Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:08 - 07:13 (primo: TRENO 9409) (+5
+  min)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 07:08:08 - 07:13:38\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9409 (GORIZIA CENTRALE -> NAPOLI CENTRALE) (+
+ 5m) [Transito]\n  - TRENO 9409 (GORIZIA CENTRALE -> NAPOLI CENTRALE) (+5m)
+  [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASARSA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-16758--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T064939Z
-DTEND:20261205T065509Z
-SUMMARY:[TRANSITO VELOCE] REG 16758 (VENEZIA S.LUCIA -> UDINE) ore 07:53
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T065006Z
+DTEND:20261205T065536Z
+SUMMARY:[TRANSITO VELOCE] REG 16758 (VENEZIA S.LUCIA -> UDINE) ore 07:54
 DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 07:49:39 - 07:55:09\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 07:50:06 - 07:55:36\nTreni coinvolti nella chiu
  sura:\n  - REG 16758 (VENEZIA S.LUCIA -> UDINE) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (66% tratta PORDENONE -> CUSANO\; pedale annun
+ nsito stimato senza fermata (71% tratta PORDENONE -> CUSANO\; pedale annun
  cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
@@ -121,8 +142,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16758--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T065930Z
 DTEND:20261205T070400Z
 SUMMARY:[FERMATA] REG 16758 (VENEZIA S.LUCIA -> UDINE) ore 08:03
@@ -141,75 +162,55 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3872--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T072200Z
 DTEND:20261205T073530Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:22 - 08:35 (primo: REG 3872) (+4 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:22 - 08:35 (primo: REG 3872) (+4 m
  in)
 DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 08:22:00 - 08:35:30\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:22:00 - 08:35:30\nTreni coinvolt
  i nella chiusura:\n  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+2m
- )\n  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+2m)\n  - REG 3858 
- (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+4m)\n  - REG 3858 (TRIESTE CENTRAL
- E -> VENEZIA S.LUCIA) (+4m)\nRitardo massimo rilevato: 4 min\nAffidabilit
- à stima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ )\n  - REG 3858 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+4m)\nRitardo massi
+ mo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16764--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T074939Z
-DTEND:20261205T075509Z
-SUMMARY:[TRANSITO VELOCE] REG 16764 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) o
- re 08:53
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 08:49:39 - 08:55:09\nTreni coinvolti nella chiu
- sura:\n  - REG 16764 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (66% tratta PORDENONE -> CUSANO\; p
- edale annuncio fisso Vmax)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T075006Z
+DTEND:20261205T080400Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:50 - 09:04 (primo: REG 16764) (+5 
+ min)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 08:50:06 - 09:04:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 16764 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Tr
+ ansito]\n  - REG 17277 (UDINE -> VENEZIA S.LUCIA) (+5m)\n  - REG 17277 (UD
+ INE -> VENEZIA S.LUCIA) (+5m)\n  - REG 16764 (VENEZIA S.LUCIA -> TRIESTE C
+ ENTRALE)\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i
+  passaggi (60s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16764--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T075930Z
-DTEND:20261205T080400Z
-SUMMARY:[FERMATA] REG 16764 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 09:03
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 08:59:30 - 09:04:00\nTreni coinvolti nella chiusura:\n 
-  - REG 16764 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
- da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione CASARSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-3604--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T082130Z
 DTEND:20261205T082600Z
 SUMMARY:[FERMATA] REG 3604 (VENEZIA S.LUCIA -> UDINE) ore 09:25
@@ -228,8 +229,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3400--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T092630Z
 DTEND:20261205T093100Z
 SUMMARY:[FERMATA] REG 3400 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 10:30
@@ -248,8 +249,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16777--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T094830Z
 DTEND:20261205T095300Z
 SUMMARY:[FERMATA] REG 16777 (UDINE -> VENEZIA S.LUCIA) ore 10:52
@@ -268,38 +269,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3876--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T102130Z
-DTEND:20261205T102600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:21 - 11:26 (primo: REG 3876)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T102600Z
+DTEND:20261205T103330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:26 - 11:33 (primo: REG 3876) (+7 m
+ in)
 DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 11:21:30 - 11:26:00\nTreni coinvolt
- i nella chiusura:\n  - REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\n  -
-  REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 11:26:00 - 11:33:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+7m
+ )\n  - REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+7m)\nRitardo massi
+ mo rilevato: 7 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16748--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T114939Z
-DTEND:20261205T115509Z
-SUMMARY:[TRANSITO VELOCE] REG 16748 (VENEZIA S.LUCIA -> UDINE) ore 12:53
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T115006Z
+DTEND:20261205T115536Z
+SUMMARY:[TRANSITO VELOCE] REG 16748 (VENEZIA S.LUCIA -> UDINE) ore 12:54
 DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 12:49:39 - 12:55:09\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 12:50:06 - 12:55:36\nTreni coinvolti nella chiu
  sura:\n  - REG 16748 (VENEZIA S.LUCIA -> UDINE) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (66% tratta PORDENONE -> CUSANO\; pedale annun
+ nsito stimato senza fermata (71% tratta PORDENONE -> CUSANO\; pedale annun
  cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
@@ -311,8 +313,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16748--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T115930Z
 DTEND:20261205T120400Z
 SUMMARY:[FERMATA] REG 16748 (VENEZIA S.LUCIA -> UDINE) ore 13:03
@@ -331,8 +333,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3438--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T122130Z
 DTEND:20261205T122600Z
 SUMMARY:[FERMATA] REG 3438 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 13:25
@@ -351,16 +353,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16220--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T124739Z
-DTEND:20261205T125309Z
-SUMMARY:[TRANSITO VELOCE] REG 16220 (VENEZIA S.LUCIA -> UDINE) ore 13:51
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T124806Z
+DTEND:20261205T125336Z
+SUMMARY:[TRANSITO VELOCE] REG 16220 (VENEZIA S.LUCIA -> UDINE) ore 13:52
 DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 13:47:39 - 13:53:09\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 13:48:06 - 13:53:36\nTreni coinvolti nella chiu
  sura:\n  - REG 16220 (VENEZIA S.LUCIA -> UDINE) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (66% tratta PORDENONE -> CUSANO\; pedale annun
+ nsito stimato senza fermata (71% tratta PORDENONE -> CUSANO\; pedale annun
  cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
@@ -372,8 +374,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16220--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T125730Z
 DTEND:20261205T130200Z
 SUMMARY:[FERMATA] REG 16220 (VENEZIA S.LUCIA -> UDINE) ore 14:01
@@ -392,8 +394,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3886--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T132630Z
 DTEND:20261205T133100Z
 SUMMARY:[FERMATA] REG 3886 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 14:30
@@ -412,8 +414,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16801--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T135030Z
 DTEND:20261205T135500Z
 SUMMARY:[FERMATA] REG 16801 (UDINE -> VENEZIA S.LUCIA) ore 14:54
@@ -432,30 +434,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3888--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T162130Z
 DTEND:20261205T162600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:21 - 17:26 (primo: REG 3888)
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:21:30 - 17:26:00\nTreni coinvolt
- i nella chiusura:\n  - REG 3888 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\n  -
-  REG 3888 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3888 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 17:25
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 17:21:30 - 17:26:00\nTreni coinvolti nella chiusura:\n 
+  - REG 3888 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3894--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T172630Z
 DTEND:20261205T173100Z
 SUMMARY:[FERMATA] REG 3894 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 18:30
@@ -474,30 +474,50 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16825--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T175030Z
 DTEND:20261205T175500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:50 - 18:55 (primo: REG 16825)
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:50:30 - 18:55:00\nTreni coinvolt
- i nella chiusura:\n  - REG 16825 (UDINE -> VENEZIA S.LUCIA)\n  - REG 16825
-  (UDINE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] REG 16825 (UDINE -> VENEZIA S.LUCIA) ore 18:54
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 18:50:30 - 18:55:00\nTreni coinvolti nella chiusura:\n 
+  - REG 16825 (UDINE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-7987--20261204-S02830@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T181539Z
+DTEND:20261205T182109Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:15 - 19:21 (primo: REG 7987)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:15:39 - 19:21:09\nTreni coinvolt
+ i nella chiusura:\n  - REG 7987 (NOVA GORICA -> VENEZIA MESTRE) [Transito]
+ \n  - REG 7987 (NOVA GORICA -> VENEZIA MESTRE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASARSA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-770--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T191615Z
 DTEND:20261205T192100Z
 SUMMARY:[FERMATA] ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI) ore 20:20
@@ -516,35 +536,15 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3898--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T192630Z
 DTEND:20261205T193100Z
-SUMMARY:[FERMATA] REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 20:30
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 20:26:30 - 20:31:00\nTreni coinvolti nella chiusura:\n 
-  - REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
- a traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione CASARSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3896--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T202130Z
-DTEND:20261205T202600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:21 - 21:26 (primo: REG 3896)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:26 - 20:31 (primo: REG 3898)
 DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:21:30 - 21:26:00\nTreni coinvolt
- i nella chiusura:\n  - REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\n  -
-  REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevato:
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:26:30 - 20:31:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  -
+  REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato:
   0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
  nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
  a minima di sgombero stradale (120s)
@@ -557,84 +557,107 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9755--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-3896--20261204-S02830@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:1
-DTSTART:20261205T211120Z
-DTEND:20261205T211650Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9755 (MILANO CENTRALE -> UDINE) ore 22:15
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 22:11:20 - 22:16:50\nTreni coinvolti nella chiu
- sura:\n  - TRENO 9755 (MILANO CENTRALE -> UDINE) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (31% tratta PORDENONE -> UDINE\; pedale annun
- cio fisso Vmax)
+DTSTART:20261205T202130Z
+DTEND:20261205T202600Z
+SUMMARY:[FERMATA] REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 21:25
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 21:21:30 - 21:26:00\nTreni coinvolti nella chiusura:\n 
+  - REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9755--20261204-S02830@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T211119Z
+DTEND:20261205T211649Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:11 - 22:16 (primo: TRENO 9755)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 22:11:19 - 22:16:49\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9755 (MILANO CENTRALE -> UDINE) [Transito]\n 
+  - TRENO 9755 (MILANO CENTRALE -> UDINE) [Transito]\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASARSA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16022--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T212730Z
 DTEND:20261205T213200Z
-SUMMARY:[FERMATA] REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 22:31
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 22:27:30 - 22:32:00\nTreni coinvolti nella chiusura:\n 
-  - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
- da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:27 - 22:32 (primo: REG 16022)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 22:27:30 - 22:32:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  
+ - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16016--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T222230Z
 DTEND:20261205T222700Z
-SUMMARY:[FERMATA] REG 16016 (VENEZIA S.LUCIA -> UDINE) ore 23:26
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 23:22:30 - 23:27:00\nTreni coinvolti nella chiusura:\n 
-  - REG 16016 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
- oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:22 - 23:27 (primo: REG 16016)
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 23:22:30 - 23:27:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 16016 (VENEZIA S.LUCIA -> UDINE)\n  - REG 16016
+  (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-774--20261204-S02830@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261206T070715Z
 DTEND:20261206T071200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:07 - 08:12 (primo: ICN 774)
-DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 08:07:15 - 08:12:00\nTreni coinvolt
- i nella chiusura:\n  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE)\n  - ICN
-  774 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+SUMMARY:[FERMATA] ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) ore 08:11
+DESCRIPTION:Stazione/PL: CASARSA (S02830)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 08:07:15 - 08:12:00\nTreni coinvolti nella chiusura:\n 
+  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASARSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN

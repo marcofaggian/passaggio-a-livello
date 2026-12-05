@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:c294e9d9e25ecfa60c6ddcca7e6be0b9ff1b30f1fcc247b3f1805a44a12c
- 25e2
+X-CONTENT-HASH:52f01f7f65c048de7de6102d6e60a27e56a5a1c828007e675dc138d63e35
+ cf41
 BEGIN:VEVENT
 UID:train-8814--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T045857Z
 DTEND:20261205T050427Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8814 (LECCE -> MILANO CENTRALE) ore 06:03
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8302--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T051057Z
 DTEND:20261205T051627Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8302 (LECCE -> ROMA TERMINI) ore 06:15
@@ -55,32 +55,53 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4386--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T053630Z
-DTEND:20261205T055051Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:36 - 06:50 (primo: REG 4386) (+1 m
+DTEND:20261205T054330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:36 - 06:43 (primo: REG 4386) (+1 m
  in)
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 3 TRENI\nChiusura sbarre stimata: 06:36:30 - 06:50:51\nTreni coinvo
+ INUA - 2 TRENI\nChiusura sbarre stimata: 06:36:30 - 06:43:30\nTreni coinvo
  lti nella chiusura:\n  - REG 4386 (LECCE -> BARI CENTRALE) (+1m)\n  - REG 
- 4386 (LECCE -> BARI CENTRALE) (+1m)\n  - REG 4392 (LECCE -> BARI CENTRALE)
-  [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 3 treni: intervallo utile tr
- a i passaggi (111s) inferiore alla soglia minima di sgombero stradale (120
- s)
+ 4386 (LECCE -> BARI CENTRALE) (+1m)\nRitardo massimo rilevato: 1 min\nAffi
+ dabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4392--20261204-S11142@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T054708Z
+DTEND:20261205T055238Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:47 - 06:52 (primo: REG 4392)
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 06:47:08 - 06:52:38\nTreni coinvo
+ lti nella chiusura:\n  - REG 4392 (LECCE -> BARI CENTRALE) [Transito]\n  -
+  REG 4392 (LECCE -> BARI CENTRALE) [Transito]\nRitardo massimo rilevato: -
+ 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SQUINZANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8816--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T060331Z
 DTEND:20261205T060901Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:03 - 07:09 (primo: TRENO 8816)
@@ -88,44 +109,43 @@ DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
  INUA - 2 TRENI\nChiusura sbarre stimata: 07:03:31 - 07:09:01\nTreni coinvo
  lti nella chiusura:\n  - TRENO 8816 (LECCE -> VENEZIA S.LUCIA) [Transito]\
  n  - TRENO 8816 (LECCE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo ril
- evato: -2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
+ evato: -8 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
  a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
  a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-2
+X-PL-DELAY-MIN:-8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8306--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T061155Z
 DTEND:20261205T061725Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:11 - 07:17 (primo: TRENO 8306) (+2
-  min)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 07:11:55 - 07:17:25\nTreni coinvo
- lti nella chiusura:\n  - TRENO 8306 (LECCE -> ROMA TERMINI) (+2m) [Transit
- o]\n  - TRENO 8306 (LECCE -> ROMA TERMINI) (+2m) [Transito]\nRitardo massi
- mo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] TRENO 8306 (LECCE -> ROMA TERMINI) ore 07:16 (+2 
+ min)
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 07:11:55 - 07:17:25\nTreni coinvolti nella ch
+ iusura:\n  - TRENO 8306 (LECCE -> ROMA TERMINI) (+2m) [Transito]\nRitardo 
+ massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (41% tratta LECCE -> BRINDISI\; pedale a
+ nnuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4450--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T062255Z
 DTEND:20261205T062825Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:22 - 07:28 (primo: REG 4450)
@@ -146,8 +166,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8818--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T071021Z
 DTEND:20261205T071551Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8818 (LECCE -> MILANO CENTRALE) ore 08:14
@@ -167,8 +187,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-610--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T072442Z
 DTEND:20261205T072912Z
 SUMMARY:[TRANSITO VELOCE] IC 610 (LECCE -> BOLZANO) ore 08:28
@@ -188,31 +208,32 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4391--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T083029Z
-DTEND:20261205T084427Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:30 - 09:44 (primo: REG 4391)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T083028Z
+DTEND:20261205T084513Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:30 - 09:45 (primo: REG 4391) (+3 m
+ in)
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 4 TRENI\nChiusura sbarre stimata: 09:30:29 - 09:44:27\nTreni coinvo
+ INUA - 4 TRENI\nChiusura sbarre stimata: 09:30:28 - 09:45:13\nTreni coinvo
  lti nella chiusura:\n  - REG 4391 (BARI CENTRALE -> LECCE) [Transito]\n  -
   REG 4391 (BARI CENTRALE -> LECCE)\n  - TRENO 8312 (LECCE -> ROMA TERMINI)
-  [Transito]\n  - TRENO 8312 (LECCE -> ROMA TERMINI) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+  (+3m) [Transito]\n  - TRENO 8312 (LECCE -> ROMA TERMINI) (+3m) [Transito]
+ \nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 4 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8824--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T091021Z
 DTEND:20261205T091551Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8824 (LECCE -> MILANO CENTRALE) ore 10:14
@@ -232,52 +253,49 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4402--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T091805Z
-DTEND:20261205T092335Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:18 - 10:23 (primo: REG 4402)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 10:18:05 - 10:23:35\nTreni coinvo
- lti nella chiusura:\n  - REG 4402 (LECCE -> BARI CENTRALE) [Transito]\n  -
-  REG 4402 (LECCE -> BARI CENTRALE) [Transito]\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T091754Z
+DTEND:20261205T092324Z
+SUMMARY:[TRANSITO VELOCE] REG 4402 (LECCE -> BARI CENTRALE) ore 10:22
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 10:17:54 - 10:23:24\nTreni coinvolti nella ch
+ iusura:\n  - REG 4402 (LECCE -> BARI CENTRALE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (64% tratta LECCE -> TREPUZZI\; pedale annuncio
+  fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4402--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T092630Z
 DTEND:20261205T093100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:26 - 10:31 (primo: REG 4402)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 10:26:30 - 10:31:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4402 (LECCE -> BARI CENTRALE)\n  - REG 4402 (
- LECCE -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+SUMMARY:[FERMATA] REG 4402 (LECCE -> BARI CENTRALE) ore 10:30
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 10:26:30 - 10:31:00\nTreni coinvolti nella chiusura:\
+ n  - REG 4402 (LECCE -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8314--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T101057Z
 DTEND:20261205T101627Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8314 (LECCE -> ROMA TERMINI) ore 11:15
@@ -296,35 +314,14 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8382--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T103301Z
-DTEND:20261205T103831Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8382 (NAPOLI CENTRALE -> LECCE) ore 11:37
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 11:33:01 - 11:38:31\nTreni coinvolti nella ch
- iusura:\n  - TRENO 8382 (NAPOLI CENTRALE -> LECCE) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (53% tratta BRINDISI -> LECCE\; pedale annu
- ncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SQUINZANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-614--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T105753Z
-DTEND:20261205T110752Z
+DTEND:20261205T110751Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:57 - 12:07 (primo: IC 614)
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 11:57:53 - 12:07:52\nTreni coinvo
+ INUA - 2 TRENI\nChiusura sbarre stimata: 11:57:53 - 12:07:51\nTreni coinvo
  lti nella chiusura:\n  - IC 614 (LECCE -> MILANO CENTRALE) [Transito]\n  -
   REG 4399 (BARI CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato: 0
   min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
@@ -340,124 +337,110 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4399--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T111030Z
 DTEND:20261205T112700Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:10 - 12:27 (primo: REG 4399)
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:10 - 12:27 (primo: REG 4399) (+44 
+ min)
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
  INUA - 6 TRENI\nChiusura sbarre stimata: 12:10:30 - 12:27:00\nTreni coinvo
  lti nella chiusura:\n  - REG 4399 (BARI CENTRALE -> LECCE)\n  - TRENO 9808
   (LECCE -> TORINO PORTA NUOVA) [Transito]\n  - REG 4382 (LECCE -> BARI CEN
- TRALE) [Transito]\n  - REG 4382 (LECCE -> BARI CENTRALE) [Transito]\n  - R
- EG 4382 (LECCE -> BARI CENTRALE)\n  - REG 4382 (LECCE -> BARI CENTRALE)\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TRALE) [Transito]\n  - TRENO 8382 (NAPOLI CENTRALE -> LECCE) (+44m) [Trans
+ ito]\n  - TRENO 8382 (NAPOLI CENTRALE -> LECCE) (+44m) [Transito]\n  - REG
+  4382 (LECCE -> BARI CENTRALE)\nRitardo massimo rilevato: 44 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:44
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9560--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T114532Z
 DTEND:20261205T115102Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:45 - 12:51 (primo: TRENO 9560)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 12:45:32 - 12:51:02\nTreni coinvo
- lti nella chiusura:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\
- n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] TRENO 9560 (LECCE -> MILANO CENTRALE) ore 12:49
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 12:45:32 - 12:51:02\nTreni coinvolti nella ch
+ iusura:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (41% tratta LECCE -> BRINDISI\; pedale annu
+ ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4317--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T115722Z
-DTEND:20261205T120252Z
-SUMMARY:[TRANSITO VELOCE] REG 4317 (BARI CENTRALE -> LECCE) ore 13:01
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 12:57:22 - 13:02:52\nTreni coinvolti nella ch
- iusura:\n  - REG 4317 (BARI CENTRALE -> LECCE) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (87% tratta BRINDISI -> S.PIETRO VERNOTICO\; pe
- dale annuncio fisso Vmax)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T120128Z
+DTEND:20261205T121230Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:01 - 13:12 (primo: REG 4317) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
+ INUA - 4 TRENI\nChiusura sbarre stimata: 13:01:28 - 13:12:30\nTreni coinvo
+ lti nella chiusura:\n  - REG 4317 (BARI CENTRALE -> LECCE) (+2m) [Transito
+ ]\n  - REG 4317 (BARI CENTRALE -> LECCE) (+2m) [Transito]\n  - REG 4317 (B
+ ARI CENTRALE -> LECCE) (+2m)\n  - REG 4317 (BARI CENTRALE -> LECCE) (+2m)\
+ nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4317--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T120530Z
-DTEND:20261205T121000Z
-SUMMARY:[FERMATA] REG 4317 (BARI CENTRALE -> LECCE) ore 13:09
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: FERMATA\nChiu
- sura sbarre stimata: 13:05:30 - 13:10:00\nTreni coinvolti nella chiusura:\
- n  - REG 4317 (BARI CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
- raria regolare
-LOCATION:Passaggio a Livello / Stazione SQUINZANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-8303--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T130337Z
-DTEND:20261205T130907Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8303 (ROMA TERMINI -> LECCE) ore 14:07
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 14:03:37 - 14:09:07\nTreni coinvolti nella ch
- iusura:\n  - TRENO 8303 (ROMA TERMINI -> LECCE) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (53% tratta BRINDISI -> LECCE\; pedale annunci
- o fisso Vmax)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T130643Z
+DTEND:20261205T131213Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:06 - 14:12 (primo: TRENO 8303) (+5
+  min)
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 14:06:43 - 14:12:13\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 8303 (ROMA TERMINI -> LECCE) (+5m) [Transit
+ o]\n  - TRENO 8303 (ROMA TERMINI -> LECCE) (+5m) [Transito]\nRitardo massi
+ mo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4424--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T141805Z
-DTEND:20261205T142335Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T141754Z
+DTEND:20261205T142324Z
 SUMMARY:[TRANSITO VELOCE] REG 4424 (LECCE -> BARI CENTRALE) ore 15:22
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 15:18:05 - 15:23:35\nTreni coinvolti nella ch
+ CE\nChiusura sbarre stimata: 15:17:54 - 15:23:24\nTreni coinvolti nella ch
  iusura:\n  - REG 4424 (LECCE -> BARI CENTRALE) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (67% tratta LECCE -> TREPUZZI\; pedale annuncio
+ sito stimato senza fermata (64% tratta LECCE -> TREPUZZI\; pedale annuncio
   fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
@@ -469,8 +452,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4424--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T142630Z
 DTEND:20261205T143100Z
 SUMMARY:[FERMATA] REG 4424 (LECCE -> BARI CENTRALE) ore 15:30
@@ -489,16 +472,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9511--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T143601Z
-DTEND:20261205T144131Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9511 (MILANO CENTRALE -> LECCE) ore 15:40
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T143538Z
+DTEND:20261205T144108Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9511 (MILANO CENTRALE -> LECCE) ore 15:39
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 15:36:01 - 15:41:31\nTreni coinvolti nella ch
+ CE\nChiusura sbarre stimata: 15:35:38 - 15:41:08\nTreni coinvolti nella ch
  iusura:\n  - TRENO 9511 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (53% tratta BRINDISI -> LECCE\; pedale annu
+ Transito stimato senza fermata (52% tratta BRINDISI -> LECCE\; pedale annu
  ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
@@ -510,19 +493,19 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-564--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T150330Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T150300Z
 DTEND:20261205T151700Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:03 - 16:17 (primo: IC 564)
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 3 TRENI\nChiusura sbarre stimata: 16:03:30 - 16:17:00\nTreni coinvo
+ INUA - 3 TRENI\nChiusura sbarre stimata: 16:03:00 - 16:17:00\nTreni coinvo
  lti nella chiusura:\n  - IC 564 (REGGIO DI CALABRIA CENTRALE -> LECCE) [Tr
  ansito]\n  - REG 4430 (LECCE -> BARI CENTRALE) [Transito]\n  - REG 4430 (L
  ECCE -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
  ma: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interval
- lo utile tra i passaggi (95s) inferiore alla soglia minima di sgombero str
- adale (120s)
+ lo utile tra i passaggi (104s) inferiore alla soglia minima di sgombero st
+ radale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -533,163 +516,155 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4417--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T162222Z
-DTEND:20261205T162752Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:22 - 17:27 (primo: REG 4417)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 17:22:22 - 17:27:52\nTreni coinvo
- lti nella chiusura:\n  - REG 4417 (BARI CENTRALE -> LECCE) [Transito]\n  -
-  REG 4417 (BARI CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T162221Z
+DTEND:20261205T162751Z
+SUMMARY:[TRANSITO VELOCE] REG 4417 (BARI CENTRALE -> LECCE) ore 17:26
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 17:22:21 - 17:27:51\nTreni coinvolti nella ch
+ iusura:\n  - REG 4417 (BARI CENTRALE -> LECCE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (87% tratta BRINDISI -> S.PIETRO VERNOTICO\; pe
+ dale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4417--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T163030Z
 DTEND:20261205T163500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:30 - 17:35 (primo: REG 4417)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 17:30:30 - 17:35:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4417 (BARI CENTRALE -> LECCE)\n  - REG 4417 (
- BARI CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+SUMMARY:[FERMATA] REG 4417 (BARI CENTRALE -> LECCE) ore 17:34
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 17:30:30 - 17:35:00\nTreni coinvolti nella chiusura:\
+ n  - REG 4417 (BARI CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4423--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T170222Z
-DTEND:20261205T170752Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:02 - 18:07 (primo: REG 4423)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 18:02:22 - 18:07:52\nTreni coinvo
- lti nella chiusura:\n  - REG 4423 (BARI CENTRALE -> LECCE) [Transito]\n  -
-  REG 4423 (BARI CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T170221Z
+DTEND:20261205T170751Z
+SUMMARY:[TRANSITO VELOCE] REG 4423 (BARI CENTRALE -> LECCE) ore 18:06
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 18:02:21 - 18:07:51\nTreni coinvolti nella ch
+ iusura:\n  - REG 4423 (BARI CENTRALE -> LECCE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (87% tratta BRINDISI -> S.PIETRO VERNOTICO\; pe
+ dale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4423--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T171030Z
 DTEND:20261205T171500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:10 - 18:15 (primo: REG 4423)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 18:10:30 - 18:15:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4423 (BARI CENTRALE -> LECCE)\n  - REG 4423 (
- BARI CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+SUMMARY:[FERMATA] REG 4423 (BARI CENTRALE -> LECCE) ore 18:14
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 18:10:30 - 18:15:00\nTreni coinvolti nella chiusura:\
+ n  - REG 4423 (BARI CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9805--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T173441Z
-DTEND:20261205T174011Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:34 - 18:40 (primo: TRENO 9805)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 18:34:41 - 18:40:11\nTreni coinvo
- lti nella chiusura:\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) [Transit
- o]\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T173413Z
+DTEND:20261205T173943Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9805 (TORINO PORTA NUOVA -> LECCE) ore 18:3
+ 8
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 18:34:13 - 18:39:43\nTreni coinvolti nella ch
+ iusura:\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) [Transito]\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (52% tratta BRINDISI -> LECCE\; pedale a
+ nnuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-605--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T184354Z
-DTEND:20261205T184824Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:43 - 19:48 (primo: IC 605) (+5 min
- )
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 19:43:54 - 19:48:24\nTreni coinvo
- lti nella chiusura:\n  - IC 605 (MILANO CENTRALE -> LECCE) (+5m) [Transito
- ]\n  - IC 605 (MILANO CENTRALE -> LECCE) (+5m) [Transito]\nRitardo massimo
-  rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T184327Z
+DTEND:20261205T184757Z
+SUMMARY:[TRANSITO VELOCE] IC 605 (MILANO CENTRALE -> LECCE) ore 19:46 (+5 m
+ in)
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 19:43:27 - 19:47:57\nTreni coinvolti nella ch
+ iusura:\n  - IC 605 (MILANO CENTRALE -> LECCE) (+5m) [Transito]\nRitardo m
+ assimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (52% tratta BRINDISI -> LECCE\; pedale an
+ nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8809--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T193709Z
-DTEND:20261205T194239Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:37 - 20:42 (primo: TRENO 8809)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 20:37:09 - 20:42:39\nTreni coinvo
- lti nella chiusura:\n  - TRENO 8809 (MILANO CENTRALE -> LECCE) [Transito]\
- n  - TRENO 8809 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T193642Z
+DTEND:20261205T194212Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8809 (MILANO CENTRALE -> LECCE) ore 20:40
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 20:36:42 - 20:42:12\nTreni coinvolti nella ch
+ iusura:\n  - TRENO 8809 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (52% tratta BRINDISI -> LECCE\; pedale annu
+ ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-35872--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T200734Z
 DTEND:20261205T201204Z
 SUMMARY:[TRANSITO VELOCE] ICN 35872 (LECCE -> MILANO CENTRALE) ore 21:11
@@ -709,104 +684,124 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8317--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T203041Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T203013Z
 DTEND:20261205T203753Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:30 - 21:37 (primo: TRENO 8317)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:30 - 21:37 (primo: TRENO 8317)
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 4 TRENI\nChiusura sbarre stimata: 21:30:41 - 21:37:53\nTreni coinvo
+ INUA - 2 TRENI\nChiusura sbarre stimata: 21:30:13 - 21:37:53\nTreni coinvo
  lti nella chiusura:\n  - TRENO 8317 (ROMA TERMINI -> LECCE) [Transito]\n  
- - TRENO 8317 (ROMA TERMINI -> LECCE) [Transito]\n  - ICN 35874 (LECCE -> T
- ORINO PORTA NUOVA) [Transito]\n  - ICN 35874 (LECCE -> TORINO PORTA NUOVA)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 4 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ - ICN 35874 (LECCE -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4443--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-8811--20261204-S11142@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T210722Z
-DTEND:20261205T211252Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:07 - 22:12 (primo: REG 4443)
+DTSTART:20261205T204115Z
+DTEND:20261205T204645Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:41 - 21:46 (primo: TRENO 8811) (+1
+  min)
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 22:07:22 - 22:12:52\nTreni coinvo
- lti nella chiusura:\n  - REG 4443 (BARI CENTRALE -> LECCE) [Transito]\n  -
-  REG 4443 (BARI CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ INUA - 2 TRENI\nChiusura sbarre stimata: 21:41:15 - 21:46:45\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 8811 (MILANO CENTRALE -> LECCE) (+1m) [Tran
+ sito]\n  - TRENO 8811 (MILANO CENTRALE -> LECCE) (+1m) [Transito]\nRitardo
+  massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4443--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T211530Z
-DTEND:20261205T212000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:15 - 22:20 (primo: REG 4443)
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 22:15:30 - 22:20:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4443 (BARI CENTRALE -> LECCE)\n  - REG 4443 (
- BARI CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
-LOCATION:Passaggio a Livello / Stazione SQUINZANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-609--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
+DTSTAMP:20261205T165343Z
 SEQUENCE:1
-DTSTART:20261205T213322Z
-DTEND:20261205T213752Z
-SUMMARY:[TRANSITO VELOCE] IC 609 (MILANO CENTRALE -> LECCE) ore 22:36
+DTSTART:20261205T210721Z
+DTEND:20261205T211251Z
+SUMMARY:[TRANSITO VELOCE] REG 4443 (BARI CENTRALE -> LECCE) ore 22:11
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 22:33:22 - 22:37:52\nTreni coinvolti nella ch
- iusura:\n  - IC 609 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo
+ CE\nChiusura sbarre stimata: 22:07:21 - 22:12:51\nTreni coinvolti nella ch
+ iusura:\n  - REG 4443 (BARI CENTRALE -> LECCE) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (53% tratta BRINDISI -> LECCE\; pedale annuncio
-  fisso Vmax)
+ sito stimato senza fermata (87% tratta BRINDISI -> S.PIETRO VERNOTICO\; pe
+ dale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4443--20261204-S11142@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T211530Z
+DTEND:20261205T212000Z
+SUMMARY:[FERMATA] REG 4443 (BARI CENTRALE -> LECCE) ore 22:19
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 22:15:30 - 22:20:00\nTreni coinvolti nella chiusura:\
+ n  - REG 4443 (BARI CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
+LOCATION:Passaggio a Livello / Stazione SQUINZANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-609--20261204-S11142@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T213056Z
+DTEND:20261205T213526Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:30 - 22:35 (primo: IC 609)
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 22:30:56 - 22:35:26\nTreni coinvo
+ lti nella chiusura:\n  - IC 609 (MILANO CENTRALE -> LECCE) [Transito]\n  -
+  IC 609 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato: -
+ 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SQUINZANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8815--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T224045Z
-DTEND:20261205T224615Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8815 (VENEZIA S.LUCIA -> LECCE) ore 23:45
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T224015Z
+DTEND:20261205T224545Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8815 (VENEZIA S.LUCIA -> LECCE) ore 23:44
 DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 23:40:45 - 23:46:15\nTreni coinvolti nella ch
+ CE\nChiusura sbarre stimata: 23:40:15 - 23:45:45\nTreni coinvolti nella ch
  iusura:\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (53% tratta BRINDISI -> LECCE\; pedale annu
+ Transito stimato senza fermata (52% tratta BRINDISI -> LECCE\; pedale annu
  ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
@@ -817,22 +812,45 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-765--20261204-S11142@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261206T083826Z
-DTEND:20261206T084256Z
-SUMMARY:[TRANSITO VELOCE] ICN 765 (MILANO CENTRALE -> LECCE) ore 09:41
-DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 09:38:26 - 09:42:56\nTreni coinvolti nella ch
- iusura:\n  - ICN 765 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (53% tratta BRINDISI -> LECCE\; pedale annunci
- o fisso Vmax)
+UID:train-755--20261204-S11142@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261206T081425Z
+DTEND:20261206T081855Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:14 - 09:18 (primo: ICN 755)
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 09:14:25 - 09:18:55\nTreni coinvo
+ lti nella chiusura:\n  - ICN 755 (MILANO CENTRALE -> LECCE) [Transito]\n  
+ - ICN 755 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SQUINZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-765--20261204-S11142@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261206T083743Z
+DTEND:20261206T084213Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:37 - 09:42 (primo: ICN 765)
+DESCRIPTION:Stazione/PL: SQUINZANO (S11142)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 09:37:43 - 09:42:13\nTreni coinvo
+ lti nella chiusura:\n  - ICN 765 (MILANO CENTRALE -> LECCE) [Transito]\n  
+ - ICN 765 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SQUINZANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN

@@ -9,35 +9,55 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:564f242648a9fd57b3e9ed27588323ade237b752661d6a62e1ab35de5e52
- 354b
+X-CONTENT-HASH:12a93d5130b3a6b640f20190182c9292ed69c65eb085fe352841f76bf784
+ 6d3f
 BEGIN:VEVENT
 UID:train-18884--20261204-S06602@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T055930Z
-DTEND:20261205T060530Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:59 - 07:05 (primo: REG 18884) (+2 
- min)
-DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 06:59:30 - 07:05:30\nTreni coinvolti
-  nella chiusura:\n  - REG 18884 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NO
- VELLA) (+2m)\n  - REG 18884 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NOVELL
- A) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T055135Z
+DTEND:20261205T055705Z
+SUMMARY:[TRANSITO VELOCE] REG 18884 (BORGO S.LORENZO -> FIRENZE SANTA MARIA
+  NOVELLA) ore 06:55
+DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 06:51:35 - 06:57:05\nTreni coinvolti nella chius
+ ura:\n  - REG 18884 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NOVELLA) [Tran
+ sito]\nRitardo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (62% tratta S.PIERO A SI
+ EVE -> CAMPOMIGLIAIO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18884--20261204-S06602@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T055930Z
+DTEND:20261205T060530Z
+SUMMARY:[FERMATA] REG 18884 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NOVELLA
+ ) ore 07:04 (+2 min)
+DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 06:59:30 - 07:05:30\nTreni coinvolti nella chiusura:\n  
+ - REG 18884 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NOVELLA) (+2m)\nRitard
+ o massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/eurist
+ ica: Rilevamento reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione VAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18883--20261204-S06602@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T062830Z
 DTEND:20261205T063300Z
 SUMMARY:[FERMATA] REG 18883 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
@@ -57,111 +77,128 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-94453--20261204-S06602@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T072300Z
 DTEND:20261205T072900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:23 - 08:29 (primo: REG 94453) (+28
-  min)
-DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 08:23:00 - 08:29:00\nTreni coinvolti
-  nella chiusura:\n  - REG 94453 (FIRENZE SANTA MARIA NOVELLA -> FAENZA) (+
- 28m)\n  - REG 94453 (FIRENZE SANTA MARIA NOVELLA -> FAENZA) (+28m)\nRitard
- o massimo rilevato: 28 min\nAffidabilità stima: 99%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 94453 (FIRENZE SANTA MARIA NOVELLA -> FAENZA) ore 08:
+ 28 (+28 min)
+DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 08:23:00 - 08:29:00\nTreni coinvolti nella chiusura:\n  
+ - REG 94453 (FIRENZE SANTA MARIA NOVELLA -> FAENZA) (+28m)\nRitardo massim
+ o rilevato: 28 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ri
+ levamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione VAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:28
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-94455--20261204-S06602@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T110430Z
 DTEND:20261205T110900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:04 - 12:09 (primo: REG 94455)
-DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 12:04:30 - 12:09:00\nTreni coinvolti
-  nella chiusura:\n  - REG 94455 (FIRENZE SANTA MARIA NOVELLA -> FAENZA)\n 
-  - REG 94455 (FIRENZE SANTA MARIA NOVELLA -> FAENZA)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 94455 (FIRENZE SANTA MARIA NOVELLA -> FAENZA) ore 12:
+ 08
+DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 12:04:30 - 12:09:00\nTreni coinvolti nella chiusura:\n  
+ - REG 94455 (FIRENZE SANTA MARIA NOVELLA -> FAENZA)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18909--20261204-S06602@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T150430Z
 DTEND:20261205T150900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:04 - 16:09 (primo: REG 18909)
-DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 16:04:30 - 16:09:00\nTreni coinvolti
-  nella chiusura:\n  - REG 18909 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LO
- RENZO)\n  - REG 18909 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18909 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
+ ) ore 16:08
+DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 16:04:30 - 16:09:00\nTreni coinvolti nella chiusura:\n  
+ - REG 18909 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18911--20261204-S06602@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T160130Z
 DTEND:20261205T160600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:01 - 17:06 (primo: REG 18911)
-DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:01:30 - 17:06:00\nTreni coinvolti
-  nella chiusura:\n  - REG 18911 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LO
- RENZO)\n  - REG 18911 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18911 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
+ ) ore 17:05
+DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 17:01:30 - 17:06:00\nTreni coinvolti nella chiusura:\n  
+ - REG 18911 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18919--20261204-S06602@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-18912--20261204-S06602@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T200430Z
-DTEND:20261205T200900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:04 - 21:09 (primo: REG 18919)
+DTSTART:20261205T164430Z
+DTEND:20261205T165030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:44 - 17:50 (primo: REG 18912) (+6 
+ min)
 DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:04:30 - 21:09:00\nTreni coinvolti
-  nella chiusura:\n  - REG 18919 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LO
- RENZO)\n  - REG 18919 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+ A - 2 TRENI\nChiusura sbarre stimata: 17:44:30 - 17:50:30\nTreni coinvolti
+  nella chiusura:\n  - REG 18912 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NO
+ VELLA) (+6m)\n  - REG 18912 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NOVELL
+ A) (+6m)\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18919--20261204-S06602@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T200430Z
+DTEND:20261205T200900Z
+SUMMARY:[FERMATA] REG 18919 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
+ ) ore 21:08
+DESCRIPTION:Stazione/PL: VAGLIA (S06602)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 21:04:30 - 21:09:00\nTreni coinvolti nella chiusura:\n  
+ - REG 18919 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione VAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

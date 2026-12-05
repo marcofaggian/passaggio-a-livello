@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:1b9b03ff458ead6abf5f895b72ea430f58509dc8b0b9cdfb560ff2adc45b
- 9960
+X-CONTENT-HASH:c06cf7ae12c40c6d283bc383639ca5cdd8ec10e7378ed4bbc66bc81d02e6
+ 11ce
 BEGIN:VEVENT
 UID:train-12614--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T063330Z
 DTEND:20261205T063900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:33 - 07:39 (primo: REG 12614) (+1 
@@ -35,9 +35,31 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-12502--20261204-S08019@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T064631Z
+DTEND:20261205T065201Z
+SUMMARY:[TRANSITO VELOCE] REG 12502 (ROMA TERMINI -> CIVITAVECCHIA) ore 07:
+ 50
+DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 07:46:31 - 07:52:01\nTreni coi
+ nvolti nella chiusura:\n  - REG 12502 (ROMA TERMINI -> CIVITAVECCHIA) [Tra
+ nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (43% tratta MACCARESE-FR
+ EGENE -> LADISPOLI-CERVETERI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-12504--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T070330Z
 DTEND:20261205T070800Z
 SUMMARY:[FERMATA] REG 12504 (ROMA TERMINI -> CIVITAVECCHIA) ore 08:07
@@ -55,53 +77,71 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12508--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
+UID:train-12506--20261204-S08019@pl-tracker.local
+DTSTAMP:20261205T165343Z
 SEQUENCE:0
-DTSTART:20261205T081830Z
-DTEND:20261205T082300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:18 - 09:23 (primo: REG 12508)
+DTSTART:20261205T074631Z
+DTEND:20261205T075201Z
+SUMMARY:[TRANSITO VELOCE] REG 12506 (ROMA TERMINI -> CIVITAVECCHIA) ore 08:
+ 50
 DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:18:30 - 09:23:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 12508 (ROMA TERMINI -> CIVITAV
- ECCHIA)\n  - REG 12508 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 08:46:31 - 08:52:01\nTreni coi
+ nvolti nella chiusura:\n  - REG 12506 (ROMA TERMINI -> CIVITAVECCHIA) [Tra
+ nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (43% tratta MACCARESE-FR
+ EGENE -> LADISPOLI-CERVETERI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12508--20261204-S08019@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T081830Z
+DTEND:20261205T082300Z
+SUMMARY:[FERMATA] REG 12508 (ROMA TERMINI -> CIVITAVECCHIA) ore 09:22
+DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
+ : FERMATA\nChiusura sbarre stimata: 09:18:30 - 09:23:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 12508 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12512--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T091930Z
 DTEND:20261205T092400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:19 - 10:24 (primo: REG 12512)
+SUMMARY:[FERMATA] REG 12512 (ROMA TERMINI -> CIVITAVECCHIA) ore 10:23
 DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:19:30 - 10:24:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 12512 (ROMA TERMINI -> CIVITAV
- ECCHIA)\n  - REG 12512 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ : FERMATA\nChiusura sbarre stimata: 10:19:30 - 10:24:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 12512 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12560--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T111930Z
 DTEND:20261205T112400Z
 SUMMARY:[FERMATA] REG 12560 (ROMA TERMINI -> CIVITAVECCHIA) ore 12:23
@@ -120,52 +160,72 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12530--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T151930Z
-DTEND:20261205T152400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:19 - 16:24 (primo: REG 12530)
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T152530Z
+DTEND:20261205T153030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:25 - 16:30 (primo: REG 12530) (+6 
+ min)
 DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:19:30 - 16:24:0
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:25:30 - 16:30:3
  0\nTreni coinvolti nella chiusura:\n  - REG 12530 (ROMA TERMINI -> CIVITAV
- ECCHIA)\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ ECCHIA) (+6m)\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) (+6m)\nRitard
+ o massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4502--20261204-S08019@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T164331Z
+DTEND:20261205T164901Z
+SUMMARY:[TRANSITO VELOCE] REG 4502 (ROMA TERMINI -> GROSSETO) ore 17:47
+DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 17:43:31 - 17:49:01\nTreni coi
+ nvolti nella chiusura:\n  - REG 4502 (ROMA TERMINI -> GROSSETO) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (43% tratta MACCARESE-FREGENE 
+ -> LADISPOLI-CERVETERI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4504--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T184830Z
 DTEND:20261205T185300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:48 - 19:53 (primo: REG 4504)
+SUMMARY:[FERMATA] REG 4504 (ROMA TERMINI -> GROSSETO) ore 19:52
 DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:48:30 - 19:53:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 4504 (ROMA TERMINI -> GROSSETO
- )\n  - REG 4504 (ROMA TERMINI -> GROSSETO)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+ : FERMATA\nChiusura sbarre stimata: 19:48:30 - 19:53:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 4504 (ROMA TERMINI -> GROSSETO)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12550--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T201830Z
 DTEND:20261205T202300Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:18 - 21:23 (primo: REG 12550)
@@ -186,44 +246,40 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-88612--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T204530Z
 DTEND:20261205T205000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:45 - 21:50 (primo: REG 88612)
+SUMMARY:[FERMATA] REG 88612 (ROMA TERMINI -> LADISPOLI-CERVETERI) ore 21:49
 DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:45:30 - 21:50:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 88612 (ROMA TERMINI -> LADISPO
- LI-CERVETERI)\n  - REG 88612 (ROMA TERMINI -> LADISPOLI-CERVETERI)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ : FERMATA\nChiusura sbarre stimata: 21:45:30 - 21:50:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 88612 (ROMA TERMINI -> LADISPOLI-CERVETERI)\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euris
+ tica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12668--20261204-S08019@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T214830Z
 DTEND:20261205T215300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:48 - 22:53 (primo: REG 12668)
+SUMMARY:[FERMATA] REG 12668 (ROMA TERMINI -> LADISPOLI-CERVETERI) ore 22:52
 DESCRIPTION:Stazione/PL: TORRE IN PIETRA-PALIDORO (S08019)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:48:30 - 22:53:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 12668 (ROMA TERMINI -> LADISPO
- LI-CERVETERI)\n  - REG 12668 (ROMA TERMINI -> LADISPOLI-CERVETERI)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ : FERMATA\nChiusura sbarre stimata: 22:48:30 - 22:53:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 12668 (ROMA TERMINI -> LADISPOLI-CERVETERI)\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euris
+ tica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TORRE IN PIETRA-PALIDORO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

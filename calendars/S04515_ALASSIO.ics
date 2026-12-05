@@ -9,21 +9,43 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6029a547ebe2009437790cdd0828bf09a2a7eed971de4fa04e64d44c557e
- 6b6b
+X-CONTENT-HASH:1554656bc6df3818a3bd543eb3db442fdbab703e397eade37722fdc7d41d
+ 2fcb
 BEGIN:VEVENT
 UID:train-653--20261204-S04515@pl-tracker.local-arr
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T042645Z
 DTEND:20261205T043130Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:26 - 05:31 (primo: IC 653) (+1 min
+SUMMARY:[FERMATA] IC 653 (VENTIMIGLIA -> MILANO CENTRALE) ore 05:30 (+1 min
+ )
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 05:26:45 - 05:31:30\nTreni coinvolti nella chiusura:\n 
+  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Arrivo]\nRitardo massimo
+  rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rile
+ vamento reale da circuito di binario (impegno itinerario ingresso stazione
+ )
+LOCATION:Passaggio a Livello / Stazione ALASSIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-653--20261204-S04515@pl-tracker.local-dep
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
+DTSTART:20261205T043345Z
+DTEND:20261205T044234Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:33 - 05:42 (primo: IC 653) (+1 min
  )
 DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 05:26:45 - 05:31:30\nTreni coinvolt
- i nella chiusura:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Arri
- vo]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Arrivo]\nRitardo m
- assimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ UA - 2 TRENI\nChiusura sbarre stimata: 05:33:45 - 05:42:34\nTreni coinvolt
+ i nella chiusura:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Part
+ enza]\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo m
+ assimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica
  : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
  riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
@@ -31,37 +53,13 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.99
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-653--20261204-S04515@pl-tracker.local-dep
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
-DTSTART:20261205T043345Z
-DTEND:20261205T044227Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 05:33 - 05:42 (primo: IC 653) (+1 min
- )
-DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 05:33:45 - 05:42:27\nTreni coinvolt
- i nella chiusura:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Part
- enza]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Partenza]\n  - R
- EG 3019 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo massimo rilev
- ato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ALASSIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3019--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T045130Z
 DTEND:20261205T045600Z
 SUMMARY:[FERMATA] REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) ore 05:55
@@ -80,36 +78,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3355--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T051830Z
-DTEND:20261205T052300Z
-SUMMARY:[FERMATA] REG 3355 (ALASSIO -> GENOVA BRIGNOLE) ore 06:22
-DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 06:18:30 - 06:23:00\nTreni coinvolti nella chiusura:\n 
-  - REG 3355 (ALASSIO -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
-  oraria regolare
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T052130Z
+DTEND:20261205T052600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:21 - 06:26 (primo: REG 3355) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 06:21:30 - 06:26:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3355 (ALASSIO -> GENOVA BRIGNOLE) (+3m)\n  - RE
+ G 3355 (ALASSIO -> GENOVA BRIGNOLE) (+3m)\nRitardo massimo rilevato: 3 min
+ \nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T060808Z
-DTEND:20261205T061238Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T060817Z
+DTEND:20261205T061247Z
 SUMMARY:[TRANSITO VELOCE] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 07:11
 DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 07:08:08 - 07:12:38\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 07:08:17 - 07:12:47\nTreni coinvolti nella chiu
  sura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (44% tratta IMPERIA -> DIANO\; pedale annuncio
+ nsito stimato senza fermata (47% tratta IMPERIA -> DIANO\; pedale annuncio
   fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
@@ -121,8 +122,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T062415Z
 DTEND:20261205T062900Z
 SUMMARY:[FERMATA] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 07:28
@@ -141,17 +142,17 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3361--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T072623Z
-DTEND:20261205T073153Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T072632Z
+DTEND:20261205T073202Z
 SUMMARY:[TRANSITO VELOCE] REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 08:
  30
 DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 08:26:23 - 08:31:53\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 08:26:32 - 08:32:02\nTreni coinvolti nella chiu
  sura:\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) [Transito]\nRitardo m
  assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Transito stimato senza fermata (44% tratta IMPERIA -> DIANO\; pedale ann
+ : Transito stimato senza fermata (47% tratta IMPERIA -> DIANO\; pedale ann
  uncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
@@ -163,8 +164,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3361--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T074330Z
 DTEND:20261205T074800Z
 SUMMARY:[FERMATA] REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 08:47
@@ -183,84 +184,102 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-631--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T083208Z
-DTEND:20261205T083638Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:32 - 09:36 (primo: IC 631)
-DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 09:32:08 - 09:36:38\nTreni coinvolt
- i nella chiusura:\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\
- n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T083217Z
+DTEND:20261205T083647Z
+SUMMARY:[TRANSITO VELOCE] IC 631 (VENTIMIGLIA -> MILANO CENTRALE) ore 09:35
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 09:32:17 - 09:36:47\nTreni coinvolti nella chiu
+ sura:\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (47% tratta IMPERIA -> DIANO\; pedale annun
+ cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-631--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T084615Z
 DTEND:20261205T085100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:46 - 09:51 (primo: IC 631)
-DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 09:46:15 - 09:51:00\nTreni coinvolt
- i nella chiusura:\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE)\n  - IC 631
-  (VENTIMIGLIA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+SUMMARY:[FERMATA] IC 631 (VENTIMIGLIA -> MILANO CENTRALE) ore 09:50
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 09:46:15 - 09:51:00\nTreni coinvolti nella chiusura:\n 
+  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-633--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T091015Z
 DTEND:20261205T091500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:10 - 10:15 (primo: IC 633) (+9 min
+SUMMARY:[FERMATA] IC 633 (MILANO CENTRALE -> VENTIMIGLIA) ore 10:14 (+9 min
  )
-DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 10:10:15 - 10:15:00\nTreni coinvolt
- i nella chiusura:\n  - IC 633 (MILANO CENTRALE -> VENTIMIGLIA) (+9m)\n  - 
- IC 633 (MILANO CENTRALE -> VENTIMIGLIA) (+9m)\nRitardo massimo rilevato: 9
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 10:10:15 - 10:15:00\nTreni coinvolti nella chiusura:\n 
+  - IC 633 (MILANO CENTRALE -> VENTIMIGLIA) (+9m)\nRitardo massimo rilevato
+ : 9 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione co
+ n ritardo propagato (+9 min)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3368--20261204-S04515@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T123830Z
+DTEND:20261205T124500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:38 - 13:45 (primo: REG 3368) (+33 
+ min)
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 13:38:30 - 13:45:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+33m)\n 
+  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+33m)\nRitardo massimo rilev
+ ato: 33 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ALASSIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:33
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3371--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T132623Z
-DTEND:20261205T133153Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T132632Z
+DTEND:20261205T133202Z
 SUMMARY:[TRANSITO VELOCE] REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 14:
  30
 DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 14:26:23 - 14:31:53\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 14:26:32 - 14:32:02\nTreni coinvolti nella chiu
  sura:\n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) [Transito]\nRitardo m
  assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Transito stimato senza fermata (44% tratta IMPERIA -> DIANO\; pedale ann
+ : Transito stimato senza fermata (47% tratta IMPERIA -> DIANO\; pedale ann
  uncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
@@ -272,8 +291,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3371--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T134330Z
 DTEND:20261205T134800Z
 SUMMARY:[FERMATA] REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 14:47
@@ -292,39 +311,37 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-641--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T170315Z
 DTEND:20261205T170800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:03 - 18:08 (primo: IC 641)
-DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:03:15 - 18:08:00\nTreni coinvolt
- i nella chiusura:\n  - IC 641 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 641
-  (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+SUMMARY:[FERMATA] IC 641 (MILANO CENTRALE -> VENTIMIGLIA) ore 18:07
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 18:03:15 - 18:08:00\nTreni coinvolti nella chiusura:\n 
+  - IC 641 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3379--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T172623Z
-DTEND:20261205T173153Z
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T172632Z
+DTEND:20261205T173202Z
 SUMMARY:[TRANSITO VELOCE] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 18:
  30
 DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 18:26:23 - 18:31:53\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 18:26:32 - 18:32:02\nTreni coinvolti nella chiu
  sura:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) [Transito]\nRitardo m
  assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Transito stimato senza fermata (44% tratta IMPERIA -> DIANO\; pedale ann
+ : Transito stimato senza fermata (47% tratta IMPERIA -> DIANO\; pedale ann
  uncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
@@ -336,8 +353,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3379--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T174330Z
 DTEND:20261205T174800Z
 SUMMARY:[FERMATA] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 18:47
@@ -355,53 +372,72 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-639--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T183108Z
-DTEND:20261205T183538Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:31 - 19:35 (primo: IC 639)
+UID:train-3380--20261204-S04515@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:0
+DTSTART:20261205T180230Z
+DTEND:20261205T180700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:02 - 19:07 (primo: REG 3380)
 DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 19:31:08 - 19:35:38\nTreni coinvolt
- i nella chiusura:\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\
- n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:02:30 - 19:07:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3380 (GENOVA BRIGNOLE -> VENTIMIGLIA)\n  - REG 
+ 3380 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato: -1 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-639--20261204-S04515@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T183117Z
+DTEND:20261205T183547Z
+SUMMARY:[TRANSITO VELOCE] IC 639 (VENTIMIGLIA -> MILANO CENTRALE) ore 19:34
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 19:31:17 - 19:35:47\nTreni coinvolti nella chiu
+ sura:\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (47% tratta IMPERIA -> DIANO\; pedale annun
+ cio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ALASSIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-639--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T184415Z
 DTEND:20261205T184900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:44 - 19:49 (primo: IC 639)
-DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 19:44:15 - 19:49:00\nTreni coinvolt
- i nella chiusura:\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE)\n  - IC 639
-  (VENTIMIGLIA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+SUMMARY:[FERMATA] IC 639 (VENTIMIGLIA -> MILANO CENTRALE) ore 19:48
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 19:44:15 - 19:49:00\nTreni coinvolti nella chiusura:\n 
+  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-675--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T185815Z
 DTEND:20261205T190300Z
 SUMMARY:[FERMATA] IC 675 (MILANO CENTRALE -> VENTIMIGLIA) ore 20:02
@@ -420,38 +456,16 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-518--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
 DTSTART:20261205T213415Z
 DTEND:20261205T213900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:34 - 22:39 (primo: IC 518)
-DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 22:34:15 - 22:39:00\nTreni coinvolt
- i nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA)\n  - IC 518 (R
- OMA TERMINI -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ALASSIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-689--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:1
-DTSTART:20261205T220215Z
-DTEND:20261205T220700Z
-SUMMARY:[FERMATA] IC 689 (MILANO CENTRALE -> VENTIMIGLIA) ore 23:06
+SUMMARY:[FERMATA] IC 518 (ROMA TERMINI -> VENTIMIGLIA) ore 22:38
 DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 23:02:15 - 23:07:00\nTreni coinvolti nella chiusura:\n 
-  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
- ia oraria regolare
+ ra sbarre stimata: 22:34:15 - 22:39:00\nTreni coinvolti nella chiusura:\n 
+  - IC 518 (ROMA TERMINI -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
 LOCATION:Passaggio a Livello / Stazione ALASSIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -461,9 +475,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-689--20261204-S04515@pl-tracker.local
+DTSTAMP:20261205T165343Z
+SEQUENCE:2
+DTSTART:20261205T220215Z
+DTEND:20261205T220700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:02 - 23:07 (primo: IC 689)
+DESCRIPTION:Stazione/PL: ALASSIO (S04515)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 23:02:15 - 23:07:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 689
+  (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ALASSIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3041--20261204-S04515@pl-tracker.local
-DTSTAMP:20261205T074955Z
-SEQUENCE:0
+DTSTAMP:20261205T165343Z
+SEQUENCE:1
 DTSTART:20261205T225530Z
 DTEND:20261205T230000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:55 - 00:00 (primo: REG 3041)
