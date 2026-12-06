@@ -9,20 +9,62 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ff64cf5003a0f3fc07108e54a78471b138d7be1d1515ee7ba6c948a4104f
- 03de
+X-CONTENT-HASH:dd40b30c7c4c1a7493fc6886118dc5b9e024a75d75b76daa37022ade3bfd
+ 77e1
 BEGIN:VEVENT
 UID:train-21053--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
 DTSTART:20261206T055830Z
 DTEND:20261206T060300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:58 - 07:03 (primo: REG 21053)
+SUMMARY:[FERMATA] REG 21053 (ROMA TERMINI -> NAPOLI CENTRALE) ore 07:02
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 06:58:30 - 07:03:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 21053 (ROMA TERMINI -> NAPOLI CENTRALE)\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
+ one da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21062--20261205-S09150@pl-tracker.local
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
+DTSTART:20261206T061800Z
+DTEND:20261206T062330Z
+SUMMARY:[TRANSITO VELOCE] REG 21062 (NAPOLI CENTRALE -> ROMA TERMINI) ore 0
+ 7:22
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 07:18:00 - 07:23:30\nTreni coinvolti ne
+ lla chiusura:\n  - REG 21062 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (77% tratta VILLA LITERNO -> FA
+ LCIANO-MONDRAGONE-CARINOLA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-701--20261205-S09150@pl-tracker.local
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
+DTSTART:20261206T063611Z
+DTEND:20261206T064330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:36 - 07:43 (primo: IC 701)
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:58:30 - 07:03:00\nTreni 
- coinvolti nella chiusura:\n  - REG 21053 (ROMA TERMINI -> NAPOLI CENTRALE)
- \n  - REG 21053 (ROMA TERMINI -> NAPOLI CENTRALE)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:36:11 - 07:43:30\nTreni 
+ coinvolti nella chiusura:\n  - IC 701 (ROMA TERMINI -> TARANTO) [Transito]
+ \n  - REG 21062 (NAPOLI CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
  tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
  lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
@@ -30,63 +72,18 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21062--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
-DTSTART:20261206T061802Z
-DTEND:20261206T062332Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:18 - 07:23 (primo: REG 21062)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:18:02 - 07:23:32\nTreni 
- coinvolti nella chiusura:\n  - REG 21062 (NAPOLI CENTRALE -> ROMA TERMINI)
-  [Transito]\n  - REG 21062 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-701--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
-DTSTART:20261206T063622Z
-DTEND:20261206T064330Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:36 - 07:43 (primo: IC 701)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:36:22 - 07:43:30\nTreni 
- coinvolti nella chiusura:\n  - IC 701 (ROMA TERMINI -> TARANTO) [Transito]
- \n  - IC 701 (ROMA TERMINI -> TARANTO) [Transito]\n  - REG 21062 (NAPOLI C
- ENTRALE -> ROMA TERMINI)\n  - REG 21062 (NAPOLI CENTRALE -> ROMA TERMINI)\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-510--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
-DTSTART:20261206T070947Z
-DTEND:20261206T071417Z
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
+DTSTART:20261206T071000Z
+DTEND:20261206T071430Z
 SUMMARY:[TRANSITO VELOCE] IC 510 (SALERNO -> TORINO PORTA NUOVA) ore 08:13
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 08:09:47 - 08:14:17\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 08:10:00 - 08:14:30\nTreni coinvolti ne
  lla chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRita
  rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
  stica: Transito stimato senza fermata (80% tratta AVERSA -> FORMIA-GAETA\;
@@ -101,8 +98,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12727--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
 DTSTART:20261206T071830Z
 DTEND:20261206T072300Z
 SUMMARY:[FERMATA] REG 12727 (ROMA TERMINI -> MINTURNO-SCAURI) ore 08:22
@@ -121,88 +118,62 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-723--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
-DTSTART:20261206T073622Z
-DTEND:20261206T074052Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:36 - 08:40 (primo: IC 723)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:36:22 - 08:40:52\nTreni 
- coinvolti nella chiusura:\n  - IC 723 (ROMA TERMINI -> PALERMO CENTRALE) [
- Transito]\n  - IC 723 (ROMA TERMINI -> PALERMO CENTRALE) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
+DTSTART:20261206T073611Z
+DTEND:20261206T074041Z
+SUMMARY:[TRANSITO VELOCE] IC 723 (ROMA TERMINI -> PALERMO CENTRALE) ore 08:
+ 39
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 08:36:11 - 08:40:41\nTreni coinvolti ne
+ lla chiusura:\n  - IC 723 (ROMA TERMINI -> PALERMO CENTRALE) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (19% tratta FORMIA-GAETA -> AVERS
+ A\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-590--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
-DTSTART:20261206T100947Z
-DTEND:20261206T101417Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:09 - 11:14 (primo: IC 590)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:09:47 - 11:14:17\nTreni 
- coinvolti nella chiusura:\n  - IC 590 (SALERNO -> MILANO CENTRALE) [Transi
- to]\n  - IC 590 (SALERNO -> MILANO CENTRALE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
+DTSTART:20261206T101000Z
+DTEND:20261206T101430Z
+SUMMARY:[TRANSITO VELOCE] IC 590 (SALERNO -> MILANO CENTRALE) ore 11:13
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 11:10:00 - 11:14:30\nTreni coinvolti ne
+ lla chiusura:\n  - IC 590 (SALERNO -> MILANO CENTRALE) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (80% tratta AVERSA -> FORMIA-GAETA\; pe
+ dale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21063--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
-DTSTART:20261206T110930Z
-DTEND:20261206T112032Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 12:09 - 12:20 (primo: REG 21063)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 12:09:30 - 12:20:32\nTreni 
- coinvolti nella chiusura:\n  - REG 21063 (ROMA TERMINI -> NAPOLI CENTRALE)
- \n  - REG 21063 (ROMA TERMINI -> NAPOLI CENTRALE)\n  - IC 550 (REGGIO DI C
- ALABRIA CENTRALE -> ROMA TERMINI) [Transito]\n  - IC 550 (REGGIO DI CALABR
- IA CENTRALE -> ROMA TERMINI) [Transito]\n  - REG 21070 (NAPOLI CENTRALE ->
-  ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità 
- stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: inter
- vallo utile tra i passaggi (44s) inferiore alla soglia minima di sgombero 
- stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21070--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
+DTSTAMP:20261206T125955Z
 SEQUENCE:1
-DTSTART:20261206T113530Z
-DTEND:20261206T114052Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:35 - 12:40 (primo: REG 21070)
+DTSTART:20261206T110930Z
+DTEND:20261206T112030Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:09 - 12:20 (primo: REG 21063)
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:35:30 - 12:40:52\nTreni 
- coinvolti nella chiusura:\n  - REG 21070 (NAPOLI CENTRALE -> ROMA TERMINI)
- \n  - IC 95057 (ROMA TERMINI -> PALERMO CENTRALE) [Transito]\n  - IC 95057
-  (ROMA TERMINI -> PALERMO CENTRALE) [Transito]\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:09:30 - 12:20:30\nTreni 
+ coinvolti nella chiusura:\n  - REG 21063 (ROMA TERMINI -> NAPOLI CENTRALE)
+ \n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Transito]\n  -
+  REG 21070 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 3 treni: intervallo utile tra i passaggi (30s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -212,61 +183,81 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-553--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
-DTSTART:20261206T123622Z
-DTEND:20261206T124052Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:36 - 13:40 (primo: IC 553)
+UID:train-21070--20261205-S09150@pl-tracker.local
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
+DTSTART:20261206T113530Z
+DTEND:20261206T114041Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:35 - 12:40 (primo: REG 21070)
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:36:22 - 13:40:52\nTreni 
- coinvolti nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA 
- CENTRALE) [Transito]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTR
- ALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%
- \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:35:30 - 12:40:41\nTreni 
+ coinvolti nella chiusura:\n  - REG 21070 (NAPOLI CENTRALE -> ROMA TERMINI)
+ \n  - IC 95057 (ROMA TERMINI -> PALERMO CENTRALE) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-553--20261205-S09150@pl-tracker.local
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
+DTSTART:20261206T123611Z
+DTEND:20261206T124041Z
+SUMMARY:[TRANSITO VELOCE] IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
+ LE) ore 13:39
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 13:36:11 - 13:40:41\nTreni coinvolti ne
+ lla chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (19% tratta FORMIA-GAE
+ TA -> AVERSA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
-DTSTART:20261206T130646Z
-DTEND:20261206T131116Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:06 - 14:11 (primo: IC 552)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:06:46 - 14:11:16\nTreni 
- coinvolti nella chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA
-  TERMINI) [Transito]\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERM
- INI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%
- \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
+DTSTART:20261206T130701Z
+DTEND:20261206T131131Z
+SUMMARY:[TRANSITO VELOCE] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 14:10
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 14:07:01 - 14:11:31\nTreni coinvolti ne
+ lla chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (80% tratta AVERSA -> 
+ FORMIA-GAETA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-596--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
-DTSTART:20261206T131711Z
-DTEND:20261206T132141Z
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
+DTSTART:20261206T131725Z
+DTEND:20261206T132155Z
 SUMMARY:[TRANSITO VELOCE] IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE) ore 1
  4:20
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 14:17:11 - 14:21:41\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 14:17:25 - 14:21:55\nTreni coinvolti ne
  lla chiusura:\n  - IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\
  nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
  /euristica: Transito stimato senza fermata (80% tratta AVERSA -> FORMIA-GA
@@ -281,14 +272,14 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1588--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
-DTSTART:20261206T140848Z
-DTEND:20261206T141318Z
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
+DTSTART:20261206T140859Z
+DTEND:20261206T141329Z
 SUMMARY:[TRANSITO VELOCE] IC 1588 (REGGIO DI CALABRIA CENTRALE -> MILANO CE
  NTRALE) ore 15:12
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 15:08:48 - 15:13:18\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 15:08:59 - 15:13:29\nTreni coinvolti ne
  lla chiusura:\n  - IC 1588 (REGGIO DI CALABRIA CENTRALE -> MILANO CENTRALE
  ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
  ota normativa/euristica: Transito stimato senza fermata (80% tratta AVERSA
@@ -303,99 +294,94 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21092--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
-DTSTART:20261206T151715Z
-DTEND:20261206T152245Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:17 - 16:22 (primo: REG 21092)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:17:15 - 16:22:45\nTreni 
- coinvolti nella chiusura:\n  - REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI)
-  [Transito]\n  - REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
+DTSTART:20261206T151714Z
+DTEND:20261206T152244Z
+SUMMARY:[TRANSITO VELOCE] REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI) ore 1
+ 6:21
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 16:17:14 - 16:22:44\nTreni coinvolti ne
+ lla chiusura:\n  - REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (77% tratta VILLA LITERNO -> FA
+ LCIANO-MONDRAGONE-CARINOLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21092--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
 DTSTART:20261206T153730Z
 DTEND:20261206T154200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:37 - 16:42 (primo: REG 21092)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:37:30 - 16:42:00\nTreni 
- coinvolti nella chiusura:\n  - REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI)
- \n  - REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI) ore 16:41
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 16:37:30 - 16:42:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI)\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
+ one da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21073--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
 DTSTART:20261206T161030Z
-DTEND:20261206T162032Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:10 - 17:20 (primo: REG 21073)
+DTEND:20261206T162030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:10 - 17:20 (primo: REG 21073)
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:10:30 - 17:20:32\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:10:30 - 17:20:30\nTreni 
  coinvolti nella chiusura:\n  - REG 21073 (ROMA TERMINI -> NAPOLI CENTRALE)
- \n  - REG 21094 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\n  - REG 2109
- 4 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ \n  - REG 21094 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21094--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
 DTSTART:20261206T163530Z
-DTEND:20261206T164052Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:35 - 17:40 (primo: REG 21094)
+DTEND:20261206T164041Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:35 - 17:40 (primo: REG 21094)
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:35:30 - 17:40:52\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:35:30 - 17:40:41\nTreni 
  coinvolti nella chiusura:\n  - REG 21094 (NAPOLI CENTRALE -> ROMA TERMINI)
- \n  - REG 21094 (NAPOLI CENTRALE -> ROMA TERMINI)\n  - IC 561 (ROMA TERMIN
- I -> REGGIO DI CALABRIA CENTRALE) [Transito]\n  - IC 561 (ROMA TERMINI -> 
- REGGIO DI CALABRIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+ \n  - IC 561 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21081--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
 DTSTART:20261206T170930Z
 DTEND:20261206T171400Z
 SUMMARY:[FERMATA] REG 21081 (ROMA TERMINI -> NAPOLI CENTRALE) ore 18:13
@@ -414,37 +400,36 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-560--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:0
-DTSTART:20261206T200947Z
-DTEND:20261206T201417Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:09 - 21:14 (primo: IC 560)
-DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:09:47 - 21:14:17\nTreni 
- coinvolti nella chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA
-  TERMINI) [Transito]\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERM
- INI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%
- \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
+DTSTAMP:20261206T125955Z
+SEQUENCE:1
+DTSTART:20261206T201000Z
+DTEND:20261206T201430Z
+SUMMARY:[TRANSITO VELOCE] IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 21:13
+DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 21:10:00 - 21:14:30\nTreni coinvolti ne
+ lla chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (80% tratta AVERSA -> 
+ FORMIA-GAETA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21038--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
-DTSTART:20261206T203415Z
-DTEND:20261206T203945Z
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
+DTSTART:20261206T203414Z
+DTEND:20261206T203944Z
 SUMMARY:[TRANSITO VELOCE] REG 21038 (NAPOLI CENTRALE -> ROMA TERMINI) ore 2
  1:38
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 21:34:15 - 21:39:45\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 21:34:14 - 21:39:44\nTreni coinvolti ne
  lla chiusura:\n  - REG 21038 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\
  nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
  /euristica: Transito stimato senza fermata (77% tratta VILLA LITERNO -> FA
@@ -459,8 +444,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21038--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
 DTSTART:20261206T205330Z
 DTEND:20261206T205800Z
 SUMMARY:[FERMATA] REG 21038 (NAPOLI CENTRALE -> ROMA TERMINI) ore 21:57
@@ -479,24 +464,22 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12749--20261205-S09150@pl-tracker.local
-DTSTAMP:20261206T034740Z
-SEQUENCE:1
+DTSTAMP:20261206T125955Z
+SEQUENCE:2
 DTSTART:20261206T212130Z
-DTEND:20261206T213029Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:21 - 22:30 (primo: REG 12749)
+DTEND:20261206T213043Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:21 - 22:30 (primo: REG 12749)
 DESCRIPTION:Stazione/PL: MINTURNO-SCAURI (S09150)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 22:21:30 - 22:30:29\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:21:30 - 22:30:43\nTreni 
  coinvolti nella chiusura:\n  - REG 12749 (ROMA TERMINI -> MINTURNO-SCAURI)
- \n  - REG 12749 (ROMA TERMINI -> MINTURNO-SCAURI)\n  - ICN 796 (SALERNO ->
-  TORINO PORTA NUOVA) [Transito]\n  - ICN 796 (SALERNO -> TORINO PORTA NUOV
- A) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 4 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+ \n  - ICN 796 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (13s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MINTURNO-SCAURI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
