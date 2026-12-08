@@ -9,43 +9,63 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:3753c52a325b89a459bfb367f37800721589c81ccf13b57f9061bd1c3ee0
- d303
+X-CONTENT-HASH:a1aa5f93ed1a00718bb5553fb8b8eceeb4a31b5a67da60d2b22d869d699d
+ dff9
 BEGIN:VEVENT
 UID:train-3016--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T035630Z
-DTEND:20261208T040100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 04:56 - 05:01 (primo: REG 3016)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 04:56:30 - 05:01:00\nTr
- eni coinvolti nella chiusura:\n  - REG 3016 (SESTRI LEVANTE -> MILANO CENT
- RALE)\n  - REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T034834Z
+DTEND:20261208T035404Z
+SUMMARY:[TRANSITO VELOCE] REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE) ore 
+ 04:52
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 04:48:34 - 04:54:04\nTreni coinvolt
+ i nella chiusura:\n  - REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE) [Trans
+ ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (71% tratta RAPALLO -> S.M
+ ARGHERITA LIGURE PORTOFINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3016--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T035630Z
+DTEND:20261208T040100Z
+SUMMARY:[FERMATA] REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE) ore 05:00
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 04:56:30 - 05:01:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-652--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T045903Z
-DTEND:20261208T050333Z
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T045944Z
+DTEND:20261208T050414Z
 SUMMARY:[TRANSITO VELOCE] IC 652 (LA SPEZIA CENTRALE -> MILANO CENTRALE) or
- e 06:02
+ e 06:03
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 05:59:03 - 06:03:33\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 05:59:44 - 06:04:14\nTreni coinvolt
  i nella chiusura:\n  - IC 652 (LA SPEZIA CENTRALE -> MILANO CENTRALE) [Tra
  nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Transito stimato senza fermata (59% tratta RAPALLO -> S
+ rmativa/euristica: Transito stimato senza fermata (71% tratta RAPALLO -> S
  .MARGHERITA LIGURE PORTOFINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
@@ -57,280 +77,434 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12316--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T052507Z
-DTEND:20261208T053037Z
-SUMMARY:[TRANSITO VELOCE] REG 12316 (LA SPEZIA CENTRALE -> SAVONA) ore 06:2
- 9
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 06:25:07 - 06:30:37\nTreni coinvolt
- i nella chiusura:\n  - REG 12316 (LA SPEZIA CENTRALE -> SAVONA) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (59% tratta RAPALLO -> S.MARGH
- ERITA LIGURE PORTOFINO\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12316--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T053330Z
-DTEND:20261208T053800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:33 - 06:38 (primo: REG 12316)
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T053530Z
+DTEND:20261208T054100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:35 - 06:41 (primo: REG 12316) (+2 
+ min)
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:33:30 - 06:38:00\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:35:30 - 06:41:00\nTr
  eni coinvolti nella chiusura:\n  - REG 12316 (LA SPEZIA CENTRALE -> SAVONA
- )\n  - REG 12316 (LA SPEZIA CENTRALE -> SAVONA)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ ) (+2m)\n  - REG 12316 (LA SPEZIA CENTRALE -> SAVONA) (+2m)\nRitardo massi
+ mo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12311--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
 DTSTART:20261208T060230Z
 DTEND:20261208T060700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:02 - 07:07 (primo: REG 12311)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:02:30 - 07:07:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12311 (SAVONA -> SESTRI LEVANTE)\n 
-  - REG 12311 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12311 (SAVONA -> SESTRI LEVANTE) ore 07:06
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 07:02:30 - 07:07:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12311 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12322--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T062130Z
-DTEND:20261208T062600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:21 - 07:26 (primo: REG 12322)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:21:30 - 07:26:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12322 (LA SPEZIA CENTRALE -> SAVONA
- )\n  - REG 12322 (LA SPEZIA CENTRALE -> SAVONA)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T061534Z
+DTEND:20261208T062104Z
+SUMMARY:[TRANSITO VELOCE] REG 12322 (LA SPEZIA CENTRALE -> SAVONA) ore 07:1
+ 9
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 07:15:34 - 07:21:04\nTreni coinvolt
+ i nella chiusura:\n  - REG 12322 (LA SPEZIA CENTRALE -> SAVONA) [Transito]
+ \nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Transito stimato senza fermata (71% tratta RAPALLO -> S.MARG
+ HERITA LIGURE PORTOFINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-658--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T063908Z
-DTEND:20261208T064338Z
-SUMMARY:[TRANSITO VELOCE] IC 658 (LIVORNO CENTRALE -> MILANO CENTRALE) ore 
- 07:42
+UID:train-12322--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T062730Z
+DTEND:20261208T063614Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:27 - 07:36 (primo: REG 12322) (+6 
+ min)
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:27:30 - 07:36:14\nTr
+ eni coinvolti nella chiusura:\n  - REG 12322 (LA SPEZIA CENTRALE -> SAVONA
+ ) (+6m)\n  - REG 12322 (LA SPEZIA CENTRALE -> SAVONA) (+6m)\n  - IC 658 (L
+ IVORNO CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 
+ 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12216--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T071334Z
+DTEND:20261208T071904Z
+SUMMARY:[TRANSITO VELOCE] REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PR
+ INCIPE) ore 08:17
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 07:39:08 - 07:43:38\nTreni coinvolt
- i nella chiusura:\n  - IC 658 (LIVORNO CENTRALE -> MILANO CENTRALE) [Trans
- ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Transito stimato senza fermata (19% tratta S.MARGHERITA L
- IGURE PORTOFINO -> GENOVA BRIGNOLE\; pedale annuncio fisso Vmax)
+ NSITO VELOCE\nChiusura sbarre stimata: 08:13:34 - 08:19:04\nTreni coinvolt
+ i nella chiusura:\n  - REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRIN
+ CIPE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
+ %\nNota normativa/euristica: Transito stimato senza fermata (71% tratta RA
+ PALLO -> S.MARGHERITA LIGURE PORTOFINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12216--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
 DTSTART:20261208T072130Z
 DTEND:20261208T072600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:21 - 08:26 (primo: REG 12216)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:21:30 - 08:26:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12216 (LA SPEZIA CENTRALE -> GENOVA
-  PIAZZA PRINCIPE)\n  - REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRIN
- CIPE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
- mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRINCIPE) 
+ ore 08:25
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 08:21:30 - 08:26:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRINCIPE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-662--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T073515Z
-DTEND:20261208T074000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:35 - 08:40 (primo: IC 662)
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T073715Z
+DTEND:20261208T074921Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:37 - 08:49 (primo: IC 662) (+2 min
+ )
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:35:15 - 08:40:00\nTr
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:37:15 - 08:49:21\nTr
  eni coinvolti nella chiusura:\n  - IC 662 (LIVORNO CENTRALE -> MILANO CENT
- RALE)\n  - IC 662 (LIVORNO CENTRALE -> MILANO CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ RALE) (+2m)\n  - IC 662 (LIVORNO CENTRALE -> MILANO CENTRALE) (+2m)\n  - R
+ EG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito]\nRitardo massim
+ o rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3258--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T074347Z
-DTEND:20261208T074917Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:43 - 08:49 (primo: REG 3258)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:43:47 - 08:49:17\nTr
- eni coinvolti nella chiusura:\n  - REG 3258 (LA SPEZIA CENTRALE -> GENOVA 
- BRIGNOLE) [Transito]\n  - REG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-12352--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
 DTSTART:20261208T085330Z
 DTEND:20261208T085800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:53 - 09:58 (primo: REG 12352)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:53:30 - 09:58:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12352 (SESTRI LEVANTE -> SAVONA)\n 
-  - REG 12352 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12352 (SESTRI LEVANTE -> SAVONA) ore 09:57
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 09:53:30 - 09:58:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12352 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3063--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T094130Z
-DTEND:20261208T094600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:41 - 10:46 (primo: REG 3063)
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T094330Z
+DTEND:20261208T094830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:43 - 10:48 (primo: REG 3063) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:41:30 - 10:46:00\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:43:30 - 10:48:30\nTr
  eni coinvolti nella chiusura:\n  - REG 3063 (MILANO GRECO PIRELLI -> SESTR
- I LEVANTE)\n  - REG 3063 (MILANO GRECO PIRELLI -> SESTRI LEVANTE)\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+ I LEVANTE) (+2m)\n  - REG 3063 (MILANO GRECO PIRELLI -> SESTRI LEVANTE) (+
+ 2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota norma
+ tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12353--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
+UID:train-3261--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
 SEQUENCE:0
-DTSTART:20261208T095430Z
-DTEND:20261208T100217Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:54 - 11:02 (primo: REG 12353)
+DTSTART:20261208T095134Z
+DTEND:20261208T095900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:51 - 10:59 (primo: REG 3261)
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:54:30 - 11:02:17\nTr
- eni coinvolti nella chiusura:\n  - REG 12353 (SAVONA -> SESTRI LEVANTE)\n 
-  - REG 12353 (SAVONA -> SESTRI LEVANTE)\n  - REG 3261 (PARMA -> GENOVA BRI
- GNOLE) [Transito]\n  - REG 3261 (PARMA -> GENOVA BRIGNOLE) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:51:34 - 10:59:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 3261 (PARMA -> GENOVA BRIGNOLE) [Tr
+ ansito]\n  - REG 12353 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-666--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
 DTSTART:20261208T104115Z
 DTEND:20261208T104600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:41 - 11:46 (primo: IC 666)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:41:15 - 11:46:00\nTr
- eni coinvolti nella chiusura:\n  - IC 666 (LIVORNO CENTRALE -> MILANO CENT
- RALE)\n  - IC 666 (LIVORNO CENTRALE -> MILANO CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 666 (LIVORNO CENTRALE -> MILANO CENTRALE) ore 11:45
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 11:41:15 - 11:46:00\nTreni coinvolti nella 
+ chiusura:\n  - IC 666 (LIVORNO CENTRALE -> MILANO CENTRALE)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12363--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T110030Z
-DTEND:20261208T110500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:00 - 12:05 (primo: REG 12363)
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T110230Z
+DTEND:20261208T110730Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:02 - 12:07 (primo: REG 12363) (+2 
+ min)
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:00:30 - 12:05:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12363 (SAVONA -> SESTRI LEVANTE)\n 
-  - REG 12363 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:02:30 - 12:07:30\nTr
+ eni coinvolti nella chiusura:\n  - REG 12363 (SAVONA -> SESTRI LEVANTE) (+
+ 2m)\n  - REG 12363 (SAVONA -> SESTRI LEVANTE) (+2m)\nRitardo massimo rilev
+ ato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3266--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T114331Z
+DTEND:20261208T114901Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:43 - 12:49 (primo: REG 3266)
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:43:31 - 12:49:01\nTr
+ eni coinvolti nella chiusura:\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA 
+ BRIGNOLE) [Transito]\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)
+  [Transito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12373--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:0
+DTSTART:20261208T115830Z
+DTEND:20261208T120400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:58 - 13:04 (primo: REG 12373) (+7 
+ min)
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:58:30 - 13:04:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 12373 (SAVONA -> SESTRI LEVANTE) (+
+ 7m)\n  - REG 12373 (SAVONA -> SESTRI LEVANTE) (+7m)\nRitardo massimo rilev
+ ato: 7 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-670--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:0
+DTSTART:20261208T123819Z
+DTEND:20261208T124249Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:38 - 13:42 (primo: IC 670)
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:38:19 - 13:42:49\nTr
+ eni coinvolti nella chiusura:\n  - IC 670 (LIVORNO CENTRALE -> MILANO CENT
+ RALE) [Transito]\n  - IC 670 (LIVORNO CENTRALE -> MILANO CENTRALE) [Transi
+ to]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12402--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:0
+DTSTART:20261208T134834Z
+DTEND:20261208T140000Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:48 - 15:00 (primo: REG 12402)
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 14:48:34 - 15:00:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 12402 (SESTRI LEVANTE -> SAVONA) [T
+ ransito]\n  - REG 12402 (SESTRI LEVANTE -> SAVONA)\n  - REG 12402 (SESTRI 
+ LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12403--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T145630Z
+DTEND:20261208T150100Z
+SUMMARY:[FERMATA] REG 12403 (SAVONA -> SESTRI LEVANTE) ore 16:00
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 15:56:30 - 16:01:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12403 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8616--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T152819Z
+DTEND:20261208T153349Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIP
+ E) ore 16:32
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 16:28:19 - 16:33:49\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)
+  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (30% tratta RAPALLO
+  -> GENOVA BRIGNOLE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3274--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T153934Z
+DTEND:20261208T154504Z
+SUMMARY:[TRANSITO VELOCE] REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) 
+ ore 16:43
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 16:39:34 - 16:45:04\nTreni coinvolt
+ i nella chiusura:\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (71% tratta RAPALLO ->
+  S.MARGHERITA LIGURE PORTOFINO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12413--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:0
+DTSTART:20261208T155330Z
+DTEND:20261208T155800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:53 - 16:58 (primo: REG 12413)
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:53:30 - 16:58:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 12413 (SAVONA -> SESTRI LEVANTE)\n 
+  - REG 12413 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
  Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
   di sgombero stradale (120s)
@@ -343,18 +517,104 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3266--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
+UID:train-12423--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T165330Z
+DTEND:20261208T165800Z
+SUMMARY:[FERMATA] REG 12423 (SAVONA -> SESTRI LEVANTE) ore 17:57
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 17:53:30 - 17:58:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12423 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12448--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T182930Z
+DTEND:20261208T183400Z
+SUMMARY:[FERMATA] REG 12448 (SESTRI LEVANTE -> SAVONA) ore 19:33
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 19:29:30 - 19:34:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12448 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-684--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
 SEQUENCE:0
-DTSTART:20261208T113907Z
-DTEND:20261208T115600Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:39 - 12:56 (primo: REG 3266)
+DTSTART:20261208T183902Z
+DTEND:20261208T185404Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:39 - 19:54 (primo: IC 684)
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:39:07 - 12:56:00\nTr
- eni coinvolti nella chiusura:\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA 
- BRIGNOLE) [Transito]\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)
-  [Transito]\n  - REG 12373 (SAVONA -> SESTRI LEVANTE)\n  - REG 12373 (SAVO
- NA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:39:02 - 19:54:04\nTr
+ eni coinvolti nella chiusura:\n  - IC 684 (GROSSETO -> MILANO CENTRALE) [T
+ ransito]\n  - IC 684 (GROSSETO -> MILANO CENTRALE) [Transito]\n  - REG 124
+ 52 (SESTRI LEVANTE -> SAVONA) [Transito]\n  - REG 12452 (SESTRI LEVANTE ->
+  SAVONA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12452--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:0
+DTSTART:20261208T185630Z
+DTEND:20261208T190400Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:56 - 20:04 (primo: REG 12452)
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:56:30 - 20:04:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 12452 (SESTRI LEVANTE -> SAVONA)\n 
+  - REG 12452 (SESTRI LEVANTE -> SAVONA)\n  - REG 3283 (GENOVA BRIGNOLE -> 
+ PARMA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota no
+ rmativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12453--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:0
+DTSTART:20261208T195530Z
+DTEND:20261208T200649Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:55 - 21:06 (primo: REG 12453)
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:55:30 - 21:06:49\nTr
+ eni coinvolti nella chiusura:\n  - REG 12453 (SAVONA -> SESTRI LEVANTE)\n 
+  - REG 12453 (SAVONA -> SESTRI LEVANTE)\n  - REG 3287 (GENOVA BRIGNOLE -> 
+ LA SPEZIA CENTRALE) [Transito]\n  - REG 3287 (GENOVA BRIGNOLE -> LA SPEZIA
+  CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stim
  a: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
  o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
  ale (120s)
@@ -367,148 +627,36 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12403--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T145630Z
-DTEND:20261208T150100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:56 - 16:01 (primo: REG 12403)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:56:30 - 16:01:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12403 (SAVONA -> SESTRI LEVANTE)\n 
-  - REG 12403 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+UID:train-12463--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
+DTSTART:20261208T205730Z
+DTEND:20261208T210200Z
+SUMMARY:[FERMATA] REG 12463 (SAVONA -> SESTRI LEVANTE) ore 22:01
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 21:57:30 - 22:02:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12463 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8616--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
+UID:train-3286--20261207-S04716@pl-tracker.local
+DTSTAMP:20261208T131551Z
 SEQUENCE:0
-DTSTART:20261208T152637Z
-DTEND:20261208T153207Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIP
- E) ore 16:30
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 16:26:37 - 16:32:07\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Transito stimato senza fermata (25% tratta RAPALLO
-  -> GENOVA BRIGNOLE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3274--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T153907Z
-DTEND:20261208T155017Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:39 - 16:50 (primo: REG 3274)
+DTSTART:20261208T213634Z
+DTEND:20261208T214204Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:36 - 22:42 (primo: REG 3286)
 DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:39:07 - 16:50:17\nTr
- eni coinvolti nella chiusura:\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA 
- BRIGNOLE) [Transito]\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (9s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12423--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T165330Z
-DTEND:20261208T165800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:53 - 17:58 (primo: REG 12423)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:53:30 - 17:58:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12423 (SAVONA -> SESTRI LEVANTE)\n 
-  - REG 12423 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12448--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T182930Z
-DTEND:20261208T183400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:29 - 19:34 (primo: REG 12448)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:29:30 - 19:34:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12448 (SESTRI LEVANTE -> SAVONA)\n 
-  - REG 12448 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3283--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T185930Z
-DTEND:20261208T190400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:59 - 20:04 (primo: REG 3283)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:59:30 - 20:04:00\nTr
- eni coinvolti nella chiusura:\n  - REG 3283 (GENOVA BRIGNOLE -> PARMA)\n  
- - REG 3283 (GENOVA BRIGNOLE -> PARMA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3287--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T200041Z
-DTEND:20261208T200611Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:00 - 21:06 (primo: REG 3287)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:00:41 - 21:06:11\nTr
- eni coinvolti nella chiusura:\n  - REG 3287 (GENOVA BRIGNOLE -> LA SPEZIA 
- CENTRALE) [Transito]\n  - REG 3287 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE)
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:36:34 - 22:42:04\nTr
+ eni coinvolti nella chiusura:\n  - REG 3286 (LA SPEZIA CENTRALE -> GENOVA 
+ BRIGNOLE) [Transito]\n  - REG 3286 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)
   [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
  ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
  a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
@@ -521,68 +669,24 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12463--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261208T205730Z
-DTEND:20261208T210200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:57 - 22:02 (primo: REG 12463)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:57:30 - 22:02:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12463 (SAVONA -> SESTRI LEVANTE)\n 
-  - REG 12463 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-12471--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
+DTSTAMP:20261208T131551Z
+SEQUENCE:1
 DTSTART:20261208T215230Z
 DTEND:20261208T215700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:52 - 22:57 (primo: REG 12471)
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:52:30 - 22:57:00\nTr
- eni coinvolti nella chiusura:\n  - REG 12471 (GENOVA PIAZZA PRINCIPE -> SE
- STRI LEVANTE)\n  - REG 12471 (GENOVA PIAZZA PRINCIPE -> SESTRI LEVANTE)\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12471 (GENOVA PIAZZA PRINCIPE -> SESTRI LEVANTE) ore 
+ 22:56
+DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 22:52:30 - 22:57:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 12471 (GENOVA PIAZZA PRINCIPE -> SESTRI LEVANTE)\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euris
+ tica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-796--20261207-S04716@pl-tracker.local
-DTSTAMP:20261208T020239Z
-SEQUENCE:0
-DTSTART:20261209T042238Z
-DTEND:20261209T042708Z
-SUMMARY:[TRANSITO VELOCE] ICN 796 (SALERNO -> TORINO PORTA NUOVA) ore 05:26
-DESCRIPTION:Stazione/PL: CAMOGLI S.FRUTTUOSO (S04716)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 05:22:38 - 05:27:08\nTreni coinvolt
- i nella chiusura:\n  - ICN 796 (SALERNO -> TORINO PORTA NUOVA) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (25% tratta RAPALLO -> GENOVA B
- RIGNOLE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione CAMOGLI S.FRUTTUOSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 END:VCALENDAR
