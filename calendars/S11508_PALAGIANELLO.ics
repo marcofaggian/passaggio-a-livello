@@ -9,92 +9,160 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6e4beb7b68f9878c6f368b290ef57ffbe574ee3b00cff7542da3a7ed52db
- 2263
+X-CONTENT-HASH:6ac41481e46029b6c702e20178d73b36ba163c7aa9706a13e9b9721583d9
+ 13db
 BEGIN:VEVENT
 UID:train-19854--20261208-S11508@pl-tracker.local
-DTSTAMP:20261209T001553Z
-SEQUENCE:0
-DTSTART:20261209T053530Z
-DTEND:20261209T054000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:35 - 06:40 (primo: REG 19854)
-DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:35:30 - 06:40:00\nTreni coi
- nvolti nella chiusura:\n  - REG 19854 (TARANTO -> BARI CENTRALE)\n  - REG 
- 19854 (TARANTO -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+DTSTAMP:20261209T115242Z
+SEQUENCE:1
+DTSTART:20261209T052609Z
+DTEND:20261209T053139Z
+SUMMARY:[TRANSITO VELOCE] REG 19854 (TARANTO -> BARI CENTRALE) ore 06:30
+DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: TRANSITO V
+ ELOCE\nChiusura sbarre stimata: 06:26:09 - 06:31:39\nTreni coinvolti nella
+  chiusura:\n  - REG 19854 (TARANTO -> BARI CENTRALE) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (87% tratta TARANTO -> MASSAFRA\; pedale 
+ annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PALAGIANELLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19854--20261208-S11508@pl-tracker.local
+DTSTAMP:20261209T115242Z
+SEQUENCE:1
+DTSTART:20261209T053530Z
+DTEND:20261209T054000Z
+SUMMARY:[FERMATA] REG 19854 (TARANTO -> BARI CENTRALE) ore 06:39
+DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: FERMATA\nC
+ hiusura sbarre stimata: 06:35:30 - 06:40:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 19854 (TARANTO -> BARI CENTRALE)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione PALAGIANELLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8820--20261208-S11508@pl-tracker.local
-DTSTAMP:20261209T001553Z
+UID:train-19827--20261208-S11508@pl-tracker.local
+DTSTAMP:20261209T115242Z
 SEQUENCE:0
-DTSTART:20261209T082706Z
-DTEND:20261209T083236Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:27 - 09:32 (primo: TRENO 8820)
+DTSTART:20261209T061316Z
+DTEND:20261209T062630Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 07:13 - 07:26 (primo: REG 19827) (+2 
+ min)
 DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:27:06 - 09:32:36\nTreni coi
- nvolti nella chiusura:\n  - TRENO 8820 (TARANTO -> MILANO CENTRALE) [Trans
- ito]\n  - TRENO 8820 (TARANTO -> MILANO CENTRALE) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ ONTINUA - 6 TRENI\nChiusura sbarre stimata: 07:13:16 - 07:26:30\nTreni coi
+ nvolti nella chiusura:\n  - REG 19827 (BARI CENTRALE -> TARANTO) [Transito
+ ]\n  - REG 19827 (BARI CENTRALE -> TARANTO) [Transito]\n  - REG 19827 (BAR
+ I CENTRALE -> TARANTO) (+2m) [Arrivo]\n  - REG 19827 (BARI CENTRALE -> TAR
+ ANTO) (+2m) [Arrivo]\n  - REG 19827 (BARI CENTRALE -> TARANTO) (+2m) [Part
+ enza]\n  - REG 19827 (BARI CENTRALE -> TARANTO) (+2m) [Partenza]\nRitardo 
+ massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PALAGIANELLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-558--20261208-S11508@pl-tracker.local
+DTSTAMP:20261209T115242Z
+SEQUENCE:0
+DTSTART:20261209T070939Z
+DTEND:20261209T071409Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:09 - 08:14 (primo: IC 558)
+DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:09:39 - 08:14:09\nTreni coi
+ nvolti nella chiusura:\n  - IC 558 (BARI CENTRALE -> VILLA S.GIOVANNI) [Tr
+ ansito]\n  - IC 558 (BARI CENTRALE -> VILLA S.GIOVANNI) [Transito]\nRitard
+ o massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PALAGIANELLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8820--20261208-S11508@pl-tracker.local
+DTSTAMP:20261209T115242Z
+SEQUENCE:1
+DTSTART:20261209T082915Z
+DTEND:20261209T083445Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:29 - 09:34 (primo: TRENO 8820) (+5
+  min)
+DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:29:15 - 09:34:45\nTreni coi
+ nvolti nella chiusura:\n  - TRENO 8820 (TARANTO -> MILANO CENTRALE) (+5m) 
+ [Transito]\n  - TRENO 8820 (TARANTO -> MILANO CENTRALE) (+5m) [Transito]\n
+ Ritardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PALAGIANELLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-612--20261208-S11508@pl-tracker.local
+DTSTAMP:20261209T115242Z
+SEQUENCE:1
+DTSTART:20261209T094115Z
+DTEND:20261209T094545Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:41 - 10:45 (primo: IC 612) (+9 min
+ )
+DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:41:15 - 10:45:45\nTreni coi
+ nvolti nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) (+9m) [Trans
+ ito]\n  - IC 612 (LECCE -> MILANO CENTRALE) (+9m) [Transito]\nRitardo mass
+ imo rilevato: 9 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
  hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
  re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PALAGIANELLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-612--20261208-S11508@pl-tracker.local
-DTSTAMP:20261209T001553Z
-SEQUENCE:0
-DTSTART:20261209T094033Z
-DTEND:20261209T094503Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:40 - 10:45 (primo: IC 612)
-DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:40:33 - 10:45:03\nTreni coi
- nvolti nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\n
-   - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PALAGIANELLO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-758--20261208-S11508@pl-tracker.local
-DTSTAMP:20261209T001553Z
-SEQUENCE:0
+DTSTAMP:20261209T115242Z
+SEQUENCE:1
 DTSTART:20261209T191705Z
 DTEND:20261209T192135Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:17 - 20:21 (primo: ICN 758)
-DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:17:05 - 20:21:35\nTreni coi
- nvolti nella chiusura:\n  - ICN 758 (LECCE -> MILANO CENTRALE) [Transito]\
- n  - ICN 758 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] ICN 758 (LECCE -> MILANO CENTRALE) ore 20:20
+DESCRIPTION:Stazione/PL: PALAGIANELLO (S11508)\nRegime chiusura: TRANSITO V
+ ELOCE\nChiusura sbarre stimata: 20:17:05 - 20:21:35\nTreni coinvolti nella
+  chiusura:\n  - ICN 758 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (53% tratta TARANTO -> GIOIA DEL COLLE\; pe
+ dale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PALAGIANELLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
