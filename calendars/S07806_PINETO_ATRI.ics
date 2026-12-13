@@ -9,50 +9,89 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:b6c0396e0c9d4c684390015778dcd812398df43b31925a6002e810ba41f7
- 1e80
+X-CONTENT-HASH:e661b90bd2353f9dc376d3eb276e7d37473fe0d486ca3c06d837d242b1aa
+ 8bc8
 BEGIN:VEVENT
-UID:train-4213--20261212-S07806@pl-tracker.local
-DTSTAMP:20261213T064751Z
+UID:train-8806--20261212-S07806@pl-tracker.local
+DTSTAMP:20261213T224210Z
 SEQUENCE:0
-DTSTART:20261213T122530Z
-DTEND:20261213T123000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:25 - 13:30 (primo: REG 4213)
-DESCRIPTION:Stazione/PL: PINETO ATRI (S07806)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 13:25:30 - 13:30:00\nTreni coin
- volti nella chiusura:\n  - REG 4213 (ANCONA -> PESCARA)\n  - REG 4213 (ANC
- ONA -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%
- \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
+DTSTART:20261213T050704Z
+DTEND:20261213T051234Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8806 (PESCARA -> MILANO CENTRALE) ore 06:11
+  (+1 min)
+DESCRIPTION:Stazione/PL: PINETO ATRI (S07806)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 06:07:04 - 06:12:34\nTreni coinvolti nella 
+ chiusura:\n  - TRENO 8806 (PESCARA -> MILANO CENTRALE) (+1m) [Transito]\nR
+ itardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (48% tratta PESCARA -> GIULIANOVA
+ \; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PINETO ATRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4213--20261212-S07806@pl-tracker.local
+DTSTAMP:20261213T224210Z
+SEQUENCE:1
+DTSTART:20261213T122530Z
+DTEND:20261213T123000Z
+SUMMARY:[FERMATA] REG 4213 (ANCONA -> PESCARA) ore 13:29
+DESCRIPTION:Stazione/PL: PINETO ATRI (S07806)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 13:25:30 - 13:30:00\nTreni coinvolti nella chiusura
+ :\n  - REG 4213 (ANCONA -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
+LOCATION:Passaggio a Livello / Stazione PINETO ATRI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1728--20261212-S07806@pl-tracker.local
-DTSTAMP:20261213T064751Z
-SEQUENCE:0
+DTSTAMP:20261213T224210Z
+SEQUENCE:1
 DTSTART:20261213T132730Z
 DTEND:20261213T133200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:27 - 14:32 (primo: REG 1728)
-DESCRIPTION:Stazione/PL: PINETO ATRI (S07806)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 14:27:30 - 14:32:00\nTreni coin
- volti nella chiusura:\n  - REG 1728 (PESCARA -> BOLOGNA CENTRALE)\n  - REG
-  1728 (PESCARA -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 1728 (PESCARA -> BOLOGNA CENTRALE) ore 14:31
+DESCRIPTION:Stazione/PL: PINETO ATRI (S07806)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 14:27:30 - 14:32:00\nTreni coinvolti nella chiusura
+ :\n  - REG 1728 (PESCARA -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PINETO ATRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2494--20261212-S07806@pl-tracker.local
+DTSTAMP:20261213T224210Z
+SEQUENCE:0
+DTSTART:20261213T150150Z
+DTEND:20261213T150720Z
+SUMMARY:[TRANSITO VELOCE] REG 2494 (PESCARA -> MILANO CENTRALE) ore 16:06
+DESCRIPTION:Stazione/PL: PINETO ATRI (S07806)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 16:01:50 - 16:07:20\nTreni coinvolti nella 
+ chiusura:\n  - REG 2494 (PESCARA -> MILANO CENTRALE) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (48% tratta PESCARA -> GIULIANOVA\; pedal
+ e annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PINETO ATRI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR
