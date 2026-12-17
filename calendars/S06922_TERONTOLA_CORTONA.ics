@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:e451c12610c2efbb3f26570f068f01db64ad58a46b33c6ff63a11deb846e
- 675d
+X-CONTENT-HASH:252b1cae922307de0b8d1041c67a1e7add345672f9f9d2a9e54b5fe9b5a9
+ e42b
 BEGIN:VEVENT
 UID:train-4097--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
 DTSTART:20261217T044930Z
 DTEND:20261217T045400Z
 SUMMARY:[FERMATA] REG 4097 (TERONTOLA CORTONA -> ROMA TERMINI) ore 05:53
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-7501--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
 DTSTART:20261217T052130Z
 DTEND:20261217T052600Z
 SUMMARY:[FERMATA] REG 7501 (TERONTOLA CORTONA -> FOLIGNO) ore 06:25
@@ -53,36 +53,57 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9400--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T053259Z
-DTEND:20261217T054545Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:32 - 06:45 (primo: TRENO 9400)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:32:59 - 06:45:45\nTren
- i coinvolti nella chiusura:\n  - TRENO 9400 (ROMA TERMINI -> VENEZIA S.LUC
- IA) [Transito]\n  - TRENO 9503 (FIRENZE SANTA MARIA NOVELLA -> NAPOLI CENT
- RALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo uti
- le tra i passaggi (106s) inferiore alla soglia minima di sgombero stradale
-  (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T053258Z
+DTEND:20261217T053828Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9400 (ROMA TERMINI -> VENEZIA S.LUCIA) ore 
+ 06:37
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 06:32:58 - 06:38:28\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9400 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (64% tratta ROMA TIBURTINA -
+ > FIRENZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9503--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:0
+DTSTART:20261217T054030Z
+DTEND:20261217T054600Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9503 (FIRENZE SANTA MARIA NOVELLA -> NAPOLI
+  CENTRALE) ore 06:44
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 06:40:30 - 06:46:00\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9503 (FIRENZE SANTA MARIA NOVELLA -> NAPOLI CEN
+ TRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Transito stimato senza fermata (15% tratta A
+ REZZO -> ROMA TERMINI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9508--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T061133Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T061134Z
 DTEND:20261217T061800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:11 - 07:18 (primo: TRENO 9508)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:11:33 - 07:18:00\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:11:34 - 07:18:00\nTren
  i coinvolti nella chiusura:\n  - TRENO 9508 (ROMA TERMINI -> TORINO PORTA 
  NUOVA) [Transito]\n  - REG 18733 (FIRENZE SANTA MARIA NOVELLA -> CHIUSI-CH
  IANCIANO TERME)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%
@@ -99,14 +120,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9404--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T063216Z
-DTEND:20261217T063746Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T063215Z
+DTEND:20261217T063745Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9404 (ROMA TERMINI -> VENEZIA S.LUCIA) ore 
  07:36
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 07:32:16 - 07:37:46\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 07:32:15 - 07:37:45\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9404 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transit
  o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
  iva/euristica: Transito stimato senza fermata (64% tratta ROMA TIBURTINA -
@@ -121,65 +142,62 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4099--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
 DTSTART:20261217T070000Z
-DTEND:20261217T071307Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 08:00 - 08:13 (primo: REG 4099) (+6 m
+DTEND:20261217T071306Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:00 - 08:13 (primo: REG 4099) (+6 m
  in)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 08:00:00 - 08:13:07\nTren
+ URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:00:00 - 08:13:06\nTren
  i coinvolti nella chiusura:\n  - REG 4099 (FIRENZE SANTA MARIA NOVELLA -> 
- ROMA TIBURTINA) (+3m)\n  - REG 4099 (FIRENZE SANTA MARIA NOVELLA -> ROMA T
- IBURTINA) (+3m)\n  - TRENO 9603 (MILANO CENTRALE -> NAPOLI CENTRALE) (+6m)
-  [Transito]\n  - TRENO 9603 (MILANO CENTRALE -> NAPOLI CENTRALE) (+6m) [Tr
- ansito]\n  - TRENO 9401 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\n  - 
- TRENO 9512 (ROMA TERMINI -> MILANO CENTRALE) [Transito]\nRitardo massimo r
- ilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 6 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ ROMA TIBURTINA) (+3m)\n  - TRENO 9603 (MILANO CENTRALE -> NAPOLI CENTRALE)
+  (+6m) [Transito]\n  - TRENO 9401 (VENEZIA S.LUCIA -> ROMA TERMINI) [Trans
+ ito]\n  - TRENO 9512 (ROMA TERMINI -> MILANO CENTRALE) [Transito]\nRitardo
+  massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9505--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T071721Z
-DTEND:20261217T072807Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:17 - 08:28 (primo: TRENO 9505) (+2
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T071733Z
+DTEND:20261217T072806Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:17 - 08:28 (primo: TRENO 9505) (+2
  5 min)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:17:21 - 08:28:07\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:17:33 - 08:28:06\nTren
  i coinvolti nella chiusura:\n  - TRENO 9505 (MILANO CENTRALE -> SALERNO) (
- +25m) [Transito]\n  - TRENO 9505 (MILANO CENTRALE -> SALERNO) (+25m) [Tran
- sito]\n  - TRENO 9610 (ROMA TERMINI -> MILANO CENTRALE) [Transito]\n  - TR
- ENO 9304 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRitardo massi
- mo rilevato: 25 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ +25m) [Transito]\n  - TRENO 9610 (ROMA TERMINI -> MILANO CENTRALE) [Transi
+ to]\n  - TRENO 9304 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRi
+ tardo massimo rilevato: 25 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:25
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9511--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T073250Z
-DTEND:20261217T073820Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T073258Z
+DTEND:20261217T073828Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9511 (MILANO CENTRALE -> LECCE) ore 08:37
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 08:32:50 - 08:38:20\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 08:32:58 - 08:38:28\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9511 (MILANO CENTRALE -> LECCE) [Transito]\nRit
  ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
  istica: Transito stimato senza fermata (31% tratta FIRENZE SANTA MARIA NOV
@@ -194,14 +212,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9612--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T074718Z
-DTEND:20261217T075850Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:47 - 08:58 (primo: TRENO 9612) (+3
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T074719Z
+DTEND:20261217T075903Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:47 - 08:59 (primo: TRENO 9612) (+3
   min)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:47:18 - 08:58:50\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:47:19 - 08:59:03\nTren
  i coinvolti nella chiusura:\n  - TRENO 9612 (BATTIPAGLIA -> TORINO PORTA N
  UOVA) [Transito]\n  - TRENO 8583 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) 
  (+3m) [Transito]\n  - TRENO 8583 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) 
@@ -219,13 +237,13 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8505--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T080510Z
-DTEND:20261217T081040Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T080515Z
+DTEND:20261217T081045Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:05 - 09:10 (primo: TRENO 8505)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:05:10 - 09:10:40\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:05:15 - 09:10:45\nTren
  i coinvolti nella chiusura:\n  - TRENO 8505 (BOLZANO -> ROMA TERMINI) [Tra
  nsito]\n  - TRENO 8505 (BOLZANO -> ROMA TERMINI) [Transito]\nRitardo massi
  mo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
@@ -241,61 +259,58 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9516--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T081443Z
-DTEND:20261217T082013Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:14 - 09:20 (primo: TRENO 9516) (+2
-  min)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:14:43 - 09:20:13\nTren
- i coinvolti nella chiusura:\n  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA
- ) (+2m) [Transito]\n  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA) (+2m) [
- Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T081442Z
+DTEND:20261217T082012Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9516 (SALERNO -> TORINO PORTA NUOVA) ore 09
+ :18 (+2 min)
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 09:14:42 - 09:20:12\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA) (+2m) [Tra
+ nsito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (64% tratta ROMA TIBURTI
+ NA -> FIRENZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9616--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T082309Z
-DTEND:20261217T082907Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:23 - 09:29 (primo: TRENO 9616) (+5
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T082310Z
+DTEND:20261217T082922Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:23 - 09:29 (primo: TRENO 9616) (+5
   min)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 09:23:09 - 09:29:07\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:23:10 - 09:29:22\nTren
  i coinvolti nella chiusura:\n  - TRENO 9616 (NAPOLI CENTRALE -> MILANO CEN
- TRALE) [Transito]\n  - TRENO 9616 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\n  - TRENO 9604 (BRESCIA -> NAPOLI CENTRALE) (+5m) [Transito]\n  -
-  TRENO 9604 (BRESCIA -> NAPOLI CENTRALE) (+5m) [Transito]\nRitardo massimo
-  rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+ TRALE) [Transito]\n  - TRENO 9604 (BRESCIA -> NAPOLI CENTRALE) (+5m) [Tran
+ sito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9490--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T083237Z
-DTEND:20261217T083807Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T083236Z
+DTEND:20261217T083806Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9490 (SALERNO -> VENEZIA S.LUCIA) ore 09:36
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 09:32:37 - 09:38:07\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 09:32:36 - 09:38:06\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9490 (SALERNO -> VENEZIA S.LUCIA) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Transito stimato senza fermata (64% tratta ROMA TIBURTINA -> FIR
@@ -310,17 +325,17 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8506--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T084537Z
-DTEND:20261217T085650Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T084539Z
+DTEND:20261217T085655Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:45 - 09:56 (primo: TRENO 8506)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:45:37 - 09:56:50\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:45:39 - 09:56:55\nTren
  i coinvolti nella chiusura:\n  - TRENO 8506 (NAPOLI CENTRALE -> BOLZANO) [
  Transito]\n  - TRENO 8513 (BOLZANO -> ROMA TERMINI) [Transito]\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (12s) infe
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (16s) infe
  riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
@@ -332,37 +347,36 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9515--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T090026Z
-DTEND:20261217T090556Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:00 - 10:05 (primo: TRENO 9515) (+2
- 0 min)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:00:26 - 10:05:56\nTren
- i coinvolti nella chiusura:\n  - TRENO 9515 (MILANO CENTRALE -> SALERNO) (
- +20m) [Transito]\n  - TRENO 9515 (MILANO CENTRALE -> SALERNO) (+20m) [Tran
- sito]\nRitardo massimo rilevato: 20 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
- assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T090033Z
+DTEND:20261217T090603Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9515 (MILANO CENTRALE -> SALERNO) ore 10:04
+  (+20 min)
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 10:00:33 - 10:06:03\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9515 (MILANO CENTRALE -> SALERNO) (+20m) [Trans
+ ito]\nRitardo massimo rilevato: 20 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (31% tratta FIRENZE SANTA
+  MARIA NOVELLA -> ROMA TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:20
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9520--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T090842Z
-DTEND:20261217T091412Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T090841Z
+DTEND:20261217T091411Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) o
  re 10:12
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 10:08:42 - 10:14:12\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 10:08:41 - 10:14:11\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tran
  sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
  mativa/euristica: Transito stimato senza fermata (64% tratta ROMA TIBURTIN
@@ -377,219 +391,114 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9308--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T092013Z
-DTEND:20261217T092543Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:20 - 10:25 (primo: TRENO 9308)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:20:13 - 10:25:43\nTren
- i coinvolti nella chiusura:\n  - TRENO 9308 (ROMA TERMINI -> TORINO PORTA 
- NUOVA) [Transito]\n  - TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) [Tr
- ansito]\nRitardo massimo rilevato: -6 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T092012Z
+DTEND:20261217T092542Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) o
+ re 10:24
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 10:20:12 - 10:25:42\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) [Tran
+ sito]\nRitardo massimo rilevato: -6 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (64% tratta ROMA TIBURTI
+ NA -> FIRENZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9519--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T093250Z
-DTEND:20261217T094241Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 10:32 - 10:42 (primo: TRENO 9519) (+1
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T093258Z
+DTEND:20261217T094247Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:32 - 10:42 (primo: TRENO 9519) (+1
  4 min)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 10:32:50 - 10:42:41\nTren
+ URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:32:58 - 10:42:47\nTren
  i coinvolti nella chiusura:\n  - TRENO 9519 (TORINO PORTA NUOVA -> SALERNO
  ) [Transito]\n  - REG 4724 (ROMA TERMINI -> PERUGIA) (+14m) [Transito]\n  
- - REG 4724 (ROMA TERMINI -> PERUGIA) (+14m) [Transito]\n  - TRENO 8551 (GE
- NOVA PIAZZA PRINCIPE -> ROMA TERMINI) (+6m) [Transito]\n  - TRENO 8551 (GE
- NOVA PIAZZA PRINCIPE -> ROMA TERMINI) (+6m) [Transito]\n  - TRENO 9613 (MI
- LANO CENTRALE -> NAPOLI CENTRALE) (+13m) [Transito]\n  - TRENO 9613 (MILAN
- O CENTRALE -> NAPOLI CENTRALE) (+13m) [Transito]\nRitardo massimo rilevato
- : 14 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 7 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+ - TRENO 8551 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) (+6m) [Transito]\n  
+ - TRENO 9613 (MILANO CENTRALE -> NAPOLI CENTRALE) (+13m) [Transito]\nRitar
+ do massimo rilevato: 14 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:14
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8507--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T095346Z
-DTEND:20261217T100529Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:53 - 11:05 (primo: TRENO 8507) (+6
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T095355Z
+DTEND:20261217T100530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:53 - 11:05 (primo: TRENO 8507) (+6
   min)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 10:53:46 - 11:05:29\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:53:55 - 11:05:30\nTren
  i coinvolti nella chiusura:\n  - TRENO 8507 (BOLZANO -> ROMA TERMINI) [Tra
  nsito]\n  - TRENO 9622 (NAPOLI CENTRALE -> MILANO CENTRALE) (+6m) [Transit
- o]\n  - TRENO 9622 (NAPOLI CENTRALE -> MILANO CENTRALE) (+6m) [Transito]\n
- Ritardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ o]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
+ ggi (35s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9391--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T101740Z
-DTEND:20261217T103829Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 11:17 - 11:38 (primo: TRENO 9391) (+1
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T101745Z
+DTEND:20261217T103828Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:17 - 11:38 (primo: TRENO 9391) (+1
  2 min)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 11:17:40 - 11:38:29\nTren
+ URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:17:45 - 11:38:28\nTren
  i coinvolti nella chiusura:\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI 
- CENTRALE) [Transito]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRAL
- E) [Transito]\n  - TRENO 9524 (SALERNO -> MILANO CENTRALE) (+12m) [Transit
- o]\n  - TRENO 9524 (SALERNO -> MILANO CENTRALE) (+12m) [Transito]\n  - TRE
- NO 9624 (ROMA TERMINI -> MILANO CENTRALE) [Transito]\n  - TRENO 9310 (NAPO
- LI CENTRALE -> TORINO PORTA NUOVA) (+3m) [Transito]\n  - TRENO 9310 (NAPOL
- I CENTRALE -> TORINO PORTA NUOVA) (+3m) [Transito]\n  - TRENO 9416 (ROMA T
- ERMINI -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 12 min\nA
- ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 8
-  treni: intervallo utile tra i passaggi (111s) inferiore alla soglia minim
- a di sgombero stradale (120s)
+ CENTRALE) [Transito]\n  - TRENO 9524 (SALERNO -> MILANO CENTRALE) (+12m) [
+ Transito]\n  - TRENO 9624 (ROMA TERMINI -> MILANO CENTRALE) [Transito]\n  
+ - TRENO 9310 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+3m) [Transito]\n  -
+  TRENO 9416 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo 
+ rilevato: 12 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 5 treni: intervallo utile tra i passaggi (111s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:12
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9635--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T104445Z
-DTEND:20261217T105407Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:44 - 11:54 (primo: TRENO 9635)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T104446Z
+DTEND:20261217T105406Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:44 - 11:54 (primo: TRENO 9635)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:44:45 - 11:54:07\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:44:46 - 11:54:06\nTren
  i coinvolti nella chiusura:\n  - TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) 
- [Transito]\n  - TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) [Transito]\n  - T
- RENO 8510 (ROMA TERMINI -> BOLZANO) [Transito]\n  - TRENO 8510 (ROMA TERMI
- NI -> BOLZANO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità 
- stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9619--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T105652Z
-DTEND:20261217T110258Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:56 - 12:02 (primo: TRENO 9619) (+4
-  min)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:56:52 - 12:02:58\nTren
- i coinvolti nella chiusura:\n  - TRENO 9619 (MILANO CENTRALE -> NAPOLI CEN
- TRALE) [Transito]\n  - TRENO 8503 (BRESCIA -> ROMA TERMINI) (+4m) [Transit
- o]\n  - TRENO 8503 (BRESCIA -> ROMA TERMINI) (+4m) [Transito]\nRitardo mas
- simo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9514--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T110459Z
-DTEND:20261217T112034Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:04 - 12:20 (primo: TRENO 9514)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:04:59 - 12:20:34\nTren
- i coinvolti nella chiusura:\n  - TRENO 9514 (TARANTO -> TORINO PORTA NUOVA
- ) [Transito]\n  - TRENO 9514 (TARANTO -> TORINO PORTA NUOVA) [Transito]\n 
-  - TRENO 9411 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\n  - TRENO 9628
-  (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 4 treni: intervallo utile tra i passaggi (10s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-588--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T112415Z
-DTEND:20261217T114100Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:24 - 12:41 (primo: IC 588) (+7 min
- )
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 12:24:15 - 12:41:00\nTren
- i coinvolti nella chiusura:\n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE)
- \n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE)\n  - TRENO 9311 (TORINO PO
- RTA NUOVA -> NAPOLI CENTRALE) (+7m) [Transito]\n  - TRENO 9311 (TORINO POR
- TA NUOVA -> NAPOLI CENTRALE) (+7m) [Transito]\n  - TRENO 9527 (MILANO CENT
- RALE -> SALERNO) [Transito]\n  - REG 4103 (FIRENZE SANTA MARIA NOVELLA -> 
- ORTE)\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota nor
- mativa/euristica: Chiusura continua per 6 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:7
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9630--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T114718Z
-DTEND:20261217T115248Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:47 - 12:52 (primo: TRENO 9630)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:47:18 - 12:52:48\nTren
- i coinvolti nella chiusura:\n  - TRENO 9630 (NAPOLI CENTRALE -> MILANO CEN
- TRALE) [Transito]\n  - TRENO 9630 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ [Transito]\n  - TRENO 8510 (ROMA TERMINI -> BOLZANO) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -599,15 +508,88 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9623--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
+UID:train-9619--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T105658Z
+DTEND:20261217T112036Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:56 - 12:20 (primo: TRENO 9619) (+4
+  min)
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
+ URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:56:58 - 12:20:36\nTren
+ i coinvolti nella chiusura:\n  - TRENO 9619 (MILANO CENTRALE -> NAPOLI CEN
+ TRALE) [Transito]\n  - TRENO 8503 (BRESCIA -> ROMA TERMINI) (+4m) [Transit
+ o]\n  - TRENO 9514 (TARANTO -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9
+ 411 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\n  - TRENO 9628 (NAPOLI C
+ ENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 4 min\nA
+ ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 5
+  treni: intervallo utile tra i passaggi (3s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-588--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
 SEQUENCE:1
-DTSTART:20261217T115652Z
-DTEND:20261217T120222Z
+DTSTART:20261217T112415Z
+DTEND:20261217T114100Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:24 - 12:41 (primo: IC 588) (+7 min
+ )
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
+ URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:24:15 - 12:41:00\nTren
+ i coinvolti nella chiusura:\n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE)
+ \n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+7m) [Transito]\
+ n  - TRENO 9527 (MILANO CENTRALE -> SALERNO) [Transito]\n  - REG 4103 (FIR
+ ENZE SANTA MARIA NOVELLA -> ORTE)\nRitardo massimo rilevato: 7 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9630--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T114719Z
+DTEND:20261217T115249Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9630 (NAPOLI CENTRALE -> MILANO CENTRALE) o
+ re 12:51
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 12:47:19 - 12:52:49\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9630 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (55% tratta ROMA TERMINI 
+ -> BOLOGNA C.LE/AV\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9623--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T115658Z
+DTEND:20261217T120228Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9623 (MILANO CENTRALE -> REGGIO DI CALABRIA
   CENTRALE) ore 13:01
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 12:56:52 - 13:02:22\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 12:56:58 - 13:02:28\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9623 (MILANO CENTRALE -> REGGIO DI CALABRIA CEN
  TRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
  8%\nNota normativa/euristica: Transito stimato senza fermata (44% tratta B
@@ -622,16 +604,38 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9532--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T120737Z
-DTEND:20261217T121307Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:07 - 13:13 (primo: TRENO 9532)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T120736Z
+DTEND:20261217T121306Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA
+ ) ore 13:11
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 13:07:36 - 13:13:06\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (64% tratta ROMA TIBUR
+ TINA -> FIRENZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9587--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T123305Z
+DTEND:20261217T124100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:33 - 13:41 (primo: TRENO 9587)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:07:37 - 13:13:07\nTren
- i coinvolti nella chiusura:\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO POR
- TA NUOVA) [Transito]\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOV
- A) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:33:05 - 13:41:00\nTren
+ i coinvolti nella chiusura:\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO 
+ DI CALABRIA CENTRALE) [Transito]\n  - REG 4077 (FIRENZE SANTA MARIA NOVELL
+ A -> FOLIGNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
  Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
  s)
@@ -644,131 +648,105 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9587--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T123259Z
-DTEND:20261217T124100Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:32 - 13:41 (primo: TRENO 9587)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:32:59 - 13:41:00\nTren
- i coinvolti nella chiusura:\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO 
- DI CALABRIA CENTRALE) [Transito]\n  - TRENO 9587 (TORINO PORTA NUOVA -> RE
- GGIO DI CALABRIA CENTRALE) [Transito]\n  - REG 4077 (FIRENZE SANTA MARIA N
- OVELLA -> FOLIGNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-9634--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T124905Z
-DTEND:20261217T130156Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:49 - 14:01 (primo: TRENO 9634)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T124906Z
+DTEND:20261217T130202Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:49 - 14:02 (primo: TRENO 9634)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:49:05 - 14:01:56\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:49:06 - 14:02:02\nTren
  i coinvolti nella chiusura:\n  - TRENO 9634 (NAPOLI CENTRALE -> MILANO CEN
- TRALE) [Transito]\n  - TRENO 9634 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\n  - TRENO 9627 (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (
- 111s) inferiore alla soglia minima di sgombero stradale (120s)
+ TRALE) [Transito]\n  - TRENO 9627 (MILANO CENTRALE -> NAPOLI CENTRALE) [Tr
+ ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
+ passaggi (115s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9415--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T130659Z
-DTEND:20261217T131328Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:06 - 14:13 (primo: TRENO 9415) (+3
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T130705Z
+DTEND:20261217T131330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:07 - 14:13 (primo: TRENO 9415) (+3
   min)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 14:06:59 - 14:13:28\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:07:05 - 14:13:30\nTren
  i coinvolti nella chiusura:\n  - TRENO 9415 (VENEZIA S.LUCIA -> ROMA TERMI
  NI) [Transito]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORT
- A NUOVA) (+3m) [Transito]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> 
- TORINO PORTA NUOVA) (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAff
- idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+ A NUOVA) (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9422--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T132814Z
-DTEND:20261217T133344Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:28 - 14:33 (primo: TRENO 9422)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:28:14 - 14:33:44\nTren
- i coinvolti nella chiusura:\n  - TRENO 9422 (NAPOLI CENTRALE -> VENEZIA S.
- LUCIA) [Transito]\n  - TRENO 9422 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Tr
- ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T132816Z
+DTEND:20261217T133346Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9422 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) o
+ re 14:32
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 14:28:16 - 14:33:46\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9422 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (65% tratta ROMA TERMINI 
+ -> FIRENZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9638--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T134838Z
-DTEND:20261217T135408Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:48 - 14:54 (primo: TRENO 9638)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:48:38 - 14:54:08\nTren
- i coinvolti nella chiusura:\n  - TRENO 9638 (NAPOLI CENTRALE -> MILANO CEN
- TRALE) [Transito]\n  - TRENO 9638 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T134840Z
+DTEND:20261217T135410Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9638 (NAPOLI CENTRALE -> MILANO CENTRALE) o
+ re 14:52
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 14:48:40 - 14:54:10\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9638 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (55% tratta ROMA TERMINI 
+ -> BOLOGNA C.LE/AV\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9631--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T135626Z
-DTEND:20261217T140156Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T135632Z
+DTEND:20261217T140202Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9631 (MILANO CENTRALE -> NAPOLI CENTRALE) o
  re 15:00
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 14:56:26 - 15:01:56\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 14:56:32 - 15:02:02\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9631 (MILANO CENTRALE -> NAPOLI CENTRALE) [Tran
  sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
  mativa/euristica: Transito stimato senza fermata (44% tratta BOLOGNA C.LE/
@@ -783,107 +761,105 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9540--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T140737Z
-DTEND:20261217T141320Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:07 - 15:13 (primo: TRENO 9540)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T140736Z
+DTEND:20261217T141328Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:07 - 15:13 (primo: TRENO 9540)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:07:37 - 15:13:20\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:07:36 - 15:13:28\nTren
  i coinvolti nella chiusura:\n  - TRENO 9540 (NAPOLI CENTRALE -> MILANO CEN
- TRALE) [Transito]\n  - TRENO 9540 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA CENTRALE) [
- Transito]\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA CENTRALE)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 4 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TRALE) [Transito]\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA C
+ ENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9633--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T141903Z
-DTEND:20261217T142433Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:19 - 15:24 (primo: TRENO 9633)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:19:03 - 15:24:33\nTren
- i coinvolti nella chiusura:\n  - TRENO 9633 (MILANO CENTRALE -> NAPOLI CEN
- TRALE) [Transito]\n  - TRENO 9633 (MILANO CENTRALE -> NAPOLI CENTRALE) [Tr
- ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T141919Z
+DTEND:20261217T142449Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9633 (MILANO CENTRALE -> NAPOLI CENTRALE) o
+ re 15:23
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 15:19:19 - 15:24:49\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9633 (MILANO CENTRALE -> NAPOLI CENTRALE) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (57% tratta MILANO ROGORE
+ DO -> ROMA TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8520--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T144816Z
-DTEND:20261217T145615Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:48 - 15:56 (primo: TRENO 8520) (+3
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T144815Z
+DTEND:20261217T145616Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:48 - 15:56 (primo: TRENO 8520) (+3
   min)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:48:16 - 15:56:15\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:48:15 - 15:56:16\nTren
  i coinvolti nella chiusura:\n  - TRENO 8520 (ROMA TERMINI -> BOLZANO) [Tra
  nsito]\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA)
-  (+3m) [Transito]\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO P
- ORTA NUOVA) (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+  (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9644--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T153103Z
-DTEND:20261217T153633Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:31 - 16:36 (primo: TRENO 9644)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:31:03 - 16:36:33\nTren
- i coinvolti nella chiusura:\n  - TRENO 9644 (ROMA TERMINI -> MILANO CENTRA
- LE) [Transito]\n  - TRENO 9644 (ROMA TERMINI -> MILANO CENTRALE) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T153106Z
+DTEND:20261217T153636Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9644 (ROMA TERMINI -> MILANO CENTRALE) ore 
+ 16:35
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 16:31:06 - 16:36:36\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9644 (ROMA TERMINI -> MILANO CENTRALE) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (44% tratta ROMA TERMINI -> 
+ MILANO ROGOREDO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9641--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T155534Z
-DTEND:20261217T160104Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T155540Z
+DTEND:20261217T160110Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) ore 16:5
  9
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 16:55:34 - 17:01:04\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 16:55:40 - 17:01:10\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
  euristica: Transito stimato senza fermata (44% tratta BOLOGNA C.LE/AV -> R
@@ -898,14 +874,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9588--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T160737Z
-DTEND:20261217T161307Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T160736Z
+DTEND:20261217T161306Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO
   PORTA NUOVA) ore 17:11
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 17:07:37 - 17:13:07\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 17:07:36 - 17:13:06\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO POR
  TA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima
  : 78%\nNota normativa/euristica: Transito stimato senza fermata (64% tratt
@@ -921,114 +897,108 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9643--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T162626Z
-DTEND:20261217T164128Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 17:26 - 17:41 (primo: TRENO 9643)
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T162632Z
+DTEND:20261217T164126Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:26 - 17:41 (primo: TRENO 9643)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 17:26:26 - 17:41:28\nTren
+ URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 17:26:32 - 17:41:26\nTren
  i coinvolti nella chiusura:\n  - TRENO 9643 (MILANO CENTRALE -> NAPOLI CEN
  TRALE) [Transito]\n  - TRENO 9547 (MILANO CENTRALE -> TARANTO) [Transito]\
- n  - TRENO 9547 (MILANO CENTRALE -> TARANTO) [Transito]\n  - TRENO 9428 (N
- APOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - REG 4081 (FIRENZE SANTA
-  MARIA NOVELLA -> FOLIGNO)\n  - TRENO 9480 (ROMA TERMINI -> TRIESTE CENTRA
- LE) [Transito]\n  - TRENO 9480 (ROMA TERMINI -> TRIESTE CENTRALE) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 7 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ n  - TRENO 9428 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - REG 4
+ 081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\n  - TRENO 9480 (ROMA TERMINI
+  -> TRIESTE CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9650--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T170103Z
-DTEND:20261217T171435Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:01 - 18:14 (primo: TRENO 9650)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T170106Z
+DTEND:20261217T171443Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:01 - 18:14 (primo: TRENO 9650)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:01:03 - 18:14:35\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 18:01:06 - 18:14:43\nTren
  i coinvolti nella chiusura:\n  - TRENO 9650 (ROMA TERMINI -> MILANO CENTRA
  LE) [Transito]\n  - TRENO 9552 (SALERNO -> TORINO PORTA NUOVA) [Transito]\
- n  - TRENO 9552 (SALERNO -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9427
-  (VENEZIA S.LUCIA -> SALERNO) [Transito]\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
-  4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
- a di sgombero stradale (120s)
+ n  - TRENO 9427 (VENEZIA S.LUCIA -> SALERNO) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9652--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T171718Z
-DTEND:20261217T173839Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 18:17 - 18:38 (primo: TRENO 9652)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T171719Z
+DTEND:20261217T173847Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 18:17 - 18:38 (primo: TRENO 9652)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 10 TRENI\nChiusura sbarre stimata: 18:17:18 - 18:38:39\nTre
- ni coinvolti nella chiusura:\n  - TRENO 9652 (NAPOLI CENTRALE -> MILANO CE
- NTRALE) [Transito]\n  - TRENO 9652 (NAPOLI CENTRALE -> MILANO CENTRALE) [T
- ransito]\n  - TRENO 9430 (NAPOLI CENTRALE -> GORIZIA CENTRALE) [Transito]\
- n  - TRENO 9430 (NAPOLI CENTRALE -> GORIZIA CENTRALE) [Transito]\n  - TREN
- O 9647 (MILANO CENTRALE -> FOGGIA) [Transito]\n  - TRENO 9647 (MILANO CENT
- RALE -> FOGGIA) [Transito]\n  - IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE
- )\n  - IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE)\n  - IC 597 (MILANO CEN
- TRALE -> SALERNO)\n  - TRENO 9551 (MILANO CENTRALE -> SALERNO) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 10 treni: intervallo utile tra i passagg
- i (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ URA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 18:17:19 - 18:38:47\nTren
+ i coinvolti nella chiusura:\n  - TRENO 9652 (NAPOLI CENTRALE -> MILANO CEN
+ TRALE) [Transito]\n  - TRENO 9430 (NAPOLI CENTRALE -> GORIZIA CENTRALE) [T
+ ransito]\n  - TRENO 9647 (MILANO CENTRALE -> FOGGIA) [Transito]\n  - IC 59
+ 6 (NAPOLI CENTRALE -> MILANO CENTRALE)\n  - IC 597 (MILANO CENTRALE -> SAL
+ ERNO)\n  - TRENO 9551 (MILANO CENTRALE -> SALERNO) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9658--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T174504Z
-DTEND:20261217T175034Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:45 - 18:50 (primo: TRENO 9658)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:45:04 - 18:50:34\nTren
- i coinvolti nella chiusura:\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE -
- > MILANO CENTRALE) [Transito]\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE
-  -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T174506Z
+DTEND:20261217T175036Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9658 (REGGIO DI CALABRIA CENTRALE -> MILANO
+  CENTRALE) ore 18:49
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 18:45:06 - 18:50:36\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE -> MILANO CEN
+ TRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Transito stimato senza fermata (55% tratta R
+ OMA TERMINI -> BOLOGNA C.LE/AV\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8525--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T175309Z
-DTEND:20261217T175839Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T175317Z
+DTEND:20261217T175847Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8525 (BOLZANO -> NAPOLI CENTRALE) ore 18:57
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 18:53:09 - 18:58:39\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 18:53:17 - 18:58:47\nTreni coinvolti 
  nella chiusura:\n  - TRENO 8525 (BOLZANO -> NAPOLI CENTRALE) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Transito stimato senza fermata (31% tratta FIRENZE SANTA MARIA N
@@ -1043,13 +1013,13 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9325--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:1
-DTSTART:20261217T181759Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:2
+DTSTART:20261217T181805Z
 DTEND:20261217T182900Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:17 - 19:29 (primo: TRENO 9325)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:18 - 19:29 (primo: TRENO 9325)
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:17:59 - 19:29:00\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:18:05 - 19:29:00\nTren
  i coinvolti nella chiusura:\n  - TRENO 9325 (TORINO PORTA NUOVA -> NAPOLI 
  CENTRALE) [Transito]\n  - TRENO 9326 (ROMA TERMINI -> TORINO PORTA NUOVA) 
  [Transito]\n  - IC 594 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo massimo
@@ -1066,14 +1036,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9662--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T184745Z
-DTEND:20261217T185315Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T184746Z
+DTEND:20261217T185316Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9662 (NAPOLI CENTRALE -> MILANO CENTRALE) o
  re 19:52
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 19:47:45 - 19:53:15\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 19:47:46 - 19:53:16\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9662 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tran
  sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
  mativa/euristica: Transito stimato senza fermata (55% tratta ROMA TERMINI 
@@ -1088,198 +1058,165 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9653--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T185652Z
-DTEND:20261217T190222Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:56 - 20:02 (primo: TRENO 9653)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:56:52 - 20:02:22\nTren
- i coinvolti nella chiusura:\n  - TRENO 9653 (MILANO CENTRALE -> SALERNO) [
- Transito]\n  - TRENO 9653 (MILANO CENTRALE -> SALERNO) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9560--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T190716Z
-DTEND:20261217T191246Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:07 - 20:12 (primo: TRENO 9560)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:07:16 - 20:12:46\nTren
- i coinvolti nella chiusura:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Tr
- ansito]\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9328--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T192259Z
-DTEND:20261217T193746Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 20:22 - 20:37 (primo: TRENO 9328)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 20:22:59 - 20:37:46\nTren
- i coinvolti nella chiusura:\n  - TRENO 9328 (ROMA TERMINI -> MANTOVA) [Tra
- nsito]\n  - TRENO 9328 (ROMA TERMINI -> MANTOVA) [Transito]\n  - TRENO 965
- 7 (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\n  - TRENO 9434 (NAPOLI 
- CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 9434 (NAPOLI CENTRALE -
- > VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9668--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T194718Z
-DTEND:20261217T195710Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:47 - 20:57 (primo: TRENO 9668)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:47:18 - 20:57:10\nTren
- i coinvolti nella chiusura:\n  - TRENO 9668 (NAPOLI CENTRALE -> MILANO CEN
- TRALE) [Transito]\n  - TRENO 9668 (NAPOLI CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\n  - TRENO 9330 (ROMA TERMINI -> MILANO CENTRALE) [Transito]\n  - 
- TRENO 8529 (BOLZANO -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9437--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T210919Z
-DTEND:20261217T212142Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:09 - 22:21 (primo: TRENO 9437)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 22:09:19 - 22:21:42\nTren
- i coinvolti nella chiusura:\n  - TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMI
- NI) [Transito]\n  - TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito
- ]\n  - TRENO 9681 (MILANO CENTRALE -> ROMA TERMINI) [Transito]\n  - TRENO 
- 9681 (MILANO CENTRALE -> ROMA TERMINI) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-599--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T214515Z
-DTEND:20261217T215000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:45 - 22:50 (primo: IC 599)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:45:15 - 22:50:00\nTren
- i coinvolti nella chiusura:\n  - IC 599 (MILANO CENTRALE -> TERNI)\n  - IC
-  599 (MILANO CENTRALE -> TERNI)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18795--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T221230Z
-DTEND:20261217T221700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:12 - 23:17 (primo: REG 18795)
-DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:12:30 - 23:17:00\nTren
- i coinvolti nella chiusura:\n  - REG 18795 (FIRENZE SANTA MARIA NOVELLA ->
-  CHIUSI-CHIANCIANO TERME)\n  - REG 18795 (FIRENZE SANTA MARIA NOVELLA -> C
- HIUSI-CHIANCIANO TERME)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
-LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-774--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T232606Z
-DTEND:20261217T233036Z
-SUMMARY:[TRANSITO VELOCE] ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) ore 00
- :29
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T185658Z
+DTEND:20261217T190228Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9653 (MILANO CENTRALE -> SALERNO) ore 20:01
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 00:26:06 - 00:30:36\nTreni coinvolti 
- nella chiusura:\n  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (44% tratta ROMA TERMINI -> BO
- LOGNA CENTRALE\; pedale annuncio fisso Vmax)
+ ITO VELOCE\nChiusura sbarre stimata: 19:56:58 - 20:02:28\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9653 (MILANO CENTRALE -> SALERNO) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (44% tratta BOLOGNA C.LE/AV -> RO
+ MA TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:ICN
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9560--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T190715Z
+DTEND:20261217T191245Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9560 (LECCE -> MILANO CENTRALE) ore 20:11
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 20:07:15 - 20:12:45\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (64% tratta ROMA TIBURTINA -> FIREN
+ ZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9328--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T192258Z
+DTEND:20261217T193745Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:22 - 20:37 (primo: TRENO 9328)
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:22:58 - 20:37:45\nTren
+ i coinvolti nella chiusura:\n  - TRENO 9328 (ROMA TERMINI -> MANTOVA) [Tra
+ nsito]\n  - TRENO 9657 (MILANO CENTRALE -> NAPOLI CENTRALE) [Transito]\n  
+ - TRENO 9434 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 3 treni: intervallo utile tra i passaggi (39s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9668--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T194719Z
+DTEND:20261217T195715Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:47 - 20:57 (primo: TRENO 9668)
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:47:19 - 20:57:15\nTren
+ i coinvolti nella chiusura:\n  - TRENO 9668 (NAPOLI CENTRALE -> MILANO CEN
+ TRALE) [Transito]\n  - TRENO 9330 (ROMA TERMINI -> MILANO CENTRALE) [Trans
+ ito]\n  - TRENO 8529 (BOLZANO -> ROMA TERMINI) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9437--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T210925Z
+DTEND:20261217T212200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:09 - 22:22 (primo: TRENO 9437)
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:09:25 - 22:22:00\nTren
+ i coinvolti nella chiusura:\n  - TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMI
+ NI) [Transito]\n  - TRENO 9681 (MILANO CENTRALE -> ROMA TERMINI) [Transito
+ ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
+ gi (94s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-599--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T214515Z
+DTEND:20261217T215000Z
+SUMMARY:[FERMATA] IC 599 (MILANO CENTRALE -> TERNI) ore 22:49
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 22:45:15 - 22:50:00\nTreni coinvolti nella ch
+ iusura:\n  - IC 599 (MILANO CENTRALE -> TERNI)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18795--20261216-S06922@pl-tracker.local
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T221230Z
+DTEND:20261217T221700Z
+SUMMARY:[FERMATA] REG 18795 (FIRENZE SANTA MARIA NOVELLA -> CHIUSI-CHIANCIA
+ NO TERME) ore 23:16
+DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 23:12:30 - 23:17:00\nTreni coinvolti nella ch
+ iusura:\n  - REG 18795 (FIRENZE SANTA MARIA NOVELLA -> CHIUSI-CHIANCIANO T
+ ERME)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
+ mativa/euristica: Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione TERONTOLA CORTONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-774--20261216-S06922@pl-tracker.local
-DTSTAMP:20261217T092508Z
-SEQUENCE:0
-DTSTART:20261217T233410Z
-DTEND:20261217T233840Z
+DTSTAMP:20261217T155848Z
+SEQUENCE:1
+DTSTART:20261217T233411Z
+DTEND:20261217T233841Z
 SUMMARY:[TRANSITO VELOCE] ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) ore 00
  :37
 DESCRIPTION:Stazione/PL: TERONTOLA CORTONA (S06922)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 00:34:10 - 00:38:40\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 00:34:11 - 00:38:41\nTreni coinvolti 
  nella chiusura:\n  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
  a/euristica: Transito stimato senza fermata (46% tratta ROMA TERMINI -> BO
