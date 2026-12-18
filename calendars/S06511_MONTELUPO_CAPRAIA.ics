@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:5352cd926335c9be10766c2ed73bb874287ab25ca7bcc4fdbb914f4c6f5c
- a3a1
+X-CONTENT-HASH:29530e5764a83dfdb04fc5b43b1629b0ef6d7d8f0f8d5dc68c495b454f17
+ 982b
 BEGIN:VEVENT
 UID:train-18251--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T000430Z
 DTEND:20261218T000900Z
 SUMMARY:[FERMATA] REG 18251 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) 
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18253--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T035830Z
 DTEND:20261218T040400Z
 SUMMARY:[FERMATA] REG 18253 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRAL
@@ -55,19 +55,40 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18255--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T044408Z
-DTEND:20261218T044938Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:44 - 05:49 (primo: REG 18255)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T044421Z
+DTEND:20261218T044951Z
+SUMMARY:[TRANSITO VELOCE] REG 18255 (FIRENZE SANTA MARIA NOVELLA -> PIOMBIN
+ O MARITTIMA) ore 05:48
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 05:44:21 - 05:49:51\nTreni coinvolti 
+ nella chiusura:\n  - REG 18255 (FIRENZE SANTA MARIA NOVELLA -> PIOMBINO MA
+ RITTIMA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Transito stimato senza fermata (70% tratta
+  FIRENZE RIFREDI -> LASTRA A SIGNA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18201--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T053029Z
+DTEND:20261218T053700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:30 - 06:37 (primo: REG 18201)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:44:08 - 05:49:38\nTren
- i coinvolti nella chiusura:\n  - REG 18255 (FIRENZE SANTA MARIA NOVELLA ->
-  PIOMBINO MARITTIMA) [Transito]\n  - REG 18255 (FIRENZE SANTA MARIA NOVELL
- A -> PIOMBINO MARITTIMA) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:30:29 - 06:37:00\nTren
+ i coinvolti nella chiusura:\n  - REG 18201 (FIRENZE SANTA MARIA NOVELLA ->
+  SIENA) [Transito]\n  - REG 18355 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZI
+ A CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -77,32 +98,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18201--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T053017Z
-DTEND:20261218T053700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:30 - 06:37 (primo: REG 18201)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 06:30:17 - 06:37:00\nTren
- i coinvolti nella chiusura:\n  - REG 18201 (FIRENZE SANTA MARIA NOVELLA ->
-  SIENA) [Transito]\n  - REG 18201 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [
- Transito]\n  - REG 18355 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRAL
- E)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 3 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18391--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T053930Z
 DTEND:20261218T054400Z
 SUMMARY:[FERMATA] REG 18391 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVE
@@ -122,142 +120,153 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18263--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T060134Z
-DTEND:20261218T060851Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:01 - 07:08 (primo: REG 18263) (+2 
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T060129Z
+DTEND:20261218T060900Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:01 - 07:09 (primo: REG 18263) (+2 
  min)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 07:01:34 - 07:08:51\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:01:29 - 07:09:00\nTren
  i coinvolti nella chiusura:\n  - REG 18263 (FIRENZE SANTA MARIA NOVELLA ->
   LIVORNO CENTRALE) [Transito]\n  - REG 18261 (FIRENZE SANTA MARIA NOVELLA 
- -> EMPOLI) (+2m)\n  - REG 18261 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI) (+
- 2m)\n  - REG 18260 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOVELLA) (+2m)
-  [Transito]\n  - REG 18260 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOVELL
- A) (+2m) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+ -> EMPOLI) (+2m)\n  - REG 18260 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA N
+ OVELLA) (+2m) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18264--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T063316Z
-DTEND:20261218T063846Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:33 - 07:38 (primo: REG 18264) (+2 
- min)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:33:16 - 07:38:46\nTren
- i coinvolti nella chiusura:\n  - REG 18264 (PISA CENTRALE -> FIRENZE SANTA
-  MARIA NOVELLA) (+2m) [Transito]\n  - REG 18264 (PISA CENTRALE -> FIRENZE 
- SANTA MARIA NOVELLA) (+2m) [Transito]\nRitardo massimo rilevato: 2 min\nAf
- fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T063306Z
+DTEND:20261218T063836Z
+SUMMARY:[TRANSITO VELOCE] REG 18264 (PISA CENTRALE -> FIRENZE SANTA MARIA N
+ OVELLA) ore 07:37 (+2 min)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 07:33:06 - 07:38:36\nTreni coinvolti 
+ nella chiusura:\n  - REG 18264 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
+ LA) (+2m) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima
+ : 78%\nNota normativa/euristica: Transito stimato senza fermata (36% tratt
+ a EMPOLI -> SIGNA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18266--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T065030Z
 DTEND:20261218T065530Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:50 - 07:55 (primo: REG 18266) (+7 
- min)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:50:30 - 07:55:30\nTren
- i coinvolti nella chiusura:\n  - REG 18266 (PISA CENTRALE -> FIRENZE SANTA
-  MARIA NOVELLA) (+7m)\n  - REG 18266 (PISA CENTRALE -> FIRENZE SANTA MARIA
-  NOVELLA) (+7m)\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 99%
- \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
+SUMMARY:[FERMATA] REG 18266 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) 
+ ore 07:54 (+7 min)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 07:50:30 - 07:55:30\nTreni coinvolti nella ch
+ iusura:\n  - REG 18266 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) (+7m
+ )\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 99%\nNota normati
+ va/euristica: Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18275--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T070430Z
-DTEND:20261218T072027Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:04 - 08:20 (primo: REG 18275) (+2 
+DTEND:20261218T072017Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:04 - 08:20 (primo: REG 18275) (+2 
  min)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:04:30 - 08:20:27\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:04:30 - 08:20:17\nTren
  i coinvolti nella chiusura:\n  - REG 18275 (FIRENZE SANTA MARIA NOVELLA ->
   PISA CENTRALE)\n  - REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) (+
- 2m) [Transito]\n  - REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) (+2
- m) [Transito]\n  - REG 18425 (BORGO VAL DI TARO -> FIRENZE SANTA MARIA NOV
- ELLA) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+ 2m) [Transito]\n  - REG 18425 (BORGO VAL DI TARO -> FIRENZE SANTA MARIA NO
+ VELLA) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18277--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T074230Z
-DTEND:20261218T074730Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:42 - 08:47 (primo: REG 18277) (+9 
- min)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:42:30 - 08:47:30\nTren
- i coinvolti nella chiusura:\n  - REG 18277 (FIRENZE SANTA MARIA NOVELLA ->
-  PISA CENTRALE) (+9m)\n  - REG 18277 (FIRENZE SANTA MARIA NOVELLA -> PISA 
- CENTRALE) (+9m)\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 99%
- \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T072253Z
+DTEND:20261218T072823Z
+SUMMARY:[TRANSITO VELOCE] REG 18277 (FIRENZE SANTA MARIA NOVELLA -> PISA CE
+ NTRALE) ore 08:27 (+5 min)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 08:22:53 - 08:28:23\nTreni coinvolti 
+ nella chiusura:\n  - REG 18277 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
+ LE) (+5m) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima
+ : 78%\nNota normativa/euristica: Transito stimato senza fermata (60% tratt
+ a FIRENZE RIFREDI -> SIGNA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18277--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T074230Z
+DTEND:20261218T074730Z
+SUMMARY:[FERMATA] REG 18277 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) 
+ ore 08:46 (+9 min)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 08:42:30 - 08:47:30\nTreni coinvolti nella ch
+ iusura:\n  - REG 18277 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) (+9m
+ )\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 99%\nNota normati
+ va/euristica: Rilevamento reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4021--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T093617Z
-DTEND:20261218T094147Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T093629Z
+DTEND:20261218T094159Z
 SUMMARY:[TRANSITO VELOCE] REG 4021 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO 
  CENTRALE) ore 10:40
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 10:36:17 - 10:41:47\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 10:36:29 - 10:41:59\nTreni coinvolti 
  nella chiusura:\n  - REG 4021 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENT
  RALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Transito stimato senza fermata (69% tratta FI
+ %\nNota normativa/euristica: Transito stimato senza fermata (70% tratta FI
  RENZE RIFREDI -> LASTRA A SIGNA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
@@ -269,86 +278,156 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18365--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T100134Z
-DTEND:20261218T100704Z
-SUMMARY:[TRANSITO VELOCE] REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZ
- IA CENTRALE) ore 11:05
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 11:01:34 - 11:07:04\nTreni coinvolti 
- nella chiusura:\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
- ENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Transito stimato senza fermata (60% tratta
-  FIRENZE RIFREDI -> SIGNA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T100129Z
+DTEND:20261218T101753Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:01 - 11:17 (primo: REG 18365) (+1 
+ min)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:01:29 - 11:17:53\nTren
+ i coinvolti nella chiusura:\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA ->
+  LA SPEZIA CENTRALE) [Transito]\n  - REG 4026 (LIVORNO CENTRALE -> FIRENZE
+  SANTA MARIA NOVELLA) [Transito]\n  - REG 4026 (LIVORNO CENTRALE -> FIRENZ
+ E SANTA MARIA NOVELLA) [Transito]\n  - REG 4023 (FIRENZE SANTA MARIA NOVEL
+ LA -> LIVORNO CENTRALE) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\
+ nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
+  4 treni: intervallo utile tra i passaggi (54s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18209--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T102930Z
-DTEND:20261218T104338Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:29 - 11:43 (primo: REG 18209) (+3 
+DTEND:20261218T104351Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:29 - 11:43 (primo: REG 18209) (+3 
  min)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:29:30 - 11:43:38\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:29:30 - 11:43:51\nTren
  i coinvolti nella chiusura:\n  - REG 18209 (FIRENZE SANTA MARIA NOVELLA ->
-  SIENA) (+3m)\n  - REG 18209 (FIRENZE SANTA MARIA NOVELLA -> SIENA) (+3m)\
- n  - REG 18409 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA) [Transito]\n  - 
- REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) [Transito]\n  - REG 402
- 7 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) [Transito]\nRitardo massimo ri
- levato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
- a continua per 5 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+  SIENA) (+3m)\n  - REG 18409 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA) [T
+ ransito]\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) [Transito
+ ]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 3 treni: intervallo utile tra i passag
+ gi (42s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18289--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
+UID:train-18367--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:2
-DTSTART:20261218T110230Z
+DTSTART:20261218T110129Z
 DTEND:20261218T110700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:02 - 12:07 (primo: REG 18289)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:01 - 12:07 (primo: REG 18367)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:02:30 - 12:07:00\nTren
- i coinvolti nella chiusura:\n  - REG 18289 (FIRENZE SANTA MARIA NOVELLA ->
-  LIVORNO CENTRALE)\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARI
- A NOVELLA)\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA NOVELL
- A)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normat
- iva/euristica: Chiusura continua per 3 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:01:29 - 12:07:00\nTren
+ i coinvolti nella chiusura:\n  - REG 18367 (FIRENZE SANTA MARIA NOVELLA ->
+  LA SPEZIA CENTRALE) [Transito]\n  - REG 18289 (FIRENZE SANTA MARIA NOVELL
+ A -> LIVORNO CENTRALE)\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SANTA 
+ MARIA NOVELLA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Chiusura continua per 3 treni: intervallo utile
+  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18211--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T112630Z
+DTEND:20261218T113739Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:26 - 12:37 (primo: REG 18211)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:26:30 - 12:37:39\nTren
+ i coinvolti nella chiusura:\n  - REG 18211 (FIRENZE SANTA MARIA NOVELLA ->
+  SIENA)\n  - REG 18288 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Tra
+ nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (69s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18291--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T114030Z
+DTEND:20261218T114500Z
+SUMMARY:[FERMATA] REG 18291 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI) ore 12:
+ 44
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 12:40:30 - 12:45:00\nTreni coinvolti nella ch
+ iusura:\n  - REG 18291 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18367--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
+UID:train-18290--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T115030Z
+DTEND:20261218T115600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:50 - 12:56 (primo: REG 18290) (+2 
+ min)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:50:30 - 12:56:00\nTren
+ i coinvolti nella chiusura:\n  - REG 18290 (PISA CENTRALE -> FIRENZE SANTA
+  MARIA NOVELLA) (+2m)\n  - REG 18290 (PISA CENTRALE -> FIRENZE SANTA MARIA
+  NOVELLA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%
+ \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18371--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:1
-DTSTART:20261218T111555Z
-DTEND:20261218T112125Z
-SUMMARY:[TRANSITO VELOCE] REG 18367 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZ
- IA CENTRALE) ore 12:20
+DTSTART:20261218T121555Z
+DTEND:20261218T122125Z
+SUMMARY:[TRANSITO VELOCE] REG 18371 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZ
+ IA CENTRALE) ore 13:20
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 12:15:55 - 12:21:25\nTreni coinvolti 
- nella chiusura:\n  - REG 18367 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
+ ITO VELOCE\nChiusura sbarre stimata: 13:15:55 - 13:21:25\nTreni coinvolti 
+ nella chiusura:\n  - REG 18371 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
  ENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
   78%\nNota normativa/euristica: Transito stimato senza fermata (61% tratta
   SIGNA -> EMPOLI\; pedale annuncio fisso Vmax)
@@ -361,60 +440,16 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18211--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T112630Z
-DTEND:20261218T113750Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:26 - 12:37 (primo: REG 18211)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:26:30 - 12:37:50\nTren
- i coinvolti nella chiusura:\n  - REG 18211 (FIRENZE SANTA MARIA NOVELLA ->
-  SIENA)\n  - REG 18288 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Tra
- nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
- assaggi (80s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18291--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T114030Z
-DTEND:20261218T114500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:40 - 12:45 (primo: REG 18291)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:40:30 - 12:45:00\nTren
- i coinvolti nella chiusura:\n  - REG 18291 (FIRENZE SANTA MARIA NOVELLA ->
-  EMPOLI)\n  - REG 18291 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18290--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T114830Z
-DTEND:20261218T115300Z
-SUMMARY:[FERMATA] REG 18290 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) 
- ore 12:52
+UID:train-18293--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T123930Z
+DTEND:20261218T124400Z
+SUMMARY:[FERMATA] REG 18293 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) 
+ ore 13:43
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: FERMA
- TA\nChiusura sbarre stimata: 12:48:30 - 12:53:00\nTreni coinvolti nella ch
- iusura:\n  - REG 18290 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\nRit
+ TA\nChiusura sbarre stimata: 13:39:30 - 13:44:00\nTreni coinvolti nella ch
+ iusura:\n  - REG 18293 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)\nRit
  ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
  istica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
@@ -426,64 +461,42 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18371--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T121555Z
-DTEND:20261218T122125Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:15 - 13:21 (primo: REG 18371)
+UID:train-4035--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T133821Z
+DTEND:20261218T134351Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:38 - 14:43 (primo: REG 4035)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:15:55 - 13:21:25\nTren
- i coinvolti nella chiusura:\n  - REG 18371 (FIRENZE SANTA MARIA NOVELLA ->
-  LA SPEZIA CENTRALE) [Transito]\n  - REG 18371 (FIRENZE SANTA MARIA NOVELL
- A -> LA SPEZIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:38:21 - 14:43:51\nTren
+ i coinvolti nella chiusura:\n  - REG 4035 (FIRENZE SANTA MARIA NOVELLA -> 
+ LIVORNO CENTRALE) [Transito]\n  - REG 4035 (FIRENZE SANTA MARIA NOVELLA ->
+  LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: -1 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18293--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T123930Z
-DTEND:20261218T124400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:39 - 13:44 (primo: REG 18293)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:39:30 - 13:44:00\nTren
- i coinvolti nella chiusura:\n  - REG 18293 (FIRENZE SANTA MARIA NOVELLA ->
-  PISA CENTRALE)\n  - REG 18293 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
- LE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4035--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
+UID:train-4039--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:1
-DTSTART:20261218T133617Z
-DTEND:20261218T134147Z
-SUMMARY:[TRANSITO VELOCE] REG 4035 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO 
- CENTRALE) ore 14:40
+DTSTART:20261218T143629Z
+DTEND:20261218T144159Z
+SUMMARY:[TRANSITO VELOCE] REG 4039 (FIRENZE SANTA MARIA NOVELLA -> ORBETELL
+ O-MONTE ARGENTARIO) ore 15:40
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 14:36:17 - 14:41:47\nTreni coinvolti 
- nella chiusura:\n  - REG 4035 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENT
- RALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Transito stimato senza fermata (69% tratta FI
- RENZE RIFREDI -> LASTRA A SIGNA\; pedale annuncio fisso Vmax)
+ ITO VELOCE\nChiusura sbarre stimata: 15:36:29 - 15:41:59\nTreni coinvolti 
+ nella chiusura:\n  - REG 4039 (FIRENZE SANTA MARIA NOVELLA -> ORBETELLO-MO
+ NTE ARGENTARIO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Transito stimato senza fermata (70%
+  tratta FIRENZE RIFREDI -> LASTRA A SIGNA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -493,37 +506,14 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4039--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T143617Z
-DTEND:20261218T144147Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:36 - 15:41 (primo: REG 4039)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:36:17 - 15:41:47\nTren
- i coinvolti nella chiusura:\n  - REG 4039 (FIRENZE SANTA MARIA NOVELLA -> 
- ORBETELLO-MONTE ARGENTARIO) [Transito]\n  - REG 4039 (FIRENZE SANTA MARIA 
- NOVELLA -> ORBETELLO-MONTE ARGENTARIO) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18381--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T150134Z
-DTEND:20261218T150919Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T150129Z
+DTEND:20261218T150929Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:01 - 16:09 (primo: REG 18381)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:01:34 - 16:09:19\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:01:29 - 16:09:29\nTren
  i coinvolti nella chiusura:\n  - REG 18381 (FIRENZE SANTA MARIA NOVELLA ->
   LA SPEZIA CENTRALE) [Transito]\n  - REG 4042 (LIVORNO CENTRALE -> FIRENZE
   SANTA MARIA NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
@@ -539,83 +529,59 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18381--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T151555Z
-DTEND:20261218T152125Z
-SUMMARY:[TRANSITO VELOCE] REG 18381 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZ
- IA CENTRALE) ore 16:20
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 16:15:55 - 16:21:25\nTreni coinvolti 
- nella chiusura:\n  - REG 18381 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
- ENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Transito stimato senza fermata (61% tratta
-  SIGNA -> EMPOLI\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18221--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T152630Z
-DTEND:20261218T154147Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 16:26 - 16:41 (primo: REG 18221)
+DTEND:20261218T154159Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:26 - 16:41 (primo: REG 18221)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 16:26:30 - 16:41:47\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:26:30 - 16:41:59\nTren
  i coinvolti nella chiusura:\n  - REG 18221 (FIRENZE SANTA MARIA NOVELLA ->
-  SIENA)\n  - REG 18221 (FIRENZE SANTA MARIA NOVELLA -> SIENA)\n  - REG 184
- 15 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transito]\n  - REG
-  18415 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transito]\n  -
-  REG 4043 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRALE) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 5 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+  SIENA)\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)
+  [Transito]\n  - REG 4043 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRALE
+ ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Chiusura continua per 3 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18308--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T154830Z
 DTEND:20261218T155300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:48 - 16:53 (primo: REG 18308)
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:48:30 - 16:53:00\nTren
- i coinvolti nella chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARI
- A NOVELLA)\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 1
+ 6:52
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 16:48:30 - 16:53:00\nTreni coinvolti nella ch
+ iusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristic
+ a: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18387--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T160134Z
-DTEND:20261218T160919Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T160129Z
+DTEND:20261218T160929Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:01 - 17:09 (primo: REG 18387)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:01:34 - 17:09:19\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:01:29 - 17:09:29\nTren
  i coinvolti nella chiusura:\n  - REG 18387 (FIRENZE SANTA MARIA NOVELLA ->
   BORGO VAL DI TARO) [Transito]\n  - REG 4044 (LIVORNO CENTRALE -> FIRENZE 
  SANTA MARIA NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
@@ -631,58 +597,132 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18387--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T161631Z
-DTEND:20261218T162201Z
-SUMMARY:[TRANSITO VELOCE] REG 18387 (FIRENZE SANTA MARIA NOVELLA -> BORGO V
- AL DI TARO) ore 17:20
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 17:16:31 - 17:22:01\nTreni coinvolti 
- nella chiusura:\n  - REG 18387 (FIRENZE SANTA MARIA NOVELLA -> BORGO VAL D
- I TARO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Transito stimato senza fermata (61% tratta 
- SIGNA -> EMPOLI\; pedale annuncio fisso Vmax)
+UID:train-4045--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T161545Z
+DTEND:20261218T162115Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:15 - 17:21 (primo: REG 4045) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:15:45 - 17:21:15\nTren
+ i coinvolti nella chiusura:\n  - REG 4045 (FIRENZE SANTA MARIA NOVELLA -> 
+ LIVORNO CENTRALE) (+6m) [Transito]\n  - REG 4045 (FIRENZE SANTA MARIA NOVE
+ LLA -> LIVORNO CENTRALE) (+6m) [Transito]\nRitardo massimo rilevato: 6 min
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18399--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T163220Z
-DTEND:20261218T163750Z
-SUMMARY:[TRANSITO VELOCE] REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MA
- RIA NOVELLA) ore 17:36
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 17:32:20 - 17:37:50\nTreni coinvolti 
- nella chiusura:\n  - REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA 
- NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Transito stimato senza fermata (37% tratta
-  EMPOLI -> SIGNA\; pedale annuncio fisso Vmax)
+UID:train-18223--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T162730Z
+DTEND:20261218T163739Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:27 - 17:37 (primo: REG 18223) (+1 
+ min)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:27:30 - 17:37:39\nTren
+ i coinvolti nella chiusura:\n  - REG 18223 (FIRENZE SANTA MARIA NOVELLA ->
+  SIENA) (+1m)\n  - REG 18223 (FIRENZE SANTA MARIA NOVELLA -> SIENA) (+1m)\
+ n  - REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transi
+ to]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 3 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18312--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T170930Z
+DTEND:20261218T171400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:09 - 18:14 (primo: REG 18312)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:09:30 - 18:14:00\nTren
+ i coinvolti nella chiusura:\n  - REG 18312 (EMPOLI -> FIRENZE SANTA MARIA 
+ NOVELLA)\n  - REG 18312 (EMPOLI -> FIRENZE SANTA MARIA NOVELLA)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18225--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T172630Z
+DTEND:20261218T173100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:26 - 18:31 (primo: REG 18225)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:26:30 - 18:31:00\nTren
+ i coinvolti nella chiusura:\n  - REG 18225 (FIRENZE SANTA MARIA NOVELLA ->
+  SIENA)\n  - REG 18225 (FIRENZE SANTA MARIA NOVELLA -> SIENA)\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18401--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T173609Z
+DTEND:20261218T174600Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:36 - 18:46 (primo: REG 18401) (+4 
+ min)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:36:09 - 18:46:00\nTren
+ i coinvolti nella chiusura:\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE 
+ SANTA MARIA NOVELLA) (+4m) [Transito]\n  - REG 18401 (LA SPEZIA CENTRALE -
+ > FIRENZE SANTA MARIA NOVELLA) (+4m) [Transito]\n  - REG 18313 (FIRENZE SA
+ NTA MARIA NOVELLA -> PISA CENTRALE)\n  - REG 18313 (FIRENZE SANTA MARIA NO
+ VELLA -> PISA CENTRALE)\nRitardo massimo rilevato: 4 min\nAffidabilità st
+ ima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4051--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T183617Z
-DTEND:20261218T184147Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T183629Z
+DTEND:20261218T184159Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:36 - 19:41 (primo: REG 4051)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:36:17 - 19:41:47\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:36:29 - 19:41:59\nTren
  i coinvolti nella chiusura:\n  - REG 4051 (FIRENZE SANTA MARIA NOVELLA -> 
  LIVORNO CENTRALE) [Transito]\n  - REG 4051 (FIRENZE SANTA MARIA NOVELLA ->
   LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabili
@@ -699,36 +739,37 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18323--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T193617Z
-DTEND:20261218T194147Z
-SUMMARY:[TRANSITO VELOCE] REG 18323 (FIRENZE SANTA MARIA NOVELLA -> PISA CE
- NTRALE) ore 20:40
-DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 20:36:17 - 20:41:47\nTreni coinvolti 
- nella chiusura:\n  - REG 18323 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
- LE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Transito stimato senza fermata (69% tratta FIRE
- NZE RIFREDI -> LASTRA A SIGNA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T193629Z
+DTEND:20261218T194159Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:36 - 20:41 (primo: REG 18323)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:36:29 - 20:41:59\nTren
+ i coinvolti nella chiusura:\n  - REG 18323 (FIRENZE SANTA MARIA NOVELLA ->
+  PISA CENTRALE) [Transito]\n  - REG 18323 (FIRENZE SANTA MARIA NOVELLA -> 
+ PISA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18329--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T200134Z
-DTEND:20261218T200704Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T200129Z
+DTEND:20261218T200659Z
 SUMMARY:[TRANSITO VELOCE] REG 18329 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO
   CENTRALE) ore 21:05
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 21:01:34 - 21:07:04\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 21:01:29 - 21:06:59\nTreni coinvolti 
  nella chiusura:\n  - REG 18329 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CEN
  TRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
  8%\nNota normativa/euristica: Transito stimato senza fermata (60% tratta F
@@ -742,66 +783,87 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18333--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T203617Z
-DTEND:20261218T204600Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:36 - 21:46 (primo: REG 18333)
+UID:train-18329--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T201555Z
+DTEND:20261218T202300Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:15 - 21:23 (primo: REG 18329)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:36:17 - 21:46:00\nTren
- i coinvolti nella chiusura:\n  - REG 18333 (FIRENZE SANTA MARIA NOVELLA ->
-  LIVORNO CENTRALE) [Transito]\n  - REG 18333 (FIRENZE SANTA MARIA NOVELLA 
- -> LIVORNO CENTRALE) [Transito]\n  - REG 18331 (FIRENZE SANTA MARIA NOVELL
- A -> EMPOLI)\n  - REG 18331 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI)\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:15:55 - 21:23:00\nTren
+ i coinvolti nella chiusura:\n  - REG 18329 (FIRENZE SANTA MARIA NOVELLA ->
+  LIVORNO CENTRALE) [Transito]\n  - REG 18407 (LA SPEZIA CENTRALE -> FIRENZ
+ E SANTA MARIA NOVELLA) [Transito]\n  - REG 18407 (LA SPEZIA CENTRALE -> FI
+ RENZE SANTA MARIA NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18333--20261217-S06511@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T203629Z
+DTEND:20261218T204600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:36 - 21:46 (primo: REG 18333)
+DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:36:29 - 21:46:00\nTren
+ i coinvolti nella chiusura:\n  - REG 18333 (FIRENZE SANTA MARIA NOVELLA ->
+  LIVORNO CENTRALE) [Transito]\n  - REG 18331 (FIRENZE SANTA MARIA NOVELLA 
+ -> EMPOLI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18322--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T204830Z
 DTEND:20261218T205900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:48 - 21:59 (primo: REG 18322)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:48 - 21:59 (primo: REG 18322)
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:48:30 - 21:59:00\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:48:30 - 21:59:00\nTren
  i coinvolti nella chiusura:\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA
-  MARIA NOVELLA)\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
- LA)\n  - REG 18233 (FIRENZE SANTA MARIA NOVELLA -> SIENA)\n  - REG 18233 (
- FIRENZE SANTA MARIA NOVELLA -> SIENA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 4 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+  MARIA NOVELLA)\n  - REG 18233 (FIRENZE SANTA MARIA NOVELLA -> SIENA)\n  -
+  REG 18233 (FIRENZE SANTA MARIA NOVELLA -> SIENA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4062--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T210349Z
-DTEND:20261218T210919Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T210359Z
+DTEND:20261218T210929Z
 SUMMARY:[TRANSITO VELOCE] REG 4062 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA
   NOVELLA) ore 22:08
 DESCRIPTION:Stazione/PL: MONTELUPO CAPRAIA (S06511)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 22:03:49 - 22:09:19\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 22:03:59 - 22:09:29\nTreni coinvolti 
  nella chiusura:\n  - REG 4062 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOV
  ELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Transito stimato senza fermata (46% tratta EM
+ %\nNota normativa/euristica: Transito stimato senza fermata (48% tratta EM
  POLI -> LASTRA A SIGNA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MONTELUPO CAPRAIA
 STATUS:CONFIRMED
@@ -813,8 +875,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18337--20261217-S06511@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T212530Z
 DTEND:20261218T213000Z
 SUMMARY:[FERMATA] REG 18337 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRAL

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ff82081b2f98da7eb65af233980773707ca3988902e91b426a61bec756d1
- 8d79
+X-CONTENT-HASH:865924431e00ad02ddd09795be5873b9a476b09388f3f4b0814a96af3e40
+ 2c15
 BEGIN:VEVENT
 UID:train-21854--20261217-S12105@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T050630Z
 DTEND:20261218T051600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:06 - 06:16 (primo: REG 21854) (+2 
@@ -36,8 +36,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21858--20261217-S12105@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T060730Z
 DTEND:20261218T061200Z
 SUMMARY:[FERMATA] REG 21858 (TRAPANI -> PIRAINETO) ore 07:11
@@ -55,55 +55,93 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21860--20261217-S12105@pl-tracker.local-arr
-DTSTAMP:20261218T104940Z
+UID:train-21860--20261217-S12105@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:0
-DTSTART:20261218T072700Z
-DTEND:20261218T073130Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:27 - 08:31 (primo: REG 21860) (+4 
- min)
-DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:27:00 - 08:31:30\nTreni coin
- volti nella chiusura:\n  - REG 21860 (TRAPANI -> CASTELVETRANO) (+4m) [Arr
- ivo]\n  - REG 21860 (TRAPANI -> CASTELVETRANO) (+4m) [Arrivo]\nRitardo mas
- simo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+DTSTART:20261218T071603Z
+DTEND:20261218T072133Z
+SUMMARY:[TRANSITO VELOCE] REG 21860 (TRAPANI -> CASTELVETRANO) ore 08:20
+DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 08:16:03 - 08:21:33\nTreni coinvolti nella 
+ chiusura:\n  - REG 21860 (TRAPANI -> CASTELVETRANO) [Transito]\nRitardo ma
+ ssimo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (74% tratta TRAPANI -> MARAUSA\; pedale a
+ nnuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MOZIA-BIRGI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21860--20261217-S12105@pl-tracker.local-arr
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T072700Z
+DTEND:20261218T073130Z
+SUMMARY:[FERMATA] REG 21860 (TRAPANI -> CASTELVETRANO) ore 08:30 (+4 min)
+DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 08:27:00 - 08:31:30\nTreni coinvolti nella chiusura
+ :\n  - REG 21860 (TRAPANI -> CASTELVETRANO) (+4m) [Arrivo]\nRitardo massim
+ o rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ril
+ evamento reale da circuito di binario (impegno itinerario ingresso stazion
+ e)
+LOCATION:Passaggio a Livello / Stazione MOZIA-BIRGI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21860--20261217-S12105@pl-tracker.local-dep
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T073400Z
 DTEND:20261218T073830Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:34 - 08:38 (primo: REG 21860) (+4 
- min)
-DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:34:00 - 08:38:30\nTreni coin
- volti nella chiusura:\n  - REG 21860 (TRAPANI -> CASTELVETRANO) (+4m) [Par
- tenza]\n  - REG 21860 (TRAPANI -> CASTELVETRANO) (+4m) [Partenza]\nRitardo
-  massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 21860 (TRAPANI -> CASTELVETRANO) ore 08:37 (+4 min)
+DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 08:34:00 - 08:38:30\nTreni coinvolti nella chiusura
+ :\n  - REG 21860 (TRAPANI -> CASTELVETRANO) (+4m) [Partenza]\nRitardo mass
+ imo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: R
+ ilevamento reale da circuito di binario (impegno itinerario partenza stazi
+ one)
 LOCATION:Passaggio a Livello / Stazione MOZIA-BIRGI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21864--20261217-S12105@pl-tracker.local-arr
-DTSTAMP:20261218T104940Z
+UID:train-21864--20261217-S12105@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:0
+DTSTART:20261218T092757Z
+DTEND:20261218T093327Z
+SUMMARY:[TRANSITO VELOCE] REG 21864 (TRAPANI -> CASTELVETRANO) ore 10:32
+DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 10:27:57 - 10:33:27\nTreni coinvolti nella 
+ chiusura:\n  - REG 21864 (TRAPANI -> CASTELVETRANO) [Transito]\nRitardo ma
+ ssimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (74% tratta TRAPANI -> MARAUSA\; pedale a
+ nnuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione MOZIA-BIRGI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21864--20261217-S12105@pl-tracker.local-arr
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T093800Z
 DTEND:20261218T094230Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:38 - 10:42 (primo: REG 21864) (+4 
@@ -125,8 +163,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21864--20261217-S12105@pl-tracker.local-dep
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T094600Z
 DTEND:20261218T095030Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:46 - 10:50 (primo: REG 21864) (+4 
@@ -148,65 +186,62 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-22077--20261217-S12105@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T105057Z
-DTEND:20261218T105627Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 11:56 (primo: REG 22077) (+1 
- min)
-DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:50:57 - 11:56:27\nTreni coin
- volti nella chiusura:\n  - REG 22077 (CASTELVETRANO -> TRAPANI) (+1m) [Tra
- nsito]\n  - REG 22077 (CASTELVETRANO -> TRAPANI) (+1m) [Transito]\nRitardo
-  massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MOZIA-BIRGI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-22077--20261217-S12105@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T110530Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T105052Z
 DTEND:20261218T111200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:05 - 12:12 (primo: REG 22077) (+1 
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:50 - 12:12 (primo: REG 22077) (+1 
  min)
 DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: CHIUSURA CO
- NTINUA - 4 TRENI\nChiusura sbarre stimata: 12:05:30 - 12:12:00\nTreni coin
- volti nella chiusura:\n  - REG 22077 (CASTELVETRANO -> TRAPANI) (+1m)\n  -
-  REG 22077 (CASTELVETRANO -> TRAPANI) (+1m)\n  - REG 21868 (TRAPANI -> PIR
- AINETO)\n  - REG 21868 (TRAPANI -> PIRAINETO)\nRitardo massimo rilevato: 1
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ NTINUA - 4 TRENI\nChiusura sbarre stimata: 11:50:52 - 12:12:00\nTreni coin
+ volti nella chiusura:\n  - REG 22077 (CASTELVETRANO -> TRAPANI) (+1m) [Tra
+ nsito]\n  - REG 21868 (TRAPANI -> PIRAINETO) [Transito]\n  - REG 22077 (CA
+ STELVETRANO -> TRAPANI) (+1m)\n  - REG 21868 (TRAPANI -> PIRAINETO)\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MOZIA-BIRGI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21870--20261217-S12105@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T120130Z
 DTEND:20261218T120600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:01 - 13:06 (primo: REG 21870)
+SUMMARY:[FERMATA] REG 21870 (TRAPANI -> ALCAMO DIRAMAZIONE) ore 13:05
+DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 13:01:30 - 13:06:00\nTreni coinvolti nella chiusura
+ :\n  - REG 21870 (TRAPANI -> ALCAMO DIRAMAZIONE)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione MOZIA-BIRGI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21882--20261217-S12105@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T173230Z
+DTEND:20261218T173700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:32 - 18:37 (primo: REG 21882)
 DESCRIPTION:Stazione/PL: MOZIA-BIRGI (S12105)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 13:01:30 - 13:06:00\nTreni coin
- volti nella chiusura:\n  - REG 21870 (TRAPANI -> ALCAMO DIRAMAZIONE)\n  - 
- REG 21870 (TRAPANI -> ALCAMO DIRAMAZIONE)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 18:32:30 - 18:37:00\nTreni coin
+ volti nella chiusura:\n  - REG 21882 (TRAPANI -> PIRAINETO)\n  - REG 21882
+  (TRAPANI -> PIRAINETO)\nRitardo massimo rilevato: 0 min\nAffidabilità st
+ ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione MOZIA-BIRGI
 STATUS:CONFIRMED
 TRANSP:OPAQUE

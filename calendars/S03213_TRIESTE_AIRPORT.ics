@@ -9,35 +9,55 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:b5a8e1327fac8e9f35738ccf787a72ca769ef0186d42c870d511215a123b
- 2de1
+X-CONTENT-HASH:af19d62aaf65db12c34a72828b84abfe05f52d99c08989fbc47816d85d15
+ b41d
 BEGIN:VEVENT
 UID:train-3432--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T044130Z
-DTEND:20261218T044830Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:41 - 05:48 (primo: REG 3432) (+3 m
- in)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:41:30 - 05:48:30\nTreni 
- coinvolti nella chiusura:\n  - REG 3432 (TRIESTE CENTRALE -> VENEZIA S.LUC
- IA) (+3m)\n  - REG 3432 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+3m)\nRitar
- do massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T042851Z
+DTEND:20261218T043421Z
+SUMMARY:[TRANSITO VELOCE] REG 3432 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) or
+ e 05:33
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 05:28:51 - 05:34:21\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3432 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) [Transit
+ o]\nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (81% tratta TRIESTE CENTRAL
+ E -> MONFALCONE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3432--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T044130Z
+DTEND:20261218T044830Z
+SUMMARY:[FERMATA] REG 3432 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 05:47 
+ (+3 min)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 05:41:30 - 05:48:30\nTreni coinvolti nella chiu
+ sura:\n  - REG 3432 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+3m)\nRitardo m
+ assimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ : Rilevamento reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16045--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T050330Z
 DTEND:20261218T050800Z
 SUMMARY:[FERMATA] REG 16045 (PORTOGRUARO CAORLE -> TRIESTE CENTRALE) ore 06
@@ -57,56 +77,34 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9712--20261217-S03213@pl-tracker.local-arr
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T052700Z
-DTEND:20261218T053500Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:27 - 06:35 (primo: TRENO 9712) (+5
+DTEND:20261218T055100Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 06:27 - 06:51 (primo: TRENO 9712) (+5
   min)
 DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:27:00 - 06:35:00\nTreni 
+ A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 06:27:00 - 06:51:00\nTreni 
  coinvolti nella chiusura:\n  - TRENO 9712 (TRIESTE CENTRALE -> TORINO PORT
  A NUOVA) (+5m) [Arrivo]\n  - TRENO 9712 (TRIESTE CENTRALE -> TORINO PORTA 
- NUOVA) (+5m) [Arrivo]\n  - TRENO 9712 (TRIESTE CENTRALE -> TORINO PORTA NU
- OVA) (+5m) [Partenza]\n  - TRENO 9712 (TRIESTE CENTRALE -> TORINO PORTA NU
- OVA) (+5m) [Partenza]\nRitardo massimo rilevato: 5 min\nAffidabilità stim
- a: 99%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ NUOVA) (+5m) [Partenza]\n  - REG 16606 (TRIESTE CENTRALE -> GEMONA DEL FRI
+ ULI) [Transito]\n  - REG 3434 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  - R
+ EG 16606 (TRIESTE CENTRALE -> GEMONA DEL FRIULI)\nRitardo massimo rilevato
+ : 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
+ inua per 5 treni: intervallo utile tra i passaggi (90s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
-X-PL-CONFIDENCE:0.99
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3434--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T054030Z
-DTEND:20261218T055100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:40 - 06:51 (primo: REG 3434)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:40:30 - 06:51:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3434 (TRIESTE CENTRALE -> VENEZIA S.LUC
- IA)\n  - REG 16606 (TRIESTE CENTRALE -> GEMONA DEL FRIULI)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (90s) inferior
- e alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-9466--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T060030Z
 DTEND:20261218T060500Z
 SUMMARY:[FERMATA] TRENO 9466 (TRIESTE CENTRALE -> ROMA TERMINI) ore 07:04
@@ -125,107 +123,121 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23002--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T061000Z
 DTEND:20261218T061700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:10 - 07:17 (primo: REG 23002) (+2 
- min)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:10:00 - 07:17:00\nTreni 
- coinvolti nella chiusura:\n  - REG 23002 (TRIESTE CENTRALE -> PORTOGRUARO 
- CAORLE) (+2m)\n  - REG 23002 (TRIESTE CENTRALE -> PORTOGRUARO CAORLE) (+2m
- )\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 23002 (TRIESTE CENTRALE -> PORTOGRUARO CAORLE) ore 07
+ :16 (+2 min)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 07:10:00 - 07:17:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 23002 (TRIESTE CENTRALE -> PORTOGRUARO CAORLE) (+2m)\nRitar
+ do massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9718--20261217-S03213@pl-tracker.local-arr
-DTSTAMP:20261218T104940Z
+UID:train-9718--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:0
-DTSTART:20261218T063130Z
-DTEND:20261218T065200Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 07:31 - 07:52 (primo: TRENO 9718) (+2
-  min)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 9 TRENI\nChiusura sbarre stimata: 07:31:30 - 07:52:00\nTreni 
- coinvolti nella chiusura:\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENT
- RALE) (+2m) [Arrivo]\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE)
-  (+2m) [Arrivo]\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE) (+2m
- ) [Partenza]\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE) (+2m) [
- Partenza]\n  - IC 584 (TRIESTE CENTRALE -> ROMA TERMINI) [Transito]\n  - R
- EG 3600 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transito]\n  - REG 3558 (TR
- IESTE CENTRALE -> VENEZIA S.LUCIA) (+2m)\n  - REG 3558 (TRIESTE CENTRALE -
- > VENEZIA S.LUCIA) (+2m)\n  - IC 584 (TRIESTE CENTRALE -> ROMA TERMINI)\nR
- itardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 9 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTART:20261218T062002Z
+DTEND:20261218T062532Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE) 
+ ore 07:24 (+6 min)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 07:20:02 - 07:25:32\nTreni coinvolti ne
+ lla chiusura:\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE) (+6m) 
+ [Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (81% tratta TRIESTE 
+ CENTRALE -> MONFALCONE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9718--20261217-S03213@pl-tracker.local-arr
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T063130Z
+DTEND:20261218T065200Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:31 - 07:52 (primo: TRENO 9718) (+2
+  min)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 07:31:30 - 07:52:00\nTreni 
+ coinvolti nella chiusura:\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENT
+ RALE) (+2m) [Arrivo]\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE)
+  (+2m) [Partenza]\n  - REG 3600 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Tra
+ nsito]\n  - REG 3558 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+2m)\n  - IC 5
+ 84 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 2 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 5 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3431--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T071630Z
 DTEND:20261218T072330Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:16 - 08:23 (primo: REG 3431) (+3 m
- in)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:16:30 - 08:23:30\nTreni 
- coinvolti nella chiusura:\n  - REG 3431 (VENEZIA S.LUCIA -> TRIESTE CENTRA
- LE) (+3m)\n  - REG 3431 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+3m)\nRitar
- do massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3431 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 08:22 
+ (+3 min)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 08:16:30 - 08:23:30\nTreni coinvolti nella chiu
+ sura:\n  - REG 3431 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+3m)\nRitardo m
+ assimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ : Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3872--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T083914Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T083915Z
 DTEND:20261218T084500Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:39 - 09:45 (primo: REG 3872) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:39 - 09:45 (primo: REG 3872) (+1 m
  in)
 DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 09:39:14 - 09:45:00\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:39:15 - 09:45:00\nTreni 
  coinvolti nella chiusura:\n  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRA
- LE) (+1m) [Transito]\n  - REG 3872 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (
- +1m) [Transito]\n  - REG 3414 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitar
- do massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ LE) (+1m) [Transito]\n  - REG 3414 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n
+ Ritardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23040--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T110530Z
 DTEND:20261218T111000Z
 SUMMARY:[FERMATA] REG 23040 (TRIESTE CENTRALE -> PORTOGRUARO CAORLE) ore 12
@@ -244,56 +256,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3440--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
+UID:train-16622--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:0
-DTSTART:20261218T113007Z
+DTSTART:20261218T113629Z
 DTEND:20261218T115100Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:30 - 12:51 (primo: REG 3440)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:36 - 12:51 (primo: REG 16622)
 DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 6 TRENI\nChiusura sbarre stimata: 12:30:07 - 12:51:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3440 (TRIESTE CENTRALE -> VENEZIA S.LUC
- IA) [Transito]\n  - REG 16622 (TRIESTE CENTRALE -> TARVISIO BOSCOVERDE) [T
- ransito]\n  - REG 3440 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  - REG 3440
-  (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  - REG 16622 (TRIESTE CENTRALE ->
-  TARVISIO BOSCOVERDE)\n  - REG 16622 (TRIESTE CENTRALE -> TARVISIO BOSCOVE
- RDE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 6 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:36:29 - 12:51:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 16622 (TRIESTE CENTRALE -> TARVISIO BOS
+ COVERDE) [Transito]\n  - REG 3440 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n 
+  - REG 16622 (TRIESTE CENTRALE -> TARVISIO BOSCOVERDE)\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
+ a continua per 3 treni: intervallo utile tra i passaggi (90s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-594--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T124104Z
-DTEND:20261218T124534Z
-SUMMARY:[TRANSITO VELOCE] IC 594 (TRIESTE CENTRALE -> ROMA TERMINI) ore 13:
- 44
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 13:41:04 - 13:45:34\nTreni coinvolti ne
- lla chiusura:\n  - IC 594 (TRIESTE CENTRALE -> ROMA TERMINI) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Transito stimato senza fermata (80% tratta TRIESTE CENTRALE -> M
- ONFALCONE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-594--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T125115Z
 DTEND:20261218T125600Z
 SUMMARY:[FERMATA] IC 594 (TRIESTE CENTRALE -> ROMA TERMINI) ore 13:55
@@ -312,74 +300,70 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3567--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T131530Z
 DTEND:20261218T132000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:15 - 14:20 (primo: REG 3567)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:15:30 - 14:20:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3567 (VENEZIA S.LUCIA -> TRIESTE CENTRA
- LE)\n  - REG 3567 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3567 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 14:19
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 14:15:30 - 14:20:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 3567 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3438--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T133523Z
-DTEND:20261218T134053Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:35 - 14:40 (primo: REG 3438)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:35:23 - 14:40:53\nTreni 
- coinvolti nella chiusura:\n  - REG 3438 (VENEZIA S.LUCIA -> TRIESTE CENTRA
- LE) [Transito]\n  - REG 3438 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transi
- to]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T133525Z
+DTEND:20261218T134055Z
+SUMMARY:[TRANSITO VELOCE] REG 3438 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) or
+ e 14:39
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 14:35:25 - 14:40:55\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3438 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transit
+ o]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (15% tratta MONFALCONE -> T
+ RIESTE CENTRALE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3406--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T144030Z
 DTEND:20261218T144500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:40 - 15:45 (primo: REG 3406)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:40:30 - 15:45:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3406 (TRIESTE CENTRALE -> VENEZIA S.LUC
- IA)\n  - REG 3406 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3406 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 15:44
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 15:40:30 - 15:45:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 3406 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3828--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T151630Z
 DTEND:20261218T152100Z
 SUMMARY:[FERMATA] REG 3828 (TRIESTE CENTRALE -> UDINE) ore 16:20
@@ -398,144 +382,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3426--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T153007Z
-DTEND:20261218T153537Z
-SUMMARY:[TRANSITO VELOCE] REG 3426 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) or
- e 16:34
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 16:30:07 - 16:35:37\nTreni coinvolti ne
- lla chiusura:\n  - REG 3426 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (80% tratta TRIESTE CENTRALE
-  -> MONFALCONE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3426--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T154030Z
 DTEND:20261218T154500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:40 - 16:45 (primo: REG 3426)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:40:30 - 16:45:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3426 (TRIESTE CENTRALE -> VENEZIA S.LUC
- IA)\n  - REG 3426 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3441--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T161530Z
-DTEND:20261218T162100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:15 - 17:21 (primo: REG 3441)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:15:30 - 17:21:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3441 (VENEZIA S.LUCIA -> TRIESTE CENTRA
- LE)\n  - REG 16640 (TRIESTE CENTRALE -> TARVISIO BOSCOVERDE)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9758--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T163030Z
-DTEND:20261218T163500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:30 - 17:35 (primo: TRENO 9758)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:30:30 - 17:35:00\nTreni 
- coinvolti nella chiusura:\n  - TRENO 9758 (TRIESTE CENTRALE -> MILANO CENT
- RALE)\n  - TRENO 9758 (TRIESTE CENTRALE -> MILANO CENTRALE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3614--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T163723Z
-DTEND:20261218T164253Z
-SUMMARY:[TRANSITO VELOCE] REG 3614 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) or
- e 17:41
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 17:37:23 - 17:42:53\nTreni coinvolti ne
- lla chiusura:\n  - REG 3614 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (15% tratta MONFALCONE -> TR
- IESTE CENTRALE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-588--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T170215Z
-DTEND:20261218T170700Z
-SUMMARY:[FERMATA] IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) ore 18:06
+SUMMARY:[FERMATA] REG 3426 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 16:44
 DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 18:02:15 - 18:07:00\nTreni coinvolti nella chiu
- sura:\n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
- e da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3571--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T171530Z
-DTEND:20261218T172000Z
-SUMMARY:[FERMATA] REG 3571 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) ore 18:19
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 18:15:30 - 18:20:00\nTreni coinvolti nella chiu
- sura:\n  - REG 3571 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)\nRitardo massimo
+ \nChiusura sbarre stimata: 16:40:30 - 16:45:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 3426 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
  isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
@@ -547,31 +401,155 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3550--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T173723Z
-DTEND:20261218T174253Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:37 - 18:42 (primo: REG 3550)
+UID:train-16641--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T161417Z
+DTEND:20261218T162630Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 17:14 - 17:26 (primo: REG 16641) (+6 
+ min)
 DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:37:23 - 18:42:53\nTreni 
- coinvolti nella chiusura:\n  - REG 3550 (VENEZIA S.LUCIA -> TRIESTE CENTRA
- LE) [Transito]\n  - REG 3550 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transi
- to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ A CONTINUA - 8 TRENI\nChiusura sbarre stimata: 17:14:17 - 17:26:30\nTreni 
+ coinvolti nella chiusura:\n  - REG 16641 (TARVISIO BOSCOVERDE -> TRIESTE C
+ ENTRALE) (+4m) [Transito]\n  - REG 16641 (TARVISIO BOSCOVERDE -> TRIESTE C
+ ENTRALE) (+4m) [Transito]\n  - REG 3441 (VENEZIA S.LUCIA -> TRIESTE CENTRA
+ LE) (+6m) [Arrivo]\n  - REG 3441 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+6
+ m) [Arrivo]\n  - REG 16640 (TRIESTE CENTRALE -> TARVISIO BOSCOVERDE) (+3m)
+ \n  - REG 16640 (TRIESTE CENTRALE -> TARVISIO BOSCOVERDE) (+3m)\n  - REG 3
+ 441 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+6m) [Partenza]\n  - REG 3441 (
+ VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+6m) [Partenza]\nRitardo massimo ril
+ evato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 8 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9758--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T163030Z
+DTEND:20261218T163500Z
+SUMMARY:[FERMATA] TRENO 9758 (TRIESTE CENTRALE -> MILANO CENTRALE) ore 17:3
+ 4
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 17:30:30 - 17:35:00\nTreni coinvolti nella chiu
+ sura:\n  - TRENO 9758 (TRIESTE CENTRALE -> MILANO CENTRALE)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3614--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T163725Z
+DTEND:20261218T164400Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:37 - 17:44 (primo: REG 3614) (+4 m
+ in)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:37:25 - 17:44:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3614 (VENEZIA S.LUCIA -> TRIESTE CENTRA
+ LE) [Transito]\n  - REG 16641 (TARVISIO BOSCOVERDE -> TRIESTE CENTRALE) (+
+ 4m)\n  - REG 16641 (TARVISIO BOSCOVERDE -> TRIESTE CENTRALE) (+4m)\nRitard
+ o massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-1899--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T165947Z
+DTEND:20261218T171200Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:59 - 18:12 (primo: REG 1899) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 17:59:47 - 18:12:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 1899 (UDINE -> VILLA OPICINA) [Transito
+ ]\n  - REG 1899 (UDINE -> VILLA OPICINA) [Transito]\n  - IC 588 (ROMA TERM
+ INI -> TRIESTE CENTRALE)\n  - REG 23042 (TRIESTE CENTRALE -> PORTOGRUARO C
+ AORLE) (+2m)\n  - REG 23042 (TRIESTE CENTRALE -> PORTOGRUARO CAORLE) (+2m)
+ \nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 5 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3571--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T171930Z
+DTEND:20261218T172900Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:19 - 18:29 (primo: REG 3571) (+4 m
+ in)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:19:30 - 18:29:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3571 (VENEZIA S.LUCIA -> TRIESTE CENTRA
+ LE) (+4m)\n  - REG 3571 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (+4m)\n  - R
+ EG 1899 (UDINE -> VILLA OPICINA)\n  - REG 1899 (UDINE -> VILLA OPICINA)\nR
+ itardo massimo rilevato: 4 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3550--20261217-S03213@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T173725Z
+DTEND:20261218T174500Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:37 - 18:45 (primo: REG 3550)
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 18:37:25 - 18:45:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3550 (VENEZIA S.LUCIA -> TRIESTE CENTRA
+ LE) [Transito]\n  - REG 3446 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  - RE
+ G 3446 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9737--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T175130Z
 DTEND:20261218T175600Z
 SUMMARY:[FERMATA] TRENO 9737 (MILANO CENTRALE -> TRIESTE CENTRALE) ore 18:5
@@ -591,30 +569,33 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3618--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T183723Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T183825Z
 DTEND:20261218T184500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:37 - 19:45 (primo: REG 3618)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:38 - 19:45 (primo: REG 3618) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:37:23 - 19:45:00\nTreni 
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:38:25 - 19:45:00\nTreni 
  coinvolti nella chiusura:\n  - REG 3618 (VENEZIA S.LUCIA -> TRIESTE CENTRA
- LE) [Transito]\n  - REG 3448 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ LE) (+1m) [Transito]\n  - REG 3618 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) (
+ +1m) [Transito]\n  - REG 3448 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  - R
+ EG 3448 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 1
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16042--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T194230Z
 DTEND:20261218T194700Z
 SUMMARY:[FERMATA] REG 16042 (TRIESTE CENTRALE -> PORTOGRUARO CAORLE) ore 20
@@ -634,30 +615,29 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9749--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T195330Z
 DTEND:20261218T195800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:53 - 20:58 (primo: TRENO 9749)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:53:30 - 20:58:00\nTreni 
- coinvolti nella chiusura:\n  - TRENO 9749 (MILANO CENTRALE -> TRIESTE CENT
- RALE)\n  - TRENO 9749 (MILANO CENTRALE -> TRIESTE CENTRALE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 9749 (MILANO CENTRALE -> TRIESTE CENTRALE) ore 20:5
+ 7
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 20:53:30 - 20:58:00\nTreni coinvolti nella chiu
+ sura:\n  - TRENO 9749 (MILANO CENTRALE -> TRIESTE CENTRALE)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9480--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T202330Z
 DTEND:20261218T202800Z
 SUMMARY:[FERMATA] TRENO 9480 (ROMA TERMINI -> TRIESTE CENTRALE) ore 21:27
@@ -676,8 +656,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16044--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T204230Z
 DTEND:20261218T204700Z
 SUMMARY:[FERMATA] REG 16044 (TRIESTE CENTRALE -> PORTOGRUARO CAORLE) ore 21
@@ -697,8 +677,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3861--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T211530Z
 DTEND:20261218T212000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:15 - 22:20 (primo: REG 3861)
@@ -719,59 +699,58 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3896--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T213723Z
-DTEND:20261218T214253Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:37 - 22:42 (primo: REG 3896)
-DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:37:23 - 22:42:53\nTreni 
- coinvolti nella chiusura:\n  - REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRA
- LE) [Transito]\n  - REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transi
- to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T213725Z
+DTEND:20261218T214255Z
+SUMMARY:[TRANSITO VELOCE] REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) or
+ e 22:41
+DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 22:37:25 - 22:42:55\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (15% tratta MONFALCONE -> TR
+ IESTE CENTRALE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-592--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T220315Z
 DTEND:20261218T221400Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 23:03 - 23:14 (primo: IC 592)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:03 - 23:14 (primo: IC 592)
 DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 23:03:15 - 23:14:00\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:03:15 - 23:14:00\nTreni 
  coinvolti nella chiusura:\n  - IC 592 (ROMA TERMINI -> TRIESTE CENTRALE)\n
-   - TRENO 9759 (TORINO PORTA NUOVA -> TRIESTE CENTRALE)\n  - TRENO 9759 (T
- ORINO PORTA NUOVA -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 3
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+   - TRENO 9759 (TORINO PORTA NUOVA -> TRIESTE CENTRALE)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (90s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TRIESTE AIRPORT
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-774--20261217-S03213@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261219T082944Z
-DTEND:20261219T083414Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261219T082946Z
+DTEND:20261219T083416Z
 SUMMARY:[TRANSITO VELOCE] ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) ore 09
  :33
 DESCRIPTION:Stazione/PL: TRIESTE AIRPORT (S03213)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 09:29:44 - 09:34:14\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 09:29:46 - 09:34:16\nTreni coinvolti ne
  lla chiusura:\n  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
  euristica: Transito stimato senza fermata (15% tratta MONFALCONE -> TRIEST

@@ -9,34 +9,55 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:71fc326c002fe7ed3bbbaeac6aea02a801ac098f53c0e7d220757ba4f95e
- ff8b
+X-CONTENT-HASH:1c666a1f15885cb8670b08a24169af7afe3059df83faa775e336915c5bd3
+ bf94
 BEGIN:VEVENT
 UID:train-18500--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T051035Z
-DTEND:20261218T052212Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:10 - 06:22 (primo: REG 18500)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 06:10:35 - 06:22:12\nTreni coinvolti 
- nella chiusura:\n  - REG 18500 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) 
- [Transito]\n  - REG 18551 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (37s) infer
- iore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T051043Z
+DTEND:20261218T051613Z
+SUMMARY:[TRANSITO VELOCE] REG 18500 (FIRENZE SANTA MARIA NOVELLA -> VIAREGG
+ IO) ore 06:14
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 06:10:43 - 06:16:13\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18500 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) [Transito]\n
+ Ritardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (33% tratta ALTOPASCIO -> PORCA
+ RI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18551--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T051821Z
+DTEND:20261218T052351Z
+SUMMARY:[TRANSITO VELOCE] REG 18551 (PISA CENTRALE -> LUCCA) ore 06:22
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 06:18:21 - 06:23:51\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18551 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transit
+ o stimato senza fermata (71% tratta PISA/BINARI PISA S.ROSSORE -> S.GIULIA
+ NO TERME\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18500--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T053330Z
 DTEND:20261218T054100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:33 - 06:41 (primo: REG 18500)
@@ -57,40 +78,38 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18463--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T055830Z
 DTEND:20261218T060300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:58 - 07:03 (primo: REG 18463) (+8 
- min)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 06:58:30 - 07:03:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18463 (LUCCA -> FIRENZE SANTA MARIA NOVELLA) (+8m
- )\n  - REG 18463 (LUCCA -> FIRENZE SANTA MARIA NOVELLA) (+8m)\nRitardo mas
- simo rilevato: 8 min\nAffidabilità stima: 99%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18463 (LUCCA -> FIRENZE SANTA MARIA NOVELLA) ore 07:0
+ 1 (+8 min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 06:58:30 - 07:03:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18463 (LUCCA -> FIRENZE SANTA MARIA NOVELLA) (+8m)\nRitardo massimo r
+ ilevato: 8 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rileva
+ mento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18488--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T061619Z
-DTEND:20261218T062149Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T061624Z
+DTEND:20261218T062154Z
 SUMMARY:[TRANSITO VELOCE] REG 18488 (FIRENZE SANTA MARIA NOVELLA -> PISA CE
  NTRALE) ore 07:20
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 07:16:19 - 07:21:49\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 07:16:24 - 07:21:54\nTreni coinvolti nella chiusu
  ra:\n  - REG 18488 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) [Transit
  o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (32% tratta ALTOPASCIO -> PO
+ iva/euristica: Transito stimato senza fermata (33% tratta ALTOPASCIO -> PO
  RCARI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
@@ -102,8 +121,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18488--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T063530Z
 DTEND:20261218T064000Z
 SUMMARY:[FERMATA] REG 18488 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) 
@@ -123,86 +142,83 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19155--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T065501Z
-DTEND:20261218T070031Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:55 - 08:00 (primo: REG 19155) (+3 
- min)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 07:55:01 - 08:00:31\nTreni coinvolti 
- nella chiusura:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+3m) [T
- ransito]\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+3m) [Transito
- ]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T065617Z
+DTEND:20261218T070147Z
+SUMMARY:[TRANSITO VELOCE] REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) ore 
+ 08:00 (+3 min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 07:56:17 - 08:01:47\nTreni coinvolti nella chiusu
+ ra:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+3m) [Transito]\nRi
+ tardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Transito stimato senza fermata (71% tratta PISA/BINARI PISA S.ROS
+ SORE -> S.GIULIANO TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19155--20261217-S06404@pl-tracker.local-arr
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T071630Z
 DTEND:20261218T072100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:16 - 08:21 (primo: REG 19155) (+2 
- min)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 08:16:30 - 08:21:00\nTreni coinvolti 
- nella chiusura:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+2m) [A
- rrivo]\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+2m) [Arrivo]\nR
- itardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) ore 08:20 (+
+ 2 min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 08:16:30 - 08:21:00\nTreni coinvolti nella chiusura:\n  -
+  REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+2m) [Arrivo]\nRitardo mass
+ imo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: R
+ ilevamento reale da circuito di binario (impegno itinerario ingresso stazi
+ one)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19155--20261217-S06404@pl-tracker.local-dep
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T072400Z
 DTEND:20261218T072830Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:24 - 08:28 (primo: REG 19155) (+2 
- min)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 08:24:00 - 08:28:30\nTreni coinvolti 
- nella chiusura:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+2m) [P
- artenza]\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+2m) [Partenza
- ]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) ore 08:27 (+
+ 2 min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 08:24:00 - 08:28:30\nTreni coinvolti nella chiusura:\n  -
+  REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+2m) [Partenza]\nRitardo ma
+ ssimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica:
+  Rilevamento reale da circuito di binario (impegno itinerario partenza sta
+ zione)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18489--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T075229Z
-DTEND:20261218T075759Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T075359Z
+DTEND:20261218T075929Z
 SUMMARY:[TRANSITO VELOCE] REG 18489 (PISA CENTRALE -> FIRENZE SANTA MARIA N
- OVELLA) ore 08:56
+ OVELLA) ore 08:58
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 08:52:29 - 08:57:59\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 08:53:59 - 08:59:29\nTreni coinvolti nella chiusu
  ra:\n  - REG 18489 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transit
  o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (46% tratta PISA/BINARI PISA
+ iva/euristica: Transito stimato senza fermata (71% tratta PISA/BINARI PISA
   S.ROSSORE -> S.GIULIANO TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
@@ -214,204 +230,126 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18462--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T080251Z
-DTEND:20261218T080821Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:02 - 09:08 (primo: REG 18462) (+3 
- min)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 09:02:51 - 09:08:21\nTreni coinvolti 
- nella chiusura:\n  - REG 18462 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+3m
- ) [Transito]\n  - REG 18462 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+3m) [
- Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T080254Z
+DTEND:20261218T080824Z
+SUMMARY:[TRANSITO VELOCE] REG 18462 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) 
+ ore 09:07 (+3 min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 09:02:54 - 09:08:24\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18462 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+3m) [Transito]
+ \nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (33% tratta ALTOPASCIO -> PORC
+ ARI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18489--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T081630Z
 DTEND:20261218T082700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:16 - 09:27 (primo: REG 18489) (+3 
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:16 - 09:27 (primo: REG 18489) (+3 
  min)
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 09:16:30 - 09:27:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 09:16:30 - 09:27:00\nTreni coinvolti 
  nella chiusura:\n  - REG 18489 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
- LA)\n  - REG 18462 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+3m)\n  - REG 1
- 8462 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+3m)\nRitardo massimo rilevat
- o: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+ LA)\n  - REG 18462 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+3m)\nRitardo m
+ assimo rilevato: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (90s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18511--20261217-S06404@pl-tracker.local-arr
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T093100Z
 DTEND:20261218T094000Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:31 - 10:40 (primo: REG 18511) (+7 
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:31 - 10:40 (primo: REG 18511) (+7 
  min)
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 10:31:00 - 10:40:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 10:31:00 - 10:40:00\nTreni coinvolti 
  nella chiusura:\n  - REG 18511 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA) 
  (+7m) [Arrivo]\n  - REG 18511 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA) (
- +7m) [Arrivo]\n  - REG 18511 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA) (+
- 7m) [Partenza]\n  - REG 18511 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA) (
  +7m) [Partenza]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 99%
- \nNota normativa/euristica: Chiusura continua per 4 treni: intervallo util
+ \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
  e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
  20s)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18571--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T112242Z
-DTEND:20261218T112812Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:22 - 12:28 (primo: REG 18571)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 12:22:42 - 12:28:12\nTreni coinvolti 
- nella chiusura:\n  - REG 18571 (PISA CENTRALE -> LUCCA) [Transito]\n  - RE
- G 18571 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T112421Z
+DTEND:20261218T112951Z
+SUMMARY:[TRANSITO VELOCE] REG 18571 (PISA CENTRALE -> LUCCA) ore 12:28
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 12:24:21 - 12:29:51\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18571 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transit
+ o stimato senza fermata (71% tratta PISA/BINARI PISA S.ROSSORE -> S.GIULIA
+ NO TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18571--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T114330Z
 DTEND:20261218T114800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:43 - 12:48 (primo: REG 18571)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 12:43:30 - 12:48:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18571 (PISA CENTRALE -> LUCCA)\n  - REG 18571 (PI
- SA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+SUMMARY:[FERMATA] REG 18571 (PISA CENTRALE -> LUCCA) ore 12:47
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 12:43:30 - 12:48:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18571 (PISA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18491--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T115229Z
-DTEND:20261218T120349Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:52 - 13:03 (primo: REG 18491)
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T115359Z
+DTEND:20261218T120354Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:53 - 13:03 (primo: REG 18491)
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 12:52:29 - 13:03:49\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 12:53:59 - 13:03:54\nTreni coinvolti 
  nella chiusura:\n  - REG 18491 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
- LA) [Transito]\n  - REG 18491 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELL
- A) [Transito]\n  - REG 18490 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE
- ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Chiusura continua per 3 treni: intervallo utile t
- ra i passaggi (20s) inferiore alla soglia minima di sgombero stradale (120
- s)
-LOCATION:Passaggio a Livello / Stazione LUCCA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18491--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T121330Z
-DTEND:20261218T123000Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 13:13 - 13:30 (primo: REG 18491)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 5 TRENI\nChiusura sbarre stimata: 13:13:30 - 13:30:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18491 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
- LA)\n  - REG 18491 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\n  - REG
-  18490 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)\n  - REG 18512 (FIRE
- NZE SANTA MARIA NOVELLA -> VIAREGGIO)\n  - REG 18512 (FIRENZE SANTA MARIA 
- NOVELLA -> VIAREGGIO)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 5 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
-LOCATION:Passaggio a Livello / Stazione LUCCA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18514--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T132530Z
-DTEND:20261218T133000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:25 - 14:30 (primo: REG 18514)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 14:25:30 - 14:30:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18514 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\
- n  - REG 18514 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LUCCA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18493--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T135229Z
-DTEND:20261218T135759Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:52 - 14:57 (primo: REG 18493)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 14:52:29 - 14:57:59\nTreni coinvolti 
- nella chiusura:\n  - REG 18493 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
- LA) [Transito]\n  - REG 18493 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELL
- A) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
+ LA) [Transito]\n  - REG 18490 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRAL
+ E) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
  Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
  s)
@@ -424,39 +362,148 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18493--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T141330Z
-DTEND:20261218T141800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:13 - 15:18 (primo: REG 18493)
+UID:train-18491--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T121330Z
+DTEND:20261218T123000Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:13 - 13:30 (primo: REG 18491)
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 15:13:30 - 15:18:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18493 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
- LA)\n  - REG 18493 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+  - 3 TRENI\nChiusura sbarre stimata: 13:13:30 - 13:30:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18491 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
+ LA)\n  - REG 18490 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)\n  - REG
+  18512 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 3 treni: intervallo utile tra i passaggi (90s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18583--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T145229Z
-DTEND:20261218T145759Z
-SUMMARY:[TRANSITO VELOCE] REG 18583 (PISA CENTRALE -> LUCCA) ore 15:56
+UID:train-18514--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T132530Z
+DTEND:20261218T133000Z
+SUMMARY:[FERMATA] REG 18514 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) ore 
+ 14:29
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 14:25:30 - 14:30:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18514 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18493--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T135359Z
+DTEND:20261218T135929Z
+SUMMARY:[TRANSITO VELOCE] REG 18493 (PISA CENTRALE -> FIRENZE SANTA MARIA N
+ OVELLA) ore 14:58
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 15:52:29 - 15:57:59\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 14:53:59 - 14:59:29\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18493 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (71% tratta PISA/BINARI PISA
+  S.ROSSORE -> S.GIULIANO TERME\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18493--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T141330Z
+DTEND:20261218T141800Z
+SUMMARY:[FERMATA] REG 18493 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) 
+ ore 15:17
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 15:13:30 - 15:18:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18493 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18581--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T142456Z
+DTEND:20261218T143026Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:24 - 15:30 (primo: REG 18581)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 15:24:56 - 15:30:26\nTreni coinvolti 
+ nella chiusura:\n  - REG 18581 (PISA CENTRALE -> LUCCA) [Transito]\n  - RE
+ G 18581 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18581--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T144330Z
+DTEND:20261218T144800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:43 - 15:48 (primo: REG 18581)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 15:43:30 - 15:48:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18581 (PISA CENTRALE -> LUCCA)\n  - REG 18581 (PI
+ SA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18583--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T145359Z
+DTEND:20261218T145929Z
+SUMMARY:[TRANSITO VELOCE] REG 18583 (PISA CENTRALE -> LUCCA) ore 15:58
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 15:53:59 - 15:59:29\nTreni coinvolti nella chiusu
  ra:\n  - REG 18583 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo ri
  levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transit
- o stimato senza fermata (46% tratta PISA/BINARI PISA S.ROSSORE -> S.GIULIA
+ o stimato senza fermata (71% tratta PISA/BINARI PISA S.ROSSORE -> S.GIULIA
  NO TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
@@ -468,8 +515,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18583--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T151330Z
 DTEND:20261218T151800Z
 SUMMARY:[FERMATA] REG 18583 (PISA CENTRALE -> LUCCA) ore 16:17
@@ -488,54 +535,256 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18476--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T155819Z
-DTEND:20261218T160349Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:58 - 17:03 (primo: REG 18476)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 16:58:19 - 17:03:49\nTreni coinvolti 
- nella chiusura:\n  - REG 18476 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) [Tra
- nsito]\n  - REG 18476 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T155824Z
+DTEND:20261218T160354Z
+SUMMARY:[TRANSITO VELOCE] REG 18476 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) 
+ ore 17:02
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 16:58:24 - 17:03:54\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18476 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (33% tratta ALTOPASCIO -> PORCARI\; 
+ pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18476--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T161930Z
-DTEND:20261218T163000Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:19 - 17:30 (primo: REG 18476)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 17:19:30 - 17:30:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18476 (FIRENZE SANTA MARIA NOVELLA -> LUCCA)\n  -
-  REG 18476 (FIRENZE SANTA MARIA NOVELLA -> LUCCA)\n  - REG 18522 (FIRENZE 
- SANTA MARIA NOVELLA -> VIAREGGIO)\n  - REG 18522 (FIRENZE SANTA MARIA NOVE
- LLA -> VIAREGGIO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+UID:train-18592--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T160730Z
+DTEND:20261218T161200Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 18592 (LUCCA -> PISA CENTRALE) ore 17:11
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:07:30 - 17:12:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18592 (LUCCA -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
 LOCATION:Passaggio a Livello / Stazione LUCCA
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-18592--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T160730Z
+DTEND:20261218T161200Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 18592 (LUCCA -> PISA CENTRALE) ore 17:11
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:07:30 - 17:12:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18592 (LUCCA -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18476--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T161930Z
+DTEND:20261218T162400Z
+SUMMARY:[FERMATA] REG 18476 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) ore 17:2
+ 3
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:19:30 - 17:24:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18476 (FIRENZE SANTA MARIA NOVELLA -> LUCCA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18522--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T162930Z
+DTEND:20261218T163630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:29 - 17:36 (primo: REG 18522) (+6 
+ min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 17:29:30 - 17:36:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 18522 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) 
+ (+6m)\n  - REG 18522 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) (+6m)\nRit
+ ardo massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18478--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T170724Z
+DTEND:20261218T171700Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:07 - 18:17 (primo: REG 18478) (+9 
+ min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 4 TRENI\nChiusura sbarre stimata: 18:07:24 - 18:17:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18478 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+9m
+ ) [Transito]\n  - REG 18478 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+9m) [
+ Transito]\n  - REG 18596 (LUCCA -> PISA CENTRALE)\n  - REG 18596 (LUCCA ->
+  PISA CENTRALE)\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 4 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18593--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T172442Z
+DTEND:20261218T173300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:24 - 18:33 (primo: REG 18593) (+9 
+ min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 4 TRENI\nChiusura sbarre stimata: 18:24:42 - 18:33:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18593 (PISA CENTRALE -> LUCCA) [Transito]\n  - RE
+ G 18593 (PISA CENTRALE -> LUCCA) [Transito]\n  - REG 18478 (FIRENZE SANTA 
+ MARIA NOVELLA -> LUCCA) (+9m)\n  - REG 18478 (FIRENZE SANTA MARIA NOVELLA 
+ -> LUCCA) (+9m)\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 4 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18593--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T174330Z
+DTEND:20261218T174800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:43 - 18:48 (primo: REG 18593)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 18:43:30 - 18:48:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18593 (PISA CENTRALE -> LUCCA)\n  - REG 18593 (PI
+ SA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18595--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T175421Z
+DTEND:20261218T180454Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:54 - 19:04 (primo: REG 18595) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 4 TRENI\nChiusura sbarre stimata: 18:54:21 - 19:04:54\nTreni coinvolti 
+ nella chiusura:\n  - REG 18595 (PISA CENTRALE -> LUCCA) [Transito]\n  - RE
+ G 18595 (PISA CENTRALE -> LUCCA) [Transito]\n  - REG 18480 (FIRENZE SANTA 
+ MARIA NOVELLA -> LUCCA) (+1m) [Transito]\n  - REG 18480 (FIRENZE SANTA MAR
+ IA NOVELLA -> LUCCA) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18595--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T181330Z
+DTEND:20261218T181800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:13 - 19:18 (primo: REG 18595)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 19:13:30 - 19:18:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18595 (PISA CENTRALE -> LUCCA)\n  - REG 18595 (PI
+ SA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18480--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T182030Z
+DTEND:20261218T182500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:20 - 19:25 (primo: REG 18480) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 19:20:30 - 19:25:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18480 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+1m
+ )\n  - REG 18480 (FIRENZE SANTA MARIA NOVELLA -> LUCCA) (+1m)\nRitardo mas
+ simo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-18485--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T183530Z
 DTEND:20261218T184000Z
 SUMMARY:[FERMATA] REG 18485 (LUCCA -> FIRENZE SANTA MARIA NOVELLA) ore 19:3
@@ -554,41 +803,19 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18603--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T202229Z
-DTEND:20261218T202759Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:22 - 21:27 (primo: REG 18603)
+UID:train-18530--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T192530Z
+DTEND:20261218T193000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:25 - 20:30 (primo: REG 18530)
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 21:22:29 - 21:27:59\nTreni coinvolti 
- nella chiusura:\n  - REG 18603 (PISA CENTRALE -> LUCCA) [Transito]\n  - RE
- G 18603 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LUCCA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18603--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T204530Z
-DTEND:20261218T205000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:45 - 21:50 (primo: REG 18603)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 21:45:30 - 21:50:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18603 (PISA CENTRALE -> LUCCA)\n  - REG 18603 (PI
- SA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+  - 2 TRENI\nChiusura sbarre stimata: 20:25:30 - 20:30:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18530 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\
+ n  - REG 18530 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -598,63 +825,18 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18605--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
+UID:train-18603--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:2
-DTSTART:20261218T205229Z
-DTEND:20261218T205759Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:52 - 21:57 (primo: REG 18605)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 21:52:29 - 21:57:59\nTreni coinvolti 
- nella chiusura:\n  - REG 18605 (PISA CENTRALE -> LUCCA) [Transito]\n  - RE
- G 18605 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LUCCA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18605--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T211330Z
-DTEND:20261218T211800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:13 - 22:18 (primo: REG 18605)
-DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 22:13:30 - 22:18:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18605 (PISA CENTRALE -> LUCCA)\n  - REG 18605 (PI
- SA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
-LOCATION:Passaggio a Livello / Stazione LUCCA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18534--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T212357Z
-DTEND:20261218T212927Z
-SUMMARY:[TRANSITO VELOCE] REG 18534 (FIRENZE SANTA MARIA NOVELLA -> VIAREGG
- IO) ore 22:28
+DTSTART:20261218T202359Z
+DTEND:20261218T202929Z
+SUMMARY:[TRANSITO VELOCE] REG 18603 (PISA CENTRALE -> LUCCA) ore 21:28
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 22:23:57 - 22:29:27\nTreni coinvolti nella chiusu
- ra:\n  - REG 18534 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (32% tratta ALTOPASCIO -> PORCAR
- I\; pedale annuncio fisso Vmax)
+ Chiusura sbarre stimata: 21:23:59 - 21:29:29\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18603 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transit
+ o stimato senza fermata (71% tratta PISA/BINARI PISA S.ROSSORE -> S.GIULIA
+ NO TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -664,18 +846,17 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18534--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
-DTSTART:20261218T214430Z
-DTEND:20261218T214900Z
-SUMMARY:[FERMATA] REG 18534 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) ore 
- 22:48
+UID:train-18603--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T204530Z
+DTEND:20261218T205000Z
+SUMMARY:[FERMATA] REG 18603 (PISA CENTRALE -> LUCCA) ore 21:49
 DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 22:44:30 - 22:49:00\nTreni coinvolti nella chiusura:\n  -
-  REG 18534 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
- ne da traccia oraria regolare
+  sbarre stimata: 21:45:30 - 21:50:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18603 (PISA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
 LOCATION:Passaggio a Livello / Stazione LUCCA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -685,9 +866,94 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18536--20261217-S06404@pl-tracker.local
-DTSTAMP:20261218T104940Z
+UID:train-18605--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T205359Z
+DTEND:20261218T205929Z
+SUMMARY:[TRANSITO VELOCE] REG 18605 (PISA CENTRALE -> LUCCA) ore 21:58
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 21:53:59 - 21:59:29\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18605 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transit
+ o stimato senza fermata (71% tratta PISA/BINARI PISA S.ROSSORE -> S.GIULIA
+ NO TERME\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18605--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T211330Z
+DTEND:20261218T211800Z
+SUMMARY:[FERMATA] REG 18605 (PISA CENTRALE -> LUCCA) ore 22:17
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 22:13:30 - 22:18:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18605 (PISA CENTRALE -> LUCCA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18534--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:2
+DTSTART:20261218T212404Z
+DTEND:20261218T212934Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:24 - 22:29 (primo: REG 18534)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 22:24:04 - 22:29:34\nTreni coinvolti 
+ nella chiusura:\n  - REG 18534 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) 
+ [Transito]\n  - REG 18534 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18534--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
+DTSTART:20261218T214430Z
+DTEND:20261218T214900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:44 - 22:49 (primo: REG 18534)
+DESCRIPTION:Stazione/PL: LUCCA (S06404)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 22:44:30 - 22:49:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18534 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\
+ n  - REG 18534 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LUCCA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18536--20261217-S06404@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T222530Z
 DTEND:20261218T223000Z
 SUMMARY:[FERMATA] REG 18536 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) ore 

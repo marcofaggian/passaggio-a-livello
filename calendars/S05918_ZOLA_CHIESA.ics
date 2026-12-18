@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:aba71593020cc5fdc5b499989c0913125ee55c00de640ef52e7d3970dda5
- 698b
+X-CONTENT-HASH:5ee09391c11eafd64fe8b943b9b52b6cfeebbd2c805051c99a0fb18e9f44
+ 47d8
 BEGIN:VEVENT
 UID:train-90001--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T050630Z
 DTEND:20261218T051100Z
 SUMMARY:[FERMATA] REG 90001 (BOLOGNA CENTRALE -> VIGNOLA) ore 06:10
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90003--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T052930Z
 DTEND:20261218T053400Z
 SUMMARY:[FERMATA] REG 90003 (BOLOGNA CENTRALE -> VIGNOLA) ore 06:33
@@ -53,53 +53,51 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90004--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T070430Z
 DTEND:20261218T070900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:04 - 08:09 (primo: REG 90004) (+1 
- min)
-DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:04:30 - 08:09:00\nTreni coin
- volti nella chiusura:\n  - REG 90004 (VIGNOLA -> BOLOGNA CENTRALE) (+1m)\n
-   - REG 90004 (VIGNOLA -> BOLOGNA CENTRALE) (+1m)\nRitardo massimo rilevat
- o: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 90004 (VIGNOLA -> BOLOGNA CENTRALE) ore 08:08 (+1 min
+ )
+DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 08:04:30 - 08:09:00\nTreni coinvolti nella chiusura
+ :\n  - REG 90004 (VIGNOLA -> BOLOGNA CENTRALE) (+1m)\nRitardo massimo rile
+ vato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e con ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90036--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T090145Z
 DTEND:20261218T090715Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:01 - 10:07 (primo: REG 90036)
-DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 10:01:45 - 10:07:15\nTreni coin
- volti nella chiusura:\n  - REG 90036 (BAZZANO (FER) -> BOLOGNA CENTRALE) [
- Transito]\n  - REG 90036 (BAZZANO (FER) -> BOLOGNA CENTRALE) [Transito]\nR
+SUMMARY:[TRANSITO VELOCE] REG 90036 (BAZZANO (FER) -> BOLOGNA CENTRALE) ore
+  10:06
+DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 10:01:45 - 10:07:15\nTreni coinvolti nella 
+ chiusura:\n  - REG 90036 (BAZZANO (FER) -> BOLOGNA CENTRALE) [Transito]\nR
  itardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ euristica: Transito stimato senza fermata (75% tratta PONTE RONCA -> ZOLA 
+ CENTRO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90013--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T095330Z
 DTEND:20261218T095800Z
 SUMMARY:[FERMATA] REG 90013 (BOLOGNA CENTRALE -> VIGNOLA) ore 10:57
@@ -118,119 +116,159 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90039--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T101509Z
-DTEND:20261218T102039Z
-SUMMARY:[TRANSITO VELOCE] REG 90039 (BOLOGNA CENTRALE -> BAZZANO (FER)) ore
-  11:19
-DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: TRANSITO VE
- LOCE\nChiusura sbarre stimata: 11:15:09 - 11:20:39\nTreni coinvolti nella 
- chiusura:\n  - REG 90039 (BOLOGNA CENTRALE -> BAZZANO (FER)) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Transito stimato senza fermata (47% tratta ZOLA CENTRO -> PONTE 
- RONCA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T101707Z
+DTEND:20261218T102237Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:17 - 11:22 (primo: REG 90039) (+2 
+ min)
+DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:17:07 - 11:22:37\nTreni coin
+ volti nella chiusura:\n  - REG 90039 (BOLOGNA CENTRALE -> BAZZANO (FER)) (
+ +2m) [Transito]\n  - REG 90039 (BOLOGNA CENTRALE -> BAZZANO (FER)) (+2m) [
+ Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90015--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T105530Z
-DTEND:20261218T110000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:55 - 12:00 (primo: REG 90015) (+2 
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T105430Z
+DTEND:20261218T105900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:54 - 11:59 (primo: REG 90015) (+1 
  min)
 DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:55:30 - 12:00:00\nTreni coin
- volti nella chiusura:\n  - REG 90015 (BOLOGNA CENTRALE -> VIGNOLA) (+2m)\n
-   - REG 90015 (BOLOGNA CENTRALE -> VIGNOLA) (+2m)\nRitardo massimo rilevat
- o: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:54:30 - 11:59:00\nTreni coin
+ volti nella chiusura:\n  - REG 90015 (BOLOGNA CENTRALE -> VIGNOLA) (+1m)\n
+   - REG 90015 (BOLOGNA CENTRALE -> VIGNOLA) (+1m)\nRitardo massimo rilevat
+ o: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
  tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
  lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90014--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T112730Z
 DTEND:20261218T113200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:27 - 12:32 (primo: REG 90014)
-DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 12:27:30 - 12:32:00\nTreni coin
- volti nella chiusura:\n  - REG 90014 (VIGNOLA -> BOLOGNA CENTRALE)\n  - RE
- G 90014 (VIGNOLA -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 90014 (VIGNOLA -> BOLOGNA CENTRALE) ore 12:31
+DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 12:27:30 - 12:32:00\nTreni coinvolti nella chiusura
+ :\n  - REG 90014 (VIGNOLA -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90017--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T115330Z
 DTEND:20261218T115800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:53 - 12:58 (primo: REG 90017)
+SUMMARY:[FERMATA] REG 90017 (BOLOGNA CENTRALE -> VIGNOLA) ore 12:57
+DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 12:53:30 - 12:58:00\nTreni coinvolti nella chiusura
+ :\n  - REG 90017 (BOLOGNA CENTRALE -> VIGNOLA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90020--20261217-S05918@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T142630Z
+DTEND:20261218T143100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:26 - 15:31 (primo: REG 90020)
 DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 12:53:30 - 12:58:00\nTreni coin
- volti nella chiusura:\n  - REG 90017 (BOLOGNA CENTRALE -> VIGNOLA)\n  - RE
- G 90017 (BOLOGNA CENTRALE -> VIGNOLA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 15:26:30 - 15:31:00\nTreni coin
+ volti nella chiusura:\n  - REG 90020 (VIGNOLA -> BOLOGNA CENTRALE)\n  - RE
+ G 90020 (VIGNOLA -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: -1 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90023--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T145330Z
 DTEND:20261218T145800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:53 - 15:58 (primo: REG 90023)
-DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 15:53:30 - 15:58:00\nTreni coin
- volti nella chiusura:\n  - REG 90023 (BOLOGNA CENTRALE -> VIGNOLA)\n  - RE
- G 90023 (BOLOGNA CENTRALE -> VIGNOLA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 90023 (BOLOGNA CENTRALE -> VIGNOLA) ore 15:57
+DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 15:53:30 - 15:58:00\nTreni coinvolti nella chiusura
+ :\n  - REG 90023 (BOLOGNA CENTRALE -> VIGNOLA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-90043--20261217-S05918@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T151907Z
+DTEND:20261218T152437Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:19 - 16:24 (primo: REG 90043) (+3 
+ min)
+DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 16:19:07 - 16:24:37\nTreni coin
+ volti nella chiusura:\n  - REG 90043 (BOLOGNA CENTRALE -> BAZZANO (FER)) (
+ +3m) [Transito]\n  - REG 90043 (BOLOGNA CENTRALE -> BAZZANO (FER)) (+3m) [
+ Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-90025--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T155330Z
 DTEND:20261218T155800Z
 SUMMARY:[FERMATA] REG 90025 (BOLOGNA CENTRALE -> VIGNOLA) ore 16:57
@@ -248,9 +286,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-90024--20261217-S05918@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T163630Z
+DTEND:20261218T164100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:41 (primo: REG 90024) (+9 
+ min)
+DESCRIPTION:Stazione/PL: ZOLA CHIESA (S05918)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 17:36:30 - 17:41:00\nTreni coin
+ volti nella chiusura:\n  - REG 90024 (VIGNOLA -> BOLOGNA CENTRALE) (+9m)\n
+   - REG 90024 (VIGNOLA -> BOLOGNA CENTRALE) (+9m)\nRitardo massimo rilevat
+ o: 9 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ZOLA CHIESA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-90033--20261217-S05918@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T195330Z
 DTEND:20261218T195800Z
 SUMMARY:[FERMATA] REG 90033 (BOLOGNA CENTRALE -> VIGNOLA) ore 20:57

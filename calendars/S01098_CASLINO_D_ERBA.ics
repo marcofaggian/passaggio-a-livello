@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:cde086d04a238a84e252814661a63250e56c3418eda0d7c6ed37077d01c2
- e48a
+X-CONTENT-HASH:9d9a7ce29757b4bc72cdfea9a4e82e69bb1bf5a1bdc48ee4208bba024291
+ 67af
 BEGIN:VEVENT
 UID:train-612--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T043530Z
 DTEND:20261218T044000Z
 SUMMARY:[FERMATA] REG 612 (ASSO -> MILANO CADORNA) ore 05:39
@@ -33,16 +33,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1611--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T061812Z
-DTEND:20261218T062342Z
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T061819Z
+DTEND:20261218T062349Z
 SUMMARY:[TRANSITO VELOCE] REG 1611 (MILANO CADORNA -> ASSO) ore 07:22
 DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 07:18:12 - 07:23:42\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 07:18:19 - 07:23:49\nTreni coinvolti nel
  la chiusura:\n  - REG 1611 (MILANO CADORNA -> ASSO) [Transito]\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (31% tratta PONTELAMBRO - CASTELMARTE -> C
+  Transito stimato senza fermata (32% tratta PONTELAMBRO - CASTELMARTE -> C
  ANZO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
 STATUS:CONFIRMED
@@ -53,37 +53,151 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-632--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T083530Z
-DTEND:20261218T084000Z
-SUMMARY:[FERMATA] REG 632 (ASSO -> MILANO CADORNA) ore 09:39
-DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 09:35:30 - 09:40:00\nTreni coinvolti nella chius
- ura:\n  - REG 632 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
- ia oraria regolare
+UID:train-632--20261217-S01098@pl-tracker.local-arr
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T083515Z
+DTEND:20261218T083945Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:35 - 09:39 (primo: REG 632) (+8 mi
+ n)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:35:15 - 09:39:45\nTreni c
+ oinvolti nella chiusura:\n  - REG 632 (ASSO -> MILANO CADORNA) (+8m) [Arri
+ vo]\n  - REG 632 (ASSO -> MILANO CADORNA) (+8m) [Arrivo]\nRitardo massimo 
+ rilevato: 8 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-632--20261217-S01098@pl-tracker.local-dep
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T084427Z
+DTEND:20261218T084857Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:44 - 09:48 (primo: REG 632) (+8 mi
+ n)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:44:27 - 09:48:57\nTreni c
+ oinvolti nella chiusura:\n  - REG 632 (ASSO -> MILANO CADORNA) (+8m) [Part
+ enza]\n  - REG 632 (ASSO -> MILANO CADORNA) (+8m) [Partenza]\nRitardo mass
+ imo rilevato: 8 min\nAffidabilità stima: 99%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-636--20261217-S01098@pl-tracker.local-arr
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
 DTSTART:20261218T093314Z
 DTEND:20261218T093744Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:33 - 10:37 (primo: REG 636) (+5 mi
+SUMMARY:[FERMATA] REG 636 (ASSO -> MILANO CADORNA) ore 10:36 (+5 min)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 10:33:14 - 10:37:44\nTreni coinvolti nella chius
+ ura:\n  - REG 636 (ASSO -> MILANO CADORNA) (+5m) [Arrivo]\nRitardo massimo
+  rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rile
+ vamento reale da circuito di binario (impegno itinerario ingresso stazione
+ )
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-636--20261217-S01098@pl-tracker.local-dep
+DTSTAMP:20261218T163916Z
+SEQUENCE:1
+DTSTART:20261218T094110Z
+DTEND:20261218T094540Z
+SUMMARY:[FERMATA] REG 636 (ASSO -> MILANO CADORNA) ore 10:44 (+5 min)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 10:41:10 - 10:45:40\nTreni coinvolti nella chius
+ ura:\n  - REG 636 (ASSO -> MILANO CADORNA) (+5m) [Partenza]\nRitardo massi
+ mo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ri
+ levamento reale da circuito di binario (impegno itinerario partenza stazio
+ ne)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-631--20261217-S01098@pl-tracker.local-arr
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T101607Z
+DTEND:20261218T102037Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:16 - 11:20 (primo: REG 631) (+6 mi
  n)
 DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:33:14 - 10:37:44\nTreni c
- oinvolti nella chiusura:\n  - REG 636 (ASSO -> MILANO CADORNA) (+5m) [Arri
- vo]\n  - REG 636 (ASSO -> MILANO CADORNA) (+5m) [Arrivo]\nRitardo massimo 
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:16:07 - 11:20:37\nTreni c
+ oinvolti nella chiusura:\n  - REG 631 (MILANO CADORNA -> ASSO) (+6m) [Arri
+ vo]\n  - REG 631 (MILANO CADORNA -> ASSO) (+6m) [Arrivo]\nRitardo massimo 
+ rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-631--20261217-S01098@pl-tracker.local-dep
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T102438Z
+DTEND:20261218T102908Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:24 - 11:29 (primo: REG 631) (+6 mi
+ n)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:24:38 - 11:29:08\nTreni c
+ oinvolti nella chiusura:\n  - REG 631 (MILANO CADORNA -> ASSO) (+6m) [Part
+ enza]\n  - REG 631 (MILANO CADORNA -> ASSO) (+6m) [Partenza]\nRitardo mass
+ imo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-635--20261217-S01098@pl-tracker.local-arr
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T111451Z
+DTEND:20261218T111921Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:14 - 12:19 (primo: REG 635) (+5 mi
+ n)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:14:51 - 12:19:21\nTreni c
+ oinvolti nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO) (+5m) [Arri
+ vo]\n  - REG 635 (MILANO CADORNA -> ASSO) (+5m) [Arrivo]\nRitardo massimo 
  rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chius
  ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
  lla soglia minima di sgombero stradale (120s)
@@ -96,17 +210,17 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-636--20261217-S01098@pl-tracker.local-dep
-DTSTAMP:20261218T104940Z
+UID:train-635--20261217-S01098@pl-tracker.local-dep
+DTSTAMP:20261218T163916Z
 SEQUENCE:0
-DTSTART:20261218T094110Z
-DTEND:20261218T094540Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:41 - 10:45 (primo: REG 636) (+5 mi
+DTSTART:20261218T112337Z
+DTEND:20261218T112807Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:23 - 12:28 (primo: REG 635) (+5 mi
  n)
 DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:41:10 - 10:45:40\nTreni c
- oinvolti nella chiusura:\n  - REG 636 (ASSO -> MILANO CADORNA) (+5m) [Part
- enza]\n  - REG 636 (ASSO -> MILANO CADORNA) (+5m) [Partenza]\nRitardo mass
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:23:37 - 12:28:07\nTreni c
+ oinvolti nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO) (+5m) [Part
+ enza]\n  - REG 635 (MILANO CADORNA -> ASSO) (+5m) [Partenza]\nRitardo mass
  imo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: C
  hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
  re alla soglia minima di sgombero stradale (120s)
@@ -119,15 +233,15 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-635--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
+UID:train-637--20261217-S01098@pl-tracker.local
+DTSTAMP:20261218T163916Z
 SEQUENCE:1
-DTSTART:20261218T111730Z
-DTEND:20261218T112200Z
-SUMMARY:[FERMATA] REG 635 (MILANO CADORNA -> ASSO) ore 12:21
+DTSTART:20261218T121930Z
+DTEND:20261218T122400Z
+SUMMARY:[FERMATA] REG 637 (MILANO CADORNA -> ASSO) ore 13:23
 DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 12:17:30 - 12:22:00\nTreni coinvolti nella chius
- ura:\n  - REG 635 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 mi
+ nChiusura sbarre stimata: 13:19:30 - 13:24:00\nTreni coinvolti nella chius
+ ura:\n  - REG 637 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 mi
  n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
  ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
@@ -139,31 +253,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-637--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:0
-DTSTART:20261218T121930Z
-DTEND:20261218T122400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:19 - 13:24 (primo: REG 637)
-DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:19:30 - 13:24:00\nTreni c
- oinvolti nella chiusura:\n  - REG 637 (MILANO CADORNA -> ASSO)\n  - REG 63
- 7 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-652--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T133530Z
 DTEND:20261218T134000Z
 SUMMARY:[FERMATA] REG 652 (ASSO -> MILANO CADORNA) ore 14:39
@@ -182,37 +274,124 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-656--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T143530Z
 DTEND:20261218T144000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:35 - 15:40 (primo: REG 656)
-DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:35:30 - 15:40:00\nTreni c
- oinvolti nella chiusura:\n  - REG 656 (ASSO -> MILANO CADORNA)\n  - REG 65
- 6 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+SUMMARY:[FERMATA] REG 656 (ASSO -> MILANO CADORNA) ore 15:39
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 15:35:30 - 15:40:00\nTreni coinvolti nella chius
+ ura:\n  - REG 656 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-651--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:1
+DTSTAMP:20261218T163916Z
+SEQUENCE:2
 DTSTART:20261218T151730Z
 DTEND:20261218T152200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:17 - 16:22 (primo: REG 651)
+SUMMARY:[FERMATA] REG 651 (MILANO CADORNA -> ASSO) ore 16:21
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 16:17:30 - 16:22:00\nTreni coinvolti nella chius
+ ura:\n  - REG 651 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-662--20261217-S01098@pl-tracker.local-arr
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T153938Z
+DTEND:20261218T154408Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:39 - 16:44 (primo: REG 662) (+12 m
+ in)
 DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:17:30 - 16:22:00\nTreni c
- oinvolti nella chiusura:\n  - REG 651 (MILANO CADORNA -> ASSO)\n  - REG 65
- 1 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:39:38 - 16:44:08\nTreni c
+ oinvolti nella chiusura:\n  - REG 662 (ASSO -> MILANO CADORNA) (+12m) [Arr
+ ivo]\n  - REG 662 (ASSO -> MILANO CADORNA) (+12m) [Arrivo]\nRitardo massim
+ o rilevato: 12 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-662--20261217-S01098@pl-tracker.local-dep
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T154812Z
+DTEND:20261218T155242Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:48 - 16:52 (primo: REG 662) (+12 m
+ in)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:48:12 - 16:52:42\nTreni c
+ oinvolti nella chiusura:\n  - REG 662 (ASSO -> MILANO CADORNA) (+12m) [Par
+ tenza]\n  - REG 662 (ASSO -> MILANO CADORNA) (+12m) [Partenza]\nRitardo ma
+ ssimo rilevato: 12 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-657--20261217-S01098@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
+DTSTART:20261218T162630Z
+DTEND:20261218T163100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:26 - 17:31 (primo: REG 657) (+9 mi
+ n)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:26:30 - 17:31:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 657 (MILANO CADORNA -> ASSO) (+9m)\n  - 
+ REG 657 (MILANO CADORNA -> ASSO) (+9m)\nRitardo massimo rilevato: 9 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-668--20261217-S01098@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T163530Z
+DTEND:20261218T164000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:35 - 17:40 (primo: REG 668)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:35:30 - 17:40:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 668 (ASSO -> MILANO CADORNA)\n  - REG 66
+ 8 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità
   stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
  rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
  stradale (120s)
@@ -225,19 +404,107 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-657--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
-DTSTART:20261218T161730Z
-DTEND:20261218T162200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:17 - 17:22 (primo: REG 657)
+UID:train-663--20261217-S01098@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T171730Z
+DTEND:20261218T172200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:17 - 18:22 (primo: REG 663)
 DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:17:30 - 17:22:00\nTreni c
- oinvolti nella chiusura:\n  - REG 657 (MILANO CADORNA -> ASSO)\n  - REG 65
- 7 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:17:30 - 18:22:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 663 (MILANO CADORNA -> ASSO)\n  - REG 66
+ 3 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità
   stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
  rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
  stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-1665--20261217-S01098@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T174819Z
+DTEND:20261218T175349Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:48 - 18:53 (primo: REG 1665)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:48:19 - 18:53:49\nTreni c
+ oinvolti nella chiusura:\n  - REG 1665 (MILANO CADORNA -> ASSO) [Transito]
+ \n  - REG 1665 (MILANO CADORNA -> ASSO) [Transito]\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-669--20261217-S01098@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T181930Z
+DTEND:20261218T182400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:19 - 19:24 (primo: REG 669)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:19:30 - 19:24:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 669 (MILANO CADORNA -> ASSO)\n  - REG 66
+ 9 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-678--20261217-S01098@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T183530Z
+DTEND:20261218T184000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:35 - 19:40 (primo: REG 678)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:35:30 - 19:40:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 678 (ASSO -> MILANO CADORNA)\n  - REG 67
+ 8 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-1673--20261217-S01098@pl-tracker.local
+DTSTAMP:20261218T163916Z
+SEQUENCE:0
+DTSTART:20261218T184930Z
+DTEND:20261218T185400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:49 - 19:54 (primo: REG 1673)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:49:30 - 19:54:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 1673 (MILANO CADORNA -> ASSO)\n  - REG 1
+ 673 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -248,8 +515,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-681--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T201730Z
 DTEND:20261218T202200Z
 SUMMARY:[FERMATA] REG 681 (MILANO CADORNA -> ASSO) ore 21:21
@@ -268,20 +535,22 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-685--20261217-S01098@pl-tracker.local
-DTSTAMP:20261218T104940Z
-SEQUENCE:2
+DTSTAMP:20261218T163916Z
+SEQUENCE:3
 DTSTART:20261218T211730Z
 DTEND:20261218T212200Z
-SUMMARY:[FERMATA] REG 685 (MILANO CADORNA -> ASSO) ore 22:21
-DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 22:17:30 - 22:22:00\nTreni coinvolti nella chius
- ura:\n  - REG 685 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
- ia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:17 - 22:22 (primo: REG 685)
+DESCRIPTION:Stazione/PL: CASLINO D'ERBA (S01098)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:17:30 - 22:22:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 685 (MILANO CADORNA -> ASSO)\n  - REG 68
+ 5 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASLINO D'ERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
