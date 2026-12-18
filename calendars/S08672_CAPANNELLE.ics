@@ -9,32 +9,36 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:507a997202b58f3563d9d6864e61a461fee4e21c7a4690a42b3b8233bc36
- 5adb
+X-CONTENT-HASH:1b4b91ccaac60a1febf3c76475570483ead771516499ff4aeee6315cd8c5
+ 7bff
 BEGIN:VEVENT
 UID:train-20048--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
+DTSTAMP:20261218T205015Z
+SEQUENCE:1
 DTSTART:20261218T042600Z
-DTEND:20261218T043300Z
-SUMMARY:[FERMATA] REG 20048 (CIAMPINO -> ROMA TERMINI) ore 05:32 (+2 min)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 05:26:00 - 05:33:00\nTreni coinvolti nella chiusura:
- \n  - REG 20048 (CIAMPINO -> ROMA TERMINI) (+2m)\nRitardo massimo rilevato
- : 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento r
- eale da circuito di binario
+DTEND:20261218T044033Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 05:26 - 05:40 (primo: REG 20048) (+4 
+ min)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
+ TINUA - 3 TRENI\nChiusura sbarre stimata: 05:26:00 - 05:40:33\nTreni coinv
+ olti nella chiusura:\n  - REG 20048 (CIAMPINO -> ROMA TERMINI) (+2m)\n  - 
+ REG 20201 (ROMA TERMINI -> COLLEFERRO-SEGNI-PALIANO) (+4m) [Transito]\n  -
+  REG 4094 (ROMA TERMINI -> FIRENZE SANTA MARIA NOVELLA) [Transito]\nRitard
+ o massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (88s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.99
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20061--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:2
+DTSTAMP:20261218T205015Z
+SEQUENCE:3
 DTSTART:20261218T045430Z
 DTEND:20261218T045900Z
 SUMMARY:[FERMATA] REG 20061 (ROMA TERMINI -> FRASCATI) ore 05:58
@@ -52,77 +56,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8588--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-20060--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T051738Z
-DTEND:20261218T052308Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8588 (ROMA TERMINI -> GENOVA PIAZZA PRINCIP
- E) ore 06:21
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 06:17:38 - 06:23:08\nTreni coinvolti nella c
- hiusura:\n  - TRENO 8588 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (38% tratta ROMA TERMINI -> 
- ROMA TIBURTINA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9404--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T052938Z
-DTEND:20261218T053508Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9404 (ROMA TERMINI -> VENEZIA S.LUCIA) ore 
- 06:33 (+2 min)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 06:29:38 - 06:35:08\nTreni coinvolti nella c
- hiusura:\n  - TRENO 9404 (ROMA TERMINI -> VENEZIA S.LUCIA) (+2m) [Transito
- ]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Transito stimato senza fermata (38% tratta ROMA TERMINI -> R
- OMA TIBURTINA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12592--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:2
-DTSTART:20261218T054238Z
+DTSTART:20261218T054930Z
 DTEND:20261218T055400Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:42 - 06:54 (primo: REG 12592) (+1 
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:49 - 06:54 (primo: REG 20060) (+1 
  min)
 DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 3 TRENI\nChiusura sbarre stimata: 06:42:38 - 06:54:00\nTreni coinv
- olti nella chiusura:\n  - REG 12592 (CASSINO -> ROMA TERMINI) [Transito]\n
-   - REG 20060 (FRASCATI -> ROMA TERMINI)\n  - REG 20063 (ROMA TERMINI -> F
- RASCATI) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Chiusura continua per 3 treni: intervallo utile
-  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
- 0s)
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 06:49:30 - 06:54:00\nTreni coinv
+ olti nella chiusura:\n  - REG 20060 (FRASCATI -> ROMA TERMINI)\n  - REG 20
+ 063 (ROMA TERMINI -> FRASCATI) (+1m)\nRitardo massimo rilevato: 1 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20111--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:1
+DTSTAMP:20261218T205015Z
+SEQUENCE:2
 DTSTART:20261218T060530Z
 DTEND:20261218T061300Z
 SUMMARY:[FERMATA] REG 20111 (ROMA TERMINI -> VELLETRI) ore 07:12 (+3 min)
@@ -140,18 +99,19 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4724--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-4521--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T063601Z
-DTEND:20261218T064131Z
-SUMMARY:[TRANSITO VELOCE] REG 4724 (ROMA TERMINI -> PERUGIA) ore 07:40
+DTSTART:20261218T063739Z
+DTEND:20261218T064309Z
+SUMMARY:[TRANSITO VELOCE] REG 4521 (VITERBO PORTA FIORENTINA -> ROMA TERMIN
+ I) ore 07:41
 DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 07:36:01 - 07:41:31\nTreni coinvolti nella c
- hiusura:\n  - REG 4724 (ROMA TERMINI -> PERUGIA) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (38% tratta ROMA TERMINI -> ROMA TIBURTINA\; 
- pedale annuncio fisso Vmax)
+ OCE\nChiusura sbarre stimata: 07:37:39 - 07:43:09\nTreni coinvolti nella c
+ hiusura:\n  - REG 4521 (VITERBO PORTA FIORENTINA -> ROMA TERMINI) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (52% tratta ROMA TIBURTINA -
+ > ROMA TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -161,15 +121,37 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9490--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-4565--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T073324Z
-DTEND:20261218T073854Z
+DTSTART:20261218T065330Z
+DTEND:20261218T070223Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:53 - 08:02 (primo: REG 4565)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 07:53:30 - 08:02:23\nTreni coinv
+ olti nella chiusura:\n  - REG 4565 (FOLIGNO -> ROMA TERMINI) [Transito]\n 
+  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9490--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:1
+DTSTART:20261218T073326Z
+DTEND:20261218T073856Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9490 (SALERNO -> VENEZIA S.LUCIA) ore 08:37
   (+3 min)
 DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 08:33:24 - 08:38:54\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 08:33:26 - 08:38:56\nTreni coinvolti nella c
  hiusura:\n  - TRENO 9490 (SALERNO -> VENEZIA S.LUCIA) (+3m) [Transito]\nRi
  tardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/eu
  ristica: Transito stimato senza fermata (38% tratta ROMA TERMINI -> ROMA T
@@ -183,42 +165,40 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9520--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-9505--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T081238Z
-DTEND:20261218T081942Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:12 - 09:19 (primo: TRENO 9520) (+1
- 1 min)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 3 TRENI\nChiusura sbarre stimata: 09:12:38 - 09:19:42\nTreni coinv
- olti nella chiusura:\n  - TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) 
- [Transito]\n  - TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) (+11m) [Tr
- ansito]\n  - TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) (+11m) [Trans
- ito]\nRitardo massimo rilevato: 11 min\nAffidabilità stima: 78%\nNota nor
- mativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTART:20261218T080002Z
+DTEND:20261218T080532Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9505 (MILANO CENTRALE -> SALERNO) ore 09:04
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 09:00:02 - 09:05:32\nTreni coinvolti nella c
+ hiusura:\n  - TRENO 9505 (MILANO CENTRALE -> SALERNO) [Transito]\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (52% tratta ROMA TIBURTINA -> ROMA TERMI
+ NI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:11
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9414--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T084012Z
-DTEND:20261218T084542Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9414 (SALERNO -> VENEZIA S.LUCIA) ore 09:44
+UID:train-9520--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:1
+DTSTART:20261218T081240Z
+DTEND:20261218T081810Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) o
+ re 09:16
 DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 09:40:12 - 09:45:42\nTreni coinvolti nella c
- hiusura:\n  - TRENO 9414 (SALERNO -> VENEZIA S.LUCIA) [Transito]\nRitardo 
- massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (38% tratta ROMA TERMINI -> ROMA TIBURT
- INA\; pedale annuncio fisso Vmax)
+ OCE\nChiusura sbarre stimata: 09:12:40 - 09:18:10\nTreni coinvolti nella c
+ hiusura:\n  - TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\n
+ Ritardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (38% tratta ROMA TERMINI -> ROM
+ A TIBURTINA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -228,31 +208,32 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9310--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-9301--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T093112Z
-DTEND:20261218T093642Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9310 (NAPOLI CENTRALE -> TORINO PORTA NUOVA
- ) ore 10:35 (+7 min)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 10:31:12 - 10:36:42\nTreni coinvolti nella c
- hiusura:\n  - TRENO 9310 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+7m) [Tr
- ansito]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Transito stimato senza fermata (38% tratta ROMA TERMIN
- I -> ROMA TIBURTINA\; pedale annuncio fisso Vmax)
+DTSTART:20261218T083422Z
+DTEND:20261218T084544Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:34 - 09:45 (primo: TRENO 9301) (+1
+  min)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 09:34:22 - 09:45:44\nTreni coinv
+ olti nella chiusura:\n  - TRENO 9301 (MANTOVA -> ROMA TERMINI) (+1m) [Tran
+ sito]\n  - TRENO 9414 (SALERNO -> VENEZIA S.LUCIA) [Transito]\nRitardo mas
+ simo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (22s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:7
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20121--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:3
+DTSTAMP:20261218T205015Z
+SEQUENCE:4
 DTSTART:20261218T103230Z
 DTEND:20261218T103700Z
 SUMMARY:[FERMATA] REG 20121 (ROMA TERMINI -> VELLETRI) ore 11:36
@@ -270,53 +251,53 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20073--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-9466--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T105930Z
+DTSTART:20261218T105508Z
 DTEND:20261218T111000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:59 - 12:10 (primo: REG 20073)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:55 - 12:10 (primo: TRENO 9466)
 DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 11:59:30 - 12:10:00\nTreni coinv
- olti nella chiusura:\n  - REG 20073 (ROMA TERMINI -> FRASCATI)\n  - REG 20
- 123 (ROMA TERMINI -> VELLETRI)\nRitardo massimo rilevato: 0 min\nAffidabil
- ità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: 
- intervallo utile tra i passaggi (90s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+ TINUA - 3 TRENI\nChiusura sbarre stimata: 11:55:08 - 12:10:00\nTreni coinv
+ olti nella chiusura:\n  - TRENO 9466 (TRIESTE CENTRALE -> ROMA TERMINI) [T
+ ransito]\n  - REG 20073 (ROMA TERMINI -> FRASCATI)\n  - REG 20123 (ROMA TE
+ RMINI -> VELLETRI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo u
+ tile tra i passaggi (90s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9532--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T111427Z
-DTEND:20261218T111957Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA
- ) ore 12:18 (+33 min)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 12:14:27 - 12:19:57\nTreni coinvolti nella c
- hiusura:\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+33m) [T
- ransito]\nRitardo massimo rilevato: 33 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Transito stimato senza fermata (38% tratta ROMA TERM
- INI -> ROMA TIBURTINA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:33
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-12705--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:0
+DTSTART:20261218T111659Z
+DTEND:20261218T112229Z
+SUMMARY:[TRANSITO VELOCE] REG 12705 (ROMA TERMINI -> FROSINONE) ore 12:21
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 12:16:59 - 12:22:29\nTreni coinvolti nella c
+ hiusura:\n  - REG 12705 (ROMA TERMINI -> FROSINONE) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (60% tratta ROMA TERMINI -> CIAMPINO\; ped
+ ale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-20019--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:1
+DTSTAMP:20261218T205015Z
+SEQUENCE:2
 DTSTART:20261218T112530Z
 DTEND:20261218T113000Z
 SUMMARY:[FERMATA] REG 20019 (ROMA TERMINI -> ALBANO LAZIALE) ore 12:29
@@ -335,8 +316,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20075--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:1
+DTSTAMP:20261218T205015Z
+SEQUENCE:2
 DTSTART:20261218T115930Z
 DTEND:20261218T120400Z
 SUMMARY:[FERMATA] REG 20075 (ROMA TERMINI -> FRASCATI) ore 13:03
@@ -354,50 +335,74 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9544--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-23367--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T135626Z
-DTEND:20261218T140156Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9544 (SALERNO -> MILANO CENTRALE) ore 15:00
+DTSTART:20261218T120959Z
+DTEND:20261218T121529Z
+SUMMARY:[TRANSITO VELOCE] REG 23367 (ROMA TERMINI -> BOIANO) ore 13:14
 DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 14:56:26 - 15:01:56\nTreni coinvolti nella c
- hiusura:\n  - TRENO 9544 (SALERNO -> MILANO CENTRALE) [Transito]\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (38% tratta ROMA TERMINI -> ROMA TIBURTI
- NA\; pedale annuncio fisso Vmax)
+ OCE\nChiusura sbarre stimata: 13:09:59 - 13:15:29\nTreni coinvolti nella c
+ hiusura:\n  - REG 23367 (ROMA TERMINI -> BOIANO) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
+ ansito stimato senza fermata (60% tratta ROMA TERMINI -> CIAMPINO\; pedale
+  annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20027--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:1
-DTSTART:20261218T142530Z
-DTEND:20261218T143000Z
-SUMMARY:[FERMATA] REG 20027 (ROMA TERMINI -> ALBANO LAZIALE) ore 15:29
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 15:25:30 - 15:30:00\nTreni coinvolti nella chiusura:
- \n  - REG 20027 (ROMA TERMINI -> ALBANO LAZIALE)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-9311--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:0
+DTSTART:20261218T124430Z
+DTEND:20261218T125000Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE
+ ) ore 13:48 (+13 min)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 13:44:30 - 13:50:00\nTreni coinvolti nella c
+ hiusura:\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+13m) [T
+ ransito]\nRitardo massimo rilevato: 13 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (52% tratta ROMA TIBU
+ RTINA -> ROMA TERMINI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:13
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9426--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:0
+DTSTART:20261218T141848Z
+DTEND:20261218T143000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:18 - 15:30 (primo: TRENO 9426)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 15:18:48 - 15:30:00\nTreni coinv
+ olti nella chiusura:\n  - TRENO 9426 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) 
+ [Transito]\n  - REG 20027 (ROMA TERMINI -> ALBANO LAZIALE)\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (71s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-20143--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:2
+DTSTAMP:20261218T205015Z
+SEQUENCE:3
 DTSTART:20261218T143230Z
 DTEND:20261218T143700Z
 SUMMARY:[FERMATA] REG 20143 (ROMA TERMINI -> VELLETRI) ore 15:36
@@ -416,8 +421,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20149--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
+DTSTAMP:20261218T205015Z
+SEQUENCE:1
 DTSTART:20261218T150430Z
 DTEND:20261218T150900Z
 SUMMARY:[FERMATA] REG 20149 (ROMA TIBURTINA -> VELLETRI) ore 16:08
@@ -435,35 +440,33 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8852--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-12713--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T151409Z
+DTSTART:20261218T151659Z
 DTEND:20261218T153000Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 16:14 - 16:30 (primo: TRENO 8852) (+2
- 0 min)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:16 - 16:30 (primo: REG 12713) (+20
+  min)
 DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 6 TRENI\nChiusura sbarre stimata: 16:14:09 - 16:30:00\nTreni coinv
- olti nella chiusura:\n  - TRENO 8852 (ROMA TERMINI -> RAVENNA) [Transito]\
- n  - REG 12713 (ROMA TERMINI -> FROSINONE) [Transito]\n  - REG 20083 (ROMA
-  TERMINI -> FRASCATI) (+20m)\n  - REG 20083 (ROMA TERMINI -> FRASCATI) (+2
- 0m)\n  - TRENO 9480 (ROMA TERMINI -> TRIESTE CENTRALE) [Transito]\n  - REG
-  20031 (ROMA TERMINI -> ALBANO LAZIALE)\nRitardo massimo rilevato: 20 min\
- nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
-  6 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
- a di sgombero stradale (120s)
+ TINUA - 4 TRENI\nChiusura sbarre stimata: 16:16:59 - 16:30:00\nTreni coinv
+ olti nella chiusura:\n  - REG 12713 (ROMA TERMINI -> FROSINONE) [Transito]
+ \n  - REG 20083 (ROMA TERMINI -> FRASCATI) (+20m)\n  - REG 20083 (ROMA TER
+ MINI -> FRASCATI) (+20m)\n  - REG 20031 (ROMA TERMINI -> ALBANO LAZIALE)\n
+ Ritardo massimo rilevato: 20 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi
+  (90s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:20
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20151--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:1
+DTSTAMP:20261218T205015Z
+SEQUENCE:2
 DTSTART:20261218T153230Z
 DTEND:20261218T153700Z
 SUMMARY:[FERMATA] REG 20151 (ROMA TERMINI -> VELLETRI) ore 16:36
@@ -481,288 +484,81 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20085--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-9539--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:0
-DTSTART:20261218T155830Z
-DTEND:20261218T160433Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:58 - 17:04 (primo: REG 20085) (+5 
- min)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 3 TRENI\nChiusura sbarre stimata: 16:58:30 - 17:04:33\nTreni coinv
- olti nella chiusura:\n  - REG 20085 (ROMA TERMINI -> FRASCATI)\n  - REG 45
- 14 (ROMA TERMINI -> FOLIGNO) (+5m) [Transito]\n  - REG 4514 (ROMA TERMINI 
- -> FOLIGNO) (+5m) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:5
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20155--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T160430Z
-DTEND:20261218T160900Z
-SUMMARY:[SOPPRESSO] [FERMATA] REG 20155 (ROMA TIBURTINA -> VELLETRI) ore 17
- :08
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 17:04:30 - 17:09:00\nTreni coinvolti nella chiusura:
- \n  - REG 20155 (ROMA TIBURTINA -> VELLETRI)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
- ccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CANCELLED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20155--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T160430Z
-DTEND:20261218T160900Z
-SUMMARY:[SOPPRESSO] [FERMATA] REG 20155 (ROMA TIBURTINA -> VELLETRI) ore 17
- :08
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 17:04:30 - 17:09:00\nTreni coinvolti nella chiusura:
- \n  - REG 20155 (ROMA TIBURTINA -> VELLETRI)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
- ccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CANCELLED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4106--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T161301Z
-DTEND:20261218T162411Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:13 - 17:24 (primo: REG 4106)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 17:13:01 - 17:24:11\nTreni coinv
- olti nella chiusura:\n  - REG 4106 (ROMA TERMINI -> FIRENZE SANTA MARIA NO
- VELLA) [Transito]\n  - TRENO 9421 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Tr
- ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (10s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12716--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T163726Z
-DTEND:20261218T165600Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 17:37 - 17:56 (primo: REG 12716) (+20
-  min)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 8 TRENI\nChiusura sbarre stimata: 17:37:26 - 17:56:00\nTreni coinv
- olti nella chiusura:\n  - REG 12716 (FROSINONE -> ROMA TERMINI) (+2m) [Tra
- nsito]\n  - REG 12716 (FROSINONE -> ROMA TERMINI) (+2m) [Transito]\n  - RE
- G 4731 (PERUGIA -> ROMA TERMINI) (+4m) [Transito]\n  - REG 20033 (ROMA TER
- MINI -> ALBANO LAZIALE) (+20m)\n  - REG 20033 (ROMA TERMINI -> ALBANO LAZI
- ALE) (+20m)\n  - REG 4155 (ANCONA -> ROMA TERMINI) [Transito]\n  - REG 200
- 84 (FRASCATI -> ROMA TERMINI)\n  - REG 20084 (FRASCATI -> ROMA TERMINI)\nR
- itardo massimo rilevato: 20 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 8 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:20
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4970--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T171330Z
-DTEND:20261218T172300Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 18:13 - 18:23 (primo: REG 4970)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 5 TRENI\nChiusura sbarre stimata: 18:13:30 - 18:23:00\nTreni coinv
- olti nella chiusura:\n  - REG 4970 (CIAMPINO -> ROMA TIBURTINA)\n  - REG 4
- 970 (CIAMPINO -> ROMA TIBURTINA)\n  - TRENO 9432 (NAPOLI CENTRALE -> VENEZ
- IA S.LUCIA) [Transito]\n  - REG 20026 (ALBANO LAZIALE -> ROMA TERMINI)\n  
- - REG 20026 (ALBANO LAZIALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20169--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T180530Z
-DTEND:20261218T181000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:05 - 19:10 (primo: REG 20169)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 19:05:30 - 19:10:00\nTreni coinv
- olti nella chiusura:\n  - REG 20169 (ROMA TIBURTINA -> VELLETRI)\n  - REG 
- 20169 (ROMA TIBURTINA -> VELLETRI)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20045--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:3
-DTSTART:20261218T192530Z
-DTEND:20261218T193000Z
-SUMMARY:[FERMATA] REG 20045 (ROMA TERMINI -> ALBANO LAZIALE) ore 20:29
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 20:25:30 - 20:30:00\nTreni coinvolti nella chiusura:
- \n  - REG 20045 (ROMA TERMINI -> ALBANO LAZIALE)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20179--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:1
-DTSTART:20261218T193230Z
-DTEND:20261218T193700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:32 - 20:37 (primo: REG 20179)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 20:32:30 - 20:37:00\nTreni coinv
- olti nella chiusura:\n  - REG 20179 (ROMA TERMINI -> VELLETRI)\n  - REG 20
- 179 (ROMA TERMINI -> VELLETRI)\nRitardo massimo rilevato: 0 min\nAffidabil
- ità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20093--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:2
-DTSTART:20261218T195930Z
-DTEND:20261218T200400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:59 - 21:04 (primo: REG 20093)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 20:59:30 - 21:04:00\nTreni coinv
- olti nella chiusura:\n  - REG 20093 (ROMA TERMINI -> FRASCATI)\n  - REG 20
- 093 (ROMA TERMINI -> FRASCATI)\nRitardo massimo rilevato: 0 min\nAffidabil
- ità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4160--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T201301Z
-DTEND:20261218T201831Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:13 - 21:18 (primo: REG 4160)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 21:13:01 - 21:18:31\nTreni coinv
- olti nella chiusura:\n  - REG 4160 (ROMA TERMINI -> ANCONA) [Transito]\n  
- - REG 4160 (ROMA TERMINI -> ANCONA) [Transito]\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20047--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:1
-DTSTART:20261218T202530Z
-DTEND:20261218T203718Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:25 - 21:37 (primo: REG 20047)
-DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 21:25:30 - 21:37:18\nTreni coinv
- olti nella chiusura:\n  - REG 20047 (ROMA TERMINI -> ALBANO LAZIALE)\n  - 
- TRENO 9674 (NAPOLI CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (1
- 08s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAPANNELLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4108--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
-SEQUENCE:0
-DTSTART:20261218T204424Z
-DTEND:20261218T204954Z
-SUMMARY:[TRANSITO VELOCE] REG 4108 (ROMA TERMINI -> CHIUSI-CHIANCIANO TERME
- ) ore 21:48
+DTSTART:20261218T154642Z
+DTEND:20261218T155212Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9539 (MILANO CENTRALE -> NAPOLI CENTRALE) o
+ re 16:50 (+8 min)
 DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 21:44:24 - 21:49:54\nTreni coinvolti nella c
- hiusura:\n  - REG 4108 (ROMA TERMINI -> CHIUSI-CHIANCIANO TERME) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Transito stimato senza fermata (38% tratta ROMA TERMINI -> R
- OMA TIBURTINA\; pedale annuncio fisso Vmax)
+ OCE\nChiusura sbarre stimata: 16:46:42 - 16:52:12\nTreni coinvolti nella c
+ hiusura:\n  - TRENO 9539 (MILANO CENTRALE -> NAPOLI CENTRALE) (+8m) [Trans
+ ito]\nRitardo massimo rilevato: 8 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (52% tratta ROMA TIBURTINA
+  -> ROMA TERMINI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20085--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:1
+DTSTART:20261218T155830Z
+DTEND:20261218T160300Z
+SUMMARY:[FERMATA] REG 20085 (ROMA TERMINI -> FRASCATI) ore 17:02
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 16:58:30 - 17:03:00\nTreni coinvolti nella chiusura:
+ \n  - REG 20085 (ROMA TERMINI -> FRASCATI)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20155--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:1
+DTSTART:20261218T160430Z
+DTEND:20261218T160900Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 20155 (ROMA TIBURTINA -> VELLETRI) ore 17
+ :08
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 17:04:30 - 17:09:00\nTreni coinvolti nella chiusura:
+ \n  - REG 20155 (ROMA TIBURTINA -> VELLETRI)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12715--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:0
+DTSTART:20261218T161659Z
+DTEND:20261218T162229Z
+SUMMARY:[TRANSITO VELOCE] REG 12715 (ROMA TERMINI -> FROSINONE) ore 17:21
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 17:16:59 - 17:22:29\nTreni coinvolti nella c
+ hiusura:\n  - REG 12715 (ROMA TERMINI -> FROSINONE) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (60% tratta ROMA TERMINI -> CIAMPINO\; ped
+ ale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAPANNELLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -772,9 +568,163 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20095--20261217-S08672@pl-tracker.local
-DTSTAMP:20261218T163916Z
+UID:train-4731--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:0
+DTSTART:20261218T164142Z
+DTEND:20261218T165600Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:41 - 17:56 (primo: REG 4731) (+20 
+ min)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
+ TINUA - 3 TRENI\nChiusura sbarre stimata: 17:41:42 - 17:56:00\nTreni coinv
+ olti nella chiusura:\n  - REG 4731 (PERUGIA -> ROMA TERMINI) (+4m) [Transi
+ to]\n  - REG 20033 (ROMA TERMINI -> ALBANO LAZIALE) (+20m)\n  - REG 20084 
+ (FRASCATI -> ROMA TERMINI)\nRitardo massimo rilevato: 20 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: in
+ tervallo utile tra i passaggi (90s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:20
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4970--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:1
+DTSTART:20261218T171330Z
+DTEND:20261218T172300Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:13 - 18:23 (primo: REG 4970)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
+ TINUA - 3 TRENI\nChiusura sbarre stimata: 18:13:30 - 18:23:00\nTreni coinv
+ olti nella chiusura:\n  - REG 4970 (CIAMPINO -> ROMA TIBURTINA)\n  - REG 1
+ 2635 (ROMA TERMINI -> CASSINO) [Transito]\n  - REG 20026 (ALBANO LAZIALE -
+ > ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 3 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20169--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:1
+DTSTART:20261218T180530Z
+DTEND:20261218T181000Z
+SUMMARY:[FERMATA] REG 20169 (ROMA TIBURTINA -> VELLETRI) ore 19:09
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 19:05:30 - 19:10:00\nTreni coinvolti nella chiusura:
+ \n  - REG 20169 (ROMA TIBURTINA -> VELLETRI)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9330--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:0
+DTSTART:20261218T184440Z
+DTEND:20261218T185010Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9330 (ROMA TERMINI -> MILANO CENTRALE) ore 
+ 19:48
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 19:44:40 - 19:50:10\nTreni coinvolti nella c
+ hiusura:\n  - TRENO 9330 (ROMA TERMINI -> MILANO CENTRALE) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (38% tratta ROMA TERMINI -> ROMA TI
+ BURTINA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20045--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:4
+DTSTART:20261218T192530Z
+DTEND:20261218T193700Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:25 - 20:37 (primo: REG 20045)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
+ TINUA - 3 TRENI\nChiusura sbarre stimata: 20:25:30 - 20:37:00\nTreni coinv
+ olti nella chiusura:\n  - REG 20045 (ROMA TERMINI -> ALBANO LAZIALE)\n  - 
+ TRENO 9325 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Transito]\n  - REG 201
+ 79 (ROMA TERMINI -> VELLETRI)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20093--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
 SEQUENCE:3
+DTSTART:20261218T195930Z
+DTEND:20261218T200400Z
+SUMMARY:[FERMATA] REG 20093 (ROMA TERMINI -> FRASCATI) ore 21:03
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 20:59:30 - 21:04:00\nTreni coinvolti nella chiusura:
+ \n  - REG 20093 (ROMA TERMINI -> FRASCATI)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18715--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:0
+DTSTART:20261218T202302Z
+DTEND:20261218T203000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:23 - 21:30 (primo: REG 18715)
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 21:23:02 - 21:30:00\nTreni coinv
+ olti nella chiusura:\n  - REG 18715 (CHIUSI-CHIANCIANO TERME -> ROMA TERMI
+ NI) [Transito]\n  - REG 20047 (ROMA TERMINI -> ALBANO LAZIALE)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20095--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:4
 DTSTART:20261218T205830Z
 DTEND:20261218T210300Z
 SUMMARY:[FERMATA] REG 20095 (ROMA TERMINI -> FRASCATI) ore 22:02
@@ -790,5 +740,27 @@ CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9563--20261217-S08672@pl-tracker.local
+DTSTAMP:20261218T205015Z
+SEQUENCE:0
+DTSTART:20261218T220933Z
+DTEND:20261218T221503Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9563 (MILANO CENTRALE -> ROMA TERMINI) ore 
+ 23:13
+DESCRIPTION:Stazione/PL: CAPANNELLE (S08672)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 23:09:33 - 23:15:03\nTreni coinvolti nella c
+ hiusura:\n  - TRENO 9563 (MILANO CENTRALE -> ROMA TERMINI) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (52% tratta ROMA TIBURTINA -> ROMA 
+ TERMINI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CAPANNELLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 END:VCALENDAR
