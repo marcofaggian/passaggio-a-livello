@@ -9,67 +9,84 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:91686a61767d4090615cc0411a58d164ec1d2b94e386d76be640243875ce
- 1f61
+X-CONTENT-HASH:3fc4aef411ef2835b65d2271d21820ba791a1151fa7b6819c380898efac0
+ dfd9
 BEGIN:VEVENT
 UID:train-25503--20261217-S01307@pl-tracker.local-arr
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T033100Z
 DTEND:20261218T033900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 04:31 - 04:39 (primo: REG 25503) (+2 
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 04:31 - 04:39 (primo: REG 25503) (+2 
  min)
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 04:31:00 - 04:39:00\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 04:31:00 - 04:39:00\nTreni 
  coinvolti nella chiusura:\n  - REG 25503 (CHIASSO -> MILANO CENTRALE) (+2m
- ) [Arrivo]\n  - REG 25503 (CHIASSO -> MILANO CENTRALE) (+2m) [Arrivo]\n  -
-  REG 25503 (CHIASSO -> MILANO CENTRALE) (+2m) [Partenza]\n  - REG 25503 (C
- HIASSO -> MILANO CENTRALE) (+2m) [Partenza]\nRitardo massimo rilevato: 2 m
- in\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua 
- per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
+ ) [Arrivo]\n  - REG 25503 (CHIASSO -> MILANO CENTRALE) (+2m) [Partenza]\nR
+ itardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25219--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T044130Z
-DTEND:20261218T044600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:41 - 05:46 (primo: REG 25219)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:41:30 - 05:46:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25219 (COMO S.GIOVANNI -> RHO)\n  - REG
-  25219 (COMO S.GIOVANNI -> RHO)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+UID:train-2913--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T041659Z
+DTEND:20261218T042229Z
+SUMMARY:[TRANSITO VELOCE] REG 2913 (SARONNO -> MILANO CENTRALE) ore 05:21
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 05:16:59 - 05:22:29\nTreni coinvolti ne
+ lla chiusura:\n  - REG 2913 (SARONNO -> MILANO CENTRALE) [Transito]\nRitar
+ do massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (55% tratta MILANO BOVISA POLITECNIC
+ O -> MILANO PORTA GARIBALDI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25219--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T044130Z
+DTEND:20261218T044600Z
+SUMMARY:[FERMATA] REG 25219 (COMO S.GIOVANNI -> RHO) ore 05:45
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 05:41:30 - 05:46:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 25219 (COMO S.GIOVANNI -> RHO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25506--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T054521Z
-DTEND:20261218T055051Z
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T054516Z
+DTEND:20261218T055046Z
 SUMMARY:[TRANSITO VELOCE] REG 25506 (MILANO CENTRALE -> CHIASSO) ore 06:49
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 06:45:21 - 06:50:51\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 06:45:16 - 06:50:46\nTreni coinvolti ne
  lla chiusura:\n  - REG 25506 (MILANO CENTRALE -> CHIASSO) [Transito]\nRita
  rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Transito stimato senza fermata (62% tratta MILANO CENTRALE -> MONZA
+ stica: Transito stimato senza fermata (60% tratta MILANO CENTRALE -> MONZA
  \; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
@@ -80,98 +97,138 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25018--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-25200--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T060630Z
-DTEND:20261218T061624Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:06 - 07:16 (primo: REG 25018)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:06:30 - 07:16:24\nTreni 
- coinvolti nella chiusura:\n  - REG 25018 (MILANO PORTA GARIBALDI -> COMO S
- .GIOVANNI)\n  - REG 25018 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\n  -
-  REG 25506 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
- ntinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+DTSTART:20261218T055735Z
+DTEND:20261218T060305Z
+SUMMARY:[TRANSITO VELOCE] REG 25200 (MILANO CENTRALE -> COMO S.GIOVANNI) or
+ e 07:01
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 06:57:35 - 07:03:05\nTreni coinvolti ne
+ lla chiusura:\n  - REG 25200 (MILANO CENTRALE -> COMO S.GIOVANNI) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (60% tratta MILANO CENTRALE 
+ -> MONZA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25018--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T060630Z
+DTEND:20261218T061100Z
+SUMMARY:[FERMATA] REG 25018 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) ore
+  07:10
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 07:06:30 - 07:11:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 25018 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristic
+ a: Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25506--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T061930Z
-DTEND:20261218T062400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:19 - 07:24 (primo: REG 25506)
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T061310Z
+DTEND:20261218T062500Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:13 - 07:25 (primo: REG 25506) (+4 
+ min)
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:19:30 - 07:24:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25506 (MILANO CENTRALE -> CHIASSO)\n  -
-  REG 25506 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:13:10 - 07:25:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 25506 (MILANO CENTRALE -> CHIASSO) [Tra
+ nsito]\n  - REG 2921 (GALLARATE -> MILANO CENTRALE) (+4m) [Transito]\n  - 
+ REG 25506 (MILANO CENTRALE -> CHIASSO)\n  - REG 25506 (MILANO CENTRALE -> 
+ CHIASSO)\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25020--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T063630Z
+DTEND:20261218T064100Z
+SUMMARY:[FERMATA] REG 25020 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) ore
+  07:40
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 07:36:30 - 07:41:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 25020 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristic
+ a: Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25020--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T063630Z
-DTEND:20261218T064100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:36 - 07:41 (primo: REG 25020)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:36:30 - 07:41:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25020 (MILANO PORTA GARIBALDI -> COMO S
- .GIOVANNI)\n  - REG 25020 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+UID:train-25200--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T065030Z
+DTEND:20261218T065500Z
+SUMMARY:[FERMATA] REG 25200 (MILANO CENTRALE -> COMO S.GIOVANNI) ore 07:54
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 07:50:30 - 07:55:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 25200 (MILANO CENTRALE -> COMO S.GIOVANNI)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25508--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T064521Z
-DTEND:20261218T065500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:45 - 07:55 (primo: REG 25508)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:45:21 - 07:55:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25508 (MILANO CENTRALE -> CHIASSO) [Tra
- nsito]\n  - REG 25200 (MILANO CENTRALE -> COMO S.GIOVANNI)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T071100Z
+DTEND:20261218T071630Z
+SUMMARY:[TRANSITO VELOCE] REG 25508 (MILANO CENTRALE -> CHIASSO) ore 08:15
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 08:11:00 - 08:16:30\nTreni coinvolti ne
+ lla chiusura:\n  - REG 25508 (MILANO CENTRALE -> CHIASSO) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (89% tratta SEREGNO -> COMO CAMERLAT
+ A\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25508--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T071930Z
 DTEND:20261218T072400Z
 SUMMARY:[FERMATA] REG 25508 (MILANO CENTRALE -> CHIASSO) ore 08:23
@@ -190,8 +247,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T074515Z
 DTEND:20261218T075000Z
 SUMMARY:[FERMATA] EC 12 (MILANO CENTRALE -> CHIASSO) ore 08:49
@@ -210,30 +267,28 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25235--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T084630Z
 DTEND:20261218T085100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:46 - 09:51 (primo: REG 25235)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:46:30 - 09:51:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25235 (COMO S.GIOVANNI -> RHO)\n  - REG
-  25235 (COMO S.GIOVANNI -> RHO)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+SUMMARY:[FERMATA] REG 25235 (COMO S.GIOVANNI -> RHO) ore 09:50
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 09:46:30 - 09:51:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 25235 (COMO S.GIOVANNI -> RHO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25239--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T094630Z
 DTEND:20261218T095100Z
 SUMMARY:[FERMATA] REG 25239 (COMO S.GIOVANNI -> RHO) ore 10:50
@@ -251,31 +306,35 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-115--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T100415Z
-DTEND:20261218T101624Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:04 - 11:16 (primo: EC 115)
+UID:train-115--20261217-S01307@pl-tracker.local-arr
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T100315Z
+DTEND:20261218T101630Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:03 - 11:16 (primo: EC 115) (+1 min
+ )
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:04:15 - 11:16:24\nTreni 
- coinvolti nella chiusura:\n  - EC 115 (CHIASSO -> VENEZIA S.LUCIA)\n  - RE
- G 25514 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (114s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+ A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:03:15 - 11:16:30\nTreni 
+ coinvolti nella chiusura:\n  - EC 115 (CHIASSO -> VENEZIA S.LUCIA) (+1m) [
+ Arrivo]\n  - EC 115 (CHIASSO -> VENEZIA S.LUCIA) (+1m) [Arrivo]\n  - EC 11
+ 5 (CHIASSO -> VENEZIA S.LUCIA) (+1m) [Partenza]\n  - EC 115 (CHIASSO -> VE
+ NEZIA S.LUCIA) (+1m) [Partenza]\n  - REG 25514 (MILANO CENTRALE -> CHIASSO
+ ) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Chiusura continua per 5 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25514--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T101930Z
 DTEND:20261218T102400Z
 SUMMARY:[FERMATA] REG 25514 (MILANO CENTRALE -> CHIASSO) ore 11:23
@@ -293,39 +352,137 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25036--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-2822--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T103630Z
+DTSTART:20261218T102717Z
 DTEND:20261218T104100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:36 - 11:41 (primo: REG 25036)
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 11:27 - 11:41 (primo: REG 2822) (+3 m
+ in)
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:36:30 - 11:41:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25036 (MILANO PORTA GARIBALDI -> COMO S
- .GIOVANNI)\n  - REG 25036 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+ A CONTINUA - 6 TRENI\nChiusura sbarre stimata: 11:27:17 - 11:41:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 2822 (MILANO CENTRALE -> TIRANO) (+3m) 
+ [Transito]\n  - REG 2822 (MILANO CENTRALE -> TIRANO) (+3m) [Transito]\n  -
+  REG 25517 (CHIASSO -> MILANO CENTRALE) (+3m)\n  - REG 25517 (CHIASSO -> M
+ ILANO CENTRALE) (+3m)\n  - REG 25036 (MILANO PORTA GARIBALDI -> COMO S.GIO
+ VANNI)\n  - REG 25036 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo
+  massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-150--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T104515Z
-DTEND:20261218T105000Z
-SUMMARY:[FERMATA] EC 150 (MILANO CENTRALE -> CHIASSO) ore 11:49
+DTEND:20261218T105418Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:45 - 11:54 (primo: EC 150) (+1 min
+ )
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:45:15 - 11:54:18\nTreni 
+ coinvolti nella chiusura:\n  - EC 150 (MILANO CENTRALE -> CHIASSO)\n  - RE
+ G 25516 (MILANO CENTRALE -> CHIASSO) [Transito]\n  - REG 2939 (GALLARATE -
+ > MILANO CENTRALE) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T110415Z
+DTEND:20261218T111100Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:04 - 12:11 (primo: EC 17)
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:04:15 - 12:11:00\nTreni 
+ coinvolti nella chiusura:\n  - EC 17 (CHIASSO -> MILANO CENTRALE)\n  - EC 
+ 17 (CHIASSO -> MILANO CENTRALE)\n  - REG 25237 (RHO -> COMO S.GIOVANNI)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2941--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T111834Z
+DTEND:20261218T112404Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:18 - 12:24 (primo: REG 2941) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:18:34 - 12:24:04\nTreni 
+ coinvolti nella chiusura:\n  - REG 2941 (GALLARATE -> MILANO CENTRALE) (+1
+ m) [Transito]\n  - REG 25516 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo
+  rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25519--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T113130Z
+DTEND:20261218T114200Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:31 - 12:42 (primo: REG 25519) (+1 
+ min)
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:31:30 - 12:42:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 25519 (CHIASSO -> MILANO CENTRALE)\n  -
+  REG 25519 (CHIASSO -> MILANO CENTRALE)\n  - REG 25040 (MILANO PORTA GARIB
+ ALDI -> COMO S.GIOVANNI) (+1m)\n  - REG 25040 (MILANO PORTA GARIBALDI -> C
+ OMO S.GIOVANNI) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stim
+ a: 90%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-120--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T114515Z
+DTEND:20261218T115000Z
+SUMMARY:[FERMATA] EC 120 (BOLOGNA CENTRALE -> CHIASSO) ore 12:49
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 11:45:15 - 11:50:00\nTreni coinvolti nella chiu
- sura:\n  - EC 150 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
- raccia oraria regolare
+ \nChiusura sbarre stimata: 12:45:15 - 12:50:00\nTreni coinvolti nella chiu
+ sura:\n  - EC 120 (BOLOGNA CENTRALE -> CHIASSO)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -335,61 +492,61 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25237--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T110630Z
-DTEND:20261218T111624Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:06 - 12:16 (primo: REG 25237)
+UID:train-25241--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T120930Z
+DTEND:20261218T121400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:09 - 13:14 (primo: REG 25241) (+3 
+ min)
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:06:30 - 12:16:24\nTreni 
- coinvolti nella chiusura:\n  - REG 25237 (RHO -> COMO S.GIOVANNI)\n  - REG
-  25237 (RHO -> COMO S.GIOVANNI)\n  - REG 25516 (MILANO CENTRALE -> CHIASSO
- ) [Transito]\n  - REG 25516 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:09:30 - 13:14:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 25241 (RHO -> COMO S.GIOVANNI) (+3m)\n 
+  - REG 25241 (RHO -> COMO S.GIOVANNI) (+3m)\nRitardo massimo rilevato: 3 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25516--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-2826--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T111930Z
-DTEND:20261218T112400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:19 - 12:24 (primo: REG 25516)
+DTSTART:20261218T122159Z
+DTEND:20261218T122729Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:21 - 13:27 (primo: REG 2826)
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:19:30 - 12:24:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25516 (MILANO CENTRALE -> CHIASSO)\n  -
-  REG 25516 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:21:59 - 13:27:29\nTreni 
+ coinvolti nella chiusura:\n  - REG 2826 (MILANO CENTRALE -> TIRANO) [Trans
+ ito]\n  - REG 2826 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25040--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-25044--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T113630Z
-DTEND:20261218T114100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:36 - 12:41 (primo: REG 25040)
+DTSTART:20261218T123630Z
+DTEND:20261218T124100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:36 - 13:41 (primo: REG 25044)
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:36:30 - 12:41:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25040 (MILANO PORTA GARIBALDI -> COMO S
- .GIOVANNI)\n  - REG 25040 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRit
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:36:30 - 13:41:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 25044 (MILANO PORTA GARIBALDI -> COMO S
+ .GIOVANNI)\n  - REG 25044 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRit
  ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
  istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
  ) inferiore alla soglia minima di sgombero stradale (120s)
@@ -402,53 +559,51 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-120--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T114515Z
-DTEND:20261218T115000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:45 - 12:50 (primo: EC 120)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:45:15 - 12:50:00\nTreni 
- coinvolti nella chiusura:\n  - EC 120 (BOLOGNA CENTRALE -> CHIASSO)\n  - E
- C 120 (BOLOGNA CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:EC
-END:VEVENT
-BEGIN:VEVENT
 UID:train-25255--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T134630Z
 DTEND:20261218T135100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:46 - 14:51 (primo: REG 25255)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:46:30 - 14:51:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25255 (COMO S.GIOVANNI -> RHO)\n  - REG
-  25255 (COMO S.GIOVANNI -> RHO)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+SUMMARY:[FERMATA] REG 25255 (COMO S.GIOVANNI -> RHO) ore 14:50
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 14:46:30 - 14:51:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 25255 (COMO S.GIOVANNI -> RHO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25259--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-2830--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
+DTSTART:20261218T142159Z
+DTEND:20261218T142729Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:21 - 15:27 (primo: REG 2830)
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:21:59 - 15:27:29\nTreni 
+ coinvolti nella chiusura:\n  - REG 2830 (MILANO CENTRALE -> TIRANO) [Trans
+ ito]\n  - REG 2830 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25259--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T144630Z
 DTEND:20261218T145100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:46 - 15:51 (primo: REG 25259)
@@ -469,75 +624,71 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25524--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T151054Z
-DTEND:20261218T151624Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:10 - 16:16 (primo: REG 25524)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:10:54 - 16:16:24\nTreni 
- coinvolti nella chiusura:\n  - REG 25524 (MILANO CENTRALE -> CHIASSO) [Tra
- nsito]\n  - REG 25524 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T151100Z
+DTEND:20261218T151630Z
+SUMMARY:[TRANSITO VELOCE] REG 25524 (MILANO CENTRALE -> CHIASSO) ore 16:15
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 16:11:00 - 16:16:30\nTreni coinvolti ne
+ lla chiusura:\n  - REG 25524 (MILANO CENTRALE -> CHIASSO) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (89% tratta SEREGNO -> COMO CAMERLAT
+ A\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25524--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T151930Z
 DTEND:20261218T152400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:19 - 16:24 (primo: REG 25524)
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:19:30 - 16:24:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25524 (MILANO CENTRALE -> CHIASSO)\n  -
-  REG 25524 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 25524 (MILANO CENTRALE -> CHIASSO) ore 16:23
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 16:19:30 - 16:24:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 25524 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-28--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T154515Z
-DTEND:20261218T155051Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:45 - 16:50 (primo: EC 28)
+DTEND:20261218T155040Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:45 - 16:50 (primo: EC 28)
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:45:15 - 16:50:51\nTreni 
- coinvolti nella chiusura:\n  - EC 28 (MILANO CENTRALE -> CHIASSO)\n  - EC 
- 28 (MILANO CENTRALE -> CHIASSO)\n  - REG 25526 (MILANO CENTRALE -> CHIASSO
- ) [Transito]\n  - REG 25526 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:45:15 - 16:50:40\nTreni 
+ coinvolti nella chiusura:\n  - EC 28 (MILANO CENTRALE -> CHIASSO)\n  - REG
+  25526 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25257--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T160630Z
 DTEND:20261218T161100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:06 - 17:11 (primo: REG 25257)
@@ -558,36 +709,80 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25526--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T161930Z
 DTEND:20261218T162400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:19 - 17:24 (primo: REG 25526)
+SUMMARY:[FERMATA] REG 25526 (MILANO CENTRALE -> CHIASSO) ore 17:23
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 17:19:30 - 17:24:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 25526 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-232--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T174515Z
+DTEND:20261218T175000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:45 - 18:50 (primo: EC 232)
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:19:30 - 17:24:00\nTreni 
- coinvolti nella chiusura:\n  - REG 25526 (MILANO CENTRALE -> CHIASSO)\n  -
-  REG 25526 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:45:15 - 18:50:00\nTreni 
+ coinvolti nella chiusura:\n  - EC 232 (VENEZIA S.LUCIA -> CHIASSO)\n  - EC
+  232 (VENEZIA S.LUCIA -> CHIASSO)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2973--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T191735Z
-DTEND:20261218T192305Z
-SUMMARY:[TRANSITO VELOCE] REG 2973 (GALLARATE -> MILANO CENTRALE) ore 20:21
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T191734Z
+DTEND:20261218T192729Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:17 - 20:27 (primo: REG 2973)
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:17:34 - 20:27:29\nTreni 
+ coinvolti nella chiusura:\n  - REG 2973 (GALLARATE -> MILANO CENTRALE) [Tr
+ ansito]\n  - REG 2973 (GALLARATE -> MILANO CENTRALE) [Transito]\n  - REG 2
+ 840 (MILANO CENTRALE -> TIRANO) [Transito]\n  - REG 2840 (MILANO CENTRALE 
+ -> TIRANO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2975--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T194734Z
+DTEND:20261218T195304Z
+SUMMARY:[TRANSITO VELOCE] REG 2975 (GALLARATE -> MILANO CENTRALE) ore 20:51
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 20:17:35 - 20:23:05\nTreni coinvolti ne
- lla chiusura:\n  - REG 2973 (GALLARATE -> MILANO CENTRALE) [Transito]\nRit
+ O VELOCE\nChiusura sbarre stimata: 20:47:34 - 20:53:04\nTreni coinvolti ne
+ lla chiusura:\n  - REG 2975 (GALLARATE -> MILANO CENTRALE) [Transito]\nRit
  ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
  istica: Transito stimato senza fermata (55% tratta MILANO BOVISA POLITECNI
  CO -> MILANO PORTA GARIBALDI\; pedale annuncio fisso Vmax)
@@ -600,18 +795,18 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2842--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-2977--20261217-S01307@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T202213Z
-DTEND:20261218T202743Z
-SUMMARY:[TRANSITO VELOCE] REG 2842 (MILANO CENTRALE -> SONDRIO) ore 21:26
+DTSTART:20261218T201734Z
+DTEND:20261218T202304Z
+SUMMARY:[TRANSITO VELOCE] REG 2977 (GALLARATE -> MILANO CENTRALE) ore 21:21
 DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 21:22:13 - 21:27:43\nTreni coinvolti ne
- lla chiusura:\n  - REG 2842 (MILANO CENTRALE -> SONDRIO) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (62% tratta MILANO CENTRALE -> MONZA\
- ; pedale annuncio fisso Vmax)
+ O VELOCE\nChiusura sbarre stimata: 21:17:34 - 21:23:04\nTreni coinvolti ne
+ lla chiusura:\n  - REG 2977 (GALLARATE -> MILANO CENTRALE) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (55% tratta MILANO BOVISA POLITECNI
+ CO -> MILANO PORTA GARIBALDI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -622,20 +817,22 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25277--20261217-S01307@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T210630Z
 DTEND:20261218T211100Z
-SUMMARY:[FERMATA] REG 25277 (RHO -> COMO S.GIOVANNI) ore 22:10
-DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 22:06:30 - 22:11:00\nTreni coinvolti nella chiu
- sura:\n  - REG 25277 (RHO -> COMO S.GIOVANNI)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
- accia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:06 - 22:11 (primo: REG 25277)
+DESCRIPTION:Stazione/PL: COMO S.GIOVANNI (S01307)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:06:30 - 22:11:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 25277 (RHO -> COMO S.GIOVANNI)\n  - REG
+  25277 (RHO -> COMO S.GIOVANNI)\nRitardo massimo rilevato: 0 min\nAffidabi
+ lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

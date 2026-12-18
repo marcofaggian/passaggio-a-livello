@@ -9,20 +9,20 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ab73be8c24079c760274cec8e6ad72e04ab09d5f72938c67a8b6c627d1a0
- 0008
+X-CONTENT-HASH:f0aa73323e8f07cc25a25b3c0b3ec159474ad1e8aac2d99d4ac3a6ec8156
+ a8a6
 BEGIN:VEVENT
 UID:train-653--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T041942Z
-DTEND:20261218T042412Z
-SUMMARY:[TRANSITO VELOCE] IC 653 (VENTIMIGLIA -> MILANO CENTRALE) ore 05:23
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T042047Z
+DTEND:20261218T042517Z
+SUMMARY:[TRANSITO VELOCE] IC 653 (VENTIMIGLIA -> MILANO CENTRALE) ore 05:24
 DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 05:19:42 - 05:24:12\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 05:20:47 - 05:25:17\nTreni coinvolti nella chiusu
  ra:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (31% tratta IMPERIA -> ALASSIO\; pedale annun
+ ansito stimato senza fermata (37% tratta IMPERIA -> ALASSIO\; pedale annun
  cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
@@ -34,61 +34,40 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3357--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T050130Z
-DTEND:20261218T050600Z
-SUMMARY:[FERMATA] REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 06:05
-DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 06:01:30 - 06:06:00\nTreni coinvolti nella chiusura:\n  -
-  REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
- ia oraria regolare
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T051130Z
+DTEND:20261218T051600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:11 - 06:16 (primo: REG 3357) (+10 
+ min)
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 06:11:30 - 06:16:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+10m)\n  -
+  REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+10m)\nRitardo massimo rilevat
+ o: 10 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T061115Z
-DTEND:20261218T062033Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:11 - 07:20 (primo: IC 505) (+4 min
+DTEND:20261218T062052Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:11 - 07:20 (primo: IC 505) (+4 min
  )
 DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 07:11:15 - 07:20:33\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 07:11:15 - 07:20:52\nTreni coinvolti 
  nella chiusura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI)\n  - REG 3356 (G
- ENOVA BRIGNOLE -> VENTIMIGLIA) (+4m) [Transito]\n  - REG 3356 (GENOVA BRIG
- NOLE -> VENTIMIGLIA) (+4m) [Transito]\nRitardo massimo rilevato: 4 min\nAf
- fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione DIANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3356--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T062430Z
-DTEND:20261218T062900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:24 - 07:29 (primo: REG 3356) (+4 m
- in)
-DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 07:24:30 - 07:29:00\nTreni coinvolti 
- nella chiusura:\n  - REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m)\n  - 
- REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m)\nRitardo massimo rilevato:
-  4 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
+ ENOVA BRIGNOLE -> VENTIMIGLIA) (+4m) [Transito]\nRitardo massimo rilevato:
+  4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
  nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
  a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DIANO
@@ -96,33 +75,126 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12310--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-3356--20261217-S04524@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:1
-DTSTART:20261218T074130Z
-DTEND:20261218T074600Z
-SUMMARY:[FERMATA] REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) ore 08:45
+DTSTART:20261218T062430Z
+DTEND:20261218T062900Z
+SUMMARY:[FERMATA] REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 07:28 (+4 m
+ in)
 DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 08:41:30 - 08:46:00\nTreni coinvolti nella chiusura:\n  -
-  REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
- raccia oraria regolare
+  sbarre stimata: 07:24:30 - 07:29:00\nTreni coinvolti nella chiusura:\n  -
+  REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m)\nRitardo massimo rilevato
+ : 4 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione co
+ n ritardo propagato (+4 min)
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3361--20261217-S04524@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T073130Z
+DTEND:20261218T073600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:31 - 08:36 (primo: REG 3361) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 08:31:30 - 08:36:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m)\n  - 
+ REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m)\nRitardo massimo rilevato:
+  1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12310--20261217-S04524@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T080030Z
+DTEND:20261218T080530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:00 - 09:05 (primo: REG 12310) (+19
+  min)
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 09:00:30 - 09:05:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+19m)\
+ n  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+19m)\nRitardo massimo
+  rilevato: 19 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:19
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3360--20261217-S04524@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T082630Z
+DTEND:20261218T083130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:26 - 09:31 (primo: REG 3360) (+11 
+ min)
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 09:26:30 - 09:31:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 3360 (SESTRI LEVANTE -> VENTIMIGLIA) (+11m)\n  - 
+ REG 3360 (SESTRI LEVANTE -> VENTIMIGLIA) (+11m)\nRitardo massimo rilevato:
+  11 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3115--20261217-S04524@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T090730Z
+DTEND:20261218T091230Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:07 - 10:12 (primo: REG 3115) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 10:07:30 - 10:12:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) (+3m)\n 
+  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) (+3m)\nRitardo massimo ril
+ evato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-633--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T091515Z
 DTEND:20261218T092000Z
 SUMMARY:[FERMATA] IC 633 (MILANO CENTRALE -> VENTIMIGLIA) ore 10:19
@@ -140,53 +212,98 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3368--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-3365--20261217-S04524@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T121930Z
-DTEND:20261218T122400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:19 - 13:24 (primo: REG 3368)
+DTSTART:20261218T093130Z
+DTEND:20261218T093630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:31 - 10:36 (primo: REG 3365) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 13:19:30 - 13:24:00\nTreni coinvolti 
- nella chiusura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\n  - REG 33
- 68 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+  - 2 TRENI\nChiusura sbarre stimata: 10:31:30 - 10:36:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m)\n  - 
+ REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m)\nRitardo massimo rilevato:
+  1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-659--20261217-S04524@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T111651Z
+DTEND:20261218T112121Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:16 - 12:21 (primo: IC 659) (+3 min
+ )
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 12:16:51 - 12:21:21\nTreni coinvolti 
+ nella chiusura:\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+3m) [Transi
+ to]\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+3m) [Transito]\nRitardo
+  massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3368--20261217-S04524@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T121930Z
+DTEND:20261218T122400Z
+SUMMARY:[FERMATA] REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 13:23
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 13:19:30 - 13:24:00\nTreni coinvolti nella chiusura:\n  -
+  REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione DIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-637--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T131515Z
-DTEND:20261218T132000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:15 - 14:20 (primo: IC 637)
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T132115Z
+DTEND:20261218T132600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:21 - 14:26 (primo: IC 637) (+6 min
+ )
 DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 14:15:15 - 14:20:00\nTreni coinvolti 
- nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 637 (
- MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+  - 2 TRENI\nChiusura sbarre stimata: 14:21:15 - 14:26:00\nTreni coinvolti 
+ nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) (+6m)\n  - IC
+  637 (MILANO CENTRALE -> VENTIMIGLIA) (+6m)\nRitardo massimo rilevato: 6 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3376--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T161530Z
 DTEND:20261218T162000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:15 - 17:20 (primo: REG 3376)
@@ -207,88 +324,81 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-641--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T171515Z
 DTEND:20261218T172000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:15 - 18:20 (primo: IC 641)
-DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 18:15:15 - 18:20:00\nTreni coinvolti 
- nella chiusura:\n  - IC 641 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 641 (
- MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+SUMMARY:[FERMATA] IC 641 (MILANO CENTRALE -> VENTIMIGLIA) ore 18:19
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 18:15:15 - 18:20:00\nTreni coinvolti nella chiusura:\n  -
+  IC 641 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
+  oraria regolare
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3379--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T173030Z
 DTEND:20261218T173500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:30 - 18:35 (primo: REG 3379)
-DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 18:30:30 - 18:35:00\nTreni coinvolti 
- nella chiusura:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\n  - REG 33
- 79 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 18:34
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 18:30:30 - 18:35:00\nTreni coinvolti nella chiusura:\n  -
+  REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-675--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T191328Z
-DTEND:20261218T191758Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:13 - 20:17 (primo: IC 675)
-DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 20:13:28 - 20:17:58\nTreni coinvolti 
- nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\n 
-  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T191352Z
+DTEND:20261218T191822Z
+SUMMARY:[TRANSITO VELOCE] IC 675 (MILANO CENTRALE -> VENTIMIGLIA) ore 20:17
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 20:13:52 - 20:18:22\nTreni coinvolti nella chiusu
+ ra:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
+ ansito stimato senza fermata (67% tratta ALASSIO -> IMPERIA\; pedale annun
+ cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-518--20261217-S04524@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T215215Z
 DTEND:20261218T215700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:52 - 22:57 (primo: IC 518)
-DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 22:52:15 - 22:57:00\nTreni coinvolti 
- nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA)\n  - IC 518 (ROM
- A TERMINI -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabilità 
- stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
+SUMMARY:[FERMATA] IC 518 (ROMA TERMINI -> VENTIMIGLIA) ore 22:56
+DESCRIPTION:Stazione/PL: DIANO (S04524)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 22:52:15 - 22:57:00\nTreni coinvolti nella chiusura:\n  -
+  IC 518 (ROMA TERMINI -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
+ aria regolare
 LOCATION:Passaggio a Livello / Stazione DIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC

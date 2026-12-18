@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:d3ec269e8d85e3b23d7e2dafadc4318a2d7c74202586c47cd88d379e88a2
- 410c
+X-CONTENT-HASH:003657e190ba6272a4678441675e97ec95226c649913e96ce34d6cee2676
+ 71e3
 BEGIN:VEVENT
 UID:train-9806--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T071830Z
 DTEND:20261218T072300Z
 SUMMARY:[FERMATA] TRENO 9806 (BARI CENTRALE -> MILANO CENTRALE) ore 08:22
@@ -32,114 +32,107 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8814--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T081430Z
-DTEND:20261218T081900Z
-SUMMARY:[FERMATA] TRENO 8814 (LECCE -> MILANO CENTRALE) ore 09:18
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 09:14:30 - 09:19:00\nTreni coinvolti nella chiusura:\n 
-  - TRENO 8814 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
-  oraria regolare
+UID:train-8814--20261217-S11019@pl-tracker.local-arr
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T081330Z
+DTEND:20261218T082200Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:13 - 09:22 (primo: TRENO 8814) (+1
+  min)
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 09:13:30 - 09:22:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8814 (LECCE -> MILANO CENTRALE) (+1m) [Arrivo
+ ]\n  - TRENO 8814 (LECCE -> MILANO CENTRALE) (+1m) [Arrivo]\n  - TRENO 881
+ 4 (LECCE -> MILANO CENTRALE) (+1m) [Partenza]\n  - TRENO 8814 (LECCE -> MI
+ LANO CENTRALE) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabi
+ lità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-608--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T082344Z
-DTEND:20261218T082814Z
-SUMMARY:[TRANSITO VELOCE] IC 608 (LECCE -> MILANO CENTRALE) ore 09:27
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 09:23:44 - 09:28:14\nTreni coinvolti nella chiu
- sura:\n  - IC 608 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (54% tratta FOGGIA -> S.SEVERO\; pedale annuncio 
- fisso Vmax)
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T083448Z
+DTEND:20261218T083918Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:34 - 09:39 (primo: IC 608) (+12 mi
+ n)
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:34:48 - 09:39:18\nTreni coinvolt
+ i nella chiusura:\n  - IC 608 (LECCE -> MILANO CENTRALE) (+12m) [Transito]
+ \n  - IC 608 (LECCE -> MILANO CENTRALE) (+12m) [Transito]\nRitardo massimo
+  rilevato: 12 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-608--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T090315Z
-DTEND:20261218T090800Z
-SUMMARY:[FERMATA] IC 608 (LECCE -> MILANO CENTRALE) ore 10:07
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 10:03:15 - 10:08:00\nTreni coinvolti nella chiusura:\n 
-  - IC 608 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
- ria regolare
+UID:train-608--20261217-S11019@pl-tracker.local-arr
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T091045Z
+DTEND:20261218T092830Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 10:10 - 10:28 (primo: IC 608) (+10 mi
+ n)
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 8 TRENI\nChiusura sbarre stimata: 10:10:45 - 10:28:30\nTreni coinvolt
+ i nella chiusura:\n  - IC 608 (LECCE -> MILANO CENTRALE) (+10m) [Arrivo]\n
+   - IC 608 (LECCE -> MILANO CENTRALE) (+10m) [Arrivo]\n  - IC 608 (LECCE -
+ > MILANO CENTRALE) (+10m) [Partenza]\n  - IC 608 (LECCE -> MILANO CENTRALE
+ ) (+10m) [Partenza]\n  - TRENO 8816 (LECCE -> VENEZIA S.LUCIA) (+8m) [Arri
+ vo]\n  - TRENO 8816 (LECCE -> VENEZIA S.LUCIA) (+8m) [Arrivo]\n  - TRENO 8
+ 816 (LECCE -> VENEZIA S.LUCIA) (+8m) [Partenza]\n  - TRENO 8816 (LECCE -> 
+ VENEZIA S.LUCIA) (+8m) [Partenza]\nRitardo massimo rilevato: 10 min\nAffid
+ abilità stima: 99%\nNota normativa/euristica: Chiusura continua per 8 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8816--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T091430Z
-DTEND:20261218T091900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:14 - 10:19 (primo: TRENO 8816)
+UID:train-610--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T101355Z
+DTEND:20261218T101900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:13 - 11:19 (primo: IC 610)
 DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 10:14:30 - 10:19:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8816 (LECCE -> VENEZIA S.LUCIA)\n  - TRENO 88
- 16 (LECCE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 11:13:55 - 11:19:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 610 (LECCE -> BOLZANO) [Transito]\n  - TRENO 881
+ 8 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-610--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T101412Z
-DTEND:20261218T101900Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:14 - 11:19 (primo: IC 610)
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 11:14:12 - 11:19:00\nTreni coinvolt
- i nella chiusura:\n  - IC 610 (LECCE -> BOLZANO) [Transito]\n  - TRENO 881
- 8 (LECCE -> MILANO CENTRALE)\n  - TRENO 8818 (LECCE -> MILANO CENTRALE)\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERMOLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-610--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T105915Z
 DTEND:20261218T110400Z
 SUMMARY:[FERMATA] IC 610 (LECCE -> BOLZANO) ore 12:03
@@ -158,38 +151,36 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8801--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T113030Z
 DTEND:20261218T113500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:30 - 12:35 (primo: TRENO 8801)
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:30:30 - 12:35:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8801 (VENEZIA S.LUCIA -> LECCE)\n  - TRENO 88
- 01 (VENEZIA S.LUCIA -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+SUMMARY:[FERMATA] TRENO 8801 (VENEZIA S.LUCIA -> LECCE) ore 12:34
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 12:30:30 - 12:35:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8801 (VENEZIA S.LUCIA -> LECCE)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
+  oraria regolare
 LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-603--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T115415Z
-DTEND:20261218T115900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:54 - 12:59 (primo: IC 603) (+6 min
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T115315Z
+DTEND:20261218T115800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:53 - 12:58 (primo: IC 603) (+5 min
  )
 DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:54:15 - 12:59:00\nTreni coinvolt
- i nella chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) (+6m)\n  - IC 603
-  (MILANO CENTRALE -> LECCE) (+6m)\nRitardo massimo rilevato: 6 min\nAffida
+ UA - 2 TRENI\nChiusura sbarre stimata: 12:53:15 - 12:58:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) (+5m)\n  - IC 603
+  (MILANO CENTRALE -> LECCE) (+5m)\nRitardo massimo rilevato: 5 min\nAffida
  bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
  i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
  ombero stradale (120s)
@@ -197,37 +188,36 @@ LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:6
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-612--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T121212Z
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T121155Z
 DTEND:20261218T121900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:12 - 13:19 (primo: IC 612)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:11 - 13:19 (primo: IC 612)
 DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 13:12:12 - 13:19:00\nTreni coinvolt
- i nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\n  - I
- C 612 (LECCE -> MILANO CENTRALE) [Transito]\n  - TRENO 8824 (LECCE -> MILA
- NO CENTRALE)\n  - TRENO 8824 (LECCE -> MILANO CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 13:11:55 - 13:19:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\n  - T
+ RENO 8824 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8803--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T123030Z
 DTEND:20261218T123500Z
 SUMMARY:[FERMATA] TRENO 8803 (MILANO CENTRALE -> BARI CENTRALE) ore 13:34
@@ -246,123 +236,55 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-612--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T125915Z
 DTEND:20261218T130400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:59 - 14:04 (primo: IC 612)
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:59:15 - 14:04:00\nTreni coinvolt
- i nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE)\n  - IC 612 (LECC
- E -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
-LOCATION:Passaggio a Livello / Stazione TERMOLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-605--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T134615Z
-DTEND:20261218T135100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:46 - 14:51 (primo: IC 605)
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 14:46:15 - 14:51:00\nTreni coinvolt
- i nella chiusura:\n  - IC 605 (MILANO CENTRALE -> LECCE)\n  - IC 605 (MILA
- NO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
-LOCATION:Passaggio a Livello / Stazione TERMOLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-607--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T154615Z
-DTEND:20261218T155100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:46 - 16:51 (primo: IC 607)
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:46:15 - 16:51:00\nTreni coinvolt
- i nella chiusura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE)\n  - IC 60
- 7 (MILANO PORTA GARIBALDI -> LECCE)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERMOLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8809--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T163030Z
-DTEND:20261218T163500Z
-SUMMARY:[FERMATA] TRENO 8809 (MILANO CENTRALE -> LECCE) ore 17:34
+SUMMARY:[FERMATA] IC 612 (LECCE -> MILANO CENTRALE) ore 14:03
 DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 17:30:30 - 17:35:00\nTreni coinvolti nella chiusura:\n 
-  - TRENO 8809 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
-  oraria regolare
+ ra sbarre stimata: 13:59:15 - 14:04:00\nTreni coinvolti nella chiusura:\n 
+  - IC 612 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
+ ria regolare
 LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8830--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T171430Z
-DTEND:20261218T171900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:14 - 18:19 (primo: TRENO 8830)
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:14:30 - 18:19:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8830 (BARI CENTRALE -> MILANO CENTRALE)\n  - 
- TRENO 8830 (BARI CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+UID:train-605--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T134615Z
+DTEND:20261218T135100Z
+SUMMARY:[FERMATA] IC 605 (MILANO CENTRALE -> LECCE) ore 14:50
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 14:46:15 - 14:51:00\nTreni coinvolti nella chiusura:\n 
+  - IC 605 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
+ ria regolare
 LOCATION:Passaggio a Livello / Stazione TERMOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8811--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-8828--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T173030Z
-DTEND:20261218T173500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:30 - 18:35 (primo: TRENO 8811)
+DTSTART:20261218T151430Z
+DTEND:20261218T151900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:14 - 16:19 (primo: TRENO 8828)
 DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:30:30 - 18:35:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8811 (MILANO CENTRALE -> LECCE)\n  - TRENO 88
- 11 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabili
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:14:30 - 16:19:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8828 (LECCE -> VENEZIA S.LUCIA)\n  - TRENO 88
+ 28 (LECCE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nAffidabili
  tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
  ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
  ro stradale (120s)
@@ -375,9 +297,91 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-607--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T154615Z
+DTEND:20261218T155100Z
+SUMMARY:[FERMATA] IC 607 (MILANO PORTA GARIBALDI -> LECCE) ore 16:50
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 16:46:15 - 16:51:00\nTreni coinvolti nella chiusura:\n 
+  - IC 607 (MILANO PORTA GARIBALDI -> LECCE)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
+LOCATION:Passaggio a Livello / Stazione TERMOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8809--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T163030Z
+DTEND:20261218T163500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:30 - 17:35 (primo: TRENO 8809)
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:30:30 - 17:35:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8809 (MILANO CENTRALE -> LECCE)\n  - TRENO 88
+ 09 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERMOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8830--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T171430Z
+DTEND:20261218T171900Z
+SUMMARY:[FERMATA] TRENO 8830 (BARI CENTRALE -> MILANO CENTRALE) ore 18:18
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 18:14:30 - 18:19:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8830 (BARI CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione TERMOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8811--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T173030Z
+DTEND:20261218T173500Z
+SUMMARY:[FERMATA] TRENO 8811 (MILANO CENTRALE -> LECCE) ore 18:34
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 18:30:30 - 18:35:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8811 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
+  oraria regolare
+LOCATION:Passaggio a Livello / Stazione TERMOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-8813--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T183330Z
 DTEND:20261218T183800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:33 - 19:38 (primo: TRENO 8813)
@@ -398,8 +402,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8815--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T193030Z
 DTEND:20261218T193500Z
 SUMMARY:[FERMATA] TRENO 8815 (VENEZIA S.LUCIA -> LECCE) ore 20:34
@@ -417,16 +421,16 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8819--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T203930Z
-DTEND:20261218T204400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:39 - 21:44 (primo: TRENO 8819)
+UID:train-9809--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T194230Z
+DTEND:20261218T194700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:42 - 20:47 (primo: TRENO 9809)
 DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:39:30 - 21:44:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8819 (MILANO CENTRALE -> BARI CENTRALE)\n  - 
- TRENO 8819 (MILANO CENTRALE -> BARI CENTRALE)\nRitardo massimo rilevato: 0
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:42:30 - 20:47:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9809 (MILANO CENTRALE -> BARI CENTRALE)\n  - 
+ TRENO 9809 (MILANO CENTRALE -> BARI CENTRALE)\nRitardo massimo rilevato: 0
   min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
  a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
  minima di sgombero stradale (120s)
@@ -439,16 +443,77 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-8819--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T203930Z
+DTEND:20261218T204400Z
+SUMMARY:[FERMATA] TRENO 8819 (MILANO CENTRALE -> BARI CENTRALE) ore 21:43
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 21:39:30 - 21:44:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8819 (MILANO CENTRALE -> BARI CENTRALE)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione TERMOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-758--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T215836Z
+DTEND:20261218T220306Z
+SUMMARY:[TRANSITO VELOCE] ICN 758 (LECCE -> MILANO CENTRALE) ore 23:02
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 22:58:36 - 23:03:06\nTreni coinvolti nella chiu
+ sura:\n  - ICN 758 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
+ ito stimato senza fermata (53% tratta FOGGIA -> S.SEVERO\; pedale annuncio
+  fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TERMOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-752--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T230915Z
+DTEND:20261218T231400Z
+SUMMARY:[FERMATA] ICN 752 (LECCE -> MILANO CENTRALE) ore 00:13
+DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 00:09:15 - 00:14:00\nTreni coinvolti nella chiusura:\n 
+  - ICN 752 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
+ aria regolare
+LOCATION:Passaggio a Livello / Stazione TERMOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-765--20261217-S11019@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T215900Z
-DTEND:20261218T220330Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:59 - 23:03 (primo: ICN 758)
+DTSTART:20261219T035103Z
+DTEND:20261219T035533Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 04:51 - 04:55 (primo: ICN 765)
 DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 22:59:00 - 23:03:30\nTreni coinvolt
- i nella chiusura:\n  - ICN 758 (LECCE -> MILANO CENTRALE) [Transito]\n  - 
- ICN 758 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0
+ UA - 2 TRENI\nChiusura sbarre stimata: 04:51:03 - 04:55:33\nTreni coinvolt
+ i nella chiusura:\n  - ICN 765 (MILANO CENTRALE -> LECCE) [Transito]\n  - 
+ ICN 765 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato: 0
   min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
  a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
  minima di sgombero stradale (120s)
@@ -461,31 +526,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
-UID:train-752--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T230915Z
-DTEND:20261218T231400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 00:09 - 00:14 (primo: ICN 752)
-DESCRIPTION:Stazione/PL: TERMOLI (S11019)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 00:09:15 - 00:14:00\nTreni coinvolt
- i nella chiusura:\n  - ICN 752 (LECCE -> MILANO CENTRALE)\n  - ICN 752 (LE
- CCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
-LOCATION:Passaggio a Livello / Stazione TERMOLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:ICN
-END:VEVENT
-BEGIN:VEVENT
 UID:train-755--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261219T040715Z
 DTEND:20261219T041200Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:07 - 05:12 (primo: ICN 755)
@@ -506,8 +549,8 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-757--20261217-S11019@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261219T041515Z
 DTEND:20261219T042000Z
 SUMMARY:[FERMATA] ICN 757 (TORINO PORTA NUOVA -> LECCE) ore 05:19

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:5867ba7bad3efcfd0abb40525fc58a11e504ddf2b108ba72cccda605dee3
- 0b2b
+X-CONTENT-HASH:1c1c3e584fa72d7d6011c30cfc758159641e0bc35fe4c75d7f86dd7af4a9
+ 0b2d
 BEGIN:VEVENT
 UID:train-653--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T043915Z
 DTEND:20261218T044400Z
 SUMMARY:[FERMATA] IC 653 (VENTIMIGLIA -> MILANO CENTRALE) ore 05:43
@@ -32,75 +32,77 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3357--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T052530Z
-DTEND:20261218T053000Z
-SUMMARY:[FERMATA] REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 06:29
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 06:25:30 - 06:30:00\nTreni coinvolti nella chiusura:\n 
-  - REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
- ccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione ALBENGA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3356--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-3357--20261217-S04516@pl-tracker.local-arr
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T053758Z
-DTEND:20261218T054328Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:37 - 06:43 (primo: REG 3356) (+4 m
- in)
+DTSTART:20261218T052430Z
+DTEND:20261218T052900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:24 - 06:29 (primo: REG 3357) (+12 
+ min)
 DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 06:37:58 - 06:43:28\nTreni coinvolt
- i nella chiusura:\n  - REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m) [Tr
- ansito]\n  - REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m) [Transito]\nR
- itardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 06:24:30 - 06:29:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+12m) [A
+ rrivo]\n  - REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+12m) [Arrivo]\nRit
+ ardo massimo rilevato: 12 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:4
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3357--20261217-S04516@pl-tracker.local-dep
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T053830Z
+DTEND:20261218T054423Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:38 - 06:44 (primo: REG 3357) (+12 
+ min)
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 06:38:30 - 06:44:23\nTreni coinvolt
+ i nella chiusura:\n  - REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+12m) [P
+ artenza]\n  - REG 3357 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+12m) [Partenza]\
+ n  - REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m) [Transito]\nRitardo m
+ assimo rilevato: 12 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3356--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T060330Z
 DTEND:20261218T060800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:03 - 07:08 (primo: REG 3356) (+4 m
+SUMMARY:[FERMATA] REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 07:07 (+4 m
  in)
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 07:03:30 - 07:08:00\nTreni coinvolt
- i nella chiusura:\n  - REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m)\n  
- - REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m)\nRitardo massimo rilevat
- o: 4 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 07:03:30 - 07:08:00\nTreni coinvolti nella chiusura:\n 
+  - REG 3356 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+4m)\nRitardo massimo rileva
+ to: 4 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ con ritardo propagato (+4 min)
 LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T063115Z
 DTEND:20261218T063600Z
 SUMMARY:[FERMATA] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 07:35
@@ -119,50 +121,131 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12310--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T065858Z
-DTEND:20261218T070428Z
-SUMMARY:[TRANSITO VELOCE] REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) ore
-  08:03
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 07:58:58 - 08:04:28\nTreni coinvolti nella chiu
- sura:\n  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (54% tratta FINALE LIGURE MARINA -> P
- IETRA LIGURE\; pedale annuncio fisso Vmax)
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T072522Z
+DTEND:20261218T073052Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:25 - 08:30 (primo: REG 12310) (+11
+  min)
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:25:22 - 08:30:52\nTreni coinvolt
+ i nella chiusura:\n  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+11m
+ ) [Transito]\n  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+11m) [Tr
+ ansito]\nRitardo massimo rilevato: 11 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12310--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T071930Z
-DTEND:20261218T072400Z
-SUMMARY:[FERMATA] REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) ore 08:23
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 08:19:30 - 08:24:00\nTreni coinvolti nella chiusura:\n 
-  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
+UID:train-12310--20261217-S04516@pl-tracker.local-arr
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T074030Z
+DTEND:20261218T075030Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:40 - 08:50 (primo: REG 12310) (+26
+  min)
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 08:40:30 - 08:50:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+26m
+ ) [Arrivo]\n  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+26m) [Arri
+ vo]\n  - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+26m) [Partenza]\n
+   - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+26m) [Partenza]\nRitar
+ do massimo rilevato: 26 min\nAffidabilità stima: 99%\nNota normativa/euri
+ stica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:26
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3360--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T075313Z
+DTEND:20261218T081500Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 08:53 - 09:15 (primo: REG 3360) (+13 
+ min)
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 8 TRENI\nChiusura sbarre stimata: 08:53:13 - 09:15:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3360 (SESTRI LEVANTE -> VENTIMIGLIA) (+2m) [Tra
+ nsito]\n  - REG 3360 (SESTRI LEVANTE -> VENTIMIGLIA) (+2m) [Transito]\n  -
+  REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+10m)\n  - REG 3361 (VENTIMIGL
+ IA -> GENOVA BRIGNOLE) (+10m)\n  - REG 3360 (SESTRI LEVANTE -> VENTIMIGLIA
+ ) (+13m) [Arrivo]\n  - REG 3360 (SESTRI LEVANTE -> VENTIMIGLIA) (+13m) [Ar
+ rivo]\n  - REG 3360 (SESTRI LEVANTE -> VENTIMIGLIA) (+13m) [Partenza]\n  -
+  REG 3360 (SESTRI LEVANTE -> VENTIMIGLIA) (+13m) [Partenza]\nRitardo massi
+ mo rilevato: 13 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 8 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:13
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3115--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T083039Z
+DTEND:20261218T083609Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:30 - 09:36 (primo: REG 3115)
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:30:39 - 09:36:09\nTreni coinvolt
+ i nella chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) [Trans
+ ito]\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) [Transito]\nRitardo
+  massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3115--20261217-S04516@pl-tracker.local-arr
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T084030Z
+DTEND:20261218T084900Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:40 - 09:49 (primo: REG 3115) (+8 m
+ in)
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 09:40:30 - 09:49:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) (+8m) 
+ [Arrivo]\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) (+8m) [Arrivo]\
+ n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) (+8m) [Partenza]\n  - RE
+ G 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) (+8m) [Partenza]\nRitardo massi
+ mo rilevato: 8 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-633--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T085315Z
 DTEND:20261218T085800Z
 SUMMARY:[FERMATA] IC 633 (MILANO CENTRALE -> VENTIMIGLIA) ore 09:57
@@ -180,80 +263,125 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3368--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-3365--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T114058Z
-DTEND:20261218T114628Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:40 - 12:46 (primo: REG 3368)
+DTSTART:20261218T095000Z
+DTEND:20261218T095730Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:50 - 10:57 (primo: REG 3365) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:40:58 - 12:46:28\nTreni coinvolt
- i nella chiusura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) [Transito
- ]\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 10:50:00 - 10:57:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+2m)\n  
+ - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+2m)\nRitardo massimo rilevat
+ o: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-659--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T105615Z
+DTEND:20261218T110100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:56 - 12:01 (primo: IC 659) (+3 min
+ )
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 11:56:15 - 12:01:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+3m)\n  - 
+ IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+3m)\nRitardo massimo rilevato: 3
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3368--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T114153Z
+DTEND:20261218T114723Z
+SUMMARY:[TRANSITO VELOCE] REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 12:
+ 46
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 12:41:53 - 12:47:23\nTreni coinvolti nella chiu
+ sura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (69% tratta FINALE LIGURE MARINA -> PIETR
+ A LIGURE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3368--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T115630Z
 DTEND:20261218T120100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:56 - 13:01 (primo: REG 3368)
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:56:30 - 13:01:00\nTreni coinvolt
- i nella chiusura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\n  - REG 
- 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 13:00
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 12:56:30 - 13:01:00\nTreni coinvolti nella chiusura:\n 
+  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-637--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T125215Z
-DTEND:20261218T125700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:52 - 13:57 (primo: IC 637)
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T125815Z
+DTEND:20261218T130300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:58 - 14:03 (primo: IC 637) (+6 min
+ )
 DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:52:15 - 13:57:00\nTreni coinvolt
- i nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 637
-  (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 13:58:15 - 14:03:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) (+6m)\n  - 
+ IC 637 (MILANO CENTRALE -> VENTIMIGLIA) (+6m)\nRitardo massimo rilevato: 6
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3376--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T154058Z
-DTEND:20261218T154628Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:40 - 16:46 (primo: REG 3376)
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T154153Z
+DTEND:20261218T154723Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:41 - 16:47 (primo: REG 3376)
 DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:40:58 - 16:46:28\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:41:53 - 16:47:23\nTreni coinvolt
  i nella chiusura:\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) [Transito
  ]\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
@@ -269,8 +397,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3376--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T155630Z
 DTEND:20261218T160100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:56 - 17:01 (primo: REG 3376)
@@ -290,126 +418,39 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-641--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-3029--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T165315Z
+DTSTART:20261218T165115Z
 DTEND:20261218T165800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:53 - 17:58 (primo: IC 641)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:51 - 17:58 (primo: REG 3029)
 DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:53:15 - 17:58:00\nTreni coinvolt
- i nella chiusura:\n  - IC 641 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 641
-  (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+ UA - 3 TRENI\nChiusura sbarre stimata: 17:51:15 - 17:58:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3029 (MILANO CENTRALE -> ALBENGA) [Transito]\n 
+  - REG 3029 (MILANO CENTRALE -> ALBENGA) [Transito]\n  - IC 641 (MILANO CE
+ NTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
+ ma: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
 LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3379--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T175030Z
-DTEND:20261218T175500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:50 - 18:55 (primo: REG 3379)
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:50:30 - 18:55:00\nTreni coinvolt
- i nella chiusura:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\n  - REG 
- 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ALBENGA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-675--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T185115Z
-DTEND:20261218T185600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:51 - 19:56 (primo: IC 675)
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 19:51:15 - 19:56:00\nTreni coinvolt
- i nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 675
-  (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ALBENGA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-518--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T213115Z
-DTEND:20261218T213600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:31 - 22:36 (primo: IC 518)
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 22:31:15 - 22:36:00\nTreni coinvolt
- i nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA)\n  - IC 518 (R
- OMA TERMINI -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ALBENGA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3081--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T223158Z
-DTEND:20261218T223728Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:31 - 23:37 (primo: REG 3081)
-DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 23:31:58 - 23:37:28\nTreni coinvolt
- i nella chiusura:\n  - REG 3081 (MILANO CENTRALE -> ALASSIO) [Transito]\n 
-  - REG 3081 (MILANO CENTRALE -> ALASSIO) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ALBENGA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3081--20261217-S04516@pl-tracker.local
-DTSTAMP:20261218T043533Z
+UID:train-3029--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
 SEQUENCE:0
-DTSTART:20261218T224730Z
-DTEND:20261218T225200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:47 - 23:52 (primo: REG 3081)
+DTSTART:20261218T171930Z
+DTEND:20261218T172400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:19 - 18:24 (primo: REG 3029)
 DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 23:47:30 - 23:52:00\nTreni coinvolt
- i nella chiusura:\n  - REG 3081 (MILANO CENTRALE -> ALASSIO)\n  - REG 3081
-  (MILANO CENTRALE -> ALASSIO)\nRitardo massimo rilevato: 0 min\nAffidabili
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:19:30 - 18:24:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 3029 (MILANO CENTRALE -> ALBENGA)\n  - REG 3029
+  (MILANO CENTRALE -> ALBENGA)\nRitardo massimo rilevato: 0 min\nAffidabili
  tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
  ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
  ro stradale (120s)
@@ -417,6 +458,107 @@ LOCATION:Passaggio a Livello / Stazione ALBENGA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3379--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T175030Z
+DTEND:20261218T175500Z
+SUMMARY:[FERMATA] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 18:54
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 18:50:30 - 18:55:00\nTreni coinvolti nella chiusura:\n 
+  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-675--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T185115Z
+DTEND:20261218T185600Z
+SUMMARY:[FERMATA] IC 675 (MILANO CENTRALE -> VENTIMIGLIA) ore 19:55
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 19:51:15 - 19:56:00\nTreni coinvolti nella chiusura:\n 
+  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-518--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T213115Z
+DTEND:20261218T213600Z
+SUMMARY:[FERMATA] IC 518 (ROMA TERMINI -> VENTIMIGLIA) ore 22:35
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 22:31:15 - 22:36:00\nTreni coinvolti nella chiusura:\n 
+  - IC 518 (ROMA TERMINI -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3081--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T223253Z
+DTEND:20261218T223823Z
+SUMMARY:[TRANSITO VELOCE] REG 3081 (MILANO CENTRALE -> ALASSIO) ore 23:37
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 23:32:53 - 23:38:23\nTreni coinvolti nella chiu
+ sura:\n  - REG 3081 (MILANO CENTRALE -> ALASSIO) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
+ ansito stimato senza fermata (69% tratta FINALE LIGURE MARINA -> PIETRA LI
+ GURE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3081--20261217-S04516@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T224730Z
+DTEND:20261218T225200Z
+SUMMARY:[FERMATA] REG 3081 (MILANO CENTRALE -> ALASSIO) ore 23:51
+DESCRIPTION:Stazione/PL: ALBENGA (S04516)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 23:47:30 - 23:52:00\nTreni coinvolti nella chiusura:\n 
+  - REG 3081 (MILANO CENTRALE -> ALASSIO)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
+  oraria regolare
+LOCATION:Passaggio a Livello / Stazione ALBENGA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

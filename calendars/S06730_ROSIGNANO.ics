@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:055ac3da03bfb7033ba83b1701e58a4a0af2a8bbb1981e8329a2e475ab62
- 6ea9
+X-CONTENT-HASH:83c27fd5531283e271b7aa8258855591d25ccb40d4a523b3248532b2bf5f
+ ba0a
 BEGIN:VEVENT
 UID:train-4125--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T051230Z
 DTEND:20261218T051700Z
 SUMMARY:[FERMATA] REG 4125 (PISA CENTRALE -> ROMA TERMINI) ore 06:16
@@ -33,63 +33,235 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4014--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T053440Z
-DTEND:20261218T054010Z
-SUMMARY:[TRANSITO VELOCE] REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA
- ) ore 06:38
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 06:34:40 - 06:40:10\nTreni coinvolti nella ch
- iusura:\n  - REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (65% tratta CECINA -> VADA\; p
- edale annuncio fisso Vmax)
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T054000Z
+DTEND:20261218T055300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:40 - 06:53 (primo: REG 4014) (+5 m
+ in)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 4 TRENI\nChiusura sbarre stimata: 06:40:00 - 06:53:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA
+ ) (+2m) [Transito]\n  - REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)
+  (+2m) [Transito]\n  - REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) 
+ (+5m)\n  - REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) (+5m)\nRitar
+ do massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18255--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T060500Z
+DTEND:20261218T061100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:05 - 07:11 (primo: REG 18255) (+1 
+ min)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 07:05:00 - 07:11:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 18255 (FIRENZE SANTA MARIA NOVELLA -> PIOMBIN
+ O MARITTIMA) (+1m)\n  - REG 18255 (FIRENZE SANTA MARIA NOVELLA -> PIOMBINO
+  MARITTIMA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
+ 9%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19405--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T064052Z
+DTEND:20261218T065100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:40 - 07:51 (primo: REG 19405)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 07:40:52 - 07:51:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) 
+ [Transito]\n  - REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA)\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (7s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4014--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T054230Z
-DTEND:20261218T054700Z
-SUMMARY:[FERMATA] REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 06
- :46
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: FERMATA\nChiu
- sura sbarre stimata: 06:42:30 - 06:47:00\nTreni coinvolti nella chiusura:\
- n  - REG 4014 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
- ione da traccia oraria regolare
+UID:train-4149--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T071700Z
+DTEND:20261218T072300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:17 - 08:23 (primo: REG 4149) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 08:17:00 - 08:23:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 4149 (PISA CENTRALE -> ORBETELLO-MONTE ARGENT
+ ARIO) (+2m)\n  - REG 4149 (PISA CENTRALE -> ORBETELLO-MONTE ARGENTARIO) (+
+ 2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota norma
+ tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4124--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T084630Z
+DTEND:20261218T085230Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:46 - 09:52 (primo: REG 4124) (+20 
+ min)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 09:46:30 - 09:52:30\nTreni coinvo
+ lti nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+20m)\n
+   - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+20m)\nRitardo massimo rilev
+ ato: 20 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:20
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4030--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T094039Z
+DTEND:20261218T095230Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:40 - 10:52 (primo: REG 4030) (+18 
+ min)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 4 TRENI\nChiusura sbarre stimata: 10:40:39 - 10:52:30\nTreni coinvo
+ lti nella chiusura:\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SANTA MAR
+ IA NOVELLA) [Transito]\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SANTA 
+ MARIA NOVELLA) [Transito]\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SAN
+ TA MARIA NOVELLA) (+18m)\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SANT
+ A MARIA NOVELLA) (+18m)\nRitardo massimo rilevato: 18 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:18
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19415--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T102252Z
+DTEND:20261218T103230Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:22 - 11:32 (primo: REG 19415) (+4 
+ min)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 4 TRENI\nChiusura sbarre stimata: 11:22:52 - 11:32:30\nTreni coinvo
+ lti nella chiusura:\n  - REG 19415 (PISA CENTRALE -> GROSSETO) (+4m) [Tran
+ sito]\n  - REG 19415 (PISA CENTRALE -> GROSSETO) (+4m) [Transito]\n  - REG
+  19415 (PISA CENTRALE -> GROSSETO) (+3m)\n  - REG 19415 (PISA CENTRALE -> 
+ GROSSETO) (+3m)\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 4 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4131--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T111430Z
+DTEND:20261218T111900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:14 - 12:19 (primo: REG 4131) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 12:14:30 - 12:19:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 4131 (PISA CENTRALE -> ROMA TERMINI) (+2m)\n 
+  - REG 4131 (PISA CENTRALE -> ROMA TERMINI) (+2m)\nRitardo massimo rilevat
+ o: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18255--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T060530Z
-DTEND:20261218T061000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:05 - 07:10 (primo: REG 18255) (+1 
- min)
+UID:train-4027--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T115344Z
+DTEND:20261218T120920Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 12:53 - 13:09 (primo: REG 4027)
 DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 07:05:30 - 07:10:00\nTreni coinvo
- lti nella chiusura:\n  - REG 18255 (FIRENZE SANTA MARIA NOVELLA -> PIOMBIN
- O MARITTIMA) (+1m)\n  - REG 18255 (FIRENZE SANTA MARIA NOVELLA -> PIOMBINO
-  MARITTIMA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ INUA - 5 TRENI\nChiusura sbarre stimata: 12:53:44 - 13:09:20\nTreni coinvo
+ lti nella chiusura:\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO
+ ) [Transito]\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) [Tran
+ sito]\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO)\n  - REG 402
+ 7 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO)\n  - IC 657 (MILANO CENTRALE -
+ > GROSSETO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità sti
+ ma: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: interval
+ lo utile tra i passaggi (50s) inferiore alla soglia minima di sgombero str
+ adale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4130--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T125330Z
+DTEND:20261218T125800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:53 - 13:58 (primo: REG 4130) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 13:53:30 - 13:58:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 4130 (ROMA TERMINI -> PISA CENTRALE) (+1m)\n 
+  - REG 4130 (ROMA TERMINI -> PISA CENTRALE) (+1m)\nRitardo massimo rilevat
+ o: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -99,189 +271,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-501--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T061632Z
-DTEND:20261218T062102Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:16 - 07:21 (primo: IC 501) (+2 min
- )
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 07:16:32 - 07:21:02\nTreni coinvo
- lti nella chiusura:\n  - IC 501 (SESTRI LEVANTE -> NAPOLI CENTRALE) (+2m) 
- [Transito]\n  - IC 501 (SESTRI LEVANTE -> NAPOLI CENTRALE) (+2m) [Transito
- ]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-19405--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T064107Z
-DTEND:20261218T065100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:41 - 07:51 (primo: REG 19405)
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 4 TRENI\nChiusura sbarre stimata: 07:41:07 - 07:51:00\nTreni coinvo
- lti nella chiusura:\n  - REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) 
- [Transito]\n  - REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) [Transito
- ]\n  - REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA)\n  - REG 19405 (PI
- SA CENTRALE -> CAMPIGLIA MARITTIMA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4149--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T071530Z
-DTEND:20261218T072000Z
-SUMMARY:[FERMATA] REG 4149 (PISA CENTRALE -> ORBETELLO-MONTE ARGENTARIO) or
- e 08:19
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: FERMATA\nChiu
- sura sbarre stimata: 08:15:30 - 08:20:00\nTreni coinvolti nella chiusura:\
- n  - REG 4149 (PISA CENTRALE -> ORBETELLO-MONTE ARGENTARIO)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
- evisione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8606--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T081413Z
-DTEND:20261218T081943Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) o
- re 09:18
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 09:14:13 - 09:19:43\nTreni coinvolti nella ch
- iusura:\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Transito stimato senza fermata (27% tratta CECINA -> LIVORNO CEN
- TRALE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4124--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T082730Z
-DTEND:20261218T083200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:27 - 09:32 (primo: REG 4124)
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 09:27:30 - 09:32:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE)\n  - REG
-  4124 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-505--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T103651Z
-DTEND:20261218T104121Z
-SUMMARY:[TRANSITO VELOCE] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 11:40
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 11:36:51 - 11:41:21\nTreni coinvolti nella ch
- iusura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
- ransito stimato senza fermata (68% tratta LIVORNO CENTRALE -> CECINA\; ped
- ale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4131--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T111230Z
-DTEND:20261218T111700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:12 - 12:17 (primo: REG 4131)
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 12:12:30 - 12:17:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4131 (PISA CENTRALE -> ROMA TERMINI)\n  - REG
-  4131 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4027--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T115501Z
-DTEND:20261218T120924Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:55 - 13:09 (primo: REG 4027)
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 6 TRENI\nChiusura sbarre stimata: 12:55:01 - 13:09:24\nTreni coinvo
- lti nella chiusura:\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO
- ) [Transito]\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) [Tran
- sito]\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO)\n  - REG 402
- 7 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO)\n  - IC 657 (MILANO CENTRALE -
- > GROSSETO) [Transito]\n  - IC 657 (MILANO CENTRALE -> GROSSETO) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 6 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-4133--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T131130Z
 DTEND:20261218T131600Z
 SUMMARY:[FERMATA] REG 4133 (PISA CENTRALE -> ROMA TERMINI) ore 14:15
@@ -299,9 +291,53 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-18308--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T140022Z
+DTEND:20261218T140552Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:00 - 15:05 (primo: REG 18308)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 15:00:22 - 15:05:52\nTreni coinvo
+ lti nella chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELL
+ A) [Transito]\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) [Tr
+ ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18308--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:0
+DTSTART:20261218T140830Z
+DTEND:20261218T141300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:08 - 15:13 (primo: REG 18308)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 15:08:30 - 15:13:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELL
+ A)\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-4135--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T151230Z
 DTEND:20261218T151700Z
 SUMMARY:[FERMATA] REG 4135 (PISA CENTRALE -> ROMA TERMINI) ore 16:16
@@ -320,17 +356,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19423--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
-DTSTART:20261218T153707Z
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T153652Z
 DTEND:20261218T154700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:37 - 16:47 (primo: REG 19423)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:36 - 16:47 (primo: REG 19423)
 DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 16:37:07 - 16:47:00\nTreni coinvo
+ INUA - 2 TRENI\nChiusura sbarre stimata: 16:36:52 - 16:47:00\nTreni coinvo
  lti nella chiusura:\n  - REG 19423 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) 
  [Transito]\n  - REG 19423 (PISA CENTRALE -> CAMPIGLIA MARITTIMA)\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (7s) inf
  eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
@@ -342,133 +378,125 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4134--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T163430Z
 DTEND:20261218T163900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:34 - 17:39 (primo: REG 4134)
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 17:34:30 - 17:39:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE)\n  - REG
-  4134 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4134 (ROMA TERMINI -> PISA CENTRALE) ore 17:38
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 17:34:30 - 17:39:00\nTreni coinvolti nella chiusura:\
+ n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4137--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
 DTSTART:20261218T171230Z
 DTEND:20261218T171700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:12 - 18:17 (primo: REG 4137)
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 18:12:30 - 18:17:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4137 (PISA CENTRALE -> ROMA TERMINI)\n  - REG
-  4137 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4137 (PISA CENTRALE -> ROMA TERMINI) ore 18:16
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 18:12:30 - 18:17:00\nTreni coinvolti nella chiusura:\
+ n  - REG 4137 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-518--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T172347Z
-DTEND:20261218T172817Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:23 - 18:28 (primo: IC 518)
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 18:23:47 - 18:28:17\nTreni coinvo
- lti nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) [Transito]\n
-   - IC 518 (ROMA TERMINI -> VENTIMIGLIA) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSIGNANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8623--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
+DTSTAMP:20261218T104940Z
 SEQUENCE:1
-DTSTART:20261218T183445Z
-DTEND:20261218T184015Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) o
- re 19:39
+DTSTART:20261218T172547Z
+DTEND:20261218T173017Z
+SUMMARY:[TRANSITO VELOCE] IC 518 (ROMA TERMINI -> VENTIMIGLIA) ore 18:29
 DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 19:34:45 - 19:40:15\nTreni coinvolti nella ch
- iusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Transito stimato senza fermata (68% tratta LIVORNO CENTRALE -> C
- ECINA\; pedale annuncio fisso Vmax)
+ CE\nChiusura sbarre stimata: 18:25:47 - 18:30:17\nTreni coinvolti nella ch
+ iusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (36% tratta CECINA -> LIVORNO CENTRALE\; ped
+ ale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8623--20261217-S06730@pl-tracker.local
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
+DTSTART:20261218T183442Z
+DTEND:20261218T184012Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:34 - 19:40 (primo: TRENO 8623)
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 19:34:42 - 19:40:12\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) [
+ Transito]\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSIGNANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19425--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:0
-DTSTART:20261218T212001Z
+DTSTAMP:20261218T104940Z
+SEQUENCE:1
+DTSTART:20261218T211944Z
 DTEND:20261218T213000Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:20 - 22:30 (primo: REG 19425)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:19 - 22:30 (primo: REG 19425)
 DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 4 TRENI\nChiusura sbarre stimata: 22:20:01 - 22:30:00\nTreni coinvo
+ INUA - 2 TRENI\nChiusura sbarre stimata: 22:19:44 - 22:30:00\nTreni coinvo
  lti nella chiusura:\n  - REG 19425 (PISA CENTRALE -> GROSSETO) [Transito]\
- n  - REG 19425 (PISA CENTRALE -> GROSSETO) [Transito]\n  - REG 19425 (PISA
-  CENTRALE -> GROSSETO)\n  - REG 19425 (PISA CENTRALE -> GROSSETO)\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+ n  - REG 19425 (PISA CENTRALE -> GROSSETO)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (15s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4140--20261217-S06730@pl-tracker.local
-DTSTAMP:20261218T043533Z
-SEQUENCE:1
+DTSTAMP:20261218T104940Z
+SEQUENCE:2
 DTSTART:20261218T223530Z
 DTEND:20261218T224000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:35 - 23:40 (primo: REG 4140)
-DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 23:35:30 - 23:40:00\nTreni coinvo
- lti nella chiusura:\n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE)\n  - REG
-  4140 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4140 (ROMA TERMINI -> PISA CENTRALE) ore 23:39
+DESCRIPTION:Stazione/PL: ROSIGNANO (S06730)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 23:35:30 - 23:40:00\nTreni coinvolti nella chiusura:\
+ n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROSIGNANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
