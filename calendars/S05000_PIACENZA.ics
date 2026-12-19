@@ -9,53 +9,36 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:caad1442f3f5b72501d3a559e9f96d3c615a32379fb67c38102852b282e3
- 898e
+X-CONTENT-HASH:3d906e432fcabcf03006b82519395b6a8b3af4dc35658956c8a5295f63fa
+ 7410
 BEGIN:VEVENT
 UID:train-10450--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261219T040530Z
-DTEND:20261219T041000Z
-SUMMARY:[FERMATA] REG 10450 (PIACENZA -> MILANO PORTA GARIBALDI) ore 05:09
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 05:05:30 - 05:10:00\nTreni coinvolti nella chiusura:\n
-   - REG 10450 (PIACENZA -> MILANO PORTA GARIBALDI)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
- da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione PIACENZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10809--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
-DTSTART:20261219T041823Z
 DTEND:20261219T042353Z
-SUMMARY:[TRANSITO VELOCE] REG 10809 (PIADENA -> PARMA) ore 05:22 (+1 min)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 05:18:23 - 05:23:53\nTreni coinvolti nella chi
- usura:\n  - REG 10809 (PIADENA -> PARMA) (+1m) [Transito]\nRitardo massimo
-  rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (44% tratta PIADENA -> S.GIOVANNI IN CROCE\; pe
- dale annuncio fisso Vmax)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 05:05 - 05:23 (primo: REG 10450) (+3 
+ min)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 3 TRENI\nChiusura sbarre stimata: 05:05:30 - 05:23:53\nTreni coinvol
+ ti nella chiusura:\n  - REG 10450 (PIACENZA -> MILANO PORTA GARIBALDI)\n  
+ - TRENO 9505 (MILANO CENTRALE -> SALERNO) (+3m) [Transito]\n  - REG 10809 
+ (PIADENA -> PARMA) (+1m) [Transito]\nRitardo massimo rilevato: 3 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tr
+ eni: intervallo utile tra i passaggi (114s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:1
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10452--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261219T043930Z
 DTEND:20261219T044400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:39 - 05:44 (primo: REG 10452) (+8 
@@ -76,9 +59,31 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2451--20261218-S05000@pl-tracker.local-arr
-DTSTAMP:20261219T193711Z
+UID:train-9303--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
 SEQUENCE:2
+DTSTART:20261219T044916Z
+DTEND:20261219T045446Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) ore 
+ 05:53 (+2 min)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 05:49:16 - 05:54:46\nTreni coinvolti nella chi
+ usura:\n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) (+2m) [Transito]\
+ nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (47% tratta MILANO CENTRALE -> 
+ MILANO ROGOREDO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2451--20261218-S05000@pl-tracker.local-arr
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261219T050200Z
 DTEND:20261219T051451Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 06:02 - 06:14 (primo: REG 2451) (+3 m
@@ -103,14 +108,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9303--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
 DTSTART:20261219T052030Z
-DTEND:20261219T052626Z
+DTEND:20261219T052625Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:20 - 06:26 (primo: TRENO 9303) (+1
  4 min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 06:20:30 - 06:26:26\nTreni coinvol
+ NUA - 2 TRENI\nChiusura sbarre stimata: 06:20:30 - 06:26:25\nTreni coinvol
  ti nella chiusura:\n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) (+2m)
  \n  - IC 583 (MILANO CENTRALE -> NAPOLI CENTRALE) (+14m) [Transito]\nRitar
  do massimo rilevato: 14 min\nAffidabilità stima: 78%\nNota normativa/euri
@@ -125,31 +130,32 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2153--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:0
-DTSTART:20261219T053640Z
+UID:train-2454--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
+DTSTART:20261219T053139Z
 DTEND:20261219T054210Z
-SUMMARY:[TRANSITO VELOCE] REG 2153 (MILANO CENTRALE -> PIADENA) ore 06:40 (
- +6 min)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 06:36:40 - 06:42:10\nTreni coinvolti nella chi
- usura:\n  - REG 2153 (MILANO CENTRALE -> PIADENA) (+6m) [Transito]\nRitard
- o massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (50% tratta MILANO ROGOREDO -> LODI\; 
- pedale annuncio fisso Vmax)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:31 - 06:42 (primo: REG 2454) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 06:31:39 - 06:42:10\nTreni coinvol
+ ti nella chiusura:\n  - REG 2454 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Tr
+ ansito]\n  - REG 2153 (MILANO CENTRALE -> PIADENA) (+6m) [Transito]\nRitar
+ do massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10454--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261219T053830Z
 DTEND:20261219T054300Z
 SUMMARY:[SOPPRESSO] [FERMATA] REG 10454 (PIACENZA -> MILANO PORTA GARIBALDI
@@ -168,53 +174,51 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2454--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
-DTSTART:20261219T054256Z
-DTEND:20261219T063155Z
-SUMMARY:[CHIUSURA CONTINUA - 17 TRENI] 06:42 - 07:31 (primo: REG 2454) (+14
+UID:train-2452--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T054430Z
+DTEND:20261219T063154Z
+SUMMARY:[CHIUSURA CONTINUA - 15 TRENI] 06:44 - 07:31 (primo: REG 2452) (+14
   min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 17 TRENI\nChiusura sbarre stimata: 06:42:56 - 07:31:55\nTreni coinvo
- lti nella chiusura:\n  - REG 2454 (BOLOGNA CENTRALE -> MILANO CENTRALE) [T
- ransito]\n  - REG 2452 (PARMA -> MILANO CENTRALE)\n  - REG 2154 (PIADENA -
- > MILANO CENTRALE) [Transito]\n  - REG 10853 (MILANO GRECO PIRELLI -> PIAC
- ENZA) (+1m)\n  - REG 17425 (PIACENZA -> BOLOGNA CENTRALE)\n  - REG 10813 (
- BRESCIA -> PARMA) (+1m) [Transito]\n  - IC 583 (MILANO CENTRALE -> NAPOLI 
- CENTRALE) (+14m) [Arrivo]\n  - REG 2456 (BOLOGNA CENTRALE -> MILANO PORTA 
- GARIBALDI) (+4m) [Transito]\n  - REG 10856 (PIACENZA -> MILANO GRECO PIREL
- LI)\n  - REG 2067 (VOGHERA -> RIMINI) [Transito]\n  - REG 2454 (BOLOGNA CE
- NTRALE -> MILANO CENTRALE) (+9m)\n  - TRENO 9515 (MILANO CENTRALE -> SALER
- NO) [Transito]\n  - IC 583 (MILANO CENTRALE -> NAPOLI CENTRALE) (+14m) [Pa
- rtenza]\n  - REG 17407 (PIACENZA -> BOLOGNA CENTRALE) (+1m)\n  - REG 2456 
- (BOLOGNA CENTRALE -> MILANO PORTA GARIBALDI) (+2m) [Arrivo]\n  - REG 2456 
- (BOLOGNA CENTRALE -> MILANO PORTA GARIBALDI) (+2m) [Partenza]\n  - IC 605 
- (MILANO CENTRALE -> LECCE) (+2m) [Transito]\nRitardo massimo rilevato: 14 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 17 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ NUA - 15 TRENI\nChiusura sbarre stimata: 06:44:30 - 07:31:54\nTreni coinvo
+ lti nella chiusura:\n  - REG 2452 (PARMA -> MILANO CENTRALE)\n  - REG 2154
+  (PIADENA -> MILANO CENTRALE) [Transito]\n  - REG 10853 (MILANO GRECO PIRE
+ LLI -> PIACENZA) (+1m)\n  - REG 17425 (PIACENZA -> BOLOGNA CENTRALE)\n  - 
+ REG 10813 (BRESCIA -> PARMA) (+1m) [Transito]\n  - IC 583 (MILANO CENTRALE
+  -> NAPOLI CENTRALE) (+14m) [Arrivo]\n  - REG 2456 (BOLOGNA CENTRALE -> MI
+ LANO PORTA GARIBALDI) (+4m) [Transito]\n  - REG 10856 (PIACENZA -> MILANO 
+ GRECO PIRELLI)\n  - REG 2067 (VOGHERA -> RIMINI) [Transito]\n  - REG 2454 
+ (BOLOGNA CENTRALE -> MILANO CENTRALE) (+9m)\n  - IC 583 (MILANO CENTRALE -
+ > NAPOLI CENTRALE) (+14m) [Partenza]\n  - REG 17407 (PIACENZA -> BOLOGNA C
+ ENTRALE) (+1m)\n  - REG 2456 (BOLOGNA CENTRALE -> MILANO PORTA GARIBALDI) 
+ (+2m) [Arrivo]\n  - REG 2456 (BOLOGNA CENTRALE -> MILANO PORTA GARIBALDI) 
+ (+2m) [Partenza]\n  - IC 605 (MILANO CENTRALE -> LECCE) (+2m) [Transito]\n
+ Ritardo massimo rilevato: 14 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 15 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 17 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 15 TRENI,FERROVIA
 X-PL-DELAY-MIN:14
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2455--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
-DTSTART:20261219T063410Z
-DTEND:20261219T063940Z
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
+DTSTART:20261219T063409Z
+DTEND:20261219T063939Z
 SUMMARY:[TRANSITO VELOCE] REG 2455 (MILANO CENTRALE -> BOLOGNA CENTRALE) or
  e 07:38
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 07:34:10 - 07:39:40\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 07:34:09 - 07:39:39\nTreni coinvolti nella chi
  usura:\n  - REG 2455 (MILANO CENTRALE -> BOLOGNA CENTRALE) [Transito]\nRit
  ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (50% tratta MILANO ROGOREDO -> LODI
+ istica: Transito stimato senza fermata (49% tratta MILANO ROGOREDO -> LODI
  \; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
@@ -226,8 +230,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10456--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261219T064530Z
 DTEND:20261219T070330Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:45 - 08:03 (primo: REG 10456) (+9 
@@ -251,14 +255,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10857--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
-DTSTART:20261219T070538Z
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
+DTSTART:20261219T070537Z
 DTEND:20261219T071504Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 08:05 - 08:15 (primo: REG 10857) (+5 
  min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 5 TRENI\nChiusura sbarre stimata: 08:05:38 - 08:15:04\nTreni coinvol
+ NUA - 5 TRENI\nChiusura sbarre stimata: 08:05:37 - 08:15:04\nTreni coinvol
  ti nella chiusura:\n  - REG 10857 (MILANO GRECO PIRELLI -> PIACENZA) [Tran
  sito]\n  - IC 605 (MILANO CENTRALE -> LECCE) (+4m) [Partenza]\n  - REG 108
  58 (PIACENZA -> MILANO GRECO PIRELLI) (+5m)\n  - REG 2455 (MILANO CENTRALE
@@ -276,8 +280,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2070--20261218-S05000@pl-tracker.local-arr
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
 DTSTART:20261219T071830Z
 DTEND:20261219T072300Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:18 - 08:23 (primo: REG 2070) (+28 
@@ -299,23 +303,23 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9519--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:0
+DTSTAMP:20261219T223419Z
+SEQUENCE:1
 DTSTART:20261219T072748Z
-DTEND:20261219T075836Z
-SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 08:27 - 08:58 (primo: TRENO 9519) (+
+DTEND:20261219T075400Z
+SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 08:27 - 08:54 (primo: TRENO 9519) (+
  51 min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 11 TRENI\nChiusura sbarre stimata: 08:27:48 - 08:58:36\nTreni coinvo
+ NUA - 11 TRENI\nChiusura sbarre stimata: 08:27:48 - 08:54:00\nTreni coinvo
  lti nella chiusura:\n  - TRENO 9519 (TORINO PORTA NUOVA -> SALERNO) (+51m)
   [Transito]\n  - TRENO 9519 (TORINO PORTA NUOVA -> SALERNO) (+51m) [Transi
  to]\n  - REG 2457 (MILANO CENTRALE -> PIACENZA) [Transito]\n  - REG 2070 (
  RAVENNA -> GENOVA BRIGNOLE) (+28m) [Partenza]\n  - REG 2070 (RAVENNA -> GE
  NOVA BRIGNOLE) (+28m) [Partenza]\n  - TRENO 9300 (PERUGIA -> TORINO PORTA 
- NUOVA) [Transito]\n  - TRENO 8802 (ANCONA -> MILANO CENTRALE)\n  - REG 391
- 3 (PIACENZA -> ANCONA) (+2m)\n  - REG 2460 (BOLOGNA CENTRALE -> MILANO CEN
- TRALE)\n  - REG 10857 (MILANO GRECO PIRELLI -> PIACENZA)\n  - REG 3902 (AN
- CONA -> PIACENZA) (+1m) [Transito]\nRitardo massimo rilevato: 51 min\nAffi
+ NUOVA) [Transito]\n  - REG 3902 (ANCONA -> PIACENZA) (+1m) [Transito]\n  -
+  TRENO 8802 (ANCONA -> MILANO CENTRALE)\n  - REG 3913 (PIACENZA -> ANCONA)
+  (+2m)\n  - REG 2460 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n  - REG 10857 
+ (MILANO GRECO PIRELLI -> PIACENZA)\nRitardo massimo rilevato: 51 min\nAffi
  dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 11 t
  reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
   sgombero stradale (120s)
@@ -329,8 +333,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2457--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
 DTSTART:20261219T080300Z
 DTEND:20261219T080730Z
 SUMMARY:[FERMATA] REG 2457 (MILANO CENTRALE -> PIACENZA) ore 09:06
@@ -349,8 +353,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3902--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261219T081200Z
 DTEND:20261219T081728Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:12 - 09:17 (primo: REG 3902) (+8 m
@@ -372,8 +376,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9508--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
 DTSTART:20261219T082644Z
 DTEND:20261219T083214Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9508 (ROMA TERMINI -> BARDONECCHIA) ore 09:
@@ -394,14 +398,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2499--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
-DTSTART:20261219T083956Z
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
+DTSTART:20261219T083955Z
 DTEND:20261219T084844Z
 SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 09:39 - 09:48 (primo: REG 2499) (+30 
  min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 6 TRENI\nChiusura sbarre stimata: 09:39:56 - 09:48:44\nTreni coinvol
+ NUA - 6 TRENI\nChiusura sbarre stimata: 09:39:55 - 09:48:44\nTreni coinvol
  ti nella chiusura:\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+1m) [Transi
  to]\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+1m) [Transito]\n  - IC 607
   (MILANO PORTA GARIBALDI -> LECCE) (+30m) [Transito]\n  - REG 3915 (PIACEN
@@ -420,8 +424,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2462--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261219T085230Z
 DTEND:20261219T085700Z
 SUMMARY:[FERMATA] REG 2462 (RIMINI -> MILANO CENTRALE) ore 09:56 (+8 min)
@@ -439,128 +443,169 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2162--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
+UID:train-2499--20261218-S05000@pl-tracker.local-arr
+DTSTAMP:20261219T223419Z
 SEQUENCE:0
-DTSTART:20261219T091140Z
-DTEND:20261219T093143Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 10:11 - 10:31 (primo: REG 2162) (+40 
- min)
+DTSTART:20261219T091230Z
+DTEND:20261219T094004Z
+SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 10:12 - 10:40 (primo: REG 2499) (+40
+  min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 9 TRENI\nChiusura sbarre stimata: 10:11:40 - 10:31:43\nTreni coinvol
- ti nella chiusura:\n  - REG 2162 (PIADENA -> MILANO CENTRALE) (+40m) [Tran
- sito]\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+7m) [Arrivo]\n  - REG 24
- 99 (MILANO CENTRALE -> RIMINI) (+7m) [Arrivo]\n  - IC 1545 (MILANO CENTRAL
- E -> LECCE) [Transito]\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+7m) [Pa
- rtenza]\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+7m) [Partenza]\n  - IC
-  607 (MILANO PORTA GARIBALDI -> LECCE) (+6m) [Arrivo]\n  - IC 607 (MILANO 
- PORTA GARIBALDI -> LECCE) (+6m) [Partenza]\n  - TRENO 9512 (ROMA TERMINI -
- > MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 40 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 9 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+ NUA - 10 TRENI\nChiusura sbarre stimata: 10:12:30 - 10:40:04\nTreni coinvo
+ lti nella chiusura:\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+7m) [Arriv
+ o]\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+7m) [Arrivo]\n  - IC 1545 (
+ MILANO CENTRALE -> LECCE) [Transito]\n  - REG 2499 (MILANO CENTRALE -> RIM
+ INI) (+7m) [Partenza]\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+7m) [Par
+ tenza]\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) (+6m) [Arrivo]\n  - I
+ C 607 (MILANO PORTA GARIBALDI -> LECCE) (+6m) [Partenza]\n  - TRENO 9512 (
+ ROMA TERMINI -> MILANO CENTRALE) [Transito]\n  - REG 2162 (PIADENA -> MILA
+ NO CENTRALE) (+40m) [Transito]\n  - REG 3906 (ANCONA -> PIACENZA) [Transit
+ o]\nRitardo massimo rilevato: 40 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 10 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
 X-PL-DELAY-MIN:40
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2162--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
+UID:train-1545--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
 SEQUENCE:0
-DTSTART:20261219T094001Z
-DTEND:20261219T100523Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 10:40 - 11:05 (primo: REG 2162) (+40 
- min)
+DTSTART:20261219T094215Z
+DTEND:20261219T094844Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:42 - 10:48 (primo: IC 1545)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 8 TRENI\nChiusura sbarre stimata: 10:40:01 - 11:05:23\nTreni coinvol
- ti nella chiusura:\n  - REG 2162 (PIADENA -> MILANO CENTRALE) (+40m) [Tran
- sito]\n  - IC 1545 (MILANO CENTRALE -> LECCE)\n  - REG 3917 (PIACENZA -> A
- NCONA)\n  - TRENO 8806 (PESCARA -> MILANO CENTRALE) [Transito]\n  - REG 39
- 06 (ANCONA -> PIACENZA) [Transito]\n  - IC 580 (TERNI -> MILANO CENTRALE) 
- [Transito]\n  - EC 120 (BOLOGNA CENTRALE -> CHIASSO)\n  - REG 10821 (BRESC
- IA -> PARMA) (+1m) [Transito]\nRitardo massimo rilevato: 40 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 8 treni: 
- intervallo utile tra i passaggi (113s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+ NUA - 3 TRENI\nChiusura sbarre stimata: 10:42:15 - 10:48:44\nTreni coinvol
+ ti nella chiusura:\n  - IC 1545 (MILANO CENTRALE -> LECCE)\n  - REG 3917 (
+ PIACENZA -> ANCONA)\n  - TRENO 8806 (PESCARA -> MILANO CENTRALE) [Transito
+ ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 3 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-120--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T095315Z
+DTEND:20261219T100523Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:53 - 11:05 (primo: EC 120) (+40 mi
+ n)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 3 TRENI\nChiusura sbarre stimata: 10:53:15 - 11:05:23\nTreni coinvol
+ ti nella chiusura:\n  - EC 120 (BOLOGNA CENTRALE -> CHIASSO)\n  - REG 2162
+  (PIADENA -> MILANO CENTRALE) (+40m) [Transito]\n  - REG 10821 (BRESCIA ->
+  PARMA) (+1m) [Transito]\nRitardo massimo rilevato: 40 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:40
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3906--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
 DTSTART:20261219T101130Z
-DTEND:20261219T103325Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 11:11 - 11:33 (primo: REG 3906) (+38 
- min)
+DTEND:20261219T104004Z
+SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 11:11 - 11:40 (primo: REG 3906) (+38
+  min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 9 TRENI\nChiusura sbarre stimata: 11:11:30 - 11:33:25\nTreni coinvol
- ti nella chiusura:\n  - REG 3906 (ANCONA -> PIACENZA)\n  - REG 2076 (PIACE
- NZA -> VOGHERA) (+1m)\n  - REG 2076 (PIACENZA -> VOGHERA) (+1m)\n  - TRENO
-  9304 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+38m) [Transito]\n  - TRENO
-  9304 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+38m) [Transito]\n  - IC 58
- 0 (TERNI -> MILANO CENTRALE) (+2m)\n  - REG 2466 (BOLOGNA CENTRALE -> MILA
- NO CENTRALE) [Transito]\n  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA) (+
- 5m) [Transito]\n  - IC 609 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo 
- massimo rilevato: 38 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 9 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+ NUA - 10 TRENI\nChiusura sbarre stimata: 11:11:30 - 11:40:04\nTreni coinvo
+ lti nella chiusura:\n  - REG 3906 (ANCONA -> PIACENZA)\n  - REG 2076 (PIAC
+ ENZA -> VOGHERA) (+1m)\n  - REG 2076 (PIACENZA -> VOGHERA) (+1m)\n  - TREN
+ O 9304 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+38m) [Transito]\n  - TREN
+ O 9304 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+38m) [Transito]\n  - IC 5
+ 80 (TERNI -> MILANO CENTRALE) (+2m)\n  - REG 2466 (BOLOGNA CENTRALE -> MIL
+ ANO CENTRALE) [Transito]\n  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA) (
+ +5m) [Transito]\n  - IC 609 (MILANO CENTRALE -> LECCE) [Transito]\n  - REG
+  3908 (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato: 38 min\nA
+ ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 1
+ 0 treni: intervallo utile tra i passaggi (69s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
 X-PL-DELAY-MIN:38
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2466--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261219T104430Z
-DTEND:20261219T111608Z
-SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 11:44 - 12:16 (primo: REG 2466) (+22
-  min)
+DTEND:20261219T105000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:44 - 11:50 (primo: REG 2466) (+3 m
+ in)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 11 TRENI\nChiusura sbarre stimata: 11:44:30 - 12:16:08\nTreni coinvo
- lti nella chiusura:\n  - REG 2466 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n 
-  - REG 3921 (PIACENZA -> ANCONA) (+3m)\n  - REG 3908 (ANCONA -> PIACENZA) 
- [Transito]\n  - REG 2166 (PIADENA -> MILANO CENTRALE) [Transito]\n  - REG 
- 2463 (MILANO CENTRALE -> BOLOGNA CENTRALE) (+22m) [Transito]\n  - REG 1082
- 3 (BRESCIA -> PARMA) (+2m) [Transito]\n  - IC 609 (MILANO CENTRALE -> LECC
- E)\n  - REG 10866 (PIACENZA -> MILANO GRECO PIRELLI) (+4m)\n  - REG 10866 
- (PIACENZA -> MILANO GRECO PIRELLI) (+4m)\n  - REG 10865 (MILANO GRECO PIRE
- LLI -> PIACENZA) (+5m) [Transito]\n  - REG 3908 (ANCONA -> PIACENZA)\nRita
- rdo massimo rilevato: 22 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 11 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+ NUA - 2 TRENI\nChiusura sbarre stimata: 11:44:30 - 11:50:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2466 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n  
+ - REG 3921 (PIACENZA -> ANCONA) (+3m)\nRitardo massimo rilevato: 3 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2166--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T105336Z
+DTEND:20261219T111607Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 11:53 - 12:16 (primo: REG 2166) (+22 
+ min)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 8 TRENI\nChiusura sbarre stimata: 11:53:36 - 12:16:07\nTreni coinvol
+ ti nella chiusura:\n  - REG 2166 (PIADENA -> MILANO CENTRALE) [Transito]\n
+   - REG 2463 (MILANO CENTRALE -> BOLOGNA CENTRALE) (+22m) [Transito]\n  - 
+ REG 10823 (BRESCIA -> PARMA) (+2m) [Transito]\n  - IC 609 (MILANO CENTRALE
+  -> LECCE)\n  - REG 10866 (PIACENZA -> MILANO GRECO PIRELLI) (+4m)\n  - RE
+ G 10866 (PIACENZA -> MILANO GRECO PIRELLI) (+4m)\n  - REG 10865 (MILANO GR
+ ECO PIRELLI -> PIACENZA) (+5m) [Transito]\n  - REG 3908 (ANCONA -> PIACENZ
+ A)\nRitardo massimo rilevato: 22 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 8 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
 X-PL-DELAY-MIN:22
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9520--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
-DTSTART:20261219T112546Z
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
+DTSTART:20261219T112528Z
 DTEND:20261219T113800Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 12:25 - 12:38 (primo: TRENO 9520) (+2
  2 min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 5 TRENI\nChiusura sbarre stimata: 12:25:46 - 12:38:00\nTreni coinvol
+ NUA - 5 TRENI\nChiusura sbarre stimata: 12:25:28 - 12:38:00\nTreni coinvol
  ti nella chiusura:\n  - TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) [T
  ransito]\n  - TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\n
    - REG 2465 (MILANO CENTRALE -> PARMA) [Transito]\n  - REG 10466 (PIACENZ
@@ -579,115 +624,117 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9308--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:0
+DTSTAMP:20261219T223419Z
+SEQUENCE:1
 DTSTART:20261219T114113Z
-DTEND:20261219T121654Z
-SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 12:41 - 13:16 (primo: TRENO 9308) (+
+DTEND:20261219T121600Z
+SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 12:41 - 13:16 (primo: TRENO 9308) (+
  6 min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 12 TRENI\nChiusura sbarre stimata: 12:41:13 - 13:16:54\nTreni coinvo
+ NUA - 10 TRENI\nChiusura sbarre stimata: 12:41:13 - 13:16:00\nTreni coinvo
  lti nella chiusura:\n  - TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) [
  Transito]\n  - REG 3910 (ANCONA -> PIACENZA) [Transito]\n  - REG 2168 (CRE
  MONA -> MILANO CENTRALE) [Transito]\n  - REG 10865 (MILANO GRECO PIRELLI -
  > PIACENZA) (+5m)\n  - REG 2078 (GENOVA BRIGNOLE -> PIACENZA) (+6m) [Trans
  ito]\n  - REG 2078 (GENOVA BRIGNOLE -> PIACENZA) (+6m) [Transito]\n  - REG
   2465 (MILANO CENTRALE -> PARMA)\n  - REG 10868 (PIACENZA -> MILANO GRECO 
- PIRELLI)\n  - REG 2470 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\n 
-  - REG 10867 (MILANO GRECO PIRELLI -> PIACENZA) [Transito]\n  - REG 3910 (
- ANCONA -> PIACENZA)\n  - TRENO 9539 (MILANO CENTRALE -> NAPOLI CENTRALE) [
- Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 12 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ PIRELLI)\n  - REG 10867 (MILANO GRECO PIRELLI -> PIACENZA) [Transito]\n  -
+  REG 3910 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 6 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 10 treni:
+  intervallo utile tra i passaggi (22s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 12 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10465--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
+UID:train-2470--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
 SEQUENCE:0
-DTSTART:20261219T122130Z
-DTEND:20261219T123309Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:21 - 13:33 (primo: REG 10465)
+DTSTART:20261219T121829Z
+DTEND:20261219T123308Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:18 - 13:33 (primo: REG 2470)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 13:21:30 - 13:33:09\nTreni coinvol
- ti nella chiusura:\n  - REG 10465 (MILANO PORTA GARIBALDI -> PIACENZA)\n  
- - TRENO 9524 (SALERNO -> MILANO CENTRALE) [Transito]\n  - REG 2167 (MILANO
-  CENTRALE -> CREMONA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+ NUA - 4 TRENI\nChiusura sbarre stimata: 13:18:29 - 13:33:08\nTreni coinvol
+ ti nella chiusura:\n  - REG 2470 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Tr
+ ansito]\n  - REG 10465 (MILANO PORTA GARIBALDI -> PIACENZA)\n  - TRENO 952
+ 4 (SALERNO -> MILANO CENTRALE) [Transito]\n  - REG 2167 (MILANO CENTRALE -
+ > CREMONA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9310--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261219T123613Z
-DTEND:20261219T125400Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 13:36 - 13:54 (primo: TRENO 9310) (+6
+DTEND:20261219T125446Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 13:36 - 13:54 (primo: TRENO 9310) (+6
   min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 7 TRENI\nChiusura sbarre stimata: 13:36:13 - 13:54:00\nTreni coinvol
+ NUA - 8 TRENI\nChiusura sbarre stimata: 13:36:13 - 13:54:46\nTreni coinvol
  ti nella chiusura:\n  - TRENO 9310 (NAPOLI CENTRALE -> TORINO PORTA NUOVA)
   [Transito]\n  - REG 3927 (PIACENZA -> PESARO)\n  - REG 2470 (BOLOGNA CENT
  RALE -> MILANO CENTRALE)\n  - REG 3912 (RIMINI -> PIACENZA) [Transito]\n  
  - REG 2078 (GENOVA BRIGNOLE -> PIACENZA) (+6m)\n  - REG 2078 (GENOVA BRIGN
  OLE -> PIACENZA) (+6m)\n  - REG 10867 (MILANO GRECO PIRELLI -> PIACENZA)\n
- Ritardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 7 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+   - IC 597 (MILANO CENTRALE -> SALERNO) (+1m) [Transito]\nRitardo massimo 
+ rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 8 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-597--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
-DTSTART:20261219T130455Z
+UID:train-2082--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T130530Z
 DTEND:20261219T131400Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:04 - 14:14 (primo: IC 597) (+1 min
- )
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:05 - 14:14 (primo: REG 2082) (+10 
+ min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 14:04:55 - 14:14:00\nTreni coinvol
- ti nella chiusura:\n  - IC 597 (MILANO CENTRALE -> SALERNO) (+1m) [Transit
- o]\n  - REG 2082 (PIACENZA -> GENOVA BRIGNOLE)\n  - REG 3912 (RIMINI -> PI
- ACENZA)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ NUA - 3 TRENI\nChiusura sbarre stimata: 14:05:30 - 14:14:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2082 (PIACENZA -> GENOVA BRIGNOLE)\n  - IC 606
+  (BARI CENTRALE -> MILANO CENTRALE) (+10m) [Transito]\n  - REG 3912 (RIMIN
+ I -> PIACENZA)\nRitardo massimo rilevato: 10 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 3 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
+X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9514--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
-DTSTART:20261219T132213Z
-DTEND:20261219T132926Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:22 - 14:29 (primo: TRENO 9514)
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
+DTSTART:20261219T132150Z
+DTEND:20261219T132924Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:21 - 14:29 (primo: TRENO 9514)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 14:22:13 - 14:29:26\nTreni coinvol
+ NUA - 2 TRENI\nChiusura sbarre stimata: 14:21:50 - 14:29:24\nTreni coinvol
  ti nella chiusura:\n  - TRENO 9514 (TARANTO -> TORINO PORTA NUOVA) [Transi
  to]\n  - REG 2472 (PARMA -> MILANO CENTRALE) [Transito]\nRitardo massimo r
  ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
@@ -703,40 +750,40 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-606--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261219T133315Z
-DTEND:20261219T135200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:33 - 14:52 (primo: IC 606) (+10 mi
+DTEND:20261219T134530Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:33 - 14:45 (primo: IC 606) (+10 mi
  n)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 4 TRENI\nChiusura sbarre stimata: 14:33:15 - 14:52:00\nTreni coinvol
+ NUA - 3 TRENI\nChiusura sbarre stimata: 14:33:15 - 14:45:30\nTreni coinvol
  ti nella chiusura:\n  - IC 606 (BARI CENTRALE -> MILANO CENTRALE) (+10m)\n
-   - IC 597 (MILANO CENTRALE -> SALERNO) (+7m)\n  - REG 3914 (ANCONA -> PIA
- CENZA) [Transito]\n  - REG 2472 (PARMA -> MILANO CENTRALE)\nRitardo massim
- o rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+   - REG 3914 (ANCONA -> PIACENZA) [Transito]\n  - IC 597 (MILANO CENTRALE 
+ -> SALERNO) (+7m)\nRitardo massimo rilevato: 10 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10872--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
-DTSTART:20261219T140330Z
-DTEND:20261219T140800Z
-SUMMARY:[FERMATA] REG 10872 (PIACENZA -> MILANO GRECO PIRELLI) ore 15:07
+UID:train-2472--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T134730Z
+DTEND:20261219T135200Z
+SUMMARY:[FERMATA] REG 2472 (PARMA -> MILANO CENTRALE) ore 14:51
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 15:03:30 - 15:08:00\nTreni coinvolti nella chiusura:\n
-   - REG 10872 (PIACENZA -> MILANO GRECO PIRELLI)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
+ ura sbarre stimata: 14:47:30 - 14:52:00\nTreni coinvolti nella chiusura:\n
+   - REG 2472 (PARMA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -746,87 +793,112 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3914--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
+UID:train-10872--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
 SEQUENCE:4
-DTSTART:20261219T141130Z
+DTSTART:20261219T140330Z
 DTEND:20261219T141600Z
-SUMMARY:[FERMATA] REG 3914 (ANCONA -> PIACENZA) ore 15:15
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 15:11:30 - 15:16:00\nTreni coinvolti nella chiusura:\n
-   - REG 3914 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
-  regolare
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:03 - 15:16 (primo: REG 10872)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 4 TRENI\nChiusura sbarre stimata: 15:03:30 - 15:16:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 10872 (PIACENZA -> MILANO GRECO PIRELLI)\n  - 
+ REG 2474 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\n  - TRENO 9547 
+ (MILANO CENTRALE -> TARANTO) [Transito]\n  - REG 3914 (ANCONA -> PIACENZA)
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 4 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-613--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
-DTSTART:20261219T141824Z
-DTEND:20261219T142401Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:18 - 15:24 (primo: IC 613)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 15:18:24 - 15:24:01\nTreni coinvol
- ti nella chiusura:\n  - IC 613 (MILANO CENTRALE -> PESCARA) [Transito]\n  
- - REG 2474 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
+DTSTART:20261219T141822Z
+DTEND:20261219T142252Z
+SUMMARY:[TRANSITO VELOCE] IC 613 (MILANO CENTRALE -> PESCARA) ore 15:21
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 15:18:22 - 15:22:52\nTreni coinvolti nella chi
+ usura:\n  - IC 613 (MILANO CENTRALE -> PESCARA) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
+ nsito stimato senza fermata (49% tratta MILANO ROGOREDO -> LODI\; pedale a
+ nnuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2471--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
-DTSTART:20261219T143410Z
-DTEND:20261219T151700Z
-SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 15:34 - 16:17 (primo: REG 2471) (+22
-  min)
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
+DTSTART:20261219T143409Z
+DTEND:20261219T145242Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 15:34 - 15:52 (primo: REG 2471) (+22 
+ min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 12 TRENI\nChiusura sbarre stimata: 15:34:10 - 16:17:00\nTreni coinvo
- lti nella chiusura:\n  - REG 2471 (MILANO CENTRALE -> BOLOGNA CENTRALE) [T
- ransito]\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+22m) [T
- ransito]\n  - REG 2474 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n  - REG 3916
-  (ANCONA -> PIACENZA) (+1m) [Transito]\n  - REG 2174 (PIADENA -> MILANO CE
- NTRALE) [Transito]\n  - IC 613 (MILANO CENTRALE -> PESCARA)\n  - REG 10874
-  (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 2085 (VOGHERA -> PIACENZA) (+
- 3m) [Transito]\n  - REG 10873 (MILANO GRECO PIRELLI -> PIACENZA) [Transito
- ]\n  - REG 2471 (MILANO CENTRALE -> BOLOGNA CENTRALE)\n  - IC 608 (LECCE -
- > MILANO CENTRALE) [Transito]\n  - REG 3916 (ANCONA -> PIACENZA) (+1m)\nRi
- tardo massimo rilevato: 22 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 12 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ NUA - 5 TRENI\nChiusura sbarre stimata: 15:34:09 - 15:52:42\nTreni coinvol
+ ti nella chiusura:\n  - REG 2471 (MILANO CENTRALE -> BOLOGNA CENTRALE) [Tr
+ ansito]\n  - TRENO 9532 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+22m) [Tr
+ ansito]\n  - REG 2474 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n  - REG 2174 
+ (PIADENA -> MILANO CENTRALE) [Transito]\n  - REG 3916 (ANCONA -> PIACENZA)
+  (+1m) [Transito]\nRitardo massimo rilevato: 22 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 12 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:22
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-18034--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T145734Z
+DTEND:20261219T151700Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 15:57 - 16:17 (primo: REG 18034) (+3 
+ min)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 8 TRENI\nChiusura sbarre stimata: 15:57:34 - 16:17:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 18034 (PARMA -> SALSOMAGGIORE TERME) [Transito
+ ]\n  - IC 613 (MILANO CENTRALE -> PESCARA)\n  - REG 10874 (PIACENZA -> MIL
+ ANO GRECO PIRELLI)\n  - REG 2085 (VOGHERA -> PIACENZA) (+3m) [Transito]\n 
+  - REG 10873 (MILANO GRECO PIRELLI -> PIACENZA) [Transito]\n  - REG 2471 (
+ MILANO CENTRALE -> BOLOGNA CENTRALE)\n  - IC 608 (LECCE -> MILANO CENTRALE
+ ) [Transito]\n  - REG 3916 (ANCONA -> PIACENZA) (+1m)\nRitardo massimo ril
+ evato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 8 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-2473--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
-DTSTART:20261219T153225Z
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
+DTSTART:20261219T153224Z
 DTEND:20261219T155400Z
 SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 16:32 - 16:54 (primo: REG 2473) (+5 m
  in)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 6 TRENI\nChiusura sbarre stimata: 16:32:25 - 16:54:00\nTreni coinvol
+ NUA - 6 TRENI\nChiusura sbarre stimata: 16:32:24 - 16:54:00\nTreni coinvol
  ti nella chiusura:\n  - REG 2473 (MILANO CENTRALE -> PARMA) (+5m) [Transit
  o]\n  - REG 2173 (MILANO CENTRALE -> PIADENA) (+3m) [Transito]\n  - IC 608
   (LECCE -> MILANO CENTRALE)\n  - REG 3935 (PIACENZA -> ANCONA)\n  - REG 20
@@ -844,34 +916,35 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9584--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
-DTSTART:20261219T160028Z
-DTEND:20261219T161108Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:00 - 17:11 (primo: TRENO 9584) (+3
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
+DTSTART:20261219T160027Z
+DTEND:20261219T161401Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 17:00 - 17:14 (primo: TRENO 9584) (+3
  3 min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 5 TRENI\nChiusura sbarre stimata: 17:00:28 - 17:11:08\nTreni coinvol
+ NUA - 6 TRENI\nChiusura sbarre stimata: 17:00:27 - 17:14:01\nTreni coinvol
  ti nella chiusura:\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO 
  PORTA NUOVA) (+33m) [Transito]\n  - REG 10876 (PIACENZA -> MILANO GRECO PI
  RELLI)\n  - REG 2478 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\n  -
   REG 10875 (MILANO GRECO PIRELLI -> PIACENZA) [Transito]\n  - REG 2473 (MI
- LANO CENTRALE -> PARMA) (+5m)\nRitardo massimo rilevato: 33 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+ LANO CENTRALE -> PARMA) (+5m)\n  - TRENO 9555 (MILANO CENTRALE -> BATTIPAG
+ LIA) [Transito]\nRitardo massimo rilevato: 33 min\nAffidabilità stima: 78
+ %\nNota normativa/euristica: Chiusura continua per 6 treni: intervallo uti
+ le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
+ 120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:33
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9540--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261219T162613Z
 DTEND:20261219T164004Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:26 - 17:40 (primo: TRENO 9540)
@@ -893,60 +966,60 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2478--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261219T164330Z
-DTEND:20261219T170051Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:43 - 18:00 (primo: REG 2478) (+7 m
- in)
+DTEND:20261219T172300Z
+SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 17:43 - 18:23 (primo: REG 2478) (+7 
+ min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 5 TRENI\nChiusura sbarre stimata: 17:43:30 - 18:00:51\nTreni coinvol
- ti nella chiusura:\n  - REG 2478 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n  
- - IC 590 (SALERNO -> MILANO CENTRALE) [Transito]\n  - REG 10875 (MILANO GR
- ECO PIRELLI -> PIACENZA)\n  - TRENO 8820 (TARANTO -> MILANO CENTRALE) (+7m
- ) [Transito]\n  - IC 599 (MILANO CENTRALE -> TERNI) [Transito]\nRitardo ma
- ssimo rilevato: 7 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 5 treni: intervallo utile tra i passaggi (36s) infe
- riore alla soglia minima di sgombero stradale (120s)
+ NUA - 10 TRENI\nChiusura sbarre stimata: 17:43:30 - 18:23:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 2478 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n 
+  - REG 10875 (MILANO GRECO PIRELLI -> PIACENZA)\n  - TRENO 8820 (TARANTO -
+ > MILANO CENTRALE) (+7m) [Transito]\n  - IC 599 (MILANO CENTRALE -> TERNI)
+  [Transito]\n  - TRENO 9559 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito
+ ]\n  - REG 10878 (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 10877 (MILANO
+  GRECO PIRELLI -> PIACENZA) [Transito]\n  - REG 3920 (RIMINI -> PIACENZA)\
+ n  - TRENO 8823 (MILANO CENTRALE -> PESCARA)\n  - IC 590 (SALERNO -> MILAN
+ O CENTRALE)\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 10 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10878--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
-DTSTART:20261219T170330Z
+UID:train-9544--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T172613Z
 DTEND:20261219T173600Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 18:03 - 18:36 (primo: REG 10878)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:26 - 18:36 (primo: TRENO 9544)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 9 TRENI\nChiusura sbarre stimata: 18:03:30 - 18:36:00\nTreni coinvol
- ti nella chiusura:\n  - REG 10878 (PIACENZA -> MILANO GRECO PIRELLI)\n  - 
- REG 10877 (MILANO GRECO PIRELLI -> PIACENZA) [Transito]\n  - REG 3920 (RIM
- INI -> PIACENZA)\n  - TRENO 8823 (MILANO CENTRALE -> PESCARA)\n  - IC 590 
- (SALERNO -> MILANO CENTRALE)\n  - TRENO 9744 (VENEZIA S.LUCIA -> GENOVA BR
- IGNOLE) [Transito]\n  - TRENO 9544 (SALERNO -> MILANO CENTRALE) [Transito]
+ NUA - 3 TRENI\nChiusura sbarre stimata: 18:26:13 - 18:36:00\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 9544 (SALERNO -> MILANO CENTRALE) [Transito]
  \n  - REG 2477 (MILANO CENTRALE -> RIMINI) [Transito]\n  - IC 599 (MILANO 
  CENTRALE -> TERNI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Chiusura continua per 9 treni: intervallo u
+ 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo u
  tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
   (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9320--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
 DTSTART:20261219T174113Z
 DTEND:20261219T174700Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:41 - 18:47 (primo: TRENO 9320)
@@ -967,8 +1040,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10877--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
 DTSTART:20261219T174930Z
 DTEND:20261219T175400Z
 SUMMARY:[FERMATA] REG 10877 (MILANO GRECO PIRELLI -> PIACENZA) ore 18:53
@@ -987,57 +1060,56 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2090--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
 DTSTART:20261219T180217Z
-DTEND:20261219T180800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:02 - 19:08 (primo: REG 2090)
+DTEND:20261219T181040Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:02 - 19:10 (primo: REG 2090)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 19:02:17 - 19:08:00\nTreni coinvol
+ NUA - 3 TRENI\nChiusura sbarre stimata: 19:02:17 - 19:10:40\nTreni coinvol
  ti nella chiusura:\n  - REG 2090 (GENOVA BRIGNOLE -> RIMINI) [Transito]\n 
-  - REG 2477 (MILANO CENTRALE -> RIMINI)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+  - REG 2477 (MILANO CENTRALE -> RIMINI)\n  - REG 2482 (BOLOGNA CENTRALE ->
+  MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8825--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
 DTSTART:20261219T181330Z
-DTEND:20261219T182443Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:13 - 19:24 (primo: TRENO 8825)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 19:13:30 - 19:24:43\nTreni coinvol
- ti nella chiusura:\n  - TRENO 8825 (MILANO CENTRALE -> ANCONA)\n  - REG 24
- 82 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (73s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+DTEND:20261219T181800Z
+SUMMARY:[FERMATA] TRENO 8825 (MILANO CENTRALE -> ANCONA) ore 19:17
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 19:13:30 - 19:18:00\nTreni coinvolti nella chiusura:\n
+   - TRENO 8825 (MILANO CENTRALE -> ANCONA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10480--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
 DTSTART:20261219T183130Z
-DTEND:20261219T183940Z
+DTEND:20261219T183939Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:31 - 19:39 (primo: REG 10480)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 19:31:30 - 19:39:40\nTreni coinvol
+ NUA - 2 TRENI\nChiusura sbarre stimata: 19:31:30 - 19:39:39\nTreni coinvol
  ti nella chiusura:\n  - REG 10480 (PIACENZA -> MILANO PORTA GARIBALDI)\n  
  - REG 2479 (MILANO CENTRALE -> BOLOGNA CENTRALE) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
@@ -1053,78 +1125,76 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2090--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
 DTSTART:20261219T184330Z
-DTEND:20261219T184904Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:43 - 19:49 (primo: REG 2090) (+9 m
- in)
+DTEND:20261219T184900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:43 - 19:49 (primo: REG 2090)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 19:43:30 - 19:49:04\nTreni coinvol
- ti nella chiusura:\n  - REG 2090 (GENOVA BRIGNOLE -> RIMINI)\n  - REG 3924
-  (RIMINI -> MILANO PORTA GARIBALDI) (+9m) [Transito]\n  - REG 2482 (BOLOGN
- A CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 9 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIACENZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:9
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-1963--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:0
-DTSTART:20261219T190015Z
-DTEND:20261219T191300Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:00 - 20:13 (primo: ICN 1963)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 20:00:15 - 20:13:00\nTreni coinvol
- ti nella chiusura:\n  - ICN 1963 (MILANO CENTRALE -> CATANIA CENTRALE)\n  
- - TRENO 8829 (MILANO CENTRALE -> ANCONA) [Transito]\n  - REG 2479 (MILANO 
- CENTRALE -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIACENZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:ICN
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3924--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
-DTSTART:20261219T191530Z
-DTEND:20261219T192012Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:15 - 20:20 (primo: REG 3924) (+9 m
- in)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 20:15:30 - 20:20:12\nTreni coinvol
- ti nella chiusura:\n  - REG 3924 (RIMINI -> MILANO PORTA GARIBALDI) (+9m)\
- n  - IC 612 (LECCE -> MILANO CENTRALE) (+1m) [Transito]\nRitardo massimo r
- ilevato: 9 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ NUA - 2 TRENI\nChiusura sbarre stimata: 19:43:30 - 19:49:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2090 (GENOVA BRIGNOLE -> RIMINI)\n  - REG 2482
+  (BOLOGNA CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3924--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
+DTSTART:20261219T185512Z
+DTEND:20261219T191300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:55 - 20:13 (primo: REG 3924) (+9 m
+ in)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 4 TRENI\nChiusura sbarre stimata: 19:55:12 - 20:13:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 3924 (RIMINI -> MILANO PORTA GARIBALDI) (+9m) 
+ [Transito]\n  - ICN 1963 (MILANO CENTRALE -> CATANIA CENTRALE)\n  - TRENO 
+ 8829 (MILANO CENTRALE -> ANCONA) [Transito]\n  - REG 2479 (MILANO CENTRALE
+  -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 9 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3924--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
+DTSTART:20261219T191530Z
+DTEND:20261219T192000Z
+SUMMARY:[FERMATA] REG 3924 (RIMINI -> MILANO PORTA GARIBALDI) ore 20:19 (+9
+  min)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 20:15:30 - 20:20:00\nTreni coinvolti nella chiusura:\n
+   - REG 3924 (RIMINI -> MILANO PORTA GARIBALDI) (+9m)\nRitardo massimo ril
+ evato: 9 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne con ritardo propagato (+9 min)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-10498--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
+DTSTAMP:20261219T223419Z
+SEQUENCE:2
 DTSTART:20261219T192330Z
 DTEND:20261219T193143Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:23 - 20:31 (primo: REG 10498)
@@ -1145,42 +1215,180 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2181--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
-DTSTART:20261219T193410Z
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
+DTSTART:20261219T193409Z
 DTEND:20261219T194700Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 20:34 - 20:47 (primo: REG 2181) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:34 - 20:47 (primo: REG 2181) (+1 m
  in)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 6 TRENI\nChiusura sbarre stimata: 20:34:10 - 20:47:00\nTreni coinvol
+ NUA - 4 TRENI\nChiusura sbarre stimata: 20:34:09 - 20:47:00\nTreni coinvol
  ti nella chiusura:\n  - REG 2181 (MILANO CENTRALE -> PIADENA) [Transito]\n
    - REG 10883 (MILANO GRECO PIRELLI -> PIACENZA) [Transito]\n  - IC 612 (L
- ECCE -> MILANO CENTRALE) (+1m)\n  - IC 612 (LECCE -> MILANO CENTRALE) (+1m
- )\n  - REG 3943 (PIACENZA -> BOLOGNA CENTRALE)\n  - REG 3943 (PIACENZA -> 
- BOLOGNA CENTRALE)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 7
- 8%\nNota normativa/euristica: Chiusura continua per 6 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ ECCE -> MILANO CENTRALE) (+1m)\n  - REG 3943 (PIACENZA -> BOLOGNA CENTRALE
+ )\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 4 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10884--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261219T200330Z
-DTEND:20261219T200800Z
-SUMMARY:[FERMATA] REG 10884 (PIACENZA -> MILANO GRECO PIRELLI) ore 21:07
+DTEND:20261219T200928Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:03 - 21:09 (primo: REG 10884)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 21:03:30 - 21:09:28\nTreni coinvol
+ ti nella chiusura:\n  - REG 10884 (PIACENZA -> MILANO GRECO PIRELLI)\n  - 
+ REG 2486 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10883--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T201930Z
+DTEND:20261219T202843Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:19 - 21:28 (primo: REG 10883)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 21:19:30 - 21:28:43\nTreni coinvol
+ ti nella chiusura:\n  - REG 10883 (MILANO GRECO PIRELLI -> PIACENZA)\n  - 
+ TRENO 9556 (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2483--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
+DTSTART:20261219T203409Z
+DTEND:20261219T204900Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 21:34 - 21:49 (primo: REG 2483)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 6 TRENI\nChiusura sbarre stimata: 21:34:09 - 21:49:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2483 (MILANO CENTRALE -> PARMA) [Transito]\n  
+ - REG 3928 (PESARO -> PIACENZA) [Transito]\n  - REG 10885 (MILANO GRECO PI
+ RELLI -> PIACENZA) [Transito]\n  - REG 3945 (PIACENZA -> BOLOGNA CENTRALE)
+ \n  - TRENO 9326 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - REG 
+ 2486 (BOLOGNA CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 6 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-765--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T205715Z
+DTEND:20261219T214004Z
+SUMMARY:[CHIUSURA CONTINUA - 13 TRENI] 21:57 - 22:40 (primo: ICN 765) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 13 TRENI\nChiusura sbarre stimata: 21:57:15 - 22:40:04\nTreni coinvo
+ lti nella chiusura:\n  - ICN 765 (MILANO CENTRALE -> LECCE)\n  - REG 10886
+  (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 2494 (PESCARA -> MILANO CENTR
+ ALE) [Transito]\n  - REG 2483 (MILANO CENTRALE -> PARMA)\n  - REG 3928 (PE
+ SARO -> PIACENZA)\n  - IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE)\n  - RE
+ G 10885 (MILANO GRECO PIRELLI -> PIACENZA)\n  - REG 10483 (MILANO PORTA GA
+ RIBALDI -> PIACENZA)\n  - REG 2494 (PESCARA -> MILANO CENTRALE)\n  - TRENO
+  9560 (LECCE -> MILANO CENTRALE) (+2m) [Transito]\n  - REG 2485 (MILANO PO
+ RTA GARIBALDI -> BOLOGNA CENTRALE) [Transito]\n  - ICN 755 (MILANO CENTRAL
+ E -> LECCE)\n  - REG 3930 (ANCONA -> PIACENZA) [Transito]\nRitardo massimo
+  rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 13 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 13 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-614--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
+DTSTART:20261219T214415Z
+DTEND:20261219T214900Z
+SUMMARY:[FERMATA] IC 614 (LECCE -> MILANO CENTRALE) ore 22:48 (+7 min)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 21:03:30 - 21:08:00\nTreni coinvolti nella chiusura:\n
-   - REG 10884 (PIACENZA -> MILANO GRECO PIRELLI)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
+ ura sbarre stimata: 22:44:15 - 22:49:00\nTreni coinvolti nella chiusura:\n
+   - IC 614 (LECCE -> MILANO CENTRALE) (+7m)\nRitardo massimo rilevato: 7 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con rit
+ ardo propagato (+7 min)
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-757--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:0
+DTSTART:20261219T215115Z
+DTEND:20261219T215600Z
+SUMMARY:[FERMATA] ICN 757 (TORINO PORTA NUOVA -> LECCE) ore 22:55
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 22:51:15 - 22:56:00\nTreni coinvolti nella chiusura:\n
+   - ICN 757 (TORINO PORTA NUOVA -> LECCE)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
+LOCATION:Passaggio a Livello / Stazione PIACENZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2485--20261218-S05000@pl-tracker.local
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
+DTSTART:20261219T215930Z
+DTEND:20261219T220400Z
+SUMMARY:[FERMATA] REG 2485 (MILANO PORTA GARIBALDI -> BOLOGNA CENTRALE) ore
+  23:03
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 22:59:30 - 23:04:00\nTreni coinvolti nella chiusura:\n
+   - REG 2485 (MILANO PORTA GARIBALDI -> BOLOGNA CENTRALE)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1190,136 +1398,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2486--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:1
-DTSTART:20261219T201831Z
-DTEND:20261219T202843Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:18 - 21:28 (primo: REG 2486)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 21:18:31 - 21:28:43\nTreni coinvol
- ti nella chiusura:\n  - REG 2486 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\n  - REG 10883 (MILANO GRECO PIRELLI -> PIACENZA)\n  - TRENO 9556 
- (NAPOLI CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIACENZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2483--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
-DTSTART:20261219T203410Z
-DTEND:20261219T204900Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 21:34 - 21:49 (primo: REG 2483)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 7 TRENI\nChiusura sbarre stimata: 21:34:10 - 21:49:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2483 (MILANO CENTRALE -> PARMA) [Transito]\n  
- - REG 3928 (PESARO -> PIACENZA) [Transito]\n  - REG 10885 (MILANO GRECO PI
- RELLI -> PIACENZA) [Transito]\n  - REG 10885 (MILANO GRECO PIRELLI -> PIAC
- ENZA) [Transito]\n  - REG 3945 (PIACENZA -> BOLOGNA CENTRALE)\n  - TRENO 9
- 326 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - REG 2486 (BOLOGNA
-  CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 78%\nNota normativa/euristica: Chiusura continua per 7 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIACENZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2494--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:0
-DTSTART:20261219T205434Z
-DTEND:20261219T213600Z
-SUMMARY:[CHIUSURA CONTINUA - 16 TRENI] 21:54 - 22:36 (primo: REG 2494) (+2 
- min)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 16 TRENI\nChiusura sbarre stimata: 21:54:34 - 22:36:00\nTreni coinvo
- lti nella chiusura:\n  - REG 2494 (PESCARA -> MILANO CENTRALE) [Transito]\
- n  - ICN 765 (MILANO CENTRALE -> LECCE)\n  - ICN 765 (MILANO CENTRALE -> L
- ECCE)\n  - REG 10886 (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 2483 (MIL
- ANO CENTRALE -> PARMA)\n  - REG 3928 (PESARO -> PIACENZA)\n  - IC 596 (NAP
- OLI CENTRALE -> MILANO CENTRALE)\n  - REG 10885 (MILANO GRECO PIRELLI -> P
- IACENZA)\n  - REG 10885 (MILANO GRECO PIRELLI -> PIACENZA)\n  - REG 10483 
- (MILANO PORTA GARIBALDI -> PIACENZA)\n  - REG 2494 (PESCARA -> MILANO CENT
- RALE)\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) (+2m) [Transito]\n  - REG
-  2485 (MILANO PORTA GARIBALDI -> BOLOGNA CENTRALE) [Transito]\n  - REG 248
- 5 (MILANO PORTA GARIBALDI -> BOLOGNA CENTRALE) [Transito]\n  - ICN 755 (MI
- LANO CENTRALE -> LECCE)\n  - ICN 755 (MILANO CENTRALE -> LECCE)\nRitardo m
- assimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 16 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIACENZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 16 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-614--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
-DTSTART:20261219T214415Z
-DTEND:20261219T215600Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:44 - 22:56 (primo: IC 614) (+7 min
- )
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 4 TRENI\nChiusura sbarre stimata: 22:44:15 - 22:56:00\nTreni coinvol
- ti nella chiusura:\n  - IC 614 (LECCE -> MILANO CENTRALE) (+7m)\n  - REG 3
- 930 (ANCONA -> PIACENZA) [Transito]\n  - ICN 757 (TORINO PORTA NUOVA -> LE
- CCE)\n  - ICN 757 (TORINO PORTA NUOVA -> LECCE)\nRitardo massimo rilevato:
-  7 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIACENZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:7
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2485--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
-DTSTART:20261219T215930Z
-DTEND:20261219T220400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:59 - 23:04 (primo: REG 2485)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 22:59:30 - 23:04:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2485 (MILANO PORTA GARIBALDI -> BOLOGNA CENTRA
- LE)\n  - REG 2485 (MILANO PORTA GARIBALDI -> BOLOGNA CENTRALE)\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIACENZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-3930--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261219T221130Z
 DTEND:20261219T221800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:11 - 23:18 (primo: REG 3930)
@@ -1340,31 +1421,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10485--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261219T222130Z
 DTEND:20261219T223143Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 23:21 - 23:31 (primo: REG 10485)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:21 - 23:31 (primo: REG 10485)
 DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 23:21:30 - 23:31:43\nTreni coinvol
+ NUA - 2 TRENI\nChiusura sbarre stimata: 23:21:30 - 23:31:43\nTreni coinvol
  ti nella chiusura:\n  - REG 10485 (MILANO PORTA GARIBALDI -> PIACENZA)\n  
- - REG 10485 (MILANO PORTA GARIBALDI -> PIACENZA)\n  - TRENO 9592 (SALERNO 
- -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: 
- intervallo utile tra i passaggi (13s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+ - TRENO 9592 (SALERNO -> MILANO CENTRALE) [Transito]\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (13s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9330--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261219T224630Z
 DTEND:20261219T225100Z
 SUMMARY:[FERMATA] TRENO 9330 (ROMA TERMINI -> MILANO CENTRALE) ore 23:50
@@ -1383,8 +1463,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-798--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261220T045215Z
 DTEND:20261220T045700Z
 SUMMARY:[FERMATA] ICN 798 (SALERNO -> TORINO PORTA NUOVA) ore 05:56
@@ -1403,8 +1483,8 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-752--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:2
+DTSTAMP:20261219T223419Z
+SEQUENCE:3
 DTSTART:20261220T062615Z
 DTEND:20261220T063100Z
 SUMMARY:[FERMATA] ICN 752 (LECCE -> MILANO CENTRALE) ore 07:30
@@ -1423,8 +1503,8 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-754--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
 DTSTART:20261220T065615Z
 DTEND:20261220T070100Z
 SUMMARY:[FERMATA] ICN 754 (LECCE -> TORINO PORTA NUOVA) ore 08:00
@@ -1443,31 +1523,30 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9574--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:4
+DTSTAMP:20261219T223419Z
+SEQUENCE:5
 DTSTART:20261220T072613Z
 DTEND:20261220T073143Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:26 - 08:31 (primo: TRENO 9574)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 08:26:13 - 08:31:43\nTreni coinvol
- ti nella chiusura:\n  - TRENO 9574 (REGGIO DI CALABRIA CENTRALE -> MILANO 
- CENTRALE) [Transito]\n  - TRENO 9574 (REGGIO DI CALABRIA CENTRALE -> MILAN
- O CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità sti
- ma: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+SUMMARY:[TRANSITO VELOCE] TRENO 9574 (REGGIO DI CALABRIA CENTRALE -> MILANO
+  CENTRALE) ore 08:30
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 08:26:13 - 08:31:43\nTreni coinvolti nella chi
+ usura:\n  - TRENO 9574 (REGGIO DI CALABRIA CENTRALE -> MILANO CENTRALE) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (79% tratta REGGIO EMI
+ LIA AV MEDIOPADANA -> MILANO ROGOREDO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
 DTSTART:20261220T092943Z
 DTEND:20261220T093413Z
 SUMMARY:[TRANSITO VELOCE] ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) or
@@ -1488,23 +1567,21 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261218-S05000@pl-tracker.local
-DTSTAMP:20261219T193711Z
-SEQUENCE:3
+DTSTAMP:20261219T223419Z
+SEQUENCE:4
 DTSTART:20261220T100115Z
 DTEND:20261220T100600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:01 - 11:06 (primo: ICN 1962) (+2 m
- in)
-DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 11:01:15 - 11:06:00\nTreni coinvol
- ti nella chiusura:\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) (+2
- m)\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) (+2m)\nRitardo mass
- imo rilevato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) ore 11:05 
+ (+2 min)
+DESCRIPTION:Stazione/PL: PIACENZA (S05000)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 11:01:15 - 11:06:00\nTreni coinvolti nella chiusura:\n
+   - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) (+2m)\nRitardo massimo 
+ rilevato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione con ritardo propagato (+2 min)
 LOCATION:Passaggio a Livello / Stazione PIACENZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN
