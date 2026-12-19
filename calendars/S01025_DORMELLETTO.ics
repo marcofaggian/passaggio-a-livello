@@ -9,19 +9,19 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ee2fa0e0bbebe23dffd65b4b0bd48c081f7e33fd64a6f99a4da1c4e7a46e
- 768b
+X-CONTENT-HASH:f24e664a298109f9be3d875e1de8511fd982b89cc63c99302869155020cf
+ e507
 BEGIN:VEVENT
-UID:train-10214--20261218-S01025@pl-tracker.local
-DTSTAMP:20261219T001047Z
+UID:train-10213--20261218-S01025@pl-tracker.local
+DTSTAMP:20261219T051555Z
 SEQUENCE:0
-DTSTART:20261219T063430Z
-DTEND:20261219T063900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:34 - 07:39 (primo: REG 10214)
+DTSTART:20261219T051430Z
+DTEND:20261219T051900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:14 - 06:19 (primo: REG 10213)
 DESCRIPTION:Stazione/PL: DORMELLETTO (S01025)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 07:34:30 - 07:39:00\nTreni coin
- volti nella chiusura:\n  - REG 10214 (MILANO PORTA GARIBALDI -> ARONA)\n  
- - REG 10214 (MILANO PORTA GARIBALDI -> ARONA)\nRitardo massimo rilevato: 0
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 06:14:30 - 06:19:00\nTreni coin
+ volti nella chiusura:\n  - REG 10213 (ARONA -> MILANO PORTA GARIBALDI)\n  
+ - REG 10213 (ARONA -> MILANO PORTA GARIBALDI)\nRitardo massimo rilevato: 0
   min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
  a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
  minima di sgombero stradale (120s)
@@ -34,31 +34,51 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2430--20261218-S01025@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T151436Z
-DTEND:20261219T152006Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:14 - 16:20 (primo: REG 2430)
-DESCRIPTION:Stazione/PL: DORMELLETTO (S01025)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 16:14:36 - 16:20:06\nTreni coin
- volti nella chiusura:\n  - REG 2430 (MILANO CENTRALE -> DOMODOSSOLA) [Tran
- sito]\n  - REG 2430 (MILANO CENTRALE -> DOMODOSSOLA) [Transito]\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+UID:train-10214--20261218-S01025@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T063430Z
+DTEND:20261219T063900Z
+SUMMARY:[FERMATA] REG 10214 (MILANO PORTA GARIBALDI -> ARONA) ore 07:38
+DESCRIPTION:Stazione/PL: DORMELLETTO (S01025)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 07:34:30 - 07:39:00\nTreni coinvolti nella chiusura
+ :\n  - REG 10214 (MILANO PORTA GARIBALDI -> ARONA)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione DORMELLETTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2430--20261218-S01025@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T151436Z
+DTEND:20261219T152006Z
+SUMMARY:[TRANSITO VELOCE] REG 2430 (MILANO CENTRALE -> DOMODOSSOLA) ore 16:
+ 18
+DESCRIPTION:Stazione/PL: DORMELLETTO (S01025)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 16:14:36 - 16:20:06\nTreni coinvolti nella 
+ chiusura:\n  - REG 2430 (MILANO CENTRALE -> DOMODOSSOLA) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (43% tratta SESTO CALENDE -> ARONA\; 
+ pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione DORMELLETTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2442--20261218-S01025@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T211436Z
 DTEND:20261219T212006Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:14 - 22:20 (primo: REG 2442)

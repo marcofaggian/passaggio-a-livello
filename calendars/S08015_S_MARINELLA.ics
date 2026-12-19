@@ -9,34 +9,57 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:c429712d4f0f47c48be71ccffe6becc563521f1a40e219aa31aef9166769
- 6425
+X-CONTENT-HASH:f3086c3150afb05582b332ef5dd6836f972ddab4b6e435eb5822e13ad252
+ df9c
 BEGIN:VEVENT
-UID:train-4124--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
+UID:train-12503--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
 SEQUENCE:0
-DTSTART:20261219T051955Z
-DTEND:20261219T052525Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:19 - 06:25 (primo: REG 4124)
+DTSTART:20261219T041200Z
+DTEND:20261219T041830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:12 - 05:18 (primo: REG 12503) (+6 
+ min)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 06:19:55 - 06:25:25\nTreni coin
- volti nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) [Trans
- ito]\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 05:12:00 - 05:18:30\nTreni coin
+ volti nella chiusura:\n  - REG 12503 (CIVITAVECCHIA -> ROMA TERMINI) (+6m)
+ \n  - REG 12503 (CIVITAVECCHIA -> ROMA TERMINI) (+6m)\nRitardo massimo ril
+ evato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4124--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T051955Z
+DTEND:20261219T052525Z
+SUMMARY:[TRANSITO VELOCE] REG 4124 (ROMA TERMINI -> PISA CENTRALE) ore 06:2
+ 4
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 06:19:55 - 06:25:25\nTreni coinvolti nella 
+ chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (54% tratta ROMA OSTIENSE -> ROMA TRAS
+ TEVERE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12500--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T054955Z
 DTEND:20261219T055525Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:49 - 06:55 (primo: REG 12500)
@@ -57,30 +80,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4124--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T060330Z
 DTEND:20261219T060800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:03 - 07:08 (primo: REG 4124)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 07:03:30 - 07:08:00\nTreni coin
- volti nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE)\n  - R
- EG 4124 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4124 (ROMA TERMINI -> PISA CENTRALE) ore 07:07
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 07:03:30 - 07:08:00\nTreni coinvolti nella chiusura
+ :\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12502--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T061955Z
 DTEND:20261219T062525Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:19 - 07:25 (primo: REG 12502)
@@ -100,9 +121,31 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20405--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
+UID:train-4505--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
 SEQUENCE:0
+DTSTART:20261219T063230Z
+DTEND:20261219T063700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:32 - 07:37 (primo: REG 4505)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 07:32:30 - 07:37:00\nTreni coin
+ volti nella chiusura:\n  - REG 4505 (GROSSETO -> ROMA TERMINI)\n  - REG 45
+ 05 (GROSSETO -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20405--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T064300Z
 DTEND:20261219T065300Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:43 - 07:53 (primo: REG 20405)
@@ -124,245 +167,100 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12502--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T070930Z
 DTEND:20261219T071830Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:09 - 08:18 (primo: REG 12502)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:09 - 08:18 (primo: REG 12502)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 4 TRENI\nChiusura sbarre stimata: 08:09:30 - 08:18:30\nTreni coin
+ NTINUA - 3 TRENI\nChiusura sbarre stimata: 08:09:30 - 08:18:30\nTreni coin
  volti nella chiusura:\n  - REG 12502 (ROMA TERMINI -> CIVITAVECCHIA)\n  - 
  REG 12502 (ROMA TERMINI -> CIVITAVECCHIA)\n  - REG 20411 (ORTE -> FIUMICIN
- O AEROPORTO) [Transito]\n  - REG 20411 (ORTE -> FIUMICINO AEROPORTO) [Tran
- sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
- mativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ O AEROPORTO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità st
+ ima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12506--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T072055Z
 DTEND:20261219T072625Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:20 - 08:26 (primo: REG 12506)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:20:55 - 08:26:25\nTreni coin
- volti nella chiusura:\n  - REG 12506 (ROMA TERMINI -> CIVITAVECCHIA) [Tran
- sito]\n  - REG 12506 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 12506 (ROMA TERMINI -> CIVITAVECCHIA) ore 08:
+ 25
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 08:20:55 - 08:26:25\nTreni coinvolti nella 
+ chiusura:\n  - REG 12506 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (54% tratta ROMA OSTIENSE -> ROMA TRA
+ STEVERE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4125--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T073830Z
 DTEND:20261219T074300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:38 - 08:43 (primo: REG 4125)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:38:30 - 08:43:00\nTreni coin
- volti nella chiusura:\n  - REG 4125 (PISA CENTRALE -> ROMA TERMINI)\n  - R
- EG 4125 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4125 (PISA CENTRALE -> ROMA TERMINI) ore 08:42
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 08:38:30 - 08:43:00\nTreni coinvolti nella chiusura
+ :\n  - REG 4125 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12506--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T081430Z
-DTEND:20261219T082033Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:14 - 09:20 (primo: REG 12506)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 4 TRENI\nChiusura sbarre stimata: 09:14:30 - 09:20:33\nTreni coin
- volti nella chiusura:\n  - REG 12506 (ROMA TERMINI -> CIVITAVECCHIA)\n  - 
- REG 12506 (ROMA TERMINI -> CIVITAVECCHIA)\n  - TRENO 8601 (PISA CENTRALE -
- > ROMA TERMINI) [Transito]\n  - TRENO 8601 (PISA CENTRALE -> ROMA TERMINI)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 4 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTEND:20261219T081900Z
+SUMMARY:[FERMATA] REG 12506 (ROMA TERMINI -> CIVITAVECCHIA) ore 09:18
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 09:14:30 - 09:19:00\nTreni coinvolti nella chiusura
+ :\n  - REG 12506 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-501--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T082707Z
-DTEND:20261219T083137Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:27 - 09:31 (primo: IC 501)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 09:27:07 - 09:31:37\nTreni coin
- volti nella chiusura:\n  - IC 501 (PISA CENTRALE -> NAPOLI CENTRALE) [Tran
- sito]\n  - IC 501 (PISA CENTRALE -> NAPOLI CENTRALE) [Transito]\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MARINELLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-510--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T093309Z
-DTEND:20261219T093739Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:33 - 10:37 (primo: IC 510)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 10:33:09 - 10:37:39\nTreni coin
- volti nella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transit
- o]\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MARINELLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20451--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T094300Z
-DTEND:20261219T095525Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 10:43 - 10:55 (primo: REG 20451)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 8 TRENI\nChiusura sbarre stimata: 10:43:00 - 10:55:25\nTreni coin
- volti nella chiusura:\n  - REG 20451 (POGGIO MIRTETO -> FIUMICINO AEROPORT
- O) [Transito]\n  - REG 20451 (POGGIO MIRTETO -> FIUMICINO AEROPORTO) [Tran
- sito]\n  - REG 4129 (PISA CENTRALE -> ROMA TERMINI)\n  - REG 4129 (PISA CE
- NTRALE -> ROMA TERMINI)\n  - REG 20372 (ROMA TIBURTINA -> VITERBO PORTA RO
- MANA) [Transito]\n  - REG 20372 (ROMA TIBURTINA -> VITERBO PORTA ROMANA) [
- Transito]\n  - REG 12514 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\n  - R
- EG 12514 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 8 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MARINELLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12514--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T104630Z
-DTEND:20261219T105625Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 11:46 - 11:56 (primo: REG 12514)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 6 TRENI\nChiusura sbarre stimata: 11:46:30 - 11:56:25\nTreni coin
- volti nella chiusura:\n  - REG 12514 (ROMA TERMINI -> CIVITAVECCHIA)\n  - 
- REG 12514 (ROMA TERMINI -> CIVITAVECCHIA)\n  - REG 23284 (ROMA TIBURTINA -
- > VITERBO PORTA ROMANA) [Transito]\n  - REG 23284 (ROMA TIBURTINA -> VITER
- BO PORTA ROMANA) [Transito]\n  - REG 12560 (ROMA TERMINI -> CIVITAVECCHIA)
-  [Transito]\n  - REG 12560 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MARINELLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-23260--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T111855Z
-DTEND:20261219T112425Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:18 - 12:24 (primo: REG 23260)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 12:18:55 - 12:24:25\nTreni coin
- volti nella chiusura:\n  - REG 23260 (ROMA TIBURTINA -> BRACCIANO) [Transi
- to]\n  - REG 23260 (ROMA TIBURTINA -> BRACCIANO) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MARINELLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12560--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T114930Z
-DTEND:20261219T115400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:49 - 12:54 (primo: REG 12560)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 12:49:30 - 12:54:00\nTreni coin
- volti nella chiusura:\n  - REG 12560 (ROMA TERMINI -> CIVITAVECCHIA)\n  - 
- REG 12560 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MARINELLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4134--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
+UID:train-4128--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
 SEQUENCE:0
-DTSTART:20261219T131955Z
-DTEND:20261219T132525Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:19 - 14:25 (primo: REG 4134)
+DTSTART:20261219T091955Z
+DTEND:20261219T092525Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:19 - 10:25 (primo: REG 4128)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 14:19:55 - 14:25:25\nTreni coin
- volti nella chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) [Trans
- ito]\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitardo mas
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 10:19:55 - 10:25:25\nTreni coin
+ volti nella chiusura:\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE) [Trans
+ ito]\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
  ore alla soglia minima di sgombero stradale (120s)
@@ -375,16 +273,42 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4134--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T140830Z
-DTEND:20261219T141300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:08 - 15:13 (primo: REG 4134)
+UID:train-20451--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T094300Z
+DTEND:20261219T095525Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 10:43 - 10:55 (primo: REG 20451)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 15:08:30 - 15:13:00\nTreni coin
- volti nella chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE)\n  - R
- EG 4134 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\n
+ NTINUA - 7 TRENI\nChiusura sbarre stimata: 10:43:00 - 10:55:25\nTreni coin
+ volti nella chiusura:\n  - REG 20451 (POGGIO MIRTETO -> FIUMICINO AEROPORT
+ O) [Transito]\n  - REG 4129 (PISA CENTRALE -> ROMA TERMINI)\n  - REG 4129 
+ (PISA CENTRALE -> ROMA TERMINI)\n  - REG 20372 (ROMA TIBURTINA -> VITERBO 
+ PORTA ROMANA) [Transito]\n  - REG 20372 (ROMA TIBURTINA -> VITERBO PORTA R
+ OMANA) [Transito]\n  - REG 12514 (ROMA TERMINI -> CIVITAVECCHIA) [Transito
+ ]\n  - REG 12514 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 7 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4128--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T100430Z
+DTEND:20261219T100900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:04 - 11:09 (primo: REG 4128)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:04:30 - 11:09:00\nTreni coin
+ volti nella chiusura:\n  - REG 4128 (ROMA TERMINI -> PISA CENTRALE)\n  - R
+ EG 4128 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\n
  Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
   di sgombero stradale (120s)
@@ -397,19 +321,217 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12530--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
+UID:train-23258--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
 SEQUENCE:0
-DTSTART:20261219T144955Z
-DTEND:20261219T145525Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:49 - 15:55 (primo: REG 12530)
+DTSTART:20261219T101855Z
+DTEND:20261219T102425Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:18 - 11:24 (primo: REG 23258)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 15:49:55 - 15:55:25\nTreni coin
- volti nella chiusura:\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) [Tran
- sito]\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:18:55 - 11:24:25\nTreni coin
+ volti nella chiusura:\n  - REG 23258 (ROMA TIBURTINA -> BRACCIANO) [Transi
+ to]\n  - REG 23258 (ROMA TIBURTINA -> BRACCIANO) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20459--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T104300Z
+DTEND:20261219T105625Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 11:43 - 11:56 (primo: REG 20459)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 7 TRENI\nChiusura sbarre stimata: 11:43:00 - 11:56:25\nTreni coin
+ volti nella chiusura:\n  - REG 20459 (ROMA TIBURTINA -> FIUMICINO AEROPORT
+ O) [Transito]\n  - REG 20459 (ROMA TIBURTINA -> FIUMICINO AEROPORTO) [Tran
+ sito]\n  - REG 12514 (ROMA TERMINI -> CIVITAVECCHIA)\n  - REG 12514 (ROMA 
+ TERMINI -> CIVITAVECCHIA)\n  - REG 23284 (ROMA TIBURTINA -> VITERBO PORTA 
+ ROMANA) [Transito]\n  - REG 23284 (ROMA TIBURTINA -> VITERBO PORTA ROMANA)
+  [Transito]\n  - REG 12560 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Chiusura continua per 7 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23260--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T111855Z
+DTEND:20261219T112425Z
+SUMMARY:[TRANSITO VELOCE] REG 23260 (ROMA TIBURTINA -> BRACCIANO) ore 12:23
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 12:18:55 - 12:24:25\nTreni coinvolti nella 
+ chiusura:\n  - REG 23260 (ROMA TIBURTINA -> BRACCIANO) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (54% tratta ROMA OSTIENSE -> ROMA TRAST
+ EVERE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12560--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T114930Z
+DTEND:20261219T115400Z
+SUMMARY:[FERMATA] REG 12560 (ROMA TERMINI -> CIVITAVECCHIA) ore 12:53
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 12:49:30 - 12:54:00\nTreni coinvolti nella chiusura
+ :\n  - REG 12560 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4134--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T131955Z
+DTEND:20261219T132525Z
+SUMMARY:[TRANSITO VELOCE] REG 4134 (ROMA TERMINI -> PISA CENTRALE) ore 14:2
+ 4
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 14:19:55 - 14:25:25\nTreni coinvolti nella 
+ chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (54% tratta ROMA OSTIENSE -> ROMA TRAS
+ TEVERE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4131--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T134630Z
+DTEND:20261219T135100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:46 - 14:51 (primo: REG 4131)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 14:46:30 - 14:51:00\nTreni coin
+ volti nella chiusura:\n  - REG 4131 (PISA CENTRALE -> ROMA TERMINI)\n  - R
+ EG 4131 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4134--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T140830Z
+DTEND:20261219T141300Z
+SUMMARY:[FERMATA] REG 4134 (ROMA TERMINI -> PISA CENTRALE) ore 15:12
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 15:08:30 - 15:13:00\nTreni coinvolti nella chiusura
+ :\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20408--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T144855Z
+DTEND:20261219T145525Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:48 - 15:55 (primo: REG 20408)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 3 TRENI\nChiusura sbarre stimata: 15:48:55 - 15:55:25\nTreni coin
+ volti nella chiusura:\n  - REG 20408 (ROMA TIBURTINA -> VITERBO PORTA FIOR
+ ENTINA) [Transito]\n  - REG 20408 (ROMA TIBURTINA -> VITERBO PORTA FIORENT
+ INA) [Transito]\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20493--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T151300Z
+DTEND:20261219T151830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:13 - 16:18 (primo: REG 20493)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 16:13:00 - 16:18:30\nTreni coin
+ volti nella chiusura:\n  - REG 20493 (ORTE -> FIUMICINO AEROPORTO) [Transi
+ to]\n  - REG 20493 (ORTE -> FIUMICINO AEROPORTO) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20507--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T152800Z
+DTEND:20261219T153330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:28 - 16:33 (primo: REG 20507)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 16:28:00 - 16:33:30\nTreni coin
+ volti nella chiusura:\n  - REG 20507 (ROMA TIBURTINA -> FIUMICINO AEROPORT
+ O) [Transito]\n  - REG 20507 (ROMA TIBURTINA -> FIUMICINO AEROPORTO) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -420,38 +542,81 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12530--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T154930Z
 DTEND:20261219T155525Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:49 - 16:55 (primo: REG 12530)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:49 - 16:55 (primo: REG 12530)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 4 TRENI\nChiusura sbarre stimata: 16:49:30 - 16:55:25\nTreni coin
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 16:49:30 - 16:55:25\nTreni coin
  volti nella chiusura:\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA)\n  - 
- REG 12530 (ROMA TERMINI -> CIVITAVECCHIA)\n  - REG 12534 (ROMA TERMINI -> 
- CIVITAVECCHIA) [Transito]\n  - REG 12534 (ROMA TERMINI -> CIVITAVECCHIA) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ REG 12534 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20513--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T155800Z
 DTEND:20261219T160330Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:58 - 17:03 (primo: REG 20513)
+SUMMARY:[TRANSITO VELOCE] REG 20513 (FARA SABINA-MONTELIBRETTI -> FIUMICINO
+  AEROPORTO) ore 17:02
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 16:58:00 - 17:03:30\nTreni coinvolti nella 
+ chiusura:\n  - REG 20513 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO
+ ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Transito stimato senza fermata (54% tratta ROMA O
+ STIENSE -> ROMA TRASTEVERE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20503--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T161300Z
+DTEND:20261219T161830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:13 - 17:18 (primo: REG 20503)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 16:58:00 - 17:03:30\nTreni coin
- volti nella chiusura:\n  - REG 20513 (FARA SABINA-MONTELIBRETTI -> FIUMICI
- NO AEROPORTO) [Transito]\n  - REG 20513 (FARA SABINA-MONTELIBRETTI -> FIUM
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 17:13:00 - 17:18:30\nTreni coin
+ volti nella chiusura:\n  - REG 20503 (ORTE -> FIUMICINO AEROPORTO) [Transi
+ to]\n  - REG 20503 (ORTE -> FIUMICINO AEROPORTO) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20521--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T162800Z
+DTEND:20261219T163330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:28 - 17:33 (primo: REG 20521)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 17:28:00 - 17:33:30\nTreni coin
+ volti nella chiusura:\n  - REG 20521 (FARA SABINA-MONTELIBRETTI -> FIUMICI
+ NO AEROPORTO) [Transito]\n  - REG 20521 (FARA SABINA-MONTELIBRETTI -> FIUM
  ICINO AEROPORTO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
  à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
  tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
@@ -466,30 +631,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12534--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T164930Z
 DTEND:20261219T165400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:49 - 17:54 (primo: REG 12534)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 17:49:30 - 17:54:00\nTreni coin
- volti nella chiusura:\n  - REG 12534 (ROMA TERMINI -> CIVITAVECCHIA)\n  - 
- REG 12534 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12534 (ROMA TERMINI -> CIVITAVECCHIA) ore 17:53
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 17:49:30 - 17:54:00\nTreni coinvolti nella chiusura
+ :\n  - REG 12534 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4135--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
 DTSTART:20261219T174630Z
 DTEND:20261219T175100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:46 - 18:51 (primo: REG 4135)
@@ -509,43 +672,19 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20551--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
+UID:train-4140--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
 SEQUENCE:0
-DTSTART:20261219T194300Z
-DTEND:20261219T195525Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:43 - 20:55 (primo: REG 20551)
+DTSTART:20261219T191955Z
+DTEND:20261219T192525Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:19 - 20:25 (primo: REG 4140)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 4 TRENI\nChiusura sbarre stimata: 20:43:00 - 20:55:25\nTreni coin
- volti nella chiusura:\n  - REG 20551 (FARA SABINA-MONTELIBRETTI -> FIUMICI
- NO AEROPORTO) [Transito]\n  - REG 20551 (FARA SABINA-MONTELIBRETTI -> FIUM
- ICINO AEROPORTO) [Transito]\n  - REG 12550 (ROMA TERMINI -> CIVITAVECCHIA)
-  [Transito]\n  - REG 12550 (ROMA TERMINI -> CIVITAVECCHIA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MARINELLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20547--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T201300Z
-DTEND:20261219T201830Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:13 - 21:18 (primo: REG 20547)
-DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 21:13:00 - 21:18:30\nTreni coin
- volti nella chiusura:\n  - REG 20547 (ORTE -> FIUMICINO AEROPORTO) [Transi
- to]\n  - REG 20547 (ORTE -> FIUMICINO AEROPORTO) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 20:19:55 - 20:25:25\nTreni coin
+ volti nella chiusura:\n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE) [Trans
+ ito]\n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -555,19 +694,44 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12550--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T204630Z
-DTEND:20261219T205100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:46 - 21:51 (primo: REG 12550)
+UID:train-20551--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T194300Z
+DTEND:20261219T195525Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 20:43 - 20:55 (primo: REG 20551)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 21:46:30 - 21:51:00\nTreni coin
- volti nella chiusura:\n  - REG 12550 (ROMA TERMINI -> CIVITAVECCHIA)\n  - 
- REG 12550 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ NTINUA - 5 TRENI\nChiusura sbarre stimata: 20:43:00 - 20:55:25\nTreni coin
+ volti nella chiusura:\n  - REG 20551 (FARA SABINA-MONTELIBRETTI -> FIUMICI
+ NO AEROPORTO) [Transito]\n  - REG 20551 (FARA SABINA-MONTELIBRETTI -> FIUM
+ ICINO AEROPORTO) [Transito]\n  - REG 23292 (ROMA TIBURTINA -> VITERBO PORT
+ A FIORENTINA) [Transito]\n  - REG 23292 (ROMA TIBURTINA -> VITERBO PORTA F
+ IORENTINA) [Transito]\n  - REG 12550 (ROMA TERMINI -> CIVITAVECCHIA) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4140--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261219T200430Z
+DTEND:20261219T200900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:04 - 21:09 (primo: REG 4140)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 21:04:30 - 21:09:00\nTreni coin
+ volti nella chiusura:\n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE)\n  - R
+ EG 4140 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -577,43 +741,87 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20557--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261219T205800Z
-DTEND:20261219T210330Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:58 - 22:03 (primo: REG 20557)
+UID:train-20547--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T201300Z
+DTEND:20261219T202425Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:13 - 21:24 (primo: REG 20547)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 21:58:00 - 22:03:30\nTreni coin
- volti nella chiusura:\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> FIUMICI
- NO AEROPORTO) [Transito]\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> FIUM
- ICINO AEROPORTO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ NTINUA - 4 TRENI\nChiusura sbarre stimata: 21:13:00 - 21:24:25\nTreni coin
+ volti nella chiusura:\n  - REG 20547 (ORTE -> FIUMICINO AEROPORTO) [Transi
+ to]\n  - REG 20547 (ORTE -> FIUMICINO AEROPORTO) [Transito]\n  - REG 23274
+  (ROMA TIBURTINA -> BRACCIANO) [Transito]\n  - REG 23274 (ROMA TIBURTINA -
+ > BRACCIANO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità st
+ ima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-794--20261218-S08015@pl-tracker.local
-DTSTAMP:20261219T001047Z
-SEQUENCE:0
-DTSTART:20261220T053917Z
-DTEND:20261220T054347Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:39 - 06:43 (primo: ICN 794)
+UID:train-12550--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T204630Z
+DTEND:20261219T205100Z
+SUMMARY:[FERMATA] REG 12550 (ROMA TERMINI -> CIVITAVECCHIA) ore 21:50
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 21:46:30 - 21:51:00\nTreni coinvolti nella chiusura
+ :\n  - REG 12550 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20557--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:1
+DTSTART:20261219T205800Z
+DTEND:20261219T210725Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:58 - 22:07 (primo: REG 20557)
 DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 06:39:17 - 06:43:47\nTreni coin
- volti nella chiusura:\n  - ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO 
- PORTA NUOVA) [Transito]\n  - ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORIN
- O PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità 
- stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
+ NTINUA - 4 TRENI\nChiusura sbarre stimata: 21:58:00 - 22:07:25\nTreni coin
+ volti nella chiusura:\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> FIUMICI
+ NO AEROPORTO) [Transito]\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> FIUM
+ ICINO AEROPORTO) [Transito]\n  - REG 20388 (ROMA TIBURTINA -> CESANO DI RO
+ MA) [Transito]\n  - REG 20388 (ROMA TIBURTINA -> CESANO DI ROMA) [Transito
+ ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 4 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MARINELLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-799--20261218-S08015@pl-tracker.local
+DTSTAMP:20261219T051555Z
+SEQUENCE:0
+DTSTART:20261220T040059Z
+DTEND:20261220T040529Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:00 - 05:05 (primo: ICN 799)
+DESCRIPTION:Stazione/PL: S.MARINELLA (S08015)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 05:00:59 - 05:05:29\nTreni coin
+ volti nella chiusura:\n  - ICN 799 (TORINO PORTA NUOVA -> SALERNO) [Transi
+ to]\n  - ICN 799 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MARINELLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
