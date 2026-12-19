@@ -9,53 +9,59 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:5198f630a9e97571cc9bad28df1b5ed241a7b62b277087d77beb25a3d845
- 11f5
+X-CONTENT-HASH:2f29c44aa761c1e22136ffdf62798a294713a75a3df5c83033d9aaf4830d
+ 5090
 BEGIN:VEVENT
 UID:train-3902--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T040431Z
-DTEND:20261219T041001Z
-SUMMARY:[TRANSITO VELOCE] REG 3902 (ANCONA -> PIACENZA) ore 05:08
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 05:04:31 - 05:10:01\nTreni coinvolti nella chiusur
- a:\n  - REG 3902 (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stim
- ato senza fermata (63% tratta SENIGALLIA -> MAROTTA-MONDOLFO\; pedale annu
- ncio fisso Vmax)
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T040703Z
+DTEND:20261219T041233Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:07 - 05:12 (primo: REG 3902) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 05:07:03 - 05:12:33\nTreni coinvolti n
+ ella chiusura:\n  - REG 3902 (ANCONA -> PIACENZA) (+1m) [Transito]\n  - RE
+ G 3902 (ANCONA -> PIACENZA) (+1m) [Transito]\nRitardo massimo rilevato: 1 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3902--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T041530Z
-DTEND:20261219T042000Z
-SUMMARY:[FERMATA] REG 3902 (ANCONA -> PIACENZA) ore 05:19
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 05:15:30 - 05:20:00\nTreni coinvolti nella chiusura:\n  - 
- REG 3902 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Previsione da traccia oraria reg
- olare
+UID:train-3902--20261218-S07105@pl-tracker.local-arr
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T041700Z
+DTEND:20261219T042630Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 05:17 - 05:26 (primo: REG 3902) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 05:17:00 - 05:26:30\nTreni coinvolti n
+ ella chiusura:\n  - REG 3902 (ANCONA -> PIACENZA) (+6m) [Arrivo]\n  - REG 
+ 3902 (ANCONA -> PIACENZA) (+6m) [Arrivo]\n  - REG 3902 (ANCONA -> PIACENZA
+ ) (+6m) [Partenza]\n  - REG 3902 (ANCONA -> PIACENZA) (+6m) [Partenza]\nRi
+ tardo massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4209--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T054430Z
 DTEND:20261219T054900Z
 SUMMARY:[FERMATA] REG 4209 (RIMINI -> FRANCAVILLA AL MARE) ore 06:48
@@ -74,59 +80,57 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3906--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
-DTSTART:20261219T060531Z
-DTEND:20261219T061101Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:05 - 07:11 (primo: REG 3906)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 07:05:31 - 07:11:01\nTreni coinvolti n
- ella chiusura:\n  - REG 3906 (ANCONA -> PIACENZA) [Transito]\n  - REG 3906
-  (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
+DTSTART:20261219T060529Z
+DTEND:20261219T061059Z
+SUMMARY:[TRANSITO VELOCE] REG 3906 (ANCONA -> PIACENZA) ore 07:09
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 07:05:29 - 07:10:59\nTreni coinvolti nella chiusur
+ a:\n  - REG 3906 (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stim
+ ato senza fermata (62% tratta SENIGALLIA -> MAROTTA-MONDOLFO\; pedale annu
+ ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3906--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
 DTSTART:20261219T061630Z
 DTEND:20261219T062100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:16 - 07:21 (primo: REG 3906)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 07:16:30 - 07:21:00\nTreni coinvolti n
- ella chiusura:\n  - REG 3906 (ANCONA -> PIACENZA)\n  - REG 3906 (ANCONA ->
-  PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3906 (ANCONA -> PIACENZA) ore 07:20
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 07:16:30 - 07:21:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 3906 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Previsione da traccia oraria reg
+ olare
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4232--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T064331Z
-DTEND:20261219T064901Z
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T064329Z
+DTEND:20261219T064859Z
 SUMMARY:[TRANSITO VELOCE] REG 4232 (ANCONA -> PESARO) ore 07:47
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 07:43:31 - 07:49:01\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 07:43:29 - 07:48:59\nTreni coinvolti nella chiusur
  a:\n  - REG 4232 (ANCONA -> PESARO) [Transito]\nRitardo massimo rilevato: 
  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stimat
- o senza fermata (63% tratta SENIGALLIA -> MAROTTA-MONDOLFO\; pedale annunc
+ o senza fermata (62% tratta SENIGALLIA -> MAROTTA-MONDOLFO\; pedale annunc
  io fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
@@ -138,8 +142,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4232--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T065330Z
 DTEND:20261219T065800Z
 SUMMARY:[FERMATA] REG 4232 (ANCONA -> PESARO) ore 07:57
@@ -158,81 +162,77 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3908--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
-DTSTART:20261219T070708Z
-DTEND:20261219T071238Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:07 - 08:12 (primo: REG 3908)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 08:07:08 - 08:12:38\nTreni coinvolti n
- ella chiusura:\n  - REG 3908 (ANCONA -> PIACENZA) [Transito]\n  - REG 3908
-  (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
+DTSTART:20261219T070706Z
+DTEND:20261219T071236Z
+SUMMARY:[TRANSITO VELOCE] REG 3908 (ANCONA -> PIACENZA) ore 08:11
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 08:07:06 - 08:12:36\nTreni coinvolti nella chiusur
+ a:\n  - REG 3908 (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stim
+ ato senza fermata (62% tratta SENIGALLIA -> MAROTTA-MONDOLFO\; pedale annu
+ ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3908--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
 DTSTART:20261219T071830Z
 DTEND:20261219T072300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:18 - 08:23 (primo: REG 3908)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 08:18:30 - 08:23:00\nTreni coinvolti n
- ella chiusura:\n  - REG 3908 (ANCONA -> PIACENZA)\n  - REG 3908 (ANCONA ->
-  PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3908 (ANCONA -> PIACENZA) ore 08:22
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 08:18:30 - 08:23:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 3908 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Previsione da traccia oraria reg
+ olare
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3901--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
 DTSTART:20261219T073330Z
 DTEND:20261219T073800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:33 - 08:38 (primo: REG 3901)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 08:33:30 - 08:38:00\nTreni coinvolti n
- ella chiusura:\n  - REG 3901 (BOLOGNA CENTRALE -> ANCONA)\n  - REG 3901 (B
- OLOGNA CENTRALE -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+SUMMARY:[FERMATA] REG 3901 (BOLOGNA CENTRALE -> ANCONA) ore 08:37
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 08:33:30 - 08:38:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 3901 (BOLOGNA CENTRALE -> ANCONA)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
+ aria regolare
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3910--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T080308Z
-DTEND:20261219T080838Z
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T080306Z
+DTEND:20261219T080836Z
 SUMMARY:[TRANSITO VELOCE] REG 3910 (ANCONA -> PIACENZA) ore 09:07
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 09:03:08 - 09:08:38\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 09:03:06 - 09:08:36\nTreni coinvolti nella chiusur
  a:\n  - REG 3910 (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato
  : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stim
- ato senza fermata (63% tratta SENIGALLIA -> MAROTTA-MONDOLFO\; pedale annu
+ ato senza fermata (62% tratta SENIGALLIA -> MAROTTA-MONDOLFO\; pedale annu
  ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
@@ -244,8 +244,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3910--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T081430Z
 DTEND:20261219T081900Z
 SUMMARY:[FERMATA] REG 3910 (ANCONA -> PIACENZA) ore 09:18
@@ -264,107 +264,201 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3914--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T100308Z
-DTEND:20261219T101900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:03 - 11:19 (primo: REG 3914) (+4 m
- in)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 11:03:08 - 11:19:00\nTreni coinvolti n
- ella chiusura:\n  - REG 3914 (ANCONA -> PIACENZA) [Transito]\n  - IC 606 (
- BARI CENTRALE -> MILANO CENTRALE) (+4m)\n  - IC 606 (BARI CENTRALE -> MILA
- NO CENTRALE) (+4m)\n  - REG 3914 (ANCONA -> PIACENZA)\nRitardo massimo ril
- evato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 4 treni: intervallo utile tra i passaggi (90s) inferiore all
- a soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T100306Z
+DTEND:20261219T100836Z
+SUMMARY:[TRANSITO VELOCE] REG 3914 (ANCONA -> PIACENZA) ore 11:07
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 11:03:06 - 11:08:36\nTreni coinvolti nella chiusur
+ a:\n  - REG 3914 (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stim
+ ato senza fermata (62% tratta SENIGALLIA -> MAROTTA-MONDOLFO\; pedale annu
+ ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-605--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T104515Z
-DTEND:20261219T105000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:45 - 11:50 (primo: IC 605)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 11:45:15 - 11:50:00\nTreni coinvolti n
- ella chiusura:\n  - IC 605 (MILANO CENTRALE -> LECCE)\n  - IC 605 (MILANO 
- CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
-LOCATION:Passaggio a Livello / Stazione FANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3916--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
-DTSTART:20261219T110308Z
-DTEND:20261219T110838Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:03 - 12:08 (primo: REG 3916)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 12:03:08 - 12:08:38\nTreni coinvolti n
- ella chiusura:\n  - REG 3916 (ANCONA -> PIACENZA) [Transito]\n  - REG 3916
-  (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3916--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
-DTSTART:20261219T111430Z
-DTEND:20261219T111900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:14 - 12:19 (primo: REG 3916)
+UID:train-3914--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T101430Z
+DTEND:20261219T102500Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:14 - 11:25 (primo: REG 3914) (+14 
+ min)
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 12:14:30 - 12:19:00\nTreni coinvolti n
- ella chiusura:\n  - REG 3916 (ANCONA -> PIACENZA)\n  - REG 3916 (ANCONA ->
-  PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
+ - 5 TRENI\nChiusura sbarre stimata: 11:14:30 - 11:25:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 3914 (ANCONA -> PIACENZA)\n  - IC 606 (BARI CENTRA
+ LE -> MILANO CENTRALE) (+14m) [Arrivo]\n  - IC 606 (BARI CENTRALE -> MILAN
+ O CENTRALE) (+14m) [Arrivo]\n  - IC 606 (BARI CENTRALE -> MILANO CENTRALE)
+  (+14m) [Partenza]\n  - IC 606 (BARI CENTRALE -> MILANO CENTRALE) (+14m) [
+ Partenza]\nRitardo massimo rilevato: 14 min\nAffidabilità stima: 90%\nNot
+ a normativa/euristica: Chiusura continua per 5 treni: intervallo utile tra
   i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:14
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-605--20261218-S07105@pl-tracker.local-arr
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T104445Z
+DTEND:20261219T105300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:44 - 11:53 (primo: IC 605) (+1 min
+ )
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 11:44:45 - 11:53:00\nTreni coinvolti n
+ ella chiusura:\n  - IC 605 (MILANO CENTRALE -> LECCE) (+1m) [Arrivo]\n  - 
+ IC 605 (MILANO CENTRALE -> LECCE) (+1m) [Arrivo]\n  - IC 605 (MILANO CENTR
+ ALE -> LECCE) (+1m) [Partenza]\n  - IC 605 (MILANO CENTRALE -> LECCE) (+1m
+ ) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nN
+ ota normativa/euristica: Chiusura continua per 4 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3916--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
+DTSTART:20261219T110406Z
+DTEND:20261219T110936Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:04 - 12:09 (primo: REG 3916) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 12:04:06 - 12:09:36\nTreni coinvolti n
+ ella chiusura:\n  - REG 3916 (ANCONA -> PIACENZA) (+1m) [Transito]\n  - RE
+ G 3916 (ANCONA -> PIACENZA) (+1m) [Transito]\nRitardo massimo rilevato: 1 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3916--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
+DTSTART:20261219T111530Z
+DTEND:20261219T112000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:15 - 12:20 (primo: REG 3916) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 12:15:30 - 12:20:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 3916 (ANCONA -> PIACENZA) (+1m)\n  - REG 3916 (ANC
+ ONA -> PIACENZA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità sti
+ ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3913--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T112830Z
+DTEND:20261219T113300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:28 - 12:33 (primo: REG 3913)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 12:28:30 - 12:33:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 3913 (PIACENZA -> ANCONA)\n  - REG 3913 (PIACENZA 
+ -> ANCONA)\nRitardo massimo rilevato: -5 min\nAffidabilità stima: 90%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-5
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-608--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T120315Z
-DTEND:20261219T120856Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:03 - 13:08 (primo: IC 608)
+DTEND:20261219T120800Z
+SUMMARY:[FERMATA] IC 608 (LECCE -> MILANO CENTRALE) ore 13:07
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 13:03:15 - 13:08:00\nTreni coinvolti nella chiusura:\n  - 
+ IC 608 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
+  regolare
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-1775--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T121230Z
+DTEND:20261219T121950Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:12 - 13:19 (primo: REG 1775) (+11 
+ min)
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 13:03:15 - 13:08:56\nTreni coinvolti n
- ella chiusura:\n  - IC 608 (LECCE -> MILANO CENTRALE)\n  - IC 608 (LECCE -
- > MILANO CENTRALE)\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 3 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ - 4 TRENI\nChiusura sbarre stimata: 13:12:30 - 13:19:50\nTreni coinvolti n
+ ella chiusura:\n  - REG 1775 (BOLOGNA CENTRALE -> S.BENEDETTO DEL TRONTO) 
+ (+1m)\n  - REG 1775 (BOLOGNA CENTRALE -> S.BENEDETTO DEL TRONTO) (+1m)\n  
+ - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) (+11m) [Transito]\n  - TRENO 98
+ 05 (TORINO PORTA NUOVA -> LECCE) (+11m) [Transito]\nRitardo massimo rileva
+ to: 11 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-607--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
+DTSTART:20261219T124515Z
+DTEND:20261219T125259Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:45 - 13:52 (primo: IC 607)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 3 TRENI\nChiusura sbarre stimata: 13:45:15 - 13:52:59\nTreni coinvolti n
+ ella chiusura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE)\n  - REG 4236
+  (ANCONA -> PESARO) [Transito]\n  - REG 4236 (ANCONA -> PESARO) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 3 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -374,147 +468,58 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-1775--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T121130Z
-DTEND:20261219T121600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:11 - 13:16 (primo: REG 1775)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 13:11:30 - 13:16:00\nTreni coinvolti n
- ella chiusura:\n  - REG 1775 (BOLOGNA CENTRALE -> S.BENEDETTO DEL TRONTO)\
- n  - REG 1775 (BOLOGNA CENTRALE -> S.BENEDETTO DEL TRONTO)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-607--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
-DTSTART:20261219T124515Z
-DTEND:20261219T125000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:45 - 13:50 (primo: IC 607)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 13:45:15 - 13:50:00\nTreni coinvolti n
- ella chiusura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE)\n  - IC 607 (
- MILANO PORTA GARIBALDI -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
 UID:train-3915--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T125730Z
-DTEND:20261219T130815Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:57 - 14:08 (primo: REG 3915)
+DTEND:20261219T130810Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:57 - 14:08 (primo: REG 3915)
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 13:57:30 - 14:08:15\nTreni coinvolti n
- ella chiusura:\n  - REG 3915 (PIACENZA -> ANCONA)\n  - REG 3915 (PIACENZA 
- -> ANCONA)\n  - TRENO 8807 (MILANO CENTRALE -> TARANTO) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (45s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ - 4 TRENI\nChiusura sbarre stimata: 13:57:30 - 14:08:10\nTreni coinvolti n
+ ella chiusura:\n  - REG 3915 (PIACENZA -> ANCONA)\n  - REG 4236 (ANCONA ->
+  PESARO)\n  - REG 4236 (ANCONA -> PESARO)\n  - TRENO 8807 (MILANO CENTRALE
+  -> TARANTO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità st
+ ima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1545--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T132115Z
 DTEND:20261219T132600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:21 - 14:26 (primo: IC 1545)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 14:21:15 - 14:26:00\nTreni coinvolti n
- ella chiusura:\n  - IC 1545 (MILANO CENTRALE -> LECCE)\n  - IC 1545 (MILAN
- O CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima
- : 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo
-  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
- le (120s)
+SUMMARY:[FERMATA] IC 1545 (MILANO CENTRALE -> LECCE) ore 14:25
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 14:21:15 - 14:26:00\nTreni coinvolti nella chiusura:\n  - 
+ IC 1545 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffid
+ abilità stima: 90%\nNota normativa/euristica: Previsione da traccia orari
+ a regolare
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3917--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T133530Z
 DTEND:20261219T134000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:35 - 14:40 (primo: REG 3917)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 14:35:30 - 14:40:00\nTreni coinvolti n
- ella chiusura:\n  - REG 3917 (PIACENZA -> ANCONA)\n  - REG 3917 (PIACENZA 
- -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-610--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T140315Z
-DTEND:20261219T140815Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:03 - 15:08 (primo: IC 610)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 15:03:15 - 15:08:15\nTreni coinvolti n
- ella chiusura:\n  - IC 610 (LECCE -> BOLZANO)\n  - IC 610 (LECCE -> BOLZAN
- O)\n  - TRENO 8809 (MILANO CENTRALE -> LECCE) [Transito]\n  - TRENO 8809 (
- MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3921--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T143430Z
-DTEND:20261219T143900Z
-SUMMARY:[FERMATA] REG 3921 (PIACENZA -> ANCONA) ore 15:38
+SUMMARY:[FERMATA] REG 3917 (PIACENZA -> ANCONA) ore 14:39
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 15:34:30 - 15:39:00\nTreni coinvolti nella chiusura:\n  - 
- REG 3921 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabili
+ sbarre stimata: 14:35:30 - 14:40:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 3917 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabili
  tà stima: 90%\nNota normativa/euristica: Previsione da traccia oraria reg
  olare
 LOCATION:Passaggio a Livello / Stazione FANO
@@ -526,39 +531,82 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-609--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
+UID:train-8809--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
 SEQUENCE:0
-DTSTART:20261219T144515Z
-DTEND:20261219T145000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:45 - 15:50 (primo: IC 609)
+DTSTART:20261219T140240Z
+DTEND:20261219T140810Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:02 - 15:08 (primo: TRENO 8809)
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 15:45:15 - 15:50:00\nTreni coinvolti n
- ella chiusura:\n  - IC 609 (MILANO CENTRALE -> LECCE)\n  - IC 609 (MILANO 
- CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 15:02:40 - 15:08:10\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 8809 (MILANO CENTRALE -> LECCE) [Transito]\n  - 
+ IC 610 (LECCE -> BOLZANO)\nRitardo massimo rilevato: 0 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3921--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T143730Z
+DTEND:20261219T144200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:37 - 15:42 (primo: REG 3921) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 15:37:30 - 15:42:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 3921 (PIACENZA -> ANCONA) (+3m)\n  - REG 3921 (PIA
+ CENZA -> ANCONA) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità sti
+ ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-609--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
+DTSTART:20261219T144515Z
+DTEND:20261219T145000Z
+SUMMARY:[FERMATA] IC 609 (MILANO CENTRALE -> LECCE) ore 15:49
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 15:45:15 - 15:50:00\nTreni coinvolti nella chiusura:\n  - 
+ IC 609 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
+  regolare
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8811--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T150245Z
-DTEND:20261219T150815Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8811 (MILANO CENTRALE -> LECCE) ore 16:07
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T150240Z
+DTEND:20261219T150810Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8811 (MILANO CENTRALE -> LECCE) ore 16:06
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 16:02:45 - 16:08:15\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 16:02:40 - 16:08:10\nTreni coinvolti nella chiusur
  a:\n  - TRENO 8811 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo 
  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (23% tratta PESARO -> ANCONA\; pedale annuncio f
+ ito stimato senza fermata (22% tratta PESARO -> ANCONA\; pedale annuncio f
  isso Vmax)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
@@ -569,16 +617,80 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8813--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T160632Z
-DTEND:20261219T161202Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:06 - 17:12 (primo: TRENO 8813)
+UID:train-4280--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T153829Z
+DTEND:20261219T154359Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:38 - 16:43 (primo: REG 4280)
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 17:06:32 - 17:12:02\nTreni coinvolti n
- ella chiusura:\n  - TRENO 8813 (MILANO CENTRALE -> LECCE) [Transito]\n  - 
- TRENO 8813 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo rilevato
+ - 2 TRENI\nChiusura sbarre stimata: 16:38:29 - 16:43:59\nTreni coinvolti n
+ ella chiusura:\n  - REG 4280 (ANCONA -> RIMINI) [Transito]\n  - REG 4280 (
+ ANCONA -> RIMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4280--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T154830Z
+DTEND:20261219T155300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:48 - 16:53 (primo: REG 4280)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 16:48:30 - 16:53:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 4280 (ANCONA -> RIMINI)\n  - REG 4280 (ANCONA -> R
+ IMINI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8813--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T160626Z
+DTEND:20261219T161156Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8813 (MILANO CENTRALE -> LECCE) ore 17:10
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 17:06:26 - 17:11:56\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 8813 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
+ ito stimato senza fermata (22% tratta PESARO -> ANCONA\; pedale annuncio f
+ isso Vmax)
+LOCATION:Passaggio a Livello / Stazione FANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8815--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T170306Z
+DTEND:20261219T170836Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:03 - 18:08 (primo: TRENO 8815)
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 18:03:06 - 18:08:36\nTreni coinvolti n
+ ella chiusura:\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE) [Transito]\n  - 
+ TRENO 8815 (VENEZIA S.LUCIA -> LECCE) [Transito]\nRitardo massimo rilevato
  : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
  inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
  ia minima di sgombero stradale (120s)
@@ -591,30 +703,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8815--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T170312Z
-DTEND:20261219T170842Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8815 (VENEZIA S.LUCIA -> LECCE) ore 18:07
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 18:03:12 - 18:08:42\nTreni coinvolti nella chiusur
- a:\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (23% tratta PESARO -> ANCONA\; pedale annuncio f
- isso Vmax)
-LOCATION:Passaggio a Livello / Stazione FANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-2494--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T172930Z
 DTEND:20261219T173400Z
 SUMMARY:[FERMATA] REG 2494 (PESCARA -> MILANO CENTRALE) ore 18:33
@@ -632,140 +723,118 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-614--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T180315Z
-DTEND:20261219T180800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:03 - 19:08 (primo: IC 614)
+UID:train-3930--20261218-S07105@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T180329Z
+DTEND:20261219T181800Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 19:03 - 19:18 (primo: REG 3930) (+7 m
+ in)
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 19:03:15 - 19:08:00\nTreni coinvolti n
- ella chiusura:\n  - IC 614 (LECCE -> MILANO CENTRALE)\n  - IC 614 (LECCE -
- > MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
+ - 6 TRENI\nChiusura sbarre stimata: 19:03:29 - 19:18:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 3930 (ANCONA -> PIACENZA) [Transito]\n  - REG 3930
+  (ANCONA -> PIACENZA) [Transito]\n  - IC 614 (LECCE -> MILANO CENTRALE) (+
+ 7m)\n  - IC 614 (LECCE -> MILANO CENTRALE) (+7m)\n  - REG 3930 (ANCONA -> 
+ PIACENZA)\n  - REG 3930 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 7 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-613--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T184715Z
 DTEND:20261219T185200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:47 - 19:52 (primo: IC 613)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 19:47:15 - 19:52:00\nTreni coinvolti n
- ella chiusura:\n  - IC 613 (MILANO CENTRALE -> PESCARA)\n  - IC 613 (MILAN
- O CENTRALE -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
- ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+SUMMARY:[FERMATA] IC 613 (MILANO CENTRALE -> PESCARA) ore 19:51
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 19:47:15 - 19:52:00\nTreni coinvolti nella chiusura:\n  - 
+ IC 613 (MILANO CENTRALE -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3935--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
 DTSTART:20261219T193330Z
 DTEND:20261219T193800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:33 - 20:38 (primo: REG 3935)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 20:33:30 - 20:38:00\nTreni coinvolti n
- ella chiusura:\n  - REG 3935 (PIACENZA -> ANCONA)\n  - REG 3935 (PIACENZA 
- -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3935 (PIACENZA -> ANCONA) ore 20:37
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 20:33:30 - 20:38:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 3935 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Previsione da traccia oraria reg
+ olare
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3932--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T200708Z
-DTEND:20261219T201238Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:07 - 21:12 (primo: REG 3932)
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T200706Z
+DTEND:20261219T202300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:07 - 21:23 (primo: REG 3932)
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 21:07:08 - 21:12:38\nTreni coinvolti n
+ - 4 TRENI\nChiusura sbarre stimata: 21:07:06 - 21:23:00\nTreni coinvolti n
  ella chiusura:\n  - REG 3932 (ANCONA -> BOLOGNA CENTRALE) [Transito]\n  - 
- REG 3932 (ANCONA -> BOLOGNA CENTRALE) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ TRENO 8823 (MILANO CENTRALE -> PESCARA) [Transito]\n  - TRENO 8823 (MILANO
+  CENTRALE -> PESCARA) [Transito]\n  - REG 3932 (ANCONA -> BOLOGNA CENTRALE
+ )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 4 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3932--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T201830Z
-DTEND:20261219T202300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:18 - 21:23 (primo: REG 3932)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 21:18:30 - 21:23:00\nTreni coinvolti n
- ella chiusura:\n  - REG 3932 (ANCONA -> BOLOGNA CENTRALE)\n  - REG 3932 (A
- NCONA -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FANO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-8825--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T211126Z
-DTEND:20261219T211656Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:11 - 22:16 (primo: TRENO 8825)
-DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 22:11:26 - 22:16:56\nTreni coinvolti n
- ella chiusura:\n  - TRENO 8825 (MILANO CENTRALE -> ANCONA) [Transito]\n  -
-  TRENO 8825 (MILANO CENTRALE -> ANCONA) [Transito]\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T211120Z
+DTEND:20261219T211650Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8825 (MILANO CENTRALE -> ANCONA) ore 22:15
+DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 22:11:20 - 22:16:50\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 8825 (MILANO CENTRALE -> ANCONA) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (22% tratta PESARO -> ANCONA\; pedale annuncio 
+ fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3939--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T213330Z
 DTEND:20261219T213800Z
 SUMMARY:[FERMATA] REG 3939 (PIACENZA -> ANCONA) ore 22:37
@@ -784,16 +853,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8829--20261218-S07105@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T220448Z
-DTEND:20261219T221018Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8829 (MILANO CENTRALE -> ANCONA) ore 23:09
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T220440Z
+DTEND:20261219T221010Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8829 (MILANO CENTRALE -> ANCONA) ore 23:08
 DESCRIPTION:Stazione/PL: FANO (S07105)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 23:04:48 - 23:10:18\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 23:04:40 - 23:10:10\nTreni coinvolti nella chiusur
  a:\n  - TRENO 8829 (MILANO CENTRALE -> ANCONA) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (23% tratta PESARO -> ANCONA\; pedale annuncio 
+ sito stimato senza fermata (22% tratta PESARO -> ANCONA\; pedale annuncio 
  fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FANO
 STATUS:CONFIRMED

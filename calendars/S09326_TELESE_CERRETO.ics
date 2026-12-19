@@ -9,20 +9,20 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ce83bb77b07e960e59269b01b4b16e4417185abc5240dfd690676c6a9871
- 377c
+X-CONTENT-HASH:7bbd9ec5a70043e79ee5b0cfa91103291cb30276f2d087d424ac2e1bf409
+ 52bf
 BEGIN:VEVENT
 UID:train-8303--20261218-S09326@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T083114Z
-DTEND:20261219T083644Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8303 (ROMA TERMINI -> LECCE) ore 09:35
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T083030Z
+DTEND:20261219T083600Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8303 (ROMA TERMINI -> LECCE) ore 09:34
 DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 09:31:14 - 09:36:44\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 09:30:30 - 09:36:00\nTreni coinvolti nel
  la chiusura:\n  - TRENO 8303 (ROMA TERMINI -> LECCE) [Transito]\nRitardo m
  assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Transito stimato senza fermata (51% tratta CASERTA -> BENEVENTO\; pedale
+ : Transito stimato senza fermata (50% tratta CASERTA -> BENEVENTO\; pedale
   annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TELESE CERRETO
 STATUS:CONFIRMED
@@ -33,54 +33,77 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-703--20261218-S09326@pl-tracker.local
-DTSTAMP:20261219T051555Z
+UID:train-703--20261218-S09326@pl-tracker.local-arr
+DTSTAMP:20261219T105655Z
 SEQUENCE:0
-DTSTART:20261219T100515Z
-DTEND:20261219T101000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:05 - 11:10 (primo: IC 703)
+DTSTART:20261219T100845Z
+DTEND:20261219T101330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:08 - 11:13 (primo: IC 703) (+12 mi
+ n)
 DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:05:15 - 11:10:00\nTreni c
- oinvolti nella chiusura:\n  - IC 703 (ROMA TERMINI -> BARI CENTRALE)\n  - 
- IC 703 (ROMA TERMINI -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:08:45 - 11:13:30\nTreni c
+ oinvolti nella chiusura:\n  - IC 703 (ROMA TERMINI -> BARI CENTRALE) (+12m
+ ) [Arrivo]\n  - IC 703 (ROMA TERMINI -> BARI CENTRALE) (+12m) [Arrivo]\nRi
+ tardo massimo rilevato: 12 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TELESE CERRETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-703--20261218-S09326@pl-tracker.local-dep
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T101845Z
+DTEND:20261219T102330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:18 - 11:23 (primo: IC 703) (+12 mi
+ n)
+DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:18:45 - 11:23:30\nTreni c
+ oinvolti nella chiusura:\n  - IC 703 (ROMA TERMINI -> BARI CENTRALE) (+12m
+ ) [Partenza]\n  - IC 703 (ROMA TERMINI -> BARI CENTRALE) (+12m) [Partenza]
+ \nRitardo massimo rilevato: 12 min\nAffidabilità stima: 99%\nNota normati
+ va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TELESE CERRETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9511--20261218-S09326@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T103344Z
-DTEND:20261219T103914Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:33 - 11:39 (primo: TRENO 9511) (+5
-  min)
-DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:33:44 - 11:39:14\nTreni c
- oinvolti nella chiusura:\n  - TRENO 9511 (MILANO CENTRALE -> LECCE) (+5m) 
- [Transito]\n  - TRENO 9511 (MILANO CENTRALE -> LECCE) (+5m) [Transito]\nRi
- tardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T103300Z
+DTEND:20261219T103830Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9511 (MILANO CENTRALE -> LECCE) ore 11:37 (
+ +5 min)
+DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 11:33:00 - 11:38:30\nTreni coinvolti nel
+ la chiusura:\n  - TRENO 9511 (MILANO CENTRALE -> LECCE) (+5m) [Transito]\n
+ Ritardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Transito stimato senza fermata (50% tratta CASERTA -> BENEVENTO
+ \; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TELESE CERRETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21179--20261218-S09326@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
 DTSTART:20261219T121530Z
 DTEND:20261219T122000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:15 - 13:20 (primo: REG 21179)
@@ -101,38 +124,36 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21197--20261218-S09326@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T155830Z
 DTEND:20261219T160300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:58 - 17:03 (primo: REG 21197)
-DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:58:30 - 17:03:00\nTreni c
- oinvolti nella chiusura:\n  - REG 21197 (NAPOLI CENTRALE -> BENEVENTO)\n  
- - REG 21197 (NAPOLI CENTRALE -> BENEVENTO)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 21197 (NAPOLI CENTRALE -> BENEVENTO) ore 17:02
+DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 16:58:30 - 17:03:00\nTreni coinvolti nella chius
+ ura:\n  - REG 21197 (NAPOLI CENTRALE -> BENEVENTO)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TELESE CERRETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8317--20261218-S09326@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T162641Z
-DTEND:20261219T163211Z
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T162602Z
+DTEND:20261219T163132Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8317 (ROMA TERMINI -> LECCE) ore 17:30
 DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 17:26:41 - 17:32:11\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 17:26:02 - 17:31:32\nTreni coinvolti nel
  la chiusura:\n  - TRENO 8317 (ROMA TERMINI -> LECCE) [Transito]\nRitardo m
  assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Transito stimato senza fermata (51% tratta CASERTA -> BENEVENTO\; pedale
+ : Transito stimato senza fermata (50% tratta CASERTA -> BENEVENTO\; pedale
   annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TELESE CERRETO
 STATUS:CONFIRMED
@@ -144,8 +165,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-704--20261218-S09326@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T184315Z
 DTEND:20261219T184800Z
 SUMMARY:[FERMATA] IC 704 (BARI CENTRALE -> ROMA TERMINI) ore 19:47
@@ -164,22 +185,21 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9647--20261218-S09326@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T202144Z
-DTEND:20261219T202714Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:21 - 21:27 (primo: TRENO 9647)
-DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:21:44 - 21:27:14\nTreni c
- oinvolti nella chiusura:\n  - TRENO 9647 (MILANO CENTRALE -> FOGGIA) [Tran
- sito]\n  - TRENO 9647 (MILANO CENTRALE -> FOGGIA) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T202100Z
+DTEND:20261219T202630Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9647 (MILANO CENTRALE -> FOGGIA) ore 21:25
+DESCRIPTION:Stazione/PL: TELESE CERRETO (S09326)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 21:21:00 - 21:26:30\nTreni coinvolti nel
+ la chiusura:\n  - TRENO 9647 (MILANO CENTRALE -> FOGGIA) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (50% tratta CASERTA -> BENEVENTO\; pe
+ dale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TELESE CERRETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO

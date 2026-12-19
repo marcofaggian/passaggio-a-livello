@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ade9ac372acf4f1402549ac2bffa323a1e3bfa1605d082d0c5ace157567b
- 6d6b
+X-CONTENT-HASH:f9777d9c56406fee593dab262c5404ac3e2bdedb7ed1e5e34e3dd8a00067
+ 80b3
 BEGIN:VEVENT
 UID:train-1611--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T053745Z
 DTEND:20261219T054315Z
 SUMMARY:[TRANSITO VELOCE] REG 1611 (MILANO CADORNA -> ASSO) ore 06:42
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1613--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T060830Z
 DTEND:20261219T061300Z
 SUMMARY:[FERMATA] REG 1613 (MILANO CADORNA -> ERBA) ore 07:12
@@ -54,8 +54,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1615--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T063830Z
 DTEND:20261219T064300Z
 SUMMARY:[FERMATA] REG 1615 (MILANO CADORNA -> ASSO) ore 07:42
@@ -74,36 +74,107 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1617--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T070830Z
 DTEND:20261219T071300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:08 - 08:13 (primo: REG 1617)
-DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 08:08:30 - 08:13:00\nTreni coinvolt
- i nella chiusura:\n  - REG 1617 (MILANO CADORNA -> ERBA)\n  - REG 1617 (MI
- LANO CADORNA -> ERBA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+SUMMARY:[FERMATA] REG 1617 (MILANO CADORNA -> ERBA) ore 08:12
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 08:08:30 - 08:13:00\nTreni coinvolti nella chiusura:\n 
+  - REG 1617 (MILANO CADORNA -> ERBA)\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
+ ria regolare
 LOCATION:Passaggio a Livello / Stazione CABIATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-631--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T093830Z
-DTEND:20261219T094300Z
-SUMMARY:[FERMATA] REG 631 (MILANO CADORNA -> ASSO) ore 10:42
+UID:train-1630--20261218-S01088@pl-tracker.local-arr
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T085008Z
+DTEND:20261219T085837Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:50 - 09:58 (primo: REG 1630) (+9 m
+ in)
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 09:50:08 - 09:58:37\nTreni coinvolt
+ i nella chiusura:\n  - REG 1630 (ERBA -> MILANO CADORNA) (+9m) [Arrivo]\n 
+  - REG 1630 (ERBA -> MILANO CADORNA) (+9m) [Arrivo]\n  - REG 1630 (ERBA ->
+  MILANO CADORNA) (+9m) [Partenza]\n  - REG 1630 (ERBA -> MILANO CADORNA) (
+ +9m) [Partenza]\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 99%
+ \nNota normativa/euristica: Chiusura continua per 4 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
+LOCATION:Passaggio a Livello / Stazione CABIATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-631--20261218-S01088@pl-tracker.local-arr
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T093805Z
+DTEND:20261219T094611Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:38 - 10:46 (primo: REG 631) (+3 mi
+ n)
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 10:38:05 - 10:46:11\nTreni coinvolt
+ i nella chiusura:\n  - REG 631 (MILANO CADORNA -> ASSO) (+3m) [Arrivo]\n  
+ - REG 631 (MILANO CADORNA -> ASSO) (+3m) [Arrivo]\n  - REG 631 (MILANO CAD
+ ORNA -> ASSO) (+3m) [Partenza]\n  - REG 631 (MILANO CADORNA -> ASSO) (+3m)
+  [Partenza]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNo
+ ta normativa/euristica: Chiusura continua per 4 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CABIATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-636--20261218-S01088@pl-tracker.local-arr
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T101320Z
+DTEND:20261219T102230Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:13 - 11:22 (primo: REG 636) (+3 mi
+ n)
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 11:13:20 - 11:22:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 636 (ASSO -> MILANO CADORNA) (+3m) [Arrivo]\n  
+ - REG 636 (ASSO -> MILANO CADORNA) (+3m) [Arrivo]\n  - REG 636 (ASSO -> MI
+ LANO CADORNA) (+3m) [Partenza]\n  - REG 636 (ASSO -> MILANO CADORNA) (+3m)
+  [Partenza]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNo
+ ta normativa/euristica: Chiusura continua per 4 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CABIATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-635--20261218-S01088@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
+DTSTART:20261219T103830Z
+DTEND:20261219T104300Z
+SUMMARY:[FERMATA] REG 635 (MILANO CADORNA -> ASSO) ore 11:42
 DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 10:38:30 - 10:43:00\nTreni coinvolti nella chiusura:\n 
-  - REG 631 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffi
+ ra sbarre stimata: 11:38:30 - 11:43:00\nTreni coinvolti nella chiusura:\n 
+  - REG 635 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffi
  dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
  ia regolare
 LOCATION:Passaggio a Livello / Stazione CABIATE
@@ -115,15 +186,15 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-635--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
-DTSTART:20261219T103830Z
-DTEND:20261219T104300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:38 - 11:43 (primo: REG 635)
+UID:train-637--20261218-S01088@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T113830Z
+DTEND:20261219T114300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:38 - 12:43 (primo: REG 637)
 DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 11:38:30 - 11:43:00\nTreni coinvolt
- i nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO)\n  - REG 635 (MILA
+ UA - 2 TRENI\nChiusura sbarre stimata: 12:38:30 - 12:43:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 637 (MILANO CADORNA -> ASSO)\n  - REG 637 (MILA
  NO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
   90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
@@ -137,9 +208,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-652--20261218-S01088@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T141530Z
+DTEND:20261219T142000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:15 - 15:20 (primo: REG 652)
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 15:15:30 - 15:20:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 652 (ASSO -> MILANO CADORNA)\n  - REG 652 (ASSO
+  -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
+  90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione CABIATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-651--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T143830Z
 DTEND:20261219T144300Z
 SUMMARY:[FERMATA] REG 651 (MILANO CADORNA -> ASSO) ore 15:42
@@ -158,28 +251,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1654--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T144530Z
 DTEND:20261219T145000Z
-SUMMARY:[FERMATA] REG 1654 (ERBA -> MILANO CADORNA) ore 15:49
-DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 15:45:30 - 15:50:00\nTreni coinvolti nella chiusura:\n 
-  - REG 1654 (ERBA -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
- ria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:45 - 15:50 (primo: REG 1654)
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 15:45:30 - 15:50:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 1654 (ERBA -> MILANO CADORNA)\n  - REG 1654 (ER
+ BA -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
 LOCATION:Passaggio a Livello / Stazione CABIATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-656--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T151530Z
 DTEND:20261219T152000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:15 - 16:20 (primo: REG 656)
@@ -200,30 +295,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-657--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:0
+DTSTAMP:20261219T105655Z
+SEQUENCE:1
 DTSTART:20261219T153830Z
 DTEND:20261219T154300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:38 - 16:43 (primo: REG 657)
-DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:38:30 - 16:43:00\nTreni coinvolt
- i nella chiusura:\n  - REG 657 (MILANO CADORNA -> ASSO)\n  - REG 657 (MILA
- NO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+SUMMARY:[FERMATA] REG 657 (MILANO CADORNA -> ASSO) ore 16:42
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 16:38:30 - 16:43:00\nTreni coinvolti nella chiusura:\n 
+  - REG 657 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
 LOCATION:Passaggio a Livello / Stazione CABIATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1659--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T160830Z
 DTEND:20261219T161300Z
 SUMMARY:[FERMATA] REG 1659 (MILANO CADORNA -> ERBA) ore 17:12
@@ -242,30 +335,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-678--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T191530Z
 DTEND:20261219T192000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:15 - 20:20 (primo: REG 678)
-DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 20:15:30 - 20:20:00\nTreni coinvolt
- i nella chiusura:\n  - REG 678 (ASSO -> MILANO CADORNA)\n  - REG 678 (ASSO
-  -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+SUMMARY:[FERMATA] REG 678 (ASSO -> MILANO CADORNA) ore 20:19
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 20:15:30 - 20:20:00\nTreni coinvolti nella chiusura:\n 
+  - REG 678 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
 LOCATION:Passaggio a Livello / Stazione CABIATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-681--20261218-S01088@pl-tracker.local
-DTSTAMP:20261219T051555Z
-SEQUENCE:1
+DTSTAMP:20261219T105655Z
+SEQUENCE:2
 DTSTART:20261219T193830Z
 DTEND:20261219T194300Z
 SUMMARY:[FERMATA] REG 681 (MILANO CADORNA -> ASSO) ore 20:42
@@ -278,6 +369,28 @@ LOCATION:Passaggio a Livello / Stazione CABIATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-680--20261218-S01088@pl-tracker.local
+DTSTAMP:20261219T105655Z
+SEQUENCE:0
+DTSTART:20261219T201530Z
+DTEND:20261219T202000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:15 - 21:20 (primo: REG 680)
+DESCRIPTION:Stazione/PL: CABIATE (S01088)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 21:15:30 - 21:20:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 680 (ASSO -> MILANO CADORNA)\n  - REG 680 (ASSO
+  -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
+  90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione CABIATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
