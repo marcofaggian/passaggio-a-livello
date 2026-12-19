@@ -9,32 +9,35 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:f2b80c85b888302b2a2284ad59d7b84dc32186257be2296a91c6a1f850a3
- 06da
+X-CONTENT-HASH:99e780f12995b42743cbb47d00ef74cf74681255f9a436895daac1eee7bb
+ 0118
 BEGIN:VEVENT
 UID:train-3462--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T091030Z
-DTEND:20261219T091500Z
-SUMMARY:[FERMATA] REG 3462 (VERONA PORTA NUOVA -> BRENNERO) ore 10:14
-DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 10:10:30 - 10:15:00\nTreni coinvolti nella chiusura:\n
-   - REG 3462 (VERONA PORTA NUOVA -> BRENNERO)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
- accia oraria regolare
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T091430Z
+DTEND:20261219T092130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:14 - 10:21 (primo: REG 3462) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 10:14:30 - 10:21:30\nTreni coinvol
+ ti nella chiusura:\n  - REG 3462 (VERONA PORTA NUOVA -> BRENNERO) (+6m)\n 
+  - REG 3462 (VERONA PORTA NUOVA -> BRENNERO) (+6m)\nRitardo massimo rileva
+ to: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FORTEZZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8709--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T104630Z
 DTEND:20261219T105100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:46 - 11:51 (primo: TRENO 8709)
@@ -54,31 +57,52 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3843--20261218-S02011@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T120309Z
+DTEND:20261219T120839Z
+SUMMARY:[TRANSITO VELOCE] REG 3843 (BRENNERO -> BOLOGNA CENTRALE) ore 13:07
+DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 13:03:09 - 13:08:39\nTreni coinvolti nella chi
+ usura:\n  - REG 3843 (BRENNERO -> BOLOGNA CENTRALE) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (59% tratta BRENNERO -> COLLE ISARCO\; ped
+ ale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione FORTEZZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-86--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T121615Z
-DTEND:20261219T122100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:16 - 13:21 (primo: EC 86) (+7 min)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T121345Z
+DTEND:20261219T122130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:13 - 13:21 (primo: EC 86) (+6 min)
 DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 13:16:15 - 13:21:00\nTreni coinvol
- ti nella chiusura:\n  - EC 86 (VERONA PORTA NUOVA -> BRENNERO) (+7m)\n  - 
- EC 86 (VERONA PORTA NUOVA -> BRENNERO) (+7m)\nRitardo massimo rilevato: 7 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua
+ NUA - 2 TRENI\nChiusura sbarre stimata: 13:13:45 - 13:21:30\nTreni coinvol
+ ti nella chiusura:\n  - EC 86 (VERONA PORTA NUOVA -> BRENNERO) (+6m)\n  - 
+ EC 86 (VERONA PORTA NUOVA -> BRENNERO) (+6m)\nRitardo massimo rilevato: 6 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
   per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
  inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FORTEZZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:7
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3843--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T123330Z
 DTEND:20261219T123800Z
 SUMMARY:[FERMATA] REG 3843 (BRENNERO -> BOLOGNA CENTRALE) ore 13:37
@@ -97,14 +121,128 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3840--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T131030Z
-DTEND:20261219T131500Z
-SUMMARY:[FERMATA] REG 3840 (BOLOGNA CENTRALE -> BRENNERO) ore 14:14
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T131600Z
+DTEND:20261219T132300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:16 - 14:23 (primo: REG 3840) (+7 m
+ in)
+DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 14:16:00 - 14:23:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 3840 (BOLOGNA CENTRALE -> BRENNERO) (+7m)\n  -
+  REG 3840 (BOLOGNA CENTRALE -> BRENNERO) (+7m)\nRitardo massimo rilevato: 
+ 7 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FORTEZZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-75--20261218-S02011@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T134145Z
+DTEND:20261219T135030Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:41 - 14:50 (primo: EC 75) (+4 min)
+DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 4 TRENI\nChiusura sbarre stimata: 14:41:45 - 14:50:30\nTreni coinvol
+ ti nella chiusura:\n  - EC 75 (BRENNERO -> VENEZIA S.LUCIA) (+4m) [Arrivo]
+ \n  - EC 75 (BRENNERO -> VENEZIA S.LUCIA) (+4m) [Arrivo]\n  - EC 75 (BRENN
+ ERO -> VENEZIA S.LUCIA) (+4m) [Partenza]\n  - EC 75 (BRENNERO -> VENEZIA S
+ .LUCIA) (+4m) [Partenza]\nRitardo massimo rilevato: 4 min\nAffidabilità s
+ tima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
+LOCATION:Passaggio a Livello / Stazione FORTEZZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-84--20261218-S02011@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T140915Z
+DTEND:20261219T141810Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:09 - 15:18 (primo: EC 84) (+1 min)
+DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 3 TRENI\nChiusura sbarre stimata: 15:09:15 - 15:18:10\nTreni coinvol
+ ti nella chiusura:\n  - EC 84 (VENEZIA S.LUCIA -> BRENNERO)\n  - REG 3845 
+ (BRENNERO -> BOLOGNA CENTRALE) (+1m) [Transito]\n  - REG 3845 (BRENNERO ->
+  BOLOGNA CENTRALE) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FORTEZZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3845--20261218-S02011@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T144100Z
+DTEND:20261219T144800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:41 - 15:48 (primo: REG 3845) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 15:41:00 - 15:48:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 3845 (BRENNERO -> BOLOGNA CENTRALE) (+2m)\n  -
+  REG 3845 (BRENNERO -> BOLOGNA CENTRALE) (+2m)\nRitardo massimo rilevato: 
+ 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FORTEZZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3847--20261218-S02011@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T161033Z
+DTEND:20261219T161603Z
+SUMMARY:[TRANSITO VELOCE] REG 3847 (BRENNERO -> BOLOGNA CENTRALE) ore 17:14
+DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 17:10:33 - 17:16:03\nTreni coinvolti nella chi
+ usura:\n  - REG 3847 (BRENNERO -> BOLOGNA CENTRALE) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (59% tratta BRENNERO -> COLLE ISARCO\; ped
+ ale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione FORTEZZA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3847--20261218-S02011@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T164030Z
+DTEND:20261219T164500Z
+SUMMARY:[FERMATA] REG 3847 (BRENNERO -> BOLOGNA CENTRALE) ore 17:44
 DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 14:10:30 - 14:15:00\nTreni coinvolti nella chiusura:\n
-   - REG 3840 (BOLOGNA CENTRALE -> BRENNERO)\nRitardo massimo rilevato: 0 m
+ ura sbarre stimata: 17:40:30 - 17:45:00\nTreni coinvolti nella chiusura:\n
+   - REG 3847 (BRENNERO -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 m
  in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
  cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione FORTEZZA
@@ -116,93 +254,51 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-84--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
+UID:train-3844--20261218-S02011@pl-tracker.local
+DTSTAMP:20261219T154632Z
 SEQUENCE:2
-DTSTART:20261219T140915Z
-DTEND:20261219T141400Z
-SUMMARY:[FERMATA] EC 84 (VENEZIA S.LUCIA -> BRENNERO) ore 15:13
+DTSTART:20261219T171030Z
+DTEND:20261219T171500Z
+SUMMARY:[FERMATA] REG 3844 (BOLOGNA CENTRALE -> BRENNERO) ore 18:14
 DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 15:09:15 - 15:14:00\nTreni coinvolti nella chiusura:\n
-   - EC 84 (VENEZIA S.LUCIA -> BRENNERO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
- oraria regolare
+ ura sbarre stimata: 18:10:30 - 18:15:00\nTreni coinvolti nella chiusura:\n
+   - REG 3844 (BOLOGNA CENTRALE -> BRENNERO)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione FORTEZZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:EC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3847--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T164030Z
-DTEND:20261219T164500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:40 - 17:45 (primo: REG 3847)
-DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 17:40:30 - 17:45:00\nTreni coinvol
- ti nella chiusura:\n  - REG 3847 (BRENNERO -> BOLOGNA CENTRALE)\n  - REG 3
- 847 (BRENNERO -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FORTEZZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3844--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T171030Z
-DTEND:20261219T171500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:10 - 18:15 (primo: REG 3844)
-DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 18:10:30 - 18:15:00\nTreni coinvol
- ti nella chiusura:\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO)\n  - REG 3
- 844 (BOLOGNA CENTRALE -> BRENNERO)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FORTEZZA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-80--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T180915Z
-DTEND:20261219T181400Z
-SUMMARY:[FERMATA] EC 80 (VENEZIA S.LUCIA -> BRENNERO) ore 19:13
-DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 19:09:15 - 19:14:00\nTreni coinvolti nella chiusura:\n
-   - EC 80 (VENEZIA S.LUCIA -> BRENNERO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
- oraria regolare
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T181215Z
+DTEND:20261219T181700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:12 - 19:17 (primo: EC 80) (+3 min)
+DESCRIPTION:Stazione/PL: FORTEZZA (S02011)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 19:12:15 - 19:17:00\nTreni coinvol
+ ti nella chiusura:\n  - EC 80 (VENEZIA S.LUCIA -> BRENNERO) (+3m)\n  - EC 
+ 80 (VENEZIA S.LUCIA -> BRENNERO) (+3m)\nRitardo massimo rilevato: 3 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FORTEZZA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3846--20261218-S02011@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T191030Z
 DTEND:20261219T191500Z
 SUMMARY:[FERMATA] REG 3846 (BOLOGNA CENTRALE -> BRENNERO) ore 20:14

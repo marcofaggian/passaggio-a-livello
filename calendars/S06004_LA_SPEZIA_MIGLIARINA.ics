@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:905ba364c72ed2e76ce9c908bf9388aa8afad3d920dd8c0fc159999d7e1a
- b459
+X-CONTENT-HASH:6e75693490889480fc783a6a59caeaa43909fcfa37b3a53b31ccdf628865
+ 60fa
 BEGIN:VEVENT
 UID:train-19232--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T051000Z
 DTEND:20261219T051600Z
 SUMMARY:[FERMATA] REG 19232 (LA SPEZIA CENTRALE -> PARMA) ore 06:15 (+2 min
@@ -34,28 +34,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19341--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T053130Z
-DTEND:20261219T053600Z
-SUMMARY:[FERMATA] REG 19341 (LA SPEZIA CENTRALE -> MASSA CENTRO) ore 06:35
-DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 06:31:30 - 06:36:00\nTreni coinvolti nella
-  chiusura:\n  - REG 19341 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
-  Previsione da traccia oraria regolare
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T053230Z
+DTEND:20261219T053830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:32 - 06:38 (primo: REG 19341) (+2 
+ min)
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:32:30 - 06:38:30\nT
+ reni coinvolti nella chiusura:\n  - REG 19341 (LA SPEZIA CENTRALE -> MASSA
+  CENTRO) (+2m)\n  - REG 19341 (LA SPEZIA CENTRALE -> MASSA CENTRO) (+2m)\n
+ Ritardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19234--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T060630Z
 DTEND:20261219T062300Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:06 - 07:23 (primo: REG 19234) (+6 
@@ -80,8 +83,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19231--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T063426Z
 DTEND:20261219T064500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:34 - 07:45 (primo: REG 19231)
@@ -101,9 +104,32 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-19238--20261218-S06004@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T070630Z
+DTEND:20261219T071230Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:06 - 08:12 (primo: REG 19238) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:06:30 - 08:12:30\nT
+ reni coinvolti nella chiusura:\n  - REG 19238 (LA SPEZIA CENTRALE -> PARMA
+ ) (+1m)\n  - REG 19238 (LA SPEZIA CENTRALE -> PARMA) (+1m)\nRitardo massim
+ o rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-19233--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T074230Z
 DTEND:20261219T074700Z
 SUMMARY:[FERMATA] REG 19233 (PARMA -> LA SPEZIA CENTRALE) ore 08:46
@@ -121,30 +147,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3261--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T084106Z
-DTEND:20261219T084636Z
-SUMMARY:[TRANSITO VELOCE] REG 3261 (PARMA -> LA SPEZIA CENTRALE) ore 09:45
-DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 09:41:06 - 09:46:36\nTreni coinvol
- ti nella chiusura:\n  - REG 3261 (PARMA -> LA SPEZIA CENTRALE) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (52% tratta VEZZANO LIGURE -> L
- A SPEZIA CENTRALE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-19355--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T092130Z
 DTEND:20261219T092600Z
 SUMMARY:[FERMATA] REG 19355 (LA SPEZIA CENTRALE -> MASSA CENTRO) ore 10:25
@@ -163,64 +168,81 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19359--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T110030Z
 DTEND:20261219T111100Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:00 - 12:11 (primo: REG 19359)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:00 - 12:11 (primo: REG 19359)
 DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:00:30 - 12:11:00\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:00:30 - 12:11:00\nT
  reni coinvolti nella chiusura:\n  - REG 19359 (LA SPEZIA CENTRALE -> MASSA
-  CENTRO)\n  - REG 19246 (LA SPEZIA CENTRALE -> PARMA)\n  - REG 19246 (LA S
- PEZIA CENTRALE -> PARMA)\nRitardo massimo rilevato: 0 min\nAffidabilità s
- tima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: interv
- allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
- radale (120s)
+  CENTRO)\n  - REG 19246 (LA SPEZIA CENTRALE -> PARMA)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (90s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-34108--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T111330Z
 DTEND:20261219T111800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:13 - 12:18 (primo: REG 34108) (+4 
- min)
-DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:13:30 - 12:18:00\nT
- reni coinvolti nella chiusura:\n  - REG 34108 (MASSA CENTRO -> LA SPEZIA C
- ENTRALE) (+4m)\n  - REG 34108 (MASSA CENTRO -> LA SPEZIA CENTRALE) (+4m)\n
- Ritardo massimo rilevato: 4 min\nAffidabilità stima: 90%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 34108 (MASSA CENTRO -> LA SPEZIA CENTRALE) ore 12:17 
+ (+4 min)
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 12:13:30 - 12:18:00\nTreni coinvolti nella
+  chiusura:\n  - REG 34108 (MASSA CENTRO -> LA SPEZIA CENTRALE) (+4m)\nRita
+ rdo massimo rilevato: 4 min\nAffidabilità stima: 90%\nNota normativa/euri
+ stica: Previsione con ritardo propagato (+4 min)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-34083--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T113730Z
 DTEND:20261219T114200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:37 - 12:42 (primo: REG 34083)
+SUMMARY:[FERMATA] REG 34083 (LA SPEZIA CENTRALE -> MASSA CENTRO) ore 12:41
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 12:37:30 - 12:42:00\nTreni coinvolti nella
+  chiusura:\n  - REG 34083 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19248--20261218-S06004@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T120630Z
+DTEND:20261219T121600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:06 - 13:16 (primo: REG 19248)
 DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:37:30 - 12:42:00\nT
- reni coinvolti nella chiusura:\n  - REG 34083 (LA SPEZIA CENTRALE -> MASSA
-  CENTRO)\n  - REG 34083 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:06:30 - 13:16:00\nT
+ reni coinvolti nella chiusura:\n  - REG 19248 (LA SPEZIA CENTRALE -> PARMA
+ )\n  - REG 19361 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (30s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -230,32 +252,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19248--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T120630Z
-DTEND:20261219T121600Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:06 - 13:16 (primo: REG 19248)
-DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 13:06:30 - 13:16:00\nT
- reni coinvolti nella chiusura:\n  - REG 19248 (LA SPEZIA CENTRALE -> PARMA
- )\n  - REG 19248 (LA SPEZIA CENTRALE -> PARMA)\n  - REG 19361 (LA SPEZIA C
- ENTRALE -> MASSA CENTRO)\n  - REG 19361 (LA SPEZIA CENTRALE -> MASSA CENTR
- O)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normat
- iva/euristica: Chiusura continua per 4 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-19241--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T124430Z
 DTEND:20261219T124900Z
 SUMMARY:[FERMATA] REG 19241 (PARMA -> LA SPEZIA CENTRALE) ore 13:48
@@ -273,76 +272,76 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-34117--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
+UID:train-19252--20261218-S06004@pl-tracker.local
+DTSTAMP:20261219T154632Z
 SEQUENCE:0
-DTSTART:20261219T141524Z
-DTEND:20261219T142054Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:15 - 15:20 (primo: REG 34117)
+DTSTART:20261219T141000Z
+DTEND:20261219T141959Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:10 - 15:19 (primo: REG 19252) (+4 
+ min)
 DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:15:24 - 15:20:54\nT
- reni coinvolti nella chiusura:\n  - REG 34117 (LA SPEZIA CENTRALE -> MASSA
-  CENTRO) [Transito]\n  - REG 34117 (LA SPEZIA CENTRALE -> MASSA CENTRO) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:10:00 - 15:19:59\nT
+ reni coinvolti nella chiusura:\n  - REG 19252 (LA SPEZIA CENTRALE -> PARMA
+ ) (+4m)\n  - REG 19252 (LA SPEZIA CENTRALE -> PARMA) (+4m)\n  - REG 34117 
+ (LA SPEZIA CENTRALE -> MASSA CENTRO) [Transito]\n  - REG 34117 (LA SPEZIA 
+ CENTRALE -> MASSA CENTRO) [Transito]\nRitardo massimo rilevato: 4 min\nAff
+ idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-34123--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T144030Z
 DTEND:20261219T144500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:40 - 15:45 (primo: REG 34123)
-DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:40:30 - 15:45:00\nT
- reni coinvolti nella chiusura:\n  - REG 34123 (LA SPEZIA CENTRALE -> MASSA
-  CENTRO)\n  - REG 34123 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 34123 (LA SPEZIA CENTRALE -> MASSA CENTRO) ore 15:44
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 15:40:30 - 15:45:00\nTreni coinvolti nella
+  chiusura:\n  - REG 34123 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19367--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T150230Z
 DTEND:20261219T151100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:02 - 16:11 (primo: REG 19367)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:02 - 16:11 (primo: REG 19367)
 DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:02:30 - 16:11:00\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:02:30 - 16:11:00\nT
  reni coinvolti nella chiusura:\n  - REG 19367 (LA SPEZIA CENTRALE -> MASSA
-  CENTRO)\n  - REG 19367 (LA SPEZIA CENTRALE -> MASSA CENTRO)\n  - REG 1925
- 4 (LA SPEZIA CENTRALE -> PARMA)\n  - REG 19254 (LA SPEZIA CENTRALE -> PARM
- A)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normat
- iva/euristica: Chiusura continua per 4 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+  CENTRO)\n  - REG 19254 (LA SPEZIA CENTRALE -> PARMA)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19371--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T153030Z
 DTEND:20261219T153500Z
 SUMMARY:[FERMATA] REG 19371 (LA SPEZIA CENTRALE -> SARZANA) ore 16:34
@@ -361,30 +360,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-34125--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T154230Z
 DTEND:20261219T154700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:42 - 16:47 (primo: REG 34125)
-DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:42:30 - 16:47:00\nT
- reni coinvolti nella chiusura:\n  - REG 34125 (LA SPEZIA CENTRALE -> MASSA
-  CENTRO)\n  - REG 34125 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 34125 (LA SPEZIA CENTRALE -> MASSA CENTRO) ore 16:46
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 16:42:30 - 16:47:00\nTreni coinvolti nella
+  chiusura:\n  - REG 34125 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19256--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T160630Z
 DTEND:20261219T161100Z
 SUMMARY:[FERMATA] REG 19256 (LA SPEZIA CENTRALE -> PARMA) ore 17:10
@@ -403,38 +400,41 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19249--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T164230Z
-DTEND:20261219T164700Z
-SUMMARY:[FERMATA] REG 19249 (PARMA -> LA SPEZIA CENTRALE) ore 17:46
-DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 17:42:30 - 17:47:00\nTreni coinvolti nella
-  chiusura:\n  - REG 19249 (PARMA -> LA SPEZIA CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
- ione da traccia oraria regolare
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T164530Z
+DTEND:20261219T165000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:45 - 17:50 (primo: REG 19249) (+3 
+ min)
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:45:30 - 17:50:00\nT
+ reni coinvolti nella chiusura:\n  - REG 19249 (PARMA -> LA SPEZIA CENTRALE
+ ) (+3m)\n  - REG 19249 (PARMA -> LA SPEZIA CENTRALE) (+3m)\nRitardo massim
+ o rilevato: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19379--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T192130Z
-DTEND:20261219T192600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:21 - 20:26 (primo: REG 19379)
+UID:train-19258--20261218-S06004@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T170630Z
+DTEND:20261219T171100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:06 - 18:11 (primo: REG 19258)
 DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:21:30 - 20:26:00\nT
- reni coinvolti nella chiusura:\n  - REG 19379 (LA SPEZIA CENTRALE -> MASSA
-  CENTRO)\n  - REG 19379 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:06:30 - 18:11:00\nT
+ reni coinvolti nella chiusura:\n  - REG 19258 (LA SPEZIA CENTRALE -> PARMA
+ )\n  - REG 19258 (LA SPEZIA CENTRALE -> PARMA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -444,17 +444,62 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-19251--20261218-S06004@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T173726Z
+DTEND:20261219T174800Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:37 - 18:48 (primo: REG 19251) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
+ IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:37:26 - 18:48:00\nT
+ reni coinvolti nella chiusura:\n  - REG 19251 (PARMA -> LA SPEZIA CENTRALE
+ ) (+1m) [Transito]\n  - REG 19251 (PARMA -> LA SPEZIA CENTRALE) (+1m) [Tra
+ nsito]\n  - REG 19251 (PARMA -> LA SPEZIA CENTRALE) (+1m)\n  - REG 19251 (
+ PARMA -> LA SPEZIA CENTRALE) (+1m)\nRitardo massimo rilevato: 1 min\nAffid
+ abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19379--20261218-S06004@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T192130Z
+DTEND:20261219T192600Z
+SUMMARY:[FERMATA] REG 19379 (LA SPEZIA CENTRALE -> MASSA CENTRO) ore 20:25
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 20:21:30 - 20:26:00\nTreni coinvolti nella
+  chiusura:\n  - REG 19379 (LA SPEZIA CENTRALE -> MASSA CENTRO)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3284--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T201221Z
-DTEND:20261219T201751Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T201236Z
+DTEND:20261219T201806Z
 SUMMARY:[TRANSITO VELOCE] REG 3284 (LA SPEZIA CENTRALE -> PARMA) ore 21:16
 DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 21:12:21 - 21:17:51\nTreni coinvol
+ ANSITO VELOCE\nChiusura sbarre stimata: 21:12:36 - 21:18:06\nTreni coinvol
  ti nella chiusura:\n  - REG 3284 (LA SPEZIA CENTRALE -> PARMA) [Transito]\
  nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (26% tratta LA SPEZIA CENTRALE 
+ /euristica: Transito stimato senza fermata (29% tratta LA SPEZIA CENTRALE 
  -> S.STEFANO DI MAGRA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
@@ -466,30 +511,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19308--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T210830Z
 DTEND:20261219T211300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:08 - 22:13 (primo: REG 19308)
-DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:08:30 - 22:13:00\nT
- reni coinvolti nella chiusura:\n  - REG 19308 (LA SPEZIA CENTRALE -> PONTR
- EMOLI)\n  - REG 19308 (LA SPEZIA CENTRALE -> PONTREMOLI)\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chius
- ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 19308 (LA SPEZIA CENTRALE -> PONTREMOLI) ore 22:12
+DESCRIPTION:Stazione/PL: LA SPEZIA MIGLIARINA (S06004)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 22:08:30 - 22:13:00\nTreni coinvolti nella
+  chiusura:\n  - REG 19308 (LA SPEZIA CENTRALE -> PONTREMOLI)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione LA SPEZIA MIGLIARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19259--20261218-S06004@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T214430Z
 DTEND:20261219T214900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:44 - 22:49 (primo: REG 19259)

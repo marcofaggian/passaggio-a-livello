@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:5bf2543dfec6a4e9ae3306c313736a898b6c81c93f659a45f876d125f00e
- c002
+X-CONTENT-HASH:af9dcaa03c30bfe4caaeafa2600b8d8a0af0017414ef924f4f82d47038e3
+ cf5a
 BEGIN:VEVENT
 UID:train-21858--20261218-S12126@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T084030Z
 DTEND:20261219T084500Z
 SUMMARY:[FERMATA] REG 21858 (TRAPANI -> PIRAINETO) ore 09:44
@@ -33,20 +33,45 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21868--20261218-S12126@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T134030Z
-DTEND:20261219T134500Z
-SUMMARY:[FERMATA] REG 21868 (TRAPANI -> PIRAINETO) ore 14:44
-DESCRIPTION:Stazione/PL: CINISI TERRASINI (S12126)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 14:40:30 - 14:45:00\nTreni coinvolti nella chi
- usura:\n  - REG 21868 (TRAPANI -> PIRAINETO)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
- ccia oraria regolare
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T134000Z
+DTEND:20261219T134730Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:40 - 14:47 (primo: REG 21868) (+2 
+ min)
+DESCRIPTION:Stazione/PL: CINISI TERRASINI (S12126)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:40:00 - 14:47:30\nTreni
+  coinvolti nella chiusura:\n  - REG 21868 (TRAPANI -> PIRAINETO) (+2m)\n  
+ - REG 21868 (TRAPANI -> PIRAINETO) (+2m)\nRitardo massimo rilevato: 2 min\
+ nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per
+  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CINISI TERRASINI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21882--20261218-S12126@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T200130Z
+DTEND:20261219T200600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:01 - 21:06 (primo: REG 21882)
+DESCRIPTION:Stazione/PL: CINISI TERRASINI (S12126)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:01:30 - 21:06:00\nTreni
+  coinvolti nella chiusura:\n  - REG 21882 (TRAPANI -> PIRAINETO)\n  - REG 
+ 21882 (TRAPANI -> PIRAINETO)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CINISI TERRASINI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a4462dc18d948894d8e3e241c5c7448c3c64e629d62a1e73ff7b013b3d8d
- 7261
+X-CONTENT-HASH:5460da465127920577eeb876ca0d0e90acb5c7f373c15b8ac3975718a807
+ 9b16
 BEGIN:VEVENT
 UID:train-4214--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T051830Z
 DTEND:20261219T052300Z
 SUMMARY:[FERMATA] REG 4214 (NOVARA NORD -> MILANO CADORNA) ore 06:22
@@ -33,29 +33,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1211--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T060230Z
-DTEND:20261219T060700Z
-SUMMARY:[FERMATA] REG 1211 (MILANO CADORNA -> NOVARA NORD) ore 07:06 (+3 mi
- n)
-DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 07:02:30 - 07:07:00\nTreni coinvolti nella chiusura:\n 
-  - REG 1211 (MILANO CADORNA -> NOVARA NORD) (+3m)\nRitardo massimo rilevat
- o: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione c
- on ritardo propagato (+3 min)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T060608Z
+DTEND:20261219T061216Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:06 - 07:12 (primo: REG 1211) (+7 m
+ in)
+DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 07:06:08 - 07:12:16\nTreni coinvolt
+ i nella chiusura:\n  - REG 1211 (MILANO CADORNA -> NOVARA NORD) (+7m)\n  -
+  REG 1211 (MILANO CADORNA -> NOVARA NORD) (+7m)\nRitardo massimo rilevato:
+  7 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TURBIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4213--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T062930Z
 DTEND:20261219T063400Z
 SUMMARY:[FERMATA] REG 4213 (MILANO CADORNA -> NOVARA NORD) ore 07:33
@@ -73,9 +75,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-4217--20261218-S01751@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T072933Z
+DTEND:20261219T073540Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:29 - 08:35 (primo: REG 4217) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:29:33 - 08:35:40\nTreni coinvolt
+ i nella chiusura:\n  - REG 4217 (MILANO CADORNA -> NOVARA NORD) (+1m)\n  -
+  REG 4217 (MILANO CADORNA -> NOVARA NORD) (+1m)\nRitardo massimo rilevato:
+  1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TURBIGO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-4236--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T092235Z
 DTEND:20261219T092840Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:22 - 10:28 (primo: REG 4236) (+3 m
@@ -97,71 +122,53 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4240--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T102030Z
-DTEND:20261219T102500Z
-SUMMARY:[FERMATA] REG 4240 (NOVARA NORD -> MILANO CADORNA) ore 11:24
-DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 11:20:30 - 11:25:00\nTreni coinvolti nella chiusura:\n 
-  - REG 4240 (NOVARA NORD -> MILANO CADORNA)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
- cia oraria regolare
-LOCATION:Passaggio a Livello / Stazione TURBIGO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4231--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T102930Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T102204Z
 DTEND:20261219T103400Z
-SUMMARY:[FERMATA] REG 4231 (MILANO CADORNA -> NOVARA NORD) ore 11:33
-DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 11:29:30 - 11:34:00\nTreni coinvolti nella chiusura:\n 
-  - REG 4231 (MILANO CADORNA -> NOVARA NORD)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
- cia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:22 - 11:34 (primo: REG 4240) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 11:22:04 - 11:34:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4240 (NOVARA NORD -> MILANO CADORNA) (+2m)\n  -
+  REG 4240 (NOVARA NORD -> MILANO CADORNA) (+2m)\n  - REG 4231 (MILANO CADO
+ RNA -> NOVARA NORD)\nRitardo massimo rilevato: 2 min\nAffidabilità stima:
+  90%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo 
+ utile tra i passaggi (74s) inferiore alla soglia minima di sgombero strada
+ le (120s)
 LOCATION:Passaggio a Livello / Stazione TURBIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4235--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T113230Z
 DTEND:20261219T113700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:32 - 12:37 (primo: REG 4235) (+3 m
- in)
-DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:32:30 - 12:37:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4235 (MILANO CADORNA -> NOVARA NORD) (+3m)\n  -
-  REG 4235 (MILANO CADORNA -> NOVARA NORD) (+3m)\nRitardo massimo rilevato:
-  3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4235 (MILANO CADORNA -> NOVARA NORD) ore 12:36 (+3 mi
+ n)
+DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 12:32:30 - 12:37:00\nTreni coinvolti nella chiusura:\n 
+  - REG 4235 (MILANO CADORNA -> NOVARA NORD) (+3m)\nRitardo massimo rilevat
+ o: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione c
+ on ritardo propagato (+3 min)
 LOCATION:Passaggio a Livello / Stazione TURBIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4254--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T142030Z
 DTEND:20261219T142500Z
 SUMMARY:[FERMATA] REG 4254 (NOVARA NORD -> MILANO CADORNA) ore 15:24
@@ -180,30 +187,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4260--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T152030Z
 DTEND:20261219T152500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:20 - 16:25 (primo: REG 4260)
-DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:20:30 - 16:25:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4260 (NOVARA NORD -> MILANO CADORNA)\n  - REG 4
- 260 (NOVARA NORD -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4260 (NOVARA NORD -> MILANO CADORNA) ore 16:24
+DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 16:20:30 - 16:25:00\nTreni coinvolti nella chiusura:\n 
+  - REG 4260 (NOVARA NORD -> MILANO CADORNA)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TURBIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4255--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T152930Z
 DTEND:20261219T153400Z
 SUMMARY:[FERMATA] REG 4255 (MILANO CADORNA -> NOVARA NORD) ore 16:33
@@ -221,16 +226,60 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4259--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T162930Z
-DTEND:20261219T163400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:29 - 17:34 (primo: REG 4259)
+UID:train-4266--20261218-S01751@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T162030Z
+DTEND:20261219T162500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:20 - 17:25 (primo: REG 4266)
 DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:29:30 - 17:34:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:20:30 - 17:25:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4266 (NOVARA NORD -> MILANO CADORNA)\n  - REG 4
+ 266 (NOVARA NORD -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TURBIGO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4259--20261218-S01751@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T162830Z
+DTEND:20261219T163300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:28 - 17:33 (primo: REG 4259)
+DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:28:30 - 17:33:00\nTreni coinvolt
  i nella chiusura:\n  - REG 4259 (MILANO CADORNA -> NOVARA NORD)\n  - REG 4
- 259 (MILANO CADORNA -> NOVARA NORD)\nRitardo massimo rilevato: 0 min\nAffi
+ 259 (MILANO CADORNA -> NOVARA NORD)\nRitardo massimo rilevato: -1 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TURBIGO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4265--20261218-S01751@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T172930Z
+DTEND:20261219T173400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:29 - 18:34 (primo: REG 4265)
+DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:29:30 - 18:34:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4265 (MILANO CADORNA -> NOVARA NORD)\n  - REG 4
+ 265 (MILANO CADORNA -> NOVARA NORD)\nRitardo massimo rilevato: 0 min\nAffi
  dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
  eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
  sgombero stradale (120s)
@@ -244,28 +293,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4280--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T192030Z
 DTEND:20261219T192500Z
-SUMMARY:[FERMATA] REG 4280 (NOVARA NORD -> MILANO CADORNA) ore 20:24
-DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 20:20:30 - 20:25:00\nTreni coinvolti nella chiusura:\n 
-  - REG 4280 (NOVARA NORD -> MILANO CADORNA)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
- cia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:20 - 20:25 (primo: REG 4280)
+DESCRIPTION:Stazione/PL: TURBIGO (S01751)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:20:30 - 20:25:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4280 (NOVARA NORD -> MILANO CADORNA)\n  - REG 4
+ 280 (NOVARA NORD -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TURBIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4283--20261218-S01751@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T202930Z
 DTEND:20261219T203400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:29 - 21:34 (primo: REG 4283)

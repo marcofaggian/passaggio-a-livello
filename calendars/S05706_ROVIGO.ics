@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:c08a6c988aab18481aab151fc2867fc0539c242b8d69f6c8684f81bf7352
- 2cb0
+X-CONTENT-HASH:210c2a5d6e2dcdd184f2645044ec71d351123233d2ec0f4f54ec3f023f2d
+ 1e0a
 BEGIN:VEVENT
 UID:train-91532--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T040130Z
 DTEND:20261219T040600Z
 SUMMARY:[FERMATA] REG 91532 (ROVIGO -> VERONA PORTA NUOVA) ore 05:04 (+3 mi
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17072--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T043130Z
 DTEND:20261219T043800Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 05:31 - 05:38 (primo: REG 17072) (+1 
@@ -57,52 +57,38 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3998--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T050530Z
-DTEND:20261219T051000Z
-SUMMARY:[FERMATA] REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 06:09
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 06:05:30 - 06:10:00\nTreni coinvolti nella chiusura:\n  
- - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
+UID:train-3998--20261218-S05706@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T050330Z
+DTEND:20261219T052300Z
+SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 06:03 - 06:23 (primo: REG 3998) (+4 m
+ in)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 9 TRENI\nChiusura sbarre stimata: 06:03:30 - 06:23:00\nTreni coinvolti
+  nella chiusura:\n  - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m)
+  [Arrivo]\n  - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Arriv
+ o]\n  - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Partenza]\n 
+  - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Partenza]\n  - TR
+ ENO 9401 (VENEZIA S.LUCIA -> ROMA TERMINI) (+4m) [Arrivo]\n  - TRENO 9401 
+ (VENEZIA S.LUCIA -> ROMA TERMINI) (+4m) [Arrivo]\n  - TRENO 9401 (VENEZIA 
+ S.LUCIA -> ROMA TERMINI) (+4m) [Partenza]\n  - TRENO 9401 (VENEZIA S.LUCIA
+  -> ROMA TERMINI) (+4m) [Partenza]\n  - REG 17945 (ROVIGO -> BOLOGNA CENTR
+ ALE)\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 90%\nNota norm
+ ativa/euristica: Chiusura continua per 9 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9401--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T051530Z
-DTEND:20261219T052300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:15 - 06:23 (primo: TRENO 9401) (+4
-  min)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 06:15:30 - 06:23:00\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9401 (VENEZIA S.LUCIA -> ROMA TERMINI) (+4m)\n
-   - REG 17945 (ROVIGO -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 4 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROVIGO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-17008--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T053530Z
 DTEND:20261219T054000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:35 - 06:40 (primo: REG 17008) (+5 
@@ -124,8 +110,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3960--20261218-S05706@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T055430Z
 DTEND:20261219T055900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:54 - 06:59 (primo: REG 3960) (+2 m
@@ -147,8 +133,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3960--20261218-S05706@pl-tracker.local-dep
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T060100Z
 DTEND:20261219T060530Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:01 - 07:05 (primo: REG 3960) (+2 m
@@ -170,14 +156,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9403--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T061413Z
-DTEND:20261219T062518Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T061401Z
+DTEND:20261219T062517Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:14 - 07:25 (primo: TRENO 9403) (+4
   min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 07:14:13 - 07:25:18\nTreni coinvolti
+ A - 4 TRENI\nChiusura sbarre stimata: 07:14:01 - 07:25:17\nTreni coinvolti
   nella chiusura:\n  - TRENO 9403 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) (+4m
  ) [Transito]\n  - TRENO 9403 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) (+4m) [T
  ransito]\n  - REG 3963 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) [Transito]\n 
@@ -195,14 +181,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3963--20261218-S05706@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T063630Z
-DTEND:20261219T064311Z
+DTEND:20261219T064306Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:36 - 07:43 (primo: REG 3963) (+6 m
  in)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 07:36:30 - 07:43:11\nTreni coinvolti
+ A - 4 TRENI\nChiusura sbarre stimata: 07:36:30 - 07:43:06\nTreni coinvolti
   nella chiusura:\n  - REG 3963 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m)
   [Arrivo]\n  - REG 3963 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m) [Arriv
  o]\n  - REG 16917 (PADOVA -> LEGNAGO) (+6m) [Transito]\n  - REG 16917 (PAD
@@ -220,8 +206,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3963--20261218-S05706@pl-tracker.local-dep
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T065500Z
 DTEND:20261219T070200Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:55 - 08:02 (primo: REG 3963) (+1 m
@@ -244,16 +230,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17017--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T070518Z
-DTEND:20261219T071048Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T070453Z
+DTEND:20261219T071023Z
 SUMMARY:[TRANSITO VELOCE] REG 17017 (VENEZIA S.LUCIA -> ROVIGO) ore 08:09
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 08:05:18 - 08:10:48\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 08:04:53 - 08:10:23\nTreni coinvolti nella chius
  ura:\n  - REG 17017 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (55% tratta MONSELICE -> S.ELENA-ESTE\; pedale
+ nsito stimato senza fermata (51% tratta MONSELICE -> S.ELENA-ESTE\; pedale
   annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
@@ -265,71 +251,67 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9405--20261218-S05706@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T071430Z
 DTEND:20261219T073400Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 08:14 - 08:34 (primo: TRENO 9405) (+6
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 08:14 - 08:34 (primo: TRENO 9405) (+6
   min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 9 TRENI\nChiusura sbarre stimata: 08:14:30 - 08:34:00\nTreni coinvolti
+ A - 7 TRENI\nChiusura sbarre stimata: 08:14:30 - 08:34:00\nTreni coinvolti
   nella chiusura:\n  - TRENO 9405 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) (+6m
- ) [Arrivo]\n  - TRENO 9405 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) (+6m) [Arr
- ivo]\n  - TRENO 9405 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) (+6m) [Partenza]
- \n  - TRENO 9405 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) (+6m) [Partenza]\n  
- - REG 91505 (VERONA PORTA NUOVA -> ROVIGO)\n  - TRENO 9400 (ROMA TERMINI -
- > VENEZIA S.LUCIA) (+1m) [Transito]\n  - TRENO 9400 (ROMA TERMINI -> VENEZ
- IA S.LUCIA) (+1m) [Transito]\n  - TRENO 8513 (BOLZANO -> ROMA TERMINI) [Tr
- ansito]\n  - REG 17017 (VENEZIA S.LUCIA -> ROVIGO)\nRitardo massimo rileva
- to: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
- ntinua per 9 treni: intervallo utile tra i passaggi (105s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ ) [Arrivo]\n  - TRENO 9405 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) (+6m) [Par
+ tenza]\n  - REG 91505 (VERONA PORTA NUOVA -> ROVIGO)\n  - TRENO 9400 (ROMA
+  TERMINI -> VENEZIA S.LUCIA) (+1m) [Transito]\n  - TRENO 9400 (ROMA TERMIN
+ I -> VENEZIA S.LUCIA) (+1m) [Transito]\n  - TRENO 8513 (BOLZANO -> ROMA TE
+ RMINI) [Transito]\n  - REG 17017 (VENEZIA S.LUCIA -> ROVIGO)\nRitardo mass
+ imo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 7 treni: intervallo utile tra i passaggi (104s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9466--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T081010Z
-DTEND:20261219T082126Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 09:10 - 09:21 (primo: TRENO 9466) (+1
+UID:train-9409--20261218-S05706@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T081057Z
+DTEND:20261219T082117Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 09:10 - 09:21 (primo: TRENO 9409) (+1
  4 min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 7 TRENI\nChiusura sbarre stimata: 09:10:10 - 09:21:26\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9466 (TRIESTE CENTRALE -> ROMA TERMINI) (+9m) 
- [Transito]\n  - TRENO 9409 (GORIZIA CENTRALE -> NAPOLI CENTRALE) (+14m) [T
- ransito]\n  - TRENO 9409 (GORIZIA CENTRALE -> NAPOLI CENTRALE) (+14m) [Tra
- nsito]\n  - TRENO 9404 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\n  - T
- RENO 8507 (BOLZANO -> ROMA TERMINI) [Transito]\n  - REG 17013 (VENEZIA S.L
- UCIA -> ROVIGO) (+1m) [Transito]\n  - REG 17013 (VENEZIA S.LUCIA -> ROVIGO
- ) (+1m) [Transito]\nRitardo massimo rilevato: 14 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Chiusura continua per 7 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+ A - 5 TRENI\nChiusura sbarre stimata: 09:10:57 - 09:21:17\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9409 (GORIZIA CENTRALE -> NAPOLI CENTRALE) (+1
+ 4m) [Transito]\n  - TRENO 9404 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito
+ ]\n  - TRENO 8507 (BOLZANO -> ROMA TERMINI) [Transito]\n  - REG 17013 (VEN
+ EZIA S.LUCIA -> ROVIGO) (+1m) [Transito]\n  - REG 17013 (VENEZIA S.LUCIA -
+ > ROVIGO) (+1m) [Transito]\nRitardo massimo rilevato: 14 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:14
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16971--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T082648Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T082647Z
 DTEND:20261219T083800Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:26 - 09:38 (primo: REG 16971) (+1 
  min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 09:26:48 - 09:38:00\nTreni coinvolti
+ A - 3 TRENI\nChiusura sbarre stimata: 09:26:47 - 09:38:00\nTreni coinvolti
   nella chiusura:\n  - REG 16971 (MANTOVA -> VENEZIA MESTRE) [Transito]\n  
  - REG 17013 (VENEZIA S.LUCIA -> ROVIGO) (+1m)\n  - REG 17013 (VENEZIA S.LU
  CIA -> ROVIGO) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima
@@ -346,8 +328,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3970--20261218-S05706@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T085630Z
 DTEND:20261219T090100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:56 - 10:01 (primo: REG 3970) (+5 m
@@ -369,182 +351,177 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3970--20261218-S05706@pl-tracker.local-dep
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T090430Z
 DTEND:20261219T091530Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 10:04 - 10:15 (primo: REG 3970) (+5 m
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:04 - 10:15 (primo: REG 3970) (+5 m
  in)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 6 TRENI\nChiusura sbarre stimata: 10:04:30 - 10:15:30\nTreni coinvolti
+ A - 4 TRENI\nChiusura sbarre stimata: 10:04:30 - 10:15:30\nTreni coinvolti
   nella chiusura:\n  - REG 3970 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+5m)
   [Partenza]\n  - REG 3970 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+5m) [Par
- tenza]\n  - TRENO 9411 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\n  - T
- RENO 8503 (BRESCIA -> ROMA TERMINI) [Transito]\n  - IC 584 (TRIESTE CENTRA
- LE -> ROMA TERMINI) (+1m) [Arrivo]\n  - IC 584 (TRIESTE CENTRALE -> ROMA T
- ERMINI) (+1m) [Arrivo]\nRitardo massimo rilevato: 5 min\nAffidabilità sti
- ma: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+ tenza]\n  - TRENO 9411 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\n  - I
+ C 584 (TRIESTE CENTRALE -> ROMA TERMINI) (+1m) [Arrivo]\nRitardo massimo r
+ ilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9406--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T091812Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T091828Z
 DTEND:20261219T093000Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 10:18 - 10:30 (primo: TRENO 9406) (+2
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 10:18 - 10:30 (primo: TRENO 9406) (+2
   min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 6 TRENI\nChiusura sbarre stimata: 10:18:12 - 10:30:00\nTreni coinvolti
+ A - 5 TRENI\nChiusura sbarre stimata: 10:18:28 - 10:30:00\nTreni coinvolti
   nella chiusura:\n  - TRENO 9406 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) (+1m
  ) [Transito]\n  - TRENO 9406 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) (+1m) [T
  ransito]\n  - IC 584 (TRIESTE CENTRALE -> ROMA TERMINI) (+1m) [Partenza]\n
-   - IC 584 (TRIESTE CENTRALE -> ROMA TERMINI) (+1m) [Partenza]\n  - REG 17
- 010 (ROVIGO -> VENEZIA S.LUCIA) (+2m)\n  - REG 17010 (ROVIGO -> VENEZIA S.
- LUCIA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Chiusura continua per 6 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
+   - TRENO 8503 (BRESCIA -> ROMA TERMINI) [Transito]\n  - REG 17010 (ROVIGO
+  -> VENEZIA S.LUCIA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3972--20261218-S05706@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T095600Z
 DTEND:20261219T100500Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:56 - 11:05 (primo: REG 3972) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:56 - 11:05 (primo: REG 3972) (+1 m
  in)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 10:56:00 - 11:05:00\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 10:56:00 - 11:05:00\nTreni coinvolti
   nella chiusura:\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m)
-  [Arrivo]\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Arriv
- o]\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Partenza]\n 
-  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Partenza]\nRitard
- o massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/eurist
- ica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+  [Arrivo]\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Parte
+ nza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3971--20261218-S05706@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T103430Z
 DTEND:20261219T103900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:34 - 11:39 (primo: REG 3971) (+1 m
- in)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 11:34:30 - 11:39:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m)
-  [Arrivo]\n  - REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m) [Arriv
- o]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normat
- iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 11:38 
+ (+1 min)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 11:34:30 - 11:39:00\nTreni coinvolti nella chiusura:\n  
+ - REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m) [Arrivo]\nRitardo m
+ assimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ : Rilevamento reale da circuito di binario (impegno itinerario ingresso st
+ azione)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9490--20261218-S05706@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T104300Z
 DTEND:20261219T105100Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 11:43 - 11:51 (primo: TRENO 9490) (+5
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:43 - 11:51 (primo: TRENO 9490) (+5
   min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 6 TRENI\nChiusura sbarre stimata: 11:43:00 - 11:51:00\nTreni coinvolti
+ A - 3 TRENI\nChiusura sbarre stimata: 11:43:00 - 11:51:00\nTreni coinvolti
   nella chiusura:\n  - TRENO 9490 (SALERNO -> VENEZIA S.LUCIA) (+5m) [Arriv
- o]\n  - TRENO 9490 (SALERNO -> VENEZIA S.LUCIA) (+5m) [Arrivo]\n  - REG 39
- 71 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m) [Partenza]\n  - REG 3971 (V
- ENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m) [Partenza]\n  - TRENO 9490 (SALE
- RNO -> VENEZIA S.LUCIA) (+5m) [Partenza]\n  - TRENO 9490 (SALERNO -> VENEZ
- IA S.LUCIA) (+5m) [Partenza]\nRitardo massimo rilevato: 5 min\nAffidabilit
- à stima: 99%\nNota normativa/euristica: Chiusura continua per 6 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ o]\n  - REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m) [Partenza]\n 
+  - TRENO 9490 (SALERNO -> VENEZIA S.LUCIA) (+5m) [Partenza]\nRitardo massi
+ mo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3994--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T105630Z
-DTEND:20261219T110100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:56 - 12:01 (primo: REG 3994)
+UID:train-3994--20261218-S05706@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T105600Z
+DTEND:20261219T110030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:56 - 12:00 (primo: REG 3994) (+7 m
+ in)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 11:56:30 - 12:01:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3994 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\n  - 
- REG 3994 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 
- -1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ A - 2 TRENI\nChiusura sbarre stimata: 11:56:00 - 12:00:30\nTreni coinvolti
+  nella chiusura:\n  - REG 3994 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+7m)
+  [Arrivo]\n  - REG 3994 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+7m) [Arriv
+ o]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 99%\nNota normat
+ iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-1
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9415--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T110746Z
-DTEND:20261219T111500Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:07 - 12:15 (primo: TRENO 9415)
+UID:train-3994--20261218-S05706@pl-tracker.local-dep
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T110630Z
+DTEND:20261219T111515Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 12:06 - 12:15 (primo: REG 3994) (+7 m
+ in)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 12:07:46 - 12:15:00\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9415 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transi
- to]\n  - TRENO 9414 (SALERNO -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 941
- 4 (SALERNO -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
- r 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ A - 5 TRENI\nChiusura sbarre stimata: 12:06:30 - 12:15:15\nTreni coinvolti
+  nella chiusura:\n  - REG 3994 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+7m)
+  [Partenza]\n  - REG 3994 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+7m) [Par
+ tenza]\n  - TRENO 9414 (SALERNO -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 
+ 9415 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\n  - TRENO 9415 (VENEZIA
+  S.LUCIA -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 7 min\nAff
+ idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 5 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3973--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T114230Z
 DTEND:20261219T114700Z
 SUMMARY:[FERMATA] REG 3973 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 12:46
@@ -562,76 +539,82 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3974--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
+UID:train-3974--20261218-S05706@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
 SEQUENCE:0
-DTSTART:20261219T115730Z
-DTEND:20261219T120200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:57 - 13:02 (primo: REG 3974)
+DTSTART:20261219T115600Z
+DTEND:20261219T120030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:56 - 13:00 (primo: REG 3974) (+6 m
+ in)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 12:57:30 - 13:02:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\n  - 
- REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ A - 2 TRENI\nChiusura sbarre stimata: 12:56:00 - 13:00:30\nTreni coinvolti
+  nella chiusura:\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+6m)
+  [Arrivo]\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+6m) [Arriv
+ o]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normat
+ iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17087--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T120518Z
-DTEND:20261219T121351Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 13:05 - 13:13 (primo: REG 17087)
+UID:train-3974--20261218-S05706@pl-tracker.local-dep
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T120530Z
+DTEND:20261219T122122Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 13:05 - 13:21 (primo: REG 3974) (+6 m
+ in)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 5 TRENI\nChiusura sbarre stimata: 13:05:18 - 13:13:51\nTreni coinvolti
-  nella chiusura:\n  - REG 17087 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\n  
- - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA CENTRALE) [Transito]\n
-   - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA CENTRALE) [Transito]
- \n  - TRENO 9416 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 9
- 416 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 5 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ A - 6 TRENI\nChiusura sbarre stimata: 13:05:30 - 13:21:22\nTreni coinvolti
+  nella chiusura:\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+6m)
+  [Partenza]\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+6m) [Par
+ tenza]\n  - REG 17087 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\n  - TRENO 94
+ 16 (ROMA TERMINI -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 8419 (VENEZIA S
+ .LUCIA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Transito]\n  - TRENO 8419 (V
+ ENEZIA S.LUCIA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Transito]\nRitardo m
+ assimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17087--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T122930Z
-DTEND:20261219T123400Z
-SUMMARY:[FERMATA] REG 17087 (VENEZIA S.LUCIA -> ROVIGO) ore 13:33
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 13:29:30 - 13:34:00\nTreni coinvolti nella chiusura:\n  
- - REG 17087 (VENEZIA S.LUCIA -> ROVIGO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
- oraria regolare
+DTEND:20261219T123744Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:29 - 13:37 (primo: REG 17087) (+9 
+ min)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 13:29:30 - 13:37:44\nTreni coinvolti
+  nella chiusura:\n  - REG 17087 (VENEZIA S.LUCIA -> ROVIGO)\n  - TRENO 851
+ 0 (ROMA TERMINI -> BOLZANO) (+9m) [Transito]\nRitardo massimo rilevato: 9 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9421--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T131130Z
 DTEND:20261219T131600Z
 SUMMARY:[FERMATA] TRENO 9421 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) ore 14:15
@@ -650,8 +633,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8816--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T135130Z
 DTEND:20261219T135600Z
 SUMMARY:[FERMATA] TRENO 8816 (LECCE -> VENEZIA S.LUCIA) ore 14:55
@@ -670,162 +653,148 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9425--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T140746Z
-DTEND:20261219T142029Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:07 - 15:20 (primo: TRENO 9425)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T140827Z
+DTEND:20261219T141357Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:08 - 15:13 (primo: TRENO 9425)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 15:07:46 - 15:20:29\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 15:08:27 - 15:13:57\nTreni coinvolti
   nella chiusura:\n  - TRENO 9425 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Tra
- nsito]\n  - TRENO 9425 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Transito]\n  
- - TRENO 8519 (BOLZANO -> ROMA TERMINI) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 3 treni: intervallo utile tra i passaggi (103s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ nsito]\n  - TRENO 9425 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Transito]\nRi
+ tardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-588--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T142615Z
-DTEND:20261219T143100Z
-SUMMARY:[FERMATA] IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) ore 15:30
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 15:26:15 - 15:31:00\nTreni coinvolti nella chiusura:\n  
- - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
- cia oraria regolare
-LOCATION:Passaggio a Livello / Stazione ROVIGO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9420--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T143930Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T143315Z
 DTEND:20261219T144500Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:39 - 15:45 (primo: TRENO 9420)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:33 - 15:45 (primo: IC 588) (+8 min
+ )
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 15:39:30 - 15:45:00\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9420 (NAPOLI CENTRALE -> VENEZIA S.LUCIA)\n  -
-  TRENO 8815 (VENEZIA S.LUCIA -> LECCE)\n  - TRENO 8815 (VENEZIA S.LUCIA ->
-  LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota n
- ormativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ A - 4 TRENI\nChiusura sbarre stimata: 15:33:15 - 15:45:00\nTreni coinvolti
+  nella chiusura:\n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) (+8m)\n  -
+  IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) (+8m)\n  - TRENO 9420 (NAPOLI C
+ ENTRALE -> VENEZIA S.LUCIA)\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE)\nRi
+ tardo massimo rilevato: 8 min\nAffidabilità stima: 90%\nNota normativa/eu
+ ristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-594--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T145747Z
-DTEND:20261219T150217Z
-SUMMARY:[TRANSITO VELOCE] IC 594 (TRIESTE CENTRALE -> ROMA TERMINI) ore 16:
- 01
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 15:57:47 - 16:02:17\nTreni coinvolti nella chius
- ura:\n  - IC 594 (TRIESTE CENTRALE -> ROMA TERMINI) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (51% tratta PADOVA -> MONSELICE\; pedale a
- nnuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione ROVIGO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9427--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T150746Z
-DTEND:20261219T151951Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:07 - 16:19 (primo: TRENO 9427)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T151059Z
+DTEND:20261219T152006Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:10 - 16:20 (primo: TRENO 9427) (+8
+  min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 16:07:46 - 16:19:51\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9427 (VENEZIA S.LUCIA -> SALERNO) [Transito]\n
-   - TRENO 9427 (VENEZIA S.LUCIA -> SALERNO) [Transito]\n  - TRENO 9422 (NA
- POLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 3 treni: intervallo utile tra i passaggi (64s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ A - 3 TRENI\nChiusura sbarre stimata: 16:10:59 - 16:20:06\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9427 (VENEZIA S.LUCIA -> SALERNO) (+8m) [Trans
+ ito]\n  - TRENO 9427 (VENEZIA S.LUCIA -> SALERNO) (+8m) [Transito]\n  - TR
+ ENO 9422 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo 
+ rilevato: 8 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-594--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
+UID:train-17006--20261218-S05706@pl-tracker.local
+DTSTAMP:20261219T154632Z
 SEQUENCE:0
-DTSTART:20261219T152415Z
+DTSTART:20261219T152430Z
 DTEND:20261219T152900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:24 - 16:29 (primo: IC 594)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:24 - 16:29 (primo: REG 17006) (+1 
+ min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 16:24:15 - 16:29:00\nTreni coinvolti
-  nella chiusura:\n  - IC 594 (TRIESTE CENTRALE -> ROMA TERMINI)\n  - IC 59
- 4 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+ A - 3 TRENI\nChiusura sbarre stimata: 16:24:30 - 16:29:00\nTreni coinvolti
+  nella chiusura:\n  - REG 17006 (ROVIGO -> VENEZIA S.LUCIA) (+1m)\n  - REG
+  17006 (ROVIGO -> VENEZIA S.LUCIA) (+1m)\n  - IC 594 (TRIESTE CENTRALE -> 
+ ROMA TERMINI)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\n
+ Nota normativa/euristica: Chiusura continua per 3 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3981--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T154230Z
-DTEND:20261219T154700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:42 - 16:47 (primo: REG 3981)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 16:42:30 - 16:47:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\n  - 
- REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROVIGO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3981--20261218-S05706@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T153530Z
+DTEND:20261219T154000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:35 - 16:40 (primo: REG 3981) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 16:35:30 - 16:40:00\nTreni coinvolti
+  nella chiusura:\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m)
+  [Arrivo]\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m) [Arriv
+ o]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normat
+ iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROVIGO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3981--20261218-S05706@pl-tracker.local-dep
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T154500Z
+DTEND:20261219T154930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:45 - 16:49 (primo: REG 3981) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 16:45:00 - 16:49:30\nTreni coinvolti
+  nella chiusura:\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m)
+  [Partenza]\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+1m) [Par
+ tenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROVIGO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3984--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T155730Z
 DTEND:20261219T160200Z
 SUMMARY:[FERMATA] REG 3984 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 17:01
@@ -844,161 +813,171 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16235--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T160446Z
-DTEND:20261219T162200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:04 - 17:22 (primo: REG 16235)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T160422Z
+DTEND:20261219T162030Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:04 - 17:20 (primo: REG 16235)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 17:04:46 - 17:22:00\nTreni coinvolti
+ A - 3 TRENI\nChiusura sbarre stimata: 17:04:22 - 17:20:30\nTreni coinvolti
   nella chiusura:\n  - REG 16235 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\n  
  - TRENO 9431 (VENEZIA S.LUCIA -> NAPOLI CENTRALE)\n  - TRENO 8525 (BOLZANO
-  -> NAPOLI CENTRALE) [Transito]\n  - REG 3983 (VENEZIA S.LUCIA -> BOLOGNA 
- CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima
- : 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo
-  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
- le (120s)
+  -> NAPOLI CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16235--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T163230Z
-DTEND:20261219T163700Z
-SUMMARY:[FERMATA] REG 16235 (VENEZIA S.LUCIA -> ROVIGO) ore 17:36
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 17:32:30 - 17:37:00\nTreni coinvolti nella chiusura:\n  
- - REG 16235 (VENEZIA S.LUCIA -> ROVIGO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
- oraria regolare
+DTEND:20261219T164700Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:32 - 17:47 (primo: REG 16235)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 4 TRENI\nChiusura sbarre stimata: 17:32:30 - 17:47:00\nTreni coinvolti
+  nella chiusura:\n  - REG 16235 (VENEZIA S.LUCIA -> ROVIGO)\n  - TRENO 942
+ 4 (ROMA TERMINI -> VENEZIA S.LUCIA)\n  - TRENO 9424 (ROMA TERMINI -> VENEZ
+ IA S.LUCIA)\n  - REG 3983 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Chiusura continua per 4 treni: intervallo utile tra i passaggi (30s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9424--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T163930Z
-DTEND:20261219T164700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:39 - 17:47 (primo: TRENO 9424)
+UID:train-9426--20261218-S05706@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T171436Z
+DTEND:20261219T172517Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:14 - 18:25 (primo: TRENO 9426)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 17:39:30 - 17:47:00\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9424 (ROMA TERMINI -> VENEZIA S.LUCIA)\n  - RE
- G 3983 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\n  - REG 3983 (VENEZIA S.LUCI
- A -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
- ma: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+ A - 4 TRENI\nChiusura sbarre stimata: 18:14:36 - 18:25:17\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9426 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Tra
+ nsito]\n  - TRENO 8527 (BRESCIA -> ROMA TERMINI) [Transito]\n  - REG 91523
+  (VERONA PORTA NUOVA -> ROVIGO) [Transito]\n  - REG 91523 (VERONA PORTA NU
+ OVA -> ROVIGO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17021--20261218-S05706@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T180453Z
+DTEND:20261219T182500Z
+SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 19:04 - 19:25 (primo: REG 17021)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 9 TRENI\nChiusura sbarre stimata: 19:04:53 - 19:25:00\nTreni coinvolti
+  nella chiusura:\n  - REG 17021 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\n  
+ - REG 17021 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\n  - TRENO 9435 (VENEZI
+ A S.LUCIA -> NAPOLI CENTRALE) [Transito]\n  - TRENO 9435 (VENEZIA S.LUCIA 
+ -> NAPOLI CENTRALE) [Transito]\n  - TRENO 9480 (ROMA TERMINI -> TRIESTE CE
+ NTRALE) [Transito]\n  - TRENO 9428 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [T
+ ransito]\n  - TRENO 8529 (BOLZANO -> ROMA TERMINI) [Transito]\n  - REG 915
+ 23 (VERONA PORTA NUOVA -> ROVIGO)\n  - REG 91523 (VERONA PORTA NUOVA -> RO
+ VIGO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Chiusura continua per 9 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROVIGO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17021--20261218-S05706@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T182930Z
+DTEND:20261219T183400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:29 - 19:34 (primo: REG 17021)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 19:29:30 - 19:34:00\nTreni coinvolti
+  nella chiusura:\n  - REG 17021 (VENEZIA S.LUCIA -> ROVIGO)\n  - REG 17021
+  (VENEZIA S.LUCIA -> ROVIGO)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROVIGO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9426--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T171421Z
-DTEND:20261219T172052Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:14 - 18:20 (primo: TRENO 9426)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 18:14:21 - 18:20:52\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9426 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Tra
- nsito]\n  - TRENO 8527 (BRESCIA -> ROMA TERMINI) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROVIGO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9435--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T180746Z
-DTEND:20261219T181951Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:07 - 19:19 (primo: TRENO 9435)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 19:07:46 - 19:19:51\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9435 (VENEZIA S.LUCIA -> NAPOLI CENTRALE) [Tra
- nsito]\n  - TRENO 9428 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (6
- 4s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROVIGO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3990--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T185730Z
 DTEND:20261219T190200Z
-SUMMARY:[FERMATA] REG 3990 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 20:01
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 19:57:30 - 20:02:00\nTreni coinvolti nella chiusura:\n  
- - REG 3990 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:57 - 20:02 (primo: REG 3990)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 19:57:30 - 20:02:00\nTreni coinvolti
+  nella chiusura:\n  - REG 3990 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\n  - 
+ REG 3990 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9437--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T190746Z
-DTEND:20261219T191316Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMINI) ore 
- 20:12
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 20:07:46 - 20:13:16\nTreni coinvolti nella chius
- ura:\n  - TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (55% tratta PADOVA -> FERRARA\; pedale 
- annuncio fisso Vmax)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T190734Z
+DTEND:20261219T191304Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:07 - 20:13 (primo: TRENO 9437)
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 20:07:34 - 20:13:04\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transi
+ to]\n  - TRENO 9437 (VENEZIA S.LUCIA -> ROMA TERMINI) [Transito]\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9430--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T193930Z
 DTEND:20261219T194400Z
 SUMMARY:[FERMATA] TRENO 9430 (NAPOLI CENTRALE -> GORIZIA CENTRALE) ore 20:4
@@ -1017,31 +996,33 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8828--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T200230Z
-DTEND:20261219T200731Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:02 - 21:07 (primo: TRENO 8828)
+UID:train-17015--20261218-S05706@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T200149Z
+DTEND:20261219T201200Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:01 - 21:12 (primo: REG 17015) (+5 
+ min)
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:02:30 - 21:07:31\nTreni coinvolti
-  nella chiusura:\n  - TRENO 8828 (LECCE -> VENEZIA S.LUCIA)\n  - REG 17015
-  (VENEZIA S.LUCIA -> ROVIGO) [Transito]\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+ A - 3 TRENI\nChiusura sbarre stimata: 21:01:49 - 21:12:00\nTreni coinvolti
+  nella chiusura:\n  - REG 17015 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\n  
+ - TRENO 8828 (LECCE -> VENEZIA S.LUCIA) (+5m)\n  - TRENO 8828 (LECCE -> VE
+ NEZIA S.LUCIA) (+5m)\nRitardo massimo rilevato: 5 min\nAffidabilità stima
+ : 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo
+  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
+ le (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17015--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T202430Z
 DTEND:20261219T202900Z
 SUMMARY:[FERMATA] REG 17015 (VENEZIA S.LUCIA -> ROVIGO) ore 21:28
@@ -1060,17 +1041,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9432--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T203629Z
-DTEND:20261219T204159Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T203646Z
+DTEND:20261219T204216Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9432 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) o
- re 21:40
+ re 21:41
 DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 21:36:29 - 21:41:59\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 21:36:46 - 21:42:16\nTreni coinvolti nella chius
  ura:\n  - TRENO 9432 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRita
  rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Transito stimato senza fermata (71% tratta BOLOGNA C.LE/AV -> FERRA
+ stica: Transito stimato senza fermata (72% tratta BOLOGNA C.LE/AV -> FERRA
  RA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
@@ -1082,52 +1063,50 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3992--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T205730Z
 DTEND:20261219T210200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:57 - 22:02 (primo: REG 3992)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:57:30 - 22:02:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\n  - 
- REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 22:01
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 21:57:30 - 22:02:00\nTreni coinvolti nella chiusura:\n  
+ - REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9434--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T211421Z
-DTEND:20261219T211951Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:14 - 22:19 (primo: TRENO 9434)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 22:14:21 - 22:19:51\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9434 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Tra
- nsito]\n  - TRENO 9434 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T211436Z
+DTEND:20261219T212006Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9434 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) o
+ re 22:18
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 22:14:36 - 22:20:06\nTreni coinvolti nella chius
+ ura:\n  - TRENO 9434 (NAPOLI CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (72% tratta BOLOGNA C.LE/AV -> FERRA
+ RA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3993--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T214030Z
 DTEND:20261219T214500Z
 SUMMARY:[FERMATA] REG 3993 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 22:44
@@ -1146,44 +1125,40 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-770--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T215815Z
 DTEND:20261219T220300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:58 - 23:03 (primo: ICN 770)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 22:58:15 - 23:03:00\nTreni coinvolti
-  nella chiusura:\n  - ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI)\n  - ICN 
- 770 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[FERMATA] ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI) ore 23:02
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 22:58:15 - 23:03:00\nTreni coinvolti nella chiusura:\n  
+ - ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-774--20261218-S05706@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261220T041015Z
 DTEND:20261220T041500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:10 - 05:15 (primo: ICN 774)
-DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 05:10:15 - 05:15:00\nTreni coinvolti
-  nella chiusura:\n  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE)\n  - ICN 
- 774 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[FERMATA] ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) ore 05:14
+DESCRIPTION:Stazione/PL: ROVIGO (S05706)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 05:10:15 - 05:15:00\nTreni coinvolti nella chiusura:\n  
+ - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROVIGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN

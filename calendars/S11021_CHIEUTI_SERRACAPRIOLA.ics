@@ -9,46 +9,73 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:17eda467b71983e1cd5afadc34b44cf8306a5fe86668bfb2d080c694b83a
- 0a17
+X-CONTENT-HASH:2b9691fa8a556b1c7925620d95fba9575ea24a45bde6a2d94f4be4b8b7fc
+ dbea
 BEGIN:VEVENT
-UID:train-603--20261216-S11021@pl-tracker.local
-DTSTAMP:20261217T202858Z
-SEQUENCE:2
-DTSTART:20261217T120915Z
-DTEND:20261217T121400Z
-SUMMARY:[FERMATA] IC 603 (MILANO CENTRALE -> LECCE) ore 13:13 (+8 min)
-DESCRIPTION:Stazione/PL: CHIEUTI SERRACAPRIOLA (S11021)\nRegime chiusura: F
- ERMATA\nChiusura sbarre stimata: 13:09:15 - 13:14:00\nTreni coinvolti nell
- a chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) (+8m)\nRitardo massimo 
- rilevato: 8 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
- sione con ritardo propagato (+8 min)
+UID:train-610--20261218-S11021@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T104540Z
+DTEND:20261219T105010Z
+SUMMARY:[TRANSITO VELOCE] IC 610 (LECCE -> BOLZANO) ore 11:49
+DESCRIPTION:Stazione/PL: CHIEUTI SERRACAPRIOLA (S11021)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 11:45:40 - 11:50:10\nTreni coinvo
+ lti nella chiusura:\n  - IC 610 (LECCE -> BOLZANO) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (64% tratta S.SEVERO -> TERMOLI\; pedale an
+ nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIEUTI SERRACAPRIOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:8
-X-PL-CONFIDENCE:0.90
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-605--20261216-S11021@pl-tracker.local
-DTSTAMP:20261217T202858Z
-SEQUENCE:2
-DTSTART:20261217T140515Z
-DTEND:20261217T141000Z
-SUMMARY:[FERMATA] IC 605 (MILANO CENTRALE -> LECCE) ore 15:09 (+4 min)
-DESCRIPTION:Stazione/PL: CHIEUTI SERRACAPRIOLA (S11021)\nRegime chiusura: F
- ERMATA\nChiusura sbarre stimata: 15:05:15 - 15:10:00\nTreni coinvolti nell
- a chiusura:\n  - IC 605 (MILANO CENTRALE -> LECCE) (+4m)\nRitardo massimo 
- rilevato: 4 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
- sione con ritardo propagato (+4 min)
+UID:train-612--20261218-S11021@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T124115Z
+DTEND:20261219T124600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:41 - 13:46 (primo: IC 612) (+4 min
+ )
+DESCRIPTION:Stazione/PL: CHIEUTI SERRACAPRIOLA (S11021)\nRegime chiusura: C
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:41:15 - 13:46:00\n
+ Treni coinvolti nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) (+4
+ m) [Arrivo]\n  - IC 612 (LECCE -> MILANO CENTRALE) (+4m) [Arrivo]\nRitardo
+  massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CHIEUTI SERRACAPRIOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-612--20261218-S11021@pl-tracker.local-dep
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T124845Z
+DTEND:20261219T125330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:48 - 13:53 (primo: IC 612) (+4 min
+ )
+DESCRIPTION:Stazione/PL: CHIEUTI SERRACAPRIOLA (S11021)\nRegime chiusura: C
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:48:45 - 13:53:30\n
+ Treni coinvolti nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) (+4
+ m) [Partenza]\n  - IC 612 (LECCE -> MILANO CENTRALE) (+4m) [Partenza]\nRit
+ ardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIEUTI SERRACAPRIOLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 END:VCALENDAR

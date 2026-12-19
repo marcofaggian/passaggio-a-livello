@@ -9,53 +9,35 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:234286c5457d7926623376c7ab817975a2ed4cb7f21b31674965fd775081
- 1347
+X-CONTENT-HASH:ef90d94c24dc27091be21a30cce044913f137c0d1d826cbcd7c7010ebc1f
+ 63d9
 BEGIN:VEVENT
 UID:train-10809--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T042048Z
-DTEND:20261219T042618Z
-SUMMARY:[TRANSITO VELOCE] REG 10809 (PIADENA -> PARMA) ore 05:25 (+1 min)
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 05:20:48 - 05:26:18\nTreni coinvolti nella chiu
- sura:\n  - REG 10809 (PIADENA -> PARMA) (+1m) [Transito]\nRitardo massimo 
- rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (84% tratta PIADENA -> S.GIOVANNI IN CROCE\; ped
- ale annuncio fisso Vmax)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T044555Z
+DTEND:20261219T045500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:45 - 05:55 (primo: REG 10809) (+4 
+ min)
+DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 05:45:55 - 05:55:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 10809 (PIADENA -> PARMA) (+1m) [Transito]\n  - 
+ REG 10809 (PIADENA -> PARMA) (+4m)\nRitardo massimo rilevato: 4 min\nAffid
+ abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COLORNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:1
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10809--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T044900Z
-DTEND:20261219T045500Z
-SUMMARY:[FERMATA] REG 10809 (PIADENA -> PARMA) ore 05:54 (+4 min)
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 05:49:00 - 05:55:00\nTreni coinvolti nella chiusura:\n 
-  - REG 10809 (PIADENA -> PARMA) (+4m)\nRitardo massimo rilevato: 4 min\nAf
- fidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale da cir
- cuito di binario
-LOCATION:Passaggio a Livello / Stazione COLORNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.99
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-10814--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T052630Z
 DTEND:20261219T053100Z
 SUMMARY:[FERMATA] REG 10814 (PARMA -> BRESCIA) ore 06:30 (+2 min)
@@ -74,54 +56,32 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10813--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T055903Z
-DTEND:20261219T060746Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:59 - 07:07 (primo: REG 10813) (+1 
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T061600Z
+DTEND:20261219T063230Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:16 - 07:32 (primo: REG 10813) (+3 
  min)
 DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 06:59:03 - 07:07:46\nTreni coinvolt
+ UA - 4 TRENI\nChiusura sbarre stimata: 07:16:00 - 07:32:30\nTreni coinvolt
  i nella chiusura:\n  - REG 10813 (BRESCIA -> PARMA) (+1m) [Transito]\n  - 
- REG 2153 (MILANO CENTRALE -> PIADENA) [Transito]\nRitardo massimo rilevato
- : 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ REG 10813 (BRESCIA -> PARMA) (+1m)\n  - REG 10816 (PARMA -> BRESCIA) (+3m)
+ \n  - REG 10816 (PARMA -> BRESCIA) (+3m)\nRitardo massimo rilevato: 3 min\
+ nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
+  4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COLORNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10813--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T062230Z
-DTEND:20261219T063230Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:22 - 07:32 (primo: REG 10813) (+3 
- min)
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 07:22:30 - 07:32:30\nTreni coinvolt
- i nella chiusura:\n  - REG 10813 (BRESCIA -> PARMA) (+1m)\n  - REG 10816 (
- PARMA -> BRESCIA) (+3m)\n  - REG 10816 (PARMA -> BRESCIA) (+3m)\nRitardo m
- assimo rilevato: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione COLORNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-10818--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T072430Z
 DTEND:20261219T072900Z
 SUMMARY:[FERMATA] REG 10818 (PARMA -> BRESCIA) ore 08:28
@@ -140,125 +100,55 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10821--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T100218Z
-DTEND:20261219T100748Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:02 - 11:07 (primo: REG 10821) (+1 
- min)
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 11:02:18 - 11:07:48\nTreni coinvolt
- i nella chiusura:\n  - REG 10821 (BRESCIA -> PARMA) (+1m) [Transito]\n  - 
- REG 10821 (BRESCIA -> PARMA) (+1m) [Transito]\nRitardo massimo rilevato: 1
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione COLORNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10821--20261218-S01852@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T102030Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T101604Z
 DTEND:20261219T103330Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:20 - 11:33 (primo: REG 10821) (+7 
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:16 - 11:33 (primo: REG 10821) (+7 
  min)
 DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 5 TRENI\nChiusura sbarre stimata: 11:20:30 - 11:33:30\nTreni coinvolt
- i nella chiusura:\n  - REG 10821 (BRESCIA -> PARMA) (+7m) [Arrivo]\n  - RE
- G 10821 (BRESCIA -> PARMA) (+7m) [Arrivo]\n  - REG 10824 (PARMA -> BRESCIA
- )\n  - REG 10821 (BRESCIA -> PARMA) (+7m) [Partenza]\n  - REG 10821 (BRESC
- IA -> PARMA) (+7m) [Partenza]\nRitardo massimo rilevato: 7 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 5 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione COLORNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:7
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10823--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T110018Z
-DTEND:20261219T110548Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:00 - 12:05 (primo: REG 10823) (+2 
- min)
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:00:18 - 12:05:48\nTreni coinvolt
- i nella chiusura:\n  - REG 10823 (BRESCIA -> PARMA) (+2m) [Transito]\n  - 
- REG 10823 (BRESCIA -> PARMA) (+2m) [Transito]\nRitardo massimo rilevato: 2
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione COLORNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10823--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T112330Z
-DTEND:20261219T112900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:23 - 12:29 (primo: REG 10823) (+2 
- min)
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 12:23:30 - 12:29:00\nTreni coinvolt
- i nella chiusura:\n  - REG 10823 (BRESCIA -> PARMA) (+2m)\n  - REG 10823 (
- BRESCIA -> PARMA) (+2m)\n  - REG 10826 (PARMA -> BRESCIA)\n  - REG 10826 (
- PARMA -> BRESCIA)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ UA - 4 TRENI\nChiusura sbarre stimata: 11:16:04 - 11:33:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 10821 (BRESCIA -> PARMA) (+1m) [Transito]\n  - 
+ REG 10821 (BRESCIA -> PARMA) (+7m) [Arrivo]\n  - REG 10824 (PARMA -> BRESC
+ IA)\n  - REG 10821 (BRESCIA -> PARMA) (+7m) [Partenza]\nRitardo massimo ri
+ levato: 7 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
+ a continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COLORNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2167--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T125716Z
-DTEND:20261219T130246Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:57 - 14:02 (primo: REG 2167)
+UID:train-10823--20261218-S01852@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T111700Z
+DTEND:20261219T112900Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:17 - 12:29 (primo: REG 10823) (+2 
+ min)
 DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:57:16 - 14:02:46\nTreni coinvolt
- i nella chiusura:\n  - REG 2167 (MILANO CENTRALE -> CREMONA) [Transito]\n 
-  - REG 2167 (MILANO CENTRALE -> CREMONA) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ UA - 3 TRENI\nChiusura sbarre stimata: 12:17:00 - 12:29:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 10823 (BRESCIA -> PARMA) (+2m) [Transito]\n  - 
+ REG 10823 (BRESCIA -> PARMA) (+2m)\n  - REG 10826 (PARMA -> BRESCIA)\nRita
+ rdo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COLORNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10834--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T152430Z
 DTEND:20261219T152900Z
 SUMMARY:[FERMATA] REG 10834 (PARMA -> BRESCIA) ore 16:28
@@ -276,86 +166,43 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2173--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T160216Z
-DTEND:20261219T160746Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:02 - 17:07 (primo: REG 2173)
+UID:train-10836--20261218-S01852@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T163603Z
+DTEND:20261219T164133Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:41 (primo: REG 10836)
 DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:02:16 - 17:07:46\nTreni coinvolt
- i nella chiusura:\n  - REG 2173 (MILANO CENTRALE -> PIADENA) [Transito]\n 
-  - REG 2173 (MILANO CENTRALE -> PIADENA) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:36:03 - 17:41:33\nTreni coinvolt
+ i nella chiusura:\n  - REG 10836 (PARMA -> BRESCIA) [Transito]\n  - REG 10
+ 836 (PARMA -> BRESCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COLORNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2175--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T165716Z
-DTEND:20261219T170246Z
-SUMMARY:[TRANSITO VELOCE] REG 2175 (MILANO CENTRALE -> PIADENA) ore 18:01
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 17:57:16 - 18:02:46\nTreni coinvolti nella chiu
- sura:\n  - REG 2175 (MILANO CENTRALE -> PIADENA) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (50% tratta CODOGNO -> PONTE D'ADDA\; pedale 
- annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione COLORNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2181--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T200216Z
-DTEND:20261219T200746Z
-SUMMARY:[TRANSITO VELOCE] REG 2181 (MILANO CENTRALE -> PIADENA) ore 21:06
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 21:02:16 - 21:07:46\nTreni coinvolti nella chiu
- sura:\n  - REG 2181 (MILANO CENTRALE -> PIADENA) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (50% tratta CODOGNO -> PONTE D'ADDA\; pedale 
- annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione COLORNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10844--20261218-S01852@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T202430Z
 DTEND:20261219T202900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:24 - 21:29 (primo: REG 10844)
-DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:24:30 - 21:29:00\nTreni coinvolt
- i nella chiusura:\n  - REG 10844 (PARMA -> PIADENA)\n  - REG 10844 (PARMA 
- -> PIADENA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 10844 (PARMA -> PIADENA) ore 21:28
+DESCRIPTION:Stazione/PL: COLORNO (S01852)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 21:24:30 - 21:29:00\nTreni coinvolti nella chiusura:\n 
+  - REG 10844 (PARMA -> PIADENA)\nRitardo massimo rilevato: 0 min\nAffidabi
+ lità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria r
+ egolare
 LOCATION:Passaggio a Livello / Stazione COLORNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

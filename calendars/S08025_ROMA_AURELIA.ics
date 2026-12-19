@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:f8eeff746c493d3775e3990347be9c0b017a98baaf78f151c890ad7d94e5
- 39cf
+X-CONTENT-HASH:f83173b1d756f5f7e47ed47a7dc2009e1068182abc33ff852912727cc346
+ a518
 BEGIN:VEVENT
 UID:train-12500--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T060330Z
 DTEND:20261219T060800Z
 SUMMARY:[FERMATA] REG 12500 (ROMA TERMINI -> CIVITAVECCHIA) ore 07:07
@@ -33,28 +33,52 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12502--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T063330Z
-DTEND:20261219T063800Z
-SUMMARY:[FERMATA] REG 12502 (ROMA TERMINI -> CIVITAVECCHIA) ore 07:37
-DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: FERMATA\nC
- hiusura sbarre stimata: 07:33:30 - 07:38:00\nTreni coinvolti nella chiusur
- a:\n  - REG 12502 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
- a traccia oraria regolare
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T063730Z
+DTEND:20261219T064400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:37 - 07:44 (primo: REG 12502) (+5 
+ min)
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:37:30 - 07:44:00\nTreni coi
+ nvolti nella chiusura:\n  - REG 12502 (ROMA TERMINI -> CIVITAVECCHIA) (+5m
+ )\n  - REG 12502 (ROMA TERMINI -> CIVITAVECCHIA) (+5m)\nRitardo massimo ri
+ levato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
+ a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4505--20261218-S08025@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T071452Z
+DTEND:20261219T072022Z
+SUMMARY:[TRANSITO VELOCE] REG 4505 (GROSSETO -> ROMA TERMINI) ore 08:19
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: TRANSITO V
+ ELOCE\nChiusura sbarre stimata: 08:14:52 - 08:20:22\nTreni coinvolti nella
+  chiusura:\n  - REG 4505 (GROSSETO -> ROMA TERMINI) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (62% tratta MACCARESE-FREGENE -> ROMA S.PI
+ ETRO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12506--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T073430Z
 DTEND:20261219T074130Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:34 - 08:41 (primo: REG 12506) (+2 
@@ -76,77 +100,74 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12514--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T100530Z
 DTEND:20261219T101300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:05 - 11:13 (primo: REG 12514) (+4 
- min)
-DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:05:30 - 11:13:00\nTreni coi
- nvolti nella chiusura:\n  - REG 12514 (ROMA TERMINI -> CIVITAVECCHIA) (+4m
- )\n  - REG 12514 (ROMA TERMINI -> CIVITAVECCHIA) (+4m)\nRitardo massimo ri
- levato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12514 (ROMA TERMINI -> CIVITAVECCHIA) ore 11:12 (+4 m
+ in)
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: FERMATA\nC
+ hiusura sbarre stimata: 11:05:30 - 11:13:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 12514 (ROMA TERMINI -> CIVITAVECCHIA) (+4m)\nRitardo massimo r
+ ilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rileva
+ mento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12537--20261218-S08025@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T104130Z
 DTEND:20261219T104600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:41 - 11:46 (primo: REG 12537) (+13
-  min)
-DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:41:30 - 11:46:00\nTreni coi
- nvolti nella chiusura:\n  - REG 12537 (CIVITAVECCHIA -> ROMA TERMINI) (+13
- m) [Arrivo]\n  - REG 12537 (CIVITAVECCHIA -> ROMA TERMINI) (+13m) [Arrivo]
- \nRitardo massimo rilevato: 13 min\nAffidabilità stima: 99%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12537 (CIVITAVECCHIA -> ROMA TERMINI) ore 11:45 (+13 
+ min)
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: FERMATA\nC
+ hiusura sbarre stimata: 11:41:30 - 11:46:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 12537 (CIVITAVECCHIA -> ROMA TERMINI) (+13m) [Arrivo]\nRitardo
+  massimo rilevato: 13 min\nAffidabilità stima: 99%\nNota normativa/eurist
+ ica: Rilevamento reale da circuito di binario (impegno itinerario ingresso
+  stazione)
 LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:13
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12537--20261218-S08025@pl-tracker.local-dep
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T105000Z
-DTEND:20261219T105430Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 11:54 (primo: REG 12537) (+13
+DTEND:20261219T105722Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 11:57 (primo: REG 12537) (+36
   min)
 DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:50:00 - 11:54:30\nTreni coi
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:50:00 - 11:57:22\nTreni coi
  nvolti nella chiusura:\n  - REG 12537 (CIVITAVECCHIA -> ROMA TERMINI) (+13
- m) [Partenza]\n  - REG 12537 (CIVITAVECCHIA -> ROMA TERMINI) (+13m) [Parte
- nza]\nRitardo massimo rilevato: 13 min\nAffidabilità stima: 99%\nNota nor
- mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ m) [Partenza]\n  - REG 4129 (PISA CENTRALE -> ROMA TERMINI) (+36m) [Transi
+ to]\nRitardo massimo rilevato: 36 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:13
-X-PL-CONFIDENCE:0.99
+X-PL-DELAY-MIN:36
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12560--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T110430Z
 DTEND:20261219T110900Z
 SUMMARY:[FERMATA] REG 12560 (ROMA TERMINI -> CIVITAVECCHIA) ore 12:08
@@ -165,52 +186,49 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4500--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T123122Z
-DTEND:20261219T123652Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:31 - 13:36 (primo: REG 4500)
-DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:31:22 - 13:36:52\nTreni coi
- nvolti nella chiusura:\n  - REG 4500 (ROMA TERMINI -> GROSSETO) [Transito]
- \n  - REG 4500 (ROMA TERMINI -> GROSSETO) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T123124Z
+DTEND:20261219T123654Z
+SUMMARY:[TRANSITO VELOCE] REG 4500 (ROMA TERMINI -> GROSSETO) ore 13:35
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: TRANSITO V
+ ELOCE\nChiusura sbarre stimata: 13:31:24 - 13:36:54\nTreni coinvolti nella
+  chiusura:\n  - REG 4500 (ROMA TERMINI -> GROSSETO) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (39% tratta ROMA S.PIETRO -> MACCARESE-FRE
+ GENE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12530--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T150330Z
 DTEND:20261219T150800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:03 - 16:08 (primo: REG 12530)
-DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:03:30 - 16:08:00\nTreni coi
- nvolti nella chiusura:\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA)\n  -
-  REG 12530 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12530 (ROMA TERMINI -> CIVITAVECCHIA) ore 16:07
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: FERMATA\nC
+ hiusura sbarre stimata: 16:03:30 - 16:08:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 12530 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12534--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T160330Z
 DTEND:20261219T160800Z
 SUMMARY:[FERMATA] REG 12534 (ROMA TERMINI -> CIVITAVECCHIA) ore 17:07
@@ -229,30 +247,29 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4502--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T163122Z
-DTEND:20261219T163652Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:31 - 17:36 (primo: REG 4502)
-DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:31:22 - 17:36:52\nTreni coi
- nvolti nella chiusura:\n  - REG 4502 (ROMA TERMINI -> GROSSETO) [Transito]
- \n  - REG 4502 (ROMA TERMINI -> GROSSETO) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T163124Z
+DTEND:20261219T163654Z
+SUMMARY:[TRANSITO VELOCE] REG 4502 (ROMA TERMINI -> GROSSETO) ore 17:35
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: TRANSITO V
+ ELOCE\nChiusura sbarre stimata: 17:31:24 - 17:36:54\nTreni coinvolti nella
+  chiusura:\n  - REG 4502 (ROMA TERMINI -> GROSSETO) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (39% tratta ROMA S.PIETRO -> MACCARESE-FRE
+ GENE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4504--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T183330Z
 DTEND:20261219T183800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:33 - 19:38 (primo: REG 4504)
@@ -273,14 +290,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4140--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T193059Z
-DTEND:20261219T193629Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T193101Z
+DTEND:20261219T193631Z
 SUMMARY:[TRANSITO VELOCE] REG 4140 (ROMA TERMINI -> PISA CENTRALE) ore 20:3
  5
 DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: TRANSITO V
- ELOCE\nChiusura sbarre stimata: 20:30:59 - 20:36:29\nTreni coinvolti nella
+ ELOCE\nChiusura sbarre stimata: 20:31:01 - 20:36:31\nTreni coinvolti nella
   chiusura:\n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
  tica: Transito stimato senza fermata (39% tratta ROMA S.PIETRO -> MACCARES
@@ -295,15 +312,56 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12550--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T200330Z
 DTEND:20261219T200800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:03 - 21:08 (primo: REG 12550)
+SUMMARY:[FERMATA] REG 12550 (ROMA TERMINI -> CIVITAVECCHIA) ore 21:07
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: FERMATA\nC
+ hiusura sbarre stimata: 21:03:30 - 21:08:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 12550 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4506--20261218-S08025@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T203124Z
+DTEND:20261219T203654Z
+SUMMARY:[TRANSITO VELOCE] REG 4506 (ROMA TERMINI -> GROSSETO) ore 21:35
+DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: TRANSITO V
+ ELOCE\nChiusura sbarre stimata: 21:31:24 - 21:36:54\nTreni coinvolti nella
+  chiusura:\n  - REG 4506 (ROMA TERMINI -> GROSSETO) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (39% tratta ROMA S.PIETRO -> MACCARESE-FRE
+ GENE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12668--20261218-S08025@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T213430Z
+DTEND:20261219T213900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:34 - 22:39 (primo: REG 12668)
 DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:03:30 - 21:08:00\nTreni coi
- nvolti nella chiusura:\n  - REG 12550 (ROMA TERMINI -> CIVITAVECCHIA)\n  -
-  REG 12550 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato: 0 mi
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:34:30 - 22:39:00\nTreni coi
+ nvolti nella chiusura:\n  - REG 12668 (ROMA TERMINI -> CIVITAVECCHIA)\n  -
+  REG 12668 (ROMA TERMINI -> CIVITAVECCHIA)\nRitardo massimo rilevato: 0 mi
  n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
  er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
  ima di sgombero stradale (120s)
@@ -313,28 +371,6 @@ TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4506--20261218-S08025@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T203122Z
-DTEND:20261219T203652Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:31 - 21:36 (primo: REG 4506)
-DESCRIPTION:Stazione/PL: ROMA AURELIA (S08025)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:31:22 - 21:36:52\nTreni coi
- nvolti nella chiusura:\n  - REG 4506 (ROMA TERMINI -> GROSSETO) [Transito]
- \n  - REG 4506 (ROMA TERMINI -> GROSSETO) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROMA AURELIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

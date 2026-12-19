@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:c6542c80c2b64c86ef4abdf53695fb411d3126f844c498a28f20afbea05b
- eb4f
+X-CONTENT-HASH:fd863163b9119ea864773ffdd44db0ad836e2201122ca184aa17ad8ba386
+ feff
 BEGIN:VEVENT
 UID:train-16325--20261218-S02433@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T044230Z
 DTEND:20261219T045100Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 05:42 - 05:51 (primo: REG 16325) (+4 
@@ -38,30 +38,35 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3479--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T052230Z
-DTEND:20261219T052700Z
-SUMMARY:[FERMATA] REG 3479 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) ore 06:2
- 6
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 06:22:30 - 06:27:00\nTreni coinvolti nella
-  chiusura:\n  - REG 3479 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristic
- a: Previsione da traccia oraria regolare
+UID:train-3479--20261218-S02433@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T052630Z
+DTEND:20261219T053430Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:26 - 06:34 (primo: REG 3479) (+7 m
+ in)
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
+ IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:26:30 - 06:34:30\nT
+ reni coinvolti nella chiusura:\n  - REG 3479 (VERONA PORTA NUOVA -> VENEZI
+ A S.LUCIA) (+7m) [Arrivo]\n  - REG 3479 (VERONA PORTA NUOVA -> VENEZIA S.L
+ UCIA) (+7m) [Arrivo]\n  - REG 3479 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)
+  (+7m) [Partenza]\n  - REG 3479 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+
+ 7m) [Partenza]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 99%\
+ nNota normativa/euristica: Chiusura continua per 4 treni: intervallo utile
+  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16277--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T053730Z
 DTEND:20261219T054200Z
 SUMMARY:[FERMATA] REG 16277 (BRESCIA -> VENEZIA S.LUCIA) ore 06:41
@@ -80,14 +85,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3478--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T060632Z
-DTEND:20261219T061202Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:06 - 07:12 (primo: REG 3478) (+3 m
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T060620Z
+DTEND:20261219T061150Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:06 - 07:11 (primo: REG 3478) (+3 m
  in)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:06:32 - 07:12:02\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:06:20 - 07:11:50\nT
  reni coinvolti nella chiusura:\n  - REG 3478 (VENEZIA S.LUCIA -> VERONA PO
  RTA NUOVA) (+3m) [Transito]\n  - REG 3478 (VENEZIA S.LUCIA -> VERONA PORTA
   NUOVA) (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità s
@@ -103,70 +108,74 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16017--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T062230Z
-DTEND:20261219T062720Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:22 - 07:27 (primo: REG 16017) (+56
-  min)
+UID:train-9702--20261218-S02433@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T062126Z
+DTEND:20261219T062656Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:21 - 07:26 (primo: TRENO 9702) (+5
+ 6 min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:22:30 - 07:27:20\nT
- reni coinvolti nella chiusura:\n  - REG 16017 (BRESCIA -> VENEZIA S.LUCIA)
- \n  - TRENO 9702 (VENEZIA S.LUCIA -> TORINO PORTA NUOVA) (+56m) [Transito]
- \n  - TRENO 9702 (VENEZIA S.LUCIA -> TORINO PORTA NUOVA) (+56m) [Transito]
- \nRitardo massimo rilevato: 56 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 3 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:21:26 - 07:26:56\nT
+ reni coinvolti nella chiusura:\n  - TRENO 9702 (VENEZIA S.LUCIA -> TORINO 
+ PORTA NUOVA) (+56m) [Transito]\n  - TRENO 9702 (VENEZIA S.LUCIA -> TORINO 
+ PORTA NUOVA) (+56m) [Transito]\nRitardo massimo rilevato: 56 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:56
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3478--20261218-S02433@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T063000Z
-DTEND:20261219T065635Z
-SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 07:30 - 07:56 (primo: REG 3478) (+40
+DTEND:20261219T065612Z
+SUMMARY:[CHIUSURA CONTINUA - 15 TRENI] 07:30 - 07:56 (primo: REG 3478) (+40
   min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 11 TRENI\nChiusura sbarre stimata: 07:30:00 - 07:56:35\n
+ IUSURA CONTINUA - 15 TRENI\nChiusura sbarre stimata: 07:30:00 - 07:56:12\n
  Treni coinvolti nella chiusura:\n  - REG 3478 (VENEZIA S.LUCIA -> VERONA P
  ORTA NUOVA) (+5m) [Arrivo]\n  - REG 3478 (VENEZIA S.LUCIA -> VERONA PORTA 
- NUOVA) (+5m) [Arrivo]\n  - REG 3478 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA
- ) (+5m) [Partenza]\n  - REG 3478 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (
- +5m) [Partenza]\n  - REG 17097 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+5
- m) [Arrivo]\n  - REG 17097 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+5m) [
- Arrivo]\n  - REG 17097 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+5m) [Part
- enza]\n  - REG 17097 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+5m) [Parten
- za]\n  - REG 17162 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [Transito]\n  -
-  TRENO 9706 (VENEZIA S.LUCIA -> MILANO CENTRALE) (+40m) [Transito]\n  - TR
- ENO 9706 (VENEZIA S.LUCIA -> MILANO CENTRALE) (+40m) [Transito]\nRitardo m
- assimo rilevato: 40 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 11 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+ NUOVA) (+5m) [Arrivo]\n  - REG 16017 (BRESCIA -> VENEZIA S.LUCIA) (+13m) [
+ Arrivo]\n  - REG 16017 (BRESCIA -> VENEZIA S.LUCIA) (+13m) [Arrivo]\n  - R
+ EG 3478 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (+5m) [Partenza]\n  - REG 
+ 3478 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (+5m) [Partenza]\n  - REG 160
+ 17 (BRESCIA -> VENEZIA S.LUCIA) (+13m) [Partenza]\n  - REG 16017 (BRESCIA 
+ -> VENEZIA S.LUCIA) (+13m) [Partenza]\n  - REG 17097 (VERONA PORTA NUOVA -
+ > VENEZIA S.LUCIA) (+5m) [Arrivo]\n  - REG 17097 (VERONA PORTA NUOVA -> VE
+ NEZIA S.LUCIA) (+5m) [Arrivo]\n  - REG 17097 (VERONA PORTA NUOVA -> VENEZI
+ A S.LUCIA) (+5m) [Partenza]\n  - REG 17097 (VERONA PORTA NUOVA -> VENEZIA 
+ S.LUCIA) (+5m) [Partenza]\n  - REG 17162 (VENEZIA S.LUCIA -> VERONA PORTA 
+ NUOVA) [Transito]\n  - TRENO 9706 (VENEZIA S.LUCIA -> MILANO CENTRALE) (+4
+ 0m) [Transito]\n  - TRENO 9706 (VENEZIA S.LUCIA -> MILANO CENTRALE) (+40m)
+  [Transito]\nRitardo massimo rilevato: 40 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Chiusura continua per 15 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 15 TRENI,FERROVIA
 X-PL-DELAY-MIN:40
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17162--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T065930Z
-DTEND:20261219T070854Z
+DTEND:20261219T070842Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:59 - 08:08 (primo: REG 17162)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:59:30 - 08:08:54\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:59:30 - 08:08:42\nT
  reni coinvolti nella chiusura:\n  - REG 17162 (VENEZIA S.LUCIA -> VERONA P
  ORTA NUOVA)\n  - REG 3482 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [Transit
  o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
@@ -182,14 +191,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9708--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T072335Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T072312Z
 DTEND:20261219T073200Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:23 - 08:32 (primo: TRENO 9708) (+1
  9 min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:23:35 - 08:32:00\nT
+ IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:23:12 - 08:32:00\nT
  reni coinvolti nella chiusura:\n  - TRENO 9708 (VENEZIA S.LUCIA -> MILANO 
  CENTRALE) (+19m) [Transito]\n  - TRENO 9708 (VENEZIA S.LUCIA -> MILANO CEN
  TRALE) (+19m) [Transito]\n  - REG 3482 (VENEZIA S.LUCIA -> VERONA PORTA NU
@@ -206,14 +215,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9703--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T074749Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T074747Z
 DTEND:20261219T080500Z
 SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 08:47 - 09:05 (primo: TRENO 9703) (+
  20 min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 12 TRENI\nChiusura sbarre stimata: 08:47:49 - 09:05:00\n
+ IUSURA CONTINUA - 12 TRENI\nChiusura sbarre stimata: 08:47:47 - 09:05:00\n
  Treni coinvolti nella chiusura:\n  - TRENO 9703 (MILANO CENTRALE -> UDINE)
   (+20m) [Transito]\n  - TRENO 9703 (MILANO CENTRALE -> UDINE) (+20m) [Tran
  sito]\n  - REG 17257 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+18m) [Arriv
@@ -239,8 +248,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17166--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T081230Z
 DTEND:20261219T081700Z
 SUMMARY:[FERMATA] REG 17166 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) ore 09:
@@ -260,36 +269,34 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17250--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T084430Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T084414Z
 DTEND:20261219T085630Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 09:44 - 09:56 (primo: REG 17250) (+10
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 09:44 - 09:56 (primo: REG 17250) (+10
   min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 09:44:30 - 09:56:30\nT
+ IUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 09:44:14 - 09:56:30\nT
  reni coinvolti nella chiusura:\n  - REG 17250 (VENEZIA S.LUCIA -> VERONA P
  ORTA NUOVA) [Transito]\n  - REG 17299 (VERONA PORTA NUOVA -> VENEZIA S.LUC
- IA) (+10m) [Arrivo]\n  - REG 17299 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)
-  (+10m) [Arrivo]\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE) [Transito]\n
-   - REG 17299 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+10m) [Partenza]\n 
-  - REG 17299 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+10m) [Partenza]\nRi
- tardo massimo rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 7 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+ IA) (+10m) [Arrivo]\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE) 
+ [Transito]\n  - TRENO 9718 (TRIESTE CENTRALE -> MILANO CENTRALE) [Transito
+ ]\n  - REG 17299 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+10m) [Partenza]
+ \nRitardo massimo rilevato: 10 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 5 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17250--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T085930Z
 DTEND:20261219T090400Z
 SUMMARY:[FERMATA] REG 17250 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) ore 10:
@@ -308,40 +315,44 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9715--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T092645Z
-DTEND:20261219T093215Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9715 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA
- ) ore 10:31
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 10:26:45 - 10:32:15\nTreni coinvol
- ti nella chiusura:\n  - TRENO 9715 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Transito stimato senza fermata (11% tratta VERONA 
- PORTA NUOVA -> VICENZA\; pedale annuncio fisso Vmax)
+UID:train-3495--20261218-S02433@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T092600Z
+DTEND:20261219T093430Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 10:26 - 10:34 (primo: REG 3495) (+7 m
+ in)
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
+ IUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 10:26:00 - 10:34:30\nT
+ reni coinvolti nella chiusura:\n  - REG 3495 (VERONA PORTA NUOVA -> VENEZI
+ A S.LUCIA) (+7m) [Arrivo]\n  - REG 3495 (VERONA PORTA NUOVA -> VENEZIA S.L
+ UCIA) (+7m) [Arrivo]\n  - TRENO 9715 (TORINO PORTA NUOVA -> VENEZIA S.LUCI
+ A) [Transito]\n  - REG 3495 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+7m) 
+ [Partenza]\n  - REG 3495 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+7m) [Pa
+ rtenza]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3632--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T100324Z
-DTEND:20261219T100854Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T100312Z
+DTEND:20261219T100842Z
 SUMMARY:[TRANSITO VELOCE] REG 3632 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) 
  ore 11:07
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 11:03:24 - 11:08:54\nTreni coinvol
+ ANSITO VELOCE\nChiusura sbarre stimata: 11:03:12 - 11:08:42\nTreni coinvol
  ti nella chiusura:\n  - REG 3632 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [
  Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Transito stimato senza fermata (73% tratta VICENZA -
+  normativa/euristica: Transito stimato senza fermata (72% tratta VICENZA -
  > S.BONIFACIO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
@@ -353,211 +364,179 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3513--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T102230Z
-DTEND:20261219T103332Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:22 - 11:33 (primo: REG 3513) (+34 
+DTEND:20261219T103330Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:22 - 11:33 (primo: REG 3513) (+34 
  min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:22:30 - 11:33:32\nT
+ IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:22:30 - 11:33:30\nT
  reni coinvolti nella chiusura:\n  - REG 3513 (VERONA PORTA NUOVA -> VENEZI
  A S.LUCIA)\n  - REG 3632 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA)\n  - TREN
- O 9717 (MILANO CENTRALE -> VENEZIA S.LUCIA) (+34m) [Transito]\n  - TRENO 9
- 717 (MILANO CENTRALE -> VENEZIA S.LUCIA) (+34m) [Transito]\nRitardo massim
- o rilevato: 34 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ O 9717 (MILANO CENTRALE -> VENEZIA S.LUCIA) (+34m) [Transito]\nRitardo mas
+ simo rilevato: 34 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:34
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-41--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T105104Z
-DTEND:20261219T111118Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 11:51 - 12:11 (primo: EC 41) (+20 min
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T105102Z
+DTEND:20261219T111129Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:51 - 12:11 (primo: EC 41) (+20 min
  )
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 11:51:04 - 12:11:18\nT
+ IUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:51:02 - 12:11:29\nT
  reni coinvolti nella chiusura:\n  - EC 41 (DOMODOSSOLA -> VENEZIA S.LUCIA)
-  (+20m) [Transito]\n  - EC 41 (DOMODOSSOLA -> VENEZIA S.LUCIA) (+20m) [Tra
- nsito]\n  - TRENO 9724 (VENEZIA S.LUCIA -> MILANO CENTRALE) (+9m) [Transit
- o]\n  - TRENO 9724 (VENEZIA S.LUCIA -> MILANO CENTRALE) (+9m) [Transito]\n
-   - TRENO 9709 (MILANO CENTRALE -> VENEZIA S.LUCIA) (+5m) [Transito]\n  - 
- TRENO 9709 (MILANO CENTRALE -> VENEZIA S.LUCIA) (+5m) [Transito]\n  - REG 
- 3488 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (+2m) [Transito]\n  - REG 348
- 8 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (+2m) [Transito]\nRitardo massim
- o rilevato: 20 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 8 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+  (+20m) [Transito]\n  - TRENO 9724 (VENEZIA S.LUCIA -> MILANO CENTRALE) (+
+ 9m) [Transito]\n  - TRENO 9709 (MILANO CENTRALE -> VENEZIA S.LUCIA) (+5m) 
+ [Transito]\n  - REG 3488 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (+2m) [Tr
+ ansito]\n  - REG 3488 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (+2m) [Trans
+ ito]\nRitardo massimo rilevato: 20 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:20
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9726--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T111650Z
-DTEND:20261219T112220Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:16 - 12:22 (primo: TRENO 9726)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:16:50 - 12:22:20\nT
- reni coinvolti nella chiusura:\n  - TRENO 9726 (TRIESTE CENTRALE -> MILANO
-  CENTRALE) [Transito]\n  - TRENO 9726 (TRIESTE CENTRALE -> MILANO CENTRALE
- ) [Transito]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T111626Z
+DTEND:20261219T112156Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9726 (TRIESTE CENTRALE -> MILANO CENTRALE) 
+ ore 12:20
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
+ ANSITO VELOCE\nChiusura sbarre stimata: 12:16:26 - 12:21:56\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 9726 (TRIESTE CENTRALE -> MILANO CENTRALE) [
+ Transito]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (74% tratta VICENZA 
+ -> VERONA PORTA NUOVA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3488--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T112930Z
-DTEND:20261219T114535Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 12:29 - 12:45 (primo: REG 3488) (+2 m
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T113000Z
+DTEND:20261219T114510Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:30 - 12:45 (primo: REG 3488) (+4 m
  in)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 12:29:30 - 12:45:35\nT
+ IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:30:00 - 12:45:10\nT
  reni coinvolti nella chiusura:\n  - REG 3488 (VENEZIA S.LUCIA -> VERONA PO
- RTA NUOVA) (+2m)\n  - REG 3488 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (+2
- m)\n  - REG 17319 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - REG 17319 (
- VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - EC 84 (VENEZIA S.LUCIA -> BREN
- NERO) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo uti
- le tra i passaggi (65s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ RTA NUOVA) (+4m)\n  - REG 3488 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (+4
+ m)\n  - REG 17319 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - EC 84 (VENE
+ ZIA S.LUCIA -> BRENNERO) [Transito]\nRitardo massimo rilevato: 4 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tr
+ eni: intervallo utile tra i passaggi (40s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17190--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T115251Z
-DTEND:20261219T115920Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:52 - 12:59 (primo: REG 17190) (+5 
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T115214Z
+DTEND:20261219T115856Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:52 - 12:58 (primo: REG 17190) (+5 
  min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:52:51 - 12:59:20\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:52:14 - 12:58:56\nT
  reni coinvolti nella chiusura:\n  - REG 17190 (VENEZIA S.LUCIA -> VERONA P
- ORTA NUOVA) (+2m) [Transito]\n  - REG 17190 (VENEZIA S.LUCIA -> VERONA POR
- TA NUOVA) (+2m) [Transito]\n  - TRENO 9728 (VENEZIA S.LUCIA -> MILANO CENT
- RALE) (+5m) [Transito]\n  - TRENO 9728 (VENEZIA S.LUCIA -> MILANO CENTRALE
- ) (+5m) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
+ ORTA NUOVA) (+2m) [Transito]\n  - TRENO 9728 (VENEZIA S.LUCIA -> MILANO CE
+ NTRALE) (+5m) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9723--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T120345Z
-DTEND:20261219T120915Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:03 - 13:09 (primo: TRENO 9723) (+7
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T121147Z
+DTEND:20261219T121900Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:11 - 13:19 (primo: TRENO 9723) (+8
   min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:03:45 - 13:09:15\nT
+ IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:11:47 - 13:19:00\nT
  reni coinvolti nella chiusura:\n  - TRENO 9723 (MILANO CENTRALE -> VENEZIA
-  S.LUCIA) (+7m) [Transito]\n  - TRENO 9723 (MILANO CENTRALE -> VENEZIA S.L
- UCIA) (+7m) [Transito]\nRitardo massimo rilevato: 7 min\nAffidabilità sti
- ma: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+  S.LUCIA) (+8m) [Transito]\n  - TRENO 9723 (MILANO CENTRALE -> VENEZIA S.L
+ UCIA) (+8m) [Transito]\n  - REG 17190 (VENEZIA S.LUCIA -> VERONA PORTA NUO
+ VA) (+2m)\nRitardo massimo rilevato: 8 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:7
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17190--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T121430Z
-DTEND:20261219T121900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:14 - 13:19 (primo: REG 17190) (+2 
- min)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:14:30 - 13:19:00\nT
- reni coinvolti nella chiusura:\n  - REG 17190 (VENEZIA S.LUCIA -> VERONA P
- ORTA NUOVA) (+2m)\n  - REG 17190 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) (
- +2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 90%\nNota norm
- ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-315--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T122130Z
-DTEND:20261219T122600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:21 - 13:26 (primo: EC 315)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:21:30 - 13:26:00\nT
- reni coinvolti nella chiusura:\n  - EC 315 (CHIASSO -> VENEZIA S.LUCIA) [T
- ransito]\n  - EC 315 (CHIASSO -> VENEZIA S.LUCIA) [Transito]\nRitardo mass
- imo rilevato: -6 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T122129Z
+DTEND:20261219T122559Z
+SUMMARY:[TRANSITO VELOCE] EC 315 (CHIASSO -> VENEZIA S.LUCIA) ore 13:24
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
+ ANSITO VELOCE\nChiusura sbarre stimata: 13:21:29 - 13:25:59\nTreni coinvol
+ ti nella chiusura:\n  - EC 315 (CHIASSO -> VENEZIA S.LUCIA) [Transito]\nRi
+ tardo massimo rilevato: -6 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (11% tratta VERONA PORTA NUOVA ->
+  VICENZA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17209--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T124130Z
-DTEND:20261219T125000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:41 - 13:50 (primo: REG 17209)
+DTEND:20261219T124944Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:41 - 13:49 (primo: REG 17209)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:41:30 - 13:50:00\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:41:30 - 13:49:44\nT
  reni coinvolti nella chiusura:\n  - REG 17209 (VERONA PORTA NUOVA -> VENEZ
  IA S.LUCIA)\n  - REG 17196 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [Transi
  to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
@@ -573,8 +552,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17196--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T125930Z
 DTEND:20261219T130400Z
 SUMMARY:[FERMATA] REG 17196 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) ore 14:
@@ -594,33 +573,32 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9729--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T131950Z
-DTEND:20261219T132700Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:19 - 14:27 (primo: TRENO 9729) (+1
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T131926Z
+DTEND:20261219T133130Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:19 - 14:31 (primo: TRENO 9729) (+4
   min)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 14:19:50 - 14:27:00\nT
+ IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 14:19:26 - 14:31:30\nT
  reni coinvolti nella chiusura:\n  - TRENO 9729 (UDINE -> MILANO CENTRALE) 
- (+1m) [Transito]\n  - TRENO 9729 (UDINE -> MILANO CENTRALE) (+1m) [Transit
- o]\n  - REG 3499 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - REG 3499 (VE
- RONA PORTA NUOVA -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 1 min\nAff
- idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+ (+1m) [Transito]\n  - REG 3499 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+4
+ m)\n  - REG 3499 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) (+4m)\nRitardo ma
+ ssimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16281--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T134130Z
 DTEND:20261219T134600Z
 SUMMARY:[FERMATA] REG 16281 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) ore 14:
@@ -640,109 +618,104 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17266--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T135108Z
-DTEND:20261219T140215Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:51 - 15:02 (primo: REG 17266)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T135029Z
+DTEND:20261219T140214Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:50 - 15:02 (primo: REG 17266)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 14:51:08 - 15:02:15\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:50:29 - 15:02:14\nT
  reni coinvolti nella chiusura:\n  - REG 17266 (VENEZIA S.LUCIA -> VERONA P
- ORTA NUOVA) [Transito]\n  - REG 17266 (VENEZIA S.LUCIA -> VERONA PORTA NUO
- VA) [Transito]\n  - TRENO 9731 (MILANO CENTRALE -> VENEZIA S.LUCIA) [Trans
- ito]\n  - TRENO 9731 (MILANO CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+ ORTA NUOVA) [Transito]\n  - TRENO 9731 (MILANO CENTRALE -> VENEZIA S.LUCIA
+ ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
+ ra i passaggi (45s) inferiore alla soglia minima di sgombero stradale (120
+ s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17266--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T141330Z
 DTEND:20261219T141800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:13 - 15:18 (primo: REG 17266)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:13:30 - 15:18:00\nT
- reni coinvolti nella chiusura:\n  - REG 17266 (VENEZIA S.LUCIA -> VERONA P
- ORTA NUOVA)\n  - REG 17266 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 17266 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) ore 15:
+ 17
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 15:13:30 - 15:18:00\nTreni coinvolti nella
+  chiusura:\n  - REG 17266 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA)\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
+ ca: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3503--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T142230Z
-DTEND:20261219T143215Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:22 - 15:32 (primo: REG 3503)
+DTEND:20261219T143214Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:22 - 15:32 (primo: REG 3503)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:22:30 - 15:32:15\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:22:30 - 15:32:14\nT
  reni coinvolti nella chiusura:\n  - REG 3503 (VERONA PORTA NUOVA -> VENEZI
- A S.LUCIA)\n  - REG 3503 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - TREN
- O 9733 (MILANO CENTRALE -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 9733 (MI
- LANO CENTRALE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+ A S.LUCIA)\n  - TRENO 9733 (MILANO CENTRALE -> VENEZIA S.LUCIA) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17221--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T144130Z
 DTEND:20261219T144600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:41 - 15:46 (primo: REG 17221)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:41:30 - 15:46:00\nT
- reni coinvolti nella chiusura:\n  - REG 17221 (VERONA PORTA NUOVA -> VENEZ
- IA S.LUCIA)\n  - REG 17221 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 17221 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) ore 15:
+ 45
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 15:41:30 - 15:46:00\nTreni coinvolti nella
+  chiusura:\n  - REG 17221 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
+ ca: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9740--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T144850Z
-DTEND:20261219T145420Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T144826Z
+DTEND:20261219T145356Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9740 (VENEZIA S.LUCIA -> MILANO CENTRALE) o
- re 15:53
+ re 15:52
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 15:48:50 - 15:54:20\nTreni coinvol
+ ANSITO VELOCE\nChiusura sbarre stimata: 15:48:26 - 15:53:56\nTreni coinvol
  ti nella chiusura:\n  - TRENO 9740 (VENEZIA S.LUCIA -> MILANO CENTRALE) [T
  ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Transito stimato senza fermata (75% tratta VICENZA ->
+ normativa/euristica: Transito stimato senza fermata (74% tratta VICENZA ->
   VERONA PORTA NUOVA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
@@ -754,173 +727,134 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9735--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T145645Z
-DTEND:20261219T150854Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:56 - 16:08 (primo: TRENO 9735)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T145644Z
+DTEND:20261219T150842Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:56 - 16:08 (primo: TRENO 9735)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:56:45 - 16:08:54\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:56:44 - 16:08:42\nT
  reni coinvolti nella chiusura:\n  - TRENO 9735 (MILANO CENTRALE -> VENEZIA
-  S.LUCIA) [Transito]\n  - TRENO 9735 (MILANO CENTRALE -> VENEZIA S.LUCIA) 
- [Transito]\n  - REG 3498 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [Transito
- ]\n  - REG 3498 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+  S.LUCIA) [Transito]\n  - REG 3498 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA)
+  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (57s) inferiore alla soglia minima di sgombero stradale (120s
+ )
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-332--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T151935Z
-DTEND:20261219T153200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:19 - 16:32 (primo: EC 332)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T152135Z
+DTEND:20261219T154000Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 16:21 - 16:40 (primo: EC 332) (+5 min
+ )
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:19:35 - 16:32:00\nT
- reni coinvolti nella chiusura:\n  - EC 332 (VENEZIA S.LUCIA -> CHIASSO) [T
- ransito]\n  - REG 3505 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - REG 34
- 98 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA)\n  - REG 3498 (VENEZIA S.LUCIA 
- -> VERONA PORTA NUOVA)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
- ma: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+ IUSURA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 16:21:35 - 16:40:00\nT
+ reni coinvolti nella chiusura:\n  - EC 332 (VENEZIA S.LUCIA -> CHIASSO) (+
+ 3m) [Transito]\n  - EC 332 (VENEZIA S.LUCIA -> CHIASSO) (+3m) [Transito]\n
+   - REG 3505 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - REG 3498 (VENEZI
+ A S.LUCIA -> VERONA PORTA NUOVA)\n  - TRENO 9737 (MILANO CENTRALE -> TRIES
+ TE CENTRALE) (+5m) [Transito]\n  - TRENO 9737 (MILANO CENTRALE -> TRIESTE 
+ CENTRALE) (+5m) [Transito]\n  - REG 17227 (VERONA PORTA NUOVA -> VENEZIA S
+ .LUCIA)\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 7 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-80--20261218-S02433@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T154332Z
+DTEND:20261219T155356Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:43 - 16:53 (primo: EC 80) (+3 min)
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
+ IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:43:32 - 16:53:56\nT
+ reni coinvolti nella chiusura:\n  - EC 80 (VENEZIA S.LUCIA -> BRENNERO) (+
+ 3m) [Transito]\n  - EC 80 (VENEZIA S.LUCIA -> BRENNERO) (+3m) [Transito]\n
+   - TRENO 9744 (VENEZIA S.LUCIA -> GENOVA BRIGNOLE) [Transito]\nRitardo ma
+ ssimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 3 treni: intervallo utile tra i passaggi (24s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9741--20261218-S02433@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T155644Z
+DTEND:20261219T160842Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:56 - 17:08 (primo: TRENO 9741)
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
+ IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:56:44 - 17:08:42\nT
+ reni coinvolti nella chiusura:\n  - TRENO 9741 (MILANO CENTRALE -> VENEZIA
+  S.LUCIA) [Transito]\n  - EC 75 (BRENNERO -> VENEZIA S.LUCIA) [Transito]\n
+   - EC 75 (BRENNERO -> VENEZIA S.LUCIA) [Transito]\n  - REG 16026 (VENEZIA
+  S.LUCIA -> BRESCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni:
+  intervallo utile tra i passaggi (57s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:EC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-17227--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T153530Z
-DTEND:20261219T154535Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:35 - 16:45 (primo: REG 17227)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:35:30 - 16:45:35\nT
- reni coinvolti nella chiusura:\n  - REG 17227 (VERONA PORTA NUOVA -> VENEZ
- IA S.LUCIA)\n  - REG 17227 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - EC
-  80 (VENEZIA S.LUCIA -> BRENNERO) [Transito]\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 3 treni: intervallo utile tra i passaggi (65s) inferiore alla soglia 
- minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9744--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T154850Z
-DTEND:20261219T155420Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9744 (VENEZIA S.LUCIA -> GENOVA BRIGNOLE) o
- re 16:53
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 16:48:50 - 16:54:20\nTreni coinvol
- ti nella chiusura:\n  - TRENO 9744 (VENEZIA S.LUCIA -> GENOVA BRIGNOLE) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Transito stimato senza fermata (75% tratta VICENZA ->
-  VERONA PORTA NUOVA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9741--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T155645Z
-DTEND:20261219T160854Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:56 - 17:08 (primo: TRENO 9741)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:56:45 - 17:08:54\nT
- reni coinvolti nella chiusura:\n  - TRENO 9741 (MILANO CENTRALE -> VENEZIA
-  S.LUCIA) [Transito]\n  - REG 16026 (VENEZIA S.LUCIA -> BRESCIA) [Transito
- ]\n  - REG 16026 (VENEZIA S.LUCIA -> BRESCIA) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
- ura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-146--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T161935Z
-DTEND:20261219T162405Z
-SUMMARY:[TRANSITO VELOCE] EC 146 (VENEZIA S.LUCIA -> DOMODOSSOLA) ore 17:23
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 17:19:35 - 17:24:05\nTreni coinvol
- ti nella chiusura:\n  - EC 146 (VENEZIA S.LUCIA -> DOMODOSSOLA) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (75% tratta VICENZA -> VERONA 
- PORTA NUOVA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T161911Z
+DTEND:20261219T163214Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:19 - 17:32 (primo: EC 146)
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
+ IUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 17:19:11 - 17:32:14\nT
+ reni coinvolti nella chiusura:\n  - EC 146 (VENEZIA S.LUCIA -> DOMODOSSOLA
+ ) [Transito]\n  - REG 3507 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - RE
+ G 3507 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - TRENO 9743 (TORINO POR
+ TA NUOVA -> VENEZIA S.LUCIA) [Transito]\n  - REG 16026 (VENEZIA S.LUCIA ->
+  BRESCIA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 5 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16026--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T162730Z
-DTEND:20261219T163215Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:27 - 17:32 (primo: REG 16026)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:27:30 - 17:32:15\nT
- reni coinvolti nella chiusura:\n  - REG 16026 (VENEZIA S.LUCIA -> BRESCIA)
- \n  - REG 16026 (VENEZIA S.LUCIA -> BRESCIA)\n  - TRENO 9743 (TORINO PORTA
-  NUOVA -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-17208--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T164430Z
-DTEND:20261219T165420Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:44 - 17:54 (primo: REG 17208)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T164414Z
+DTEND:20261219T165356Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:44 - 17:53 (primo: REG 17208)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:44:30 - 17:54:20\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:44:14 - 17:53:56\nT
  reni coinvolti nella chiusura:\n  - REG 17208 (VENEZIA S.LUCIA -> VERONA P
  ORTA NUOVA) [Transito]\n  - TRENO 9748 (VENEZIA S.LUCIA -> MILANO CENTRALE
  ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
@@ -937,13 +871,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17208--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T165930Z
-DTEND:20261219T170854Z
+DTEND:20261219T170842Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:59 - 18:08 (primo: REG 17208)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:59:30 - 18:08:54\nT
+ IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:59:30 - 18:08:42\nT
  reni coinvolti nella chiusura:\n  - REG 17208 (VENEZIA S.LUCIA -> VERONA P
  ORTA NUOVA)\n  - REG 3504 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [Transit
  o]\n  - REG 3504 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [Transito]\nRitar
@@ -959,36 +893,38 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3504--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T172730Z
-DTEND:20261219T173200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:27 - 18:32 (primo: REG 3504)
+UID:train-9749--20261218-S02433@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T172644Z
+DTEND:20261219T173214Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:26 - 18:32 (primo: TRENO 9749)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:27:30 - 18:32:00\nT
- reni coinvolti nella chiusura:\n  - REG 3504 (VENEZIA S.LUCIA -> VERONA PO
- RTA NUOVA)\n  - REG 3504 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA)\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristic
- a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+ IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:26:44 - 18:32:14\nT
+ reni coinvolti nella chiusura:\n  - TRENO 9749 (MILANO CENTRALE -> TRIESTE
+  CENTRALE) [Transito]\n  - TRENO 9749 (MILANO CENTRALE -> TRIESTE CENTRALE
+ ) [Transito]\n  - REG 3504 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA)\n  - RE
+ G 3504 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16309--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T174130Z
-DTEND:20261219T175000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:41 - 18:50 (primo: REG 16309)
+DTEND:20261219T174944Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:41 - 18:49 (primo: REG 16309)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:41:30 - 18:50:00\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:41:30 - 18:49:44\nT
  reni coinvolti nella chiusura:\n  - REG 16309 (VERONA PORTA NUOVA -> VENEZ
  IA S.LUCIA)\n  - REG 17216 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) [Transi
  to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
@@ -1004,8 +940,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17216--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T175930Z
 DTEND:20261219T180400Z
 SUMMARY:[FERMATA] REG 17216 (VENEZIA S.LUCIA -> VERONA PORTA NUOVA) ore 19:
@@ -1025,32 +961,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3523--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T182230Z
-DTEND:20261219T183215Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:22 - 19:32 (primo: REG 3523)
+DTEND:20261219T183214Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:22 - 19:32 (primo: REG 3523)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:22:30 - 19:32:15\nT
+ IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:22:30 - 19:32:14\nT
  reni coinvolti nella chiusura:\n  - REG 3523 (VERONA PORTA NUOVA -> VENEZI
  A S.LUCIA)\n  - REG 3523 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\n  - TREN
- O 9753 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 9753 
- (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
- ntinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+ O 9753 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17245--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T184130Z
 DTEND:20261219T184600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:41 - 19:46 (primo: REG 17245)
@@ -1071,13 +1006,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9758--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T184850Z
-DTEND:20261219T185420Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:48 - 19:54 (primo: TRENO 9758)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T184826Z
+DTEND:20261219T185356Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:48 - 19:53 (primo: TRENO 9758)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:48:50 - 19:54:20\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:48:26 - 19:53:56\nT
  reni coinvolti nella chiusura:\n  - TRENO 9758 (TRIESTE CENTRALE -> MILANO
   CENTRALE) [Transito]\n  - TRENO 9758 (TRIESTE CENTRALE -> MILANO CENTRALE
  ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
@@ -1094,35 +1029,34 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9755--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T185645Z
-DTEND:20261219T190215Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:56 - 20:02 (primo: TRENO 9755)
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:56:45 - 20:02:15\nT
- reni coinvolti nella chiusura:\n  - TRENO 9755 (MILANO CENTRALE -> UDINE) 
- [Transito]\n  - TRENO 9755 (MILANO CENTRALE -> UDINE) [Transito]\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T185644Z
+DTEND:20261219T190214Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9755 (MILANO CENTRALE -> UDINE) ore 20:00
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
+ ANSITO VELOCE\nChiusura sbarre stimata: 19:56:44 - 20:02:14\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 9755 (MILANO CENTRALE -> UDINE) [Transito]\n
+ Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Transito stimato senza fermata (11% tratta VERONA PORTA NUOVA -
+ > VICENZA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3501--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T192230Z
-DTEND:20261219T193215Z
+DTEND:20261219T193214Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:22 - 20:32 (primo: REG 3501)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:22:30 - 20:32:15\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:22:30 - 20:32:14\nT
  reni coinvolti nella chiusura:\n  - REG 3501 (VERONA PORTA NUOVA -> VENEZI
  A S.LUCIA)\n  - TRENO 9757 (MILANO CENTRALE -> VENEZIA S.LUCIA) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
@@ -1138,56 +1072,58 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17247--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T194130Z
 DTEND:20261219T194600Z
-SUMMARY:[FERMATA] REG 17247 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA) ore 20:
- 45
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 20:41:30 - 20:46:00\nTreni coinvolti nella
-  chiusura:\n  - REG 17247 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
- ca: Previsione da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:41 - 20:46 (primo: REG 17247)
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:41:30 - 20:46:00\nT
+ reni coinvolti nella chiusura:\n  - REG 17247 (VERONA PORTA NUOVA -> VENEZ
+ IA S.LUCIA)\n  - REG 17247 (VERONA PORTA NUOVA -> VENEZIA S.LUCIA)\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9759--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T195159Z
-DTEND:20261219T195729Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9759 (TORINO PORTA NUOVA -> TRIESTE CENTRAL
- E) ore 20:56
-DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 20:51:59 - 20:57:29\nTreni coinvol
- ti nella chiusura:\n  - TRENO 9759 (TORINO PORTA NUOVA -> TRIESTE CENTRALE
- ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Transito stimato senza fermata (11% tratta VERONA
-  PORTA NUOVA -> VICENZA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T195157Z
+DTEND:20261219T195727Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:51 - 20:57 (primo: TRENO 9759)
+DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:51:57 - 20:57:27\nT
+ reni coinvolti nella chiusura:\n  - TRENO 9759 (TORINO PORTA NUOVA -> TRIE
+ STE CENTRALE) [Transito]\n  - TRENO 9759 (TORINO PORTA NUOVA -> TRIESTE CE
+ NTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione VERONA PORTA VESCOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-95100--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T210324Z
-DTEND:20261219T210854Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T210312Z
+DTEND:20261219T210842Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:03 - 22:08 (primo: REG 95100)
 DESCRIPTION:Stazione/PL: VERONA PORTA VESCOVO (S02433)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:03:24 - 22:08:54\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:03:12 - 22:08:42\nT
  reni coinvolti nella chiusura:\n  - REG 95100 (VENEZIA S.LUCIA -> VERONA P
  ORTA NUOVA) [Transito]\n  - REG 95100 (VENEZIA S.LUCIA -> VERONA PORTA NUO
  VA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
@@ -1204,8 +1140,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-95100--20261218-S02433@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T211930Z
 DTEND:20261219T212400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:19 - 22:24 (primo: REG 95100)

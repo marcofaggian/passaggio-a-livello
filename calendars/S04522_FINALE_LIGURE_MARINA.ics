@@ -9,23 +9,23 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:45be1bddb58b33daaa74ed4bc85cee12b9c04ce70dea0abe7cd53a2ef9d1
- 9902
+X-CONTENT-HASH:27e656fb0f2153e365c83160660f74fe79fa82a01219386f71afe6f4fa20
+ 8c23
 BEGIN:VEVENT
 UID:train-653--20261218-S04522@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T045315Z
-DTEND:20261219T050708Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 05:53 - 06:07 (primo: IC 653) (+1 min
+DTEND:20261219T050705Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 05:53 - 06:07 (primo: IC 653) (+8 min
  )
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 05:53:15 - 06:07:08\nT
+ IUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 05:53:15 - 06:07:05\nT
  reni coinvolti nella chiusura:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE
  ) (+1m) [Arrivo]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Arriv
  o]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Partenza]\n  - IC 6
  53 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Partenza]\n  - REG 3019 (VENTIM
- IGLIA -> MILANO CENTRALE) (+1m) [Transito]\nRitardo massimo rilevato: 1 mi
+ IGLIA -> MILANO CENTRALE) (+8m) [Transito]\nRitardo massimo rilevato: 8 mi
  n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
  er 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
  ima di sgombero stradale (120s)
@@ -33,43 +33,67 @@ LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
+X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3019--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T051930Z
-DTEND:20261219T052400Z
-SUMMARY:[FERMATA] REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) ore 06:23 (+1 m
- in)
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 06:19:30 - 06:24:00\nTreni coinvolti nella
-  chiusura:\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m)\nRitardo m
- assimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Previsione con ritardo propagato (+1 min)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T051120Z
+DTEND:20261219T051650Z
+SUMMARY:[TRANSITO VELOCE] REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) ore 06:
+ 15 (+8 min)
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
+ ANSITO VELOCE\nChiusura sbarre stimata: 06:11:20 - 06:16:50\nTreni coinvol
+ ti nella chiusura:\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+8m) [T
+ ransito]\nRitardo massimo rilevato: 8 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (79% tratta LOANO -> P
+ IETRA LIGURE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.90
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3019--20261218-S04522@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T051930Z
+DTEND:20261219T052600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:19 - 06:26 (primo: REG 3019) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:19:30 - 06:26:00\nT
+ reni coinvolti nella chiusura:\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRA
+ LE) (+2m)\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+2m)\nRitardo ma
+ ssimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3355--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T054657Z
-DTEND:20261219T055227Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T054655Z
+DTEND:20261219T055225Z
 SUMMARY:[TRANSITO VELOCE] REG 3355 (ALASSIO -> GENOVA BRIGNOLE) ore 06:51
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 06:46:57 - 06:52:27\nTreni coinvol
+ ANSITO VELOCE\nChiusura sbarre stimata: 06:46:55 - 06:52:25\nTreni coinvol
  ti nella chiusura:\n  - REG 3355 (ALASSIO -> GENOVA BRIGNOLE) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (80% tratta LOANO -> PIETRA LIGU
+ euristica: Transito stimato senza fermata (79% tratta LOANO -> PIETRA LIGU
  RE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
@@ -81,8 +105,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3355--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T055430Z
 DTEND:20261219T055900Z
 SUMMARY:[FERMATA] REG 3355 (ALASSIO -> GENOVA BRIGNOLE) ore 06:58
@@ -101,13 +125,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12310--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T064543Z
-DTEND:20261219T065113Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T064551Z
+DTEND:20261219T065121Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:45 - 07:51 (primo: REG 12310)
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:45:43 - 07:51:13\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:45:51 - 07:51:21\nT
  reni coinvolti nella chiusura:\n  - REG 12310 (DEIVA MARINA -> VENTIMIGLIA
  ) [Transito]\n  - REG 12310 (DEIVA MARINA -> VENTIMIGLIA) [Transito]\nRita
  rdo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota normativa/eur
@@ -123,8 +147,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12310--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T065630Z
 DTEND:20261219T070400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:56 - 08:04 (primo: REG 12310) (+2 
@@ -146,52 +170,53 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3115--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T074856Z
-DTEND:20261219T080016Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:48 - 09:00 (primo: REG 3115)
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:48:56 - 09:00:16\nT
- reni coinvolti nella chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIM
- IGLIA) [Transito]\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (19s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T074934Z
+DTEND:20261219T075504Z
+SUMMARY:[TRANSITO VELOCE] REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) ore 
+ 08:53
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
+ ANSITO VELOCE\nChiusura sbarre stimata: 08:49:34 - 08:55:04\nTreni coinvol
+ ti nella chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (69% tratta SAVONA -> SPO
+ TORNO NOLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3115--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T080630Z
+UID:train-3361--20261218-S04522@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T080143Z
 DTEND:20261219T081400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:06 - 09:14 (primo: REG 3115)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:01 - 09:14 (primo: REG 3361)
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:06:30 - 09:14:00\nT
- reni coinvolti nella chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIM
- IGLIA)\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 09:01:43 - 09:14:00\nT
+ reni coinvolti nella chiusura:\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNO
+ LE) [Transito]\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA)\n  - REG 
+ 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-633--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T083715Z
 DTEND:20261219T084200Z
 SUMMARY:[FERMATA] IC 633 (MILANO CENTRALE -> VENTIMIGLIA) ore 09:41
@@ -210,8 +235,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-631--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T091115Z
 DTEND:20261219T091600Z
 SUMMARY:[FERMATA] IC 631 (VENTIMIGLIA -> MILANO CENTRALE) ore 10:15
@@ -230,54 +255,51 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3365--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T095534Z
-DTEND:20261219T100104Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:55 - 11:01 (primo: REG 3365) (+1 m
- in)
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:55:34 - 11:01:04\nT
- reni coinvolti nella chiusura:\n  - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNO
- LE) (+1m) [Transito]\n  - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m) 
- [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T095531Z
+DTEND:20261219T100101Z
+SUMMARY:[TRANSITO VELOCE] REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 10:
+ 59 (+1 min)
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
+ ANSITO VELOCE\nChiusura sbarre stimata: 10:55:31 - 11:01:01\nTreni coinvol
+ ti nella chiusura:\n  - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m) [T
+ ransito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (62% tratta ALBENGA ->
+  LOANO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3365--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T101430Z
 DTEND:20261219T102100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:14 - 11:21 (primo: REG 3365) (+6 m
+SUMMARY:[FERMATA] REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 11:20 (+6 m
  in)
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:14:30 - 11:21:00\nT
- reni coinvolti nella chiusura:\n  - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNO
- LE) (+6m)\n  - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+6m)\nRitardo ma
- ssimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 11:14:30 - 11:21:00\nTreni coinvolti nella
+  chiusura:\n  - REG 3365 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+6m)\nRitardo m
+ assimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ : Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-659--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T103815Z
 DTEND:20261219T104300Z
 SUMMARY:[FERMATA] IC 659 (MILANO CENTRALE -> VENTIMIGLIA) ore 11:42
@@ -296,40 +318,38 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-745--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T111815Z
 DTEND:20261219T112300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:18 - 12:23 (primo: IC 745) (+5 min
+SUMMARY:[FERMATA] IC 745 (VENTIMIGLIA -> MILANO CENTRALE) ore 12:22 (+5 min
  )
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:18:15 - 12:23:00\nT
- reni coinvolti nella chiusura:\n  - IC 745 (VENTIMIGLIA -> MILANO CENTRALE
- ) (+5m)\n  - IC 745 (VENTIMIGLIA -> MILANO CENTRALE) (+5m)\nRitardo massim
- o rilevato: 5 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 12:18:15 - 12:23:00\nTreni coinvolti nella
+  chiusura:\n  - IC 745 (VENTIMIGLIA -> MILANO CENTRALE) (+5m)\nRitardo mas
+ simo rilevato: 5 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Previsione con ritardo propagato (+5 min)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3368--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T112721Z
-DTEND:20261219T113251Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T112736Z
+DTEND:20261219T113306Z
 SUMMARY:[TRANSITO VELOCE] REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 12:
  31
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 12:27:21 - 12:32:51\nTreni coinvol
+ ANSITO VELOCE\nChiusura sbarre stimata: 12:27:36 - 12:33:06\nTreni coinvol
  ti nella chiusura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) [Transit
  o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (66% tratta SAVONA -> SPOTOR
+ iva/euristica: Transito stimato senza fermata (69% tratta SAVONA -> SPOTOR
  NO NOLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
@@ -341,8 +361,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3368--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T113830Z
 DTEND:20261219T114300Z
 SUMMARY:[FERMATA] REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 12:42
@@ -361,190 +381,172 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12362--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T120640Z
-DTEND:20261219T121210Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:06 - 13:12 (primo: REG 12362)
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:06:40 - 13:12:10\nT
- reni coinvolti nella chiusura:\n  - REG 12362 (GENOVA BRIGNOLE -> ALBENGA)
-  [Transito]\n  - REG 12362 (GENOVA BRIGNOLE -> ALBENGA) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T120702Z
+DTEND:20261219T121232Z
+SUMMARY:[TRANSITO VELOCE] REG 12362 (GENOVA BRIGNOLE -> ALBENGA) ore 13:11
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
+ ANSITO VELOCE\nChiusura sbarre stimata: 13:07:02 - 13:12:32\nTreni coinvol
+ ti nella chiusura:\n  - REG 12362 (GENOVA BRIGNOLE -> ALBENGA) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (69% tratta SAVONA -> SPOTORNO 
+ NOLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12362--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T122230Z
 DTEND:20261219T122700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:22 - 13:27 (primo: REG 12362)
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:22:30 - 13:27:00\nT
- reni coinvolti nella chiusura:\n  - REG 12362 (GENOVA BRIGNOLE -> ALBENGA)
- \n  - REG 12362 (GENOVA BRIGNOLE -> ALBENGA)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua
-  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12362 (GENOVA BRIGNOLE -> ALBENGA) ore 13:26
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 13:22:30 - 13:27:00\nTreni coinvolti nella
+  chiusura:\n  - REG 12362 (GENOVA BRIGNOLE -> ALBENGA)\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
+ one da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-637--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T130115Z
 DTEND:20261219T131800Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 14:01 - 14:18 (primo: IC 637) (+24 mi
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:01 - 14:18 (primo: IC 637) (+24 mi
  n)
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 14:01:15 - 14:18:00\nT
+ IUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 14:01:15 - 14:18:00\nT
  reni coinvolti nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA
- ) (+24m)\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) (+24m)\n  - REG 3370
-  (GENOVA BRIGNOLE -> IMPERIA) [Transito]\n  - REG 3370 (GENOVA BRIGNOLE ->
-  IMPERIA) [Transito]\n  - REG 3075 (ALBENGA -> MILANO CENTRALE) [Transito]
- \n  - REG 3075 (ALBENGA -> MILANO CENTRALE) [Transito]\n  - REG 3370 (GENO
- VA BRIGNOLE -> IMPERIA)\n  - REG 3370 (GENOVA BRIGNOLE -> IMPERIA)\nRitard
- o massimo rilevato: 24 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 8 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ ) (+24m)\n  - REG 3370 (GENOVA BRIGNOLE -> IMPERIA) [Transito]\n  - REG 30
+ 75 (ALBENGA -> MILANO CENTRALE) [Transito]\n  - REG 3370 (GENOVA BRIGNOLE 
+ -> IMPERIA)\nRitardo massimo rilevato: 24 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Chiusura continua per 4 treni: intervallo utile t
+ ra i passaggi (42s) inferiore alla soglia minima di sgombero stradale (120
+ s)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:24
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3075--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T132730Z
 DTEND:20261219T133200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:27 - 14:32 (primo: REG 3075)
+SUMMARY:[FERMATA] REG 3075 (ALBENGA -> MILANO CENTRALE) ore 14:31
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 14:27:30 - 14:32:00\nTreni coinvolti nella
+  chiusura:\n  - REG 3075 (ALBENGA -> MILANO CENTRALE)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3371--20261218-S04522@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T140701Z
+DTEND:20261219T141231Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:07 - 15:12 (primo: REG 3371) (+18 
+ min)
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:27:30 - 14:32:00\nT
- reni coinvolti nella chiusura:\n  - REG 3075 (ALBENGA -> MILANO CENTRALE)\
- n  - REG 3075 (ALBENGA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:07:01 - 15:12:31\nT
+ reni coinvolti nella chiusura:\n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNO
+ LE) (+18m) [Transito]\n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+18m
+ ) [Transito]\nRitardo massimo rilevato: 18 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3371--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T135446Z
-DTEND:20261219T140016Z
-SUMMARY:[TRANSITO VELOCE] REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 14:
- 59
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 14:54:46 - 15:00:16\nTreni coinvol
- ti nella chiusura:\n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (63% tratta ALBENGA -> LOANO
- \; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:18
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3371--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T140930Z
-DTEND:20261219T141400Z
-SUMMARY:[FERMATA] REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 15:13
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 15:09:30 - 15:14:00\nTreni coinvolti nella
-  chiusura:\n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
- isione da traccia oraria regolare
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T143230Z
+DTEND:20261219T143930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:32 - 15:39 (primo: REG 3371) (+25 
+ min)
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:32:30 - 15:39:30\nT
+ reni coinvolti nella chiusura:\n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNO
+ LE) (+25m)\n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+25m)\nRitardo 
+ massimo rilevato: 25 min\nAffidabilità stima: 99%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:25
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3376--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T152721Z
-DTEND:20261219T153251Z
-SUMMARY:[TRANSITO VELOCE] REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 16:
- 31
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 16:27:21 - 16:32:51\nTreni coinvol
- ti nella chiusura:\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (66% tratta SAVONA -> SPOTOR
- NO NOLI\; pedale annuncio fisso Vmax)
+UID:train-3079--20261218-S04522@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T152324Z
+DTEND:20261219T154830Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 16:23 - 16:48 (primo: REG 3079) (+11 
+ min)
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
+ IUSURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 16:23:24 - 16:48:30\nT
+ reni coinvolti nella chiusura:\n  - REG 3079 (IMPERIA -> MILANO CENTRALE) 
+ (+11m) [Transito]\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) [Transito
+ ]\n  - REG 3079 (IMPERIA -> MILANO CENTRALE) (+11m) [Transito]\n  - REG 33
+ 76 (GENOVA BRIGNOLE -> VENTIMIGLIA)\n  - REG 3079 (IMPERIA -> MILANO CENTR
+ ALE) (+11m)\n  - REG 3079 (IMPERIA -> MILANO CENTRALE) (+11m)\nRitardo mas
+ simo rilevato: 11 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3376--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T153830Z
-DTEND:20261219T154300Z
-SUMMARY:[FERMATA] REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 16:42
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 16:38:30 - 16:43:00\nTreni coinvolti nella
-  chiusura:\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
- isione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3029--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T163239Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T163305Z
 DTEND:20261219T164200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:32 - 17:42 (primo: REG 3029)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:33 - 17:42 (primo: REG 3029)
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:32:39 - 17:42:00\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:33:05 - 17:42:00\nT
  reni coinvolti nella chiusura:\n  - REG 3029 (MILANO CENTRALE -> ALBENGA) 
  [Transito]\n  - IC 641 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo r
  ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
@@ -560,8 +562,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3029--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T164630Z
 DTEND:20261219T165100Z
 SUMMARY:[FERMATA] REG 3029 (MILANO CENTRALE -> ALBENGA) ore 17:50
@@ -580,17 +582,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3379--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T175446Z
-DTEND:20261219T180016Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T175440Z
+DTEND:20261219T180010Z
 SUMMARY:[TRANSITO VELOCE] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 18:
- 59
+ 58
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: TR
- ANSITO VELOCE\nChiusura sbarre stimata: 18:54:46 - 19:00:16\nTreni coinvol
+ ANSITO VELOCE\nChiusura sbarre stimata: 18:54:40 - 19:00:10\nTreni coinvol
  ti nella chiusura:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) [Transit
  o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (63% tratta ALBENGA -> LOANO
+ iva/euristica: Transito stimato senza fermata (62% tratta ALBENGA -> LOANO
  \; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
@@ -602,8 +604,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3379--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T180930Z
 DTEND:20261219T181400Z
 SUMMARY:[FERMATA] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 19:13
@@ -622,53 +624,50 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-675--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T183715Z
 DTEND:20261219T184200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:37 - 19:42 (primo: IC 675)
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:37:15 - 19:42:00\nT
- reni coinvolti nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA
- )\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 675 (MILANO CENTRALE -> VENTIMIGLIA) ore 19:41
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 19:37:15 - 19:42:00\nTreni coinvolti nella
+  chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3047--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T191046Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T191040Z
 DTEND:20261219T191700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:10 - 20:17 (primo: REG 3047)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:10 - 20:17 (primo: REG 3047)
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:10:46 - 20:17:00\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:10:40 - 20:17:00\nT
  reni coinvolti nella chiusura:\n  - REG 3047 (ALBENGA -> MILANO CENTRALE) 
- [Transito]\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE)\n  - IC 639 (VENTI
- MIGLIA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+ [Transito]\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3047--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T192530Z
 DTEND:20261219T193000Z
 SUMMARY:[FERMATA] REG 3047 (ALBENGA -> MILANO CENTRALE) ore 20:29
@@ -687,38 +686,18 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-518--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T211815Z
 DTEND:20261219T212300Z
-SUMMARY:[FERMATA] IC 518 (SESTRI LEVANTE -> VENTIMIGLIA) ore 22:22
-DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 22:18:15 - 22:23:00\nTreni coinvolti nella
-  chiusura:\n  - IC 518 (SESTRI LEVANTE -> VENTIMIGLIA)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-689--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T213915Z
-DTEND:20261219T214400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:39 - 22:44 (primo: IC 689)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:18 - 22:23 (primo: IC 518)
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:39:15 - 22:44:00\nT
- reni coinvolti nella chiusura:\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA
- )\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:18:15 - 22:23:00\nT
+ reni coinvolti nella chiusura:\n  - IC 518 (SESTRI LEVANTE -> VENTIMIGLIA)
+ \n  - IC 518 (SESTRI LEVANTE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -728,14 +707,34 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-689--20261218-S04522@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T213915Z
+DTEND:20261219T214400Z
+SUMMARY:[FERMATA] IC 689 (MILANO CENTRALE -> VENTIMIGLIA) ore 22:43
+DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 22:39:15 - 22:44:00\nTreni coinvolti nella
+  chiusura:\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione FINALE LIGURE MARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3081--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T221821Z
-DTEND:20261219T222351Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:18 - 23:23 (primo: REG 3081)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T221836Z
+DTEND:20261219T222406Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:18 - 23:24 (primo: REG 3081)
 DESCRIPTION:Stazione/PL: FINALE LIGURE MARINA (S04522)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:18:21 - 23:23:51\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:18:36 - 23:24:06\nT
  reni coinvolti nella chiusura:\n  - REG 3081 (MILANO CENTRALE -> ALASSIO) 
  [Transito]\n  - REG 3081 (MILANO CENTRALE -> ALASSIO) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
@@ -751,8 +750,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3081--20261218-S04522@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T222930Z
 DTEND:20261219T223400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:29 - 23:34 (primo: REG 3081)

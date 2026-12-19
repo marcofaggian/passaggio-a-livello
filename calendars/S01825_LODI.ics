@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:e829a0d20e5d7236ebb3a7542c0bd51abc801071516f401208a5cf993afe
- 60a8
+X-CONTENT-HASH:0f21528c666055424e63969d111c49315353a1d32fd6614adfaf602fc983
+ b6eb
 BEGIN:VEVENT
 UID:train-2451--20261218-S01825@pl-tracker.local-arr
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T044030Z
 DTEND:20261219T044830Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 05:40 - 05:48 (primo: REG 2451) (+1 m
@@ -37,114 +37,98 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9303--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T050618Z
-DTEND:20261219T051209Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:06 - 06:12 (primo: TRENO 9303) (+2
-  min)
+UID:train-24114--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T045030Z
+DTEND:20261219T045500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:50 - 05:55 (primo: REG 24114) (+1 
+ min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 06:06:18 - 06:12:09\nTreni coinvolti n
- ella chiusura:\n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) (+2m) [Tr
- ansito]\n  - REG 10854 (PIACENZA -> MILANO GRECO PIRELLI) [Transito]\n  - 
- REG 10854 (PIACENZA -> MILANO GRECO PIRELLI) [Transito]\nRitardo massimo r
- ilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 05:50:30 - 05:55:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24114 (LODI -> SARONNO) (+1m)\n  - REG 24114 (LODI
+  -> SARONNO) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 
+ 99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9303--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T050605Z
+DTEND:20261219T051135Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) ore 
+ 06:10 (+2 min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 06:06:05 - 06:11:35\nTreni coinvolti nella chiusur
+ a:\n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) (+2m) [Transito]\nRit
+ ardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (43% tratta MILANO ROGOREDO -> PIAC
+ ENZA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10853--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T051830Z
-DTEND:20261219T052300Z
-SUMMARY:[FERMATA] REG 10853 (MILANO GRECO PIRELLI -> PIACENZA) ore 06:22 (+
- 1 min)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 06:18:30 - 06:23:00\nTreni coinvolti nella chiusura:\n  - 
- REG 10853 (MILANO GRECO PIRELLI -> PIACENZA) (+1m)\nRitardo massimo rileva
- to: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
- con ritardo propagato (+1 min)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-583--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T052815Z
-DTEND:20261219T054700Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 06:28 - 06:47 (primo: IC 583) (+3 min
- )
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 6 TRENI\nChiusura sbarre stimata: 06:28:15 - 06:47:00\nTreni coinvolti n
- ella chiusura:\n  - IC 583 (MILANO CENTRALE -> NAPOLI CENTRALE)\n  - REG 2
- 4115 (MILANO BOVISA POLITECNICO -> LODI) (+2m) [Transito]\n  - REG 24115 (
- MILANO BOVISA POLITECNICO -> LODI) (+2m) [Transito]\n  - REG 10854 (PIACEN
- ZA -> MILANO GRECO PIRELLI) (+3m)\n  - REG 10854 (PIACENZA -> MILANO GRECO
-  PIRELLI) (+3m)\n  - REG 2153 (MILANO CENTRALE -> PIADENA)\nRitardo massim
- o rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 6 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24118--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T055130Z
 DTEND:20261219T055930Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:51 - 06:59 (primo: REG 24118) (+2 
- min)
+SUMMARY:[CHIUSURA CONTINUA - 17 TRENI] 06:18 - 06:59 (primo: REG 10853) (+4
+  min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 06:51:30 - 06:59:30\nTreni coinvolti n
- ella chiusura:\n  - REG 24118 (LODI -> SARONNO) (+2m)\n  - REG 24118 (LODI
-  -> SARONNO) (+2m)\n  - REG 2154 (PIADENA -> MILANO CENTRALE) (+1m)\n  - R
- EG 2154 (PIADENA -> MILANO CENTRALE) (+1m)\nRitardo massimo rilevato: 2 mi
- n\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua p
- er 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+ - 17 TRENI\nChiusura sbarre stimata: 06:18:30 - 06:59:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 10853 (MILANO GRECO PIRELLI -> PIACENZA) (+1m)\n 
+  - REG 10854 (PIACENZA -> MILANO GRECO PIRELLI) [Transito]\n  - REG 2154 (
+ PIADENA -> MILANO CENTRALE) [Transito]\n  - REG 2154 (PIADENA -> MILANO CE
+ NTRALE) [Transito]\n  - REG 10854 (PIACENZA -> MILANO GRECO PIRELLI) [Tran
+ sito]\n  - IC 583 (MILANO CENTRALE -> NAPOLI CENTRALE) (+1m)\n  - IC 583 (
+ MILANO CENTRALE -> NAPOLI CENTRALE) (+1m)\n  - REG 24115 (MILANO BOVISA PO
+ LITECNICO -> LODI) (+2m) [Transito]\n  - REG 24115 (MILANO BOVISA POLITECN
+ ICO -> LODI) (+2m) [Transito]\n  - REG 10854 (PIACENZA -> MILANO GRECO PIR
+ ELLI) (+3m)\n  - REG 10854 (PIACENZA -> MILANO GRECO PIRELLI) (+3m)\n  - R
+ EG 2153 (MILANO CENTRALE -> PIADENA) (+4m)\n  - REG 2153 (MILANO CENTRALE 
+ -> PIADENA) (+4m)\n  - REG 24118 (LODI -> SARONNO) (+2m)\n  - REG 24118 (L
+ ODI -> SARONNO) (+2m)\n  - REG 2154 (PIADENA -> MILANO CENTRALE) (+1m)\n  
+ - REG 2154 (PIADENA -> MILANO CENTRALE) (+1m)\nRitardo massimo rilevato: 4
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 17 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.99
+CATEGORIES:CHIUSURA CONTINUA - 17 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24115--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T060530Z
-DTEND:20261219T061400Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:05 - 07:14 (primo: REG 24115) (+2 
+DTEND:20261219T061930Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:05 - 07:19 (primo: REG 24115) (+2 
  min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 07:05:30 - 07:14:00\nTreni coinvolti n
+ - 4 TRENI\nChiusura sbarre stimata: 07:05:30 - 07:19:30\nTreni coinvolti n
  ella chiusura:\n  - REG 24115 (MILANO BOVISA POLITECNICO -> LODI) (+2m)\n 
-  - REG 24115 (MILANO BOVISA POLITECNICO -> LODI) (+2m)\n  - REG 10856 (PIA
- CENZA -> MILANO GRECO PIRELLI) [Transito]\n  - REG 2452 (PARMA -> MILANO C
- ENTRALE)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota 
+  - REG 24115 (MILANO BOVISA POLITECNICO -> LODI) (+2m)\n  - REG 2452 (PARM
+ A -> MILANO CENTRALE)\n  - REG 10856 (PIACENZA -> MILANO GRECO PIRELLI) [T
+ ransito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota 
  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i
   passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
@@ -157,134 +141,116 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24120--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T062230Z
-DTEND:20261219T062800Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:22 - 07:28 (primo: REG 24120) (+3 
- min)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 07:22:30 - 07:28:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24120 (LODI -> SARONNO) (+3m)\n  - REG 24120 (LODI
-  -> SARONNO) (+3m)\n  - REG 2454 (BOLOGNA CENTRALE -> MILANO CENTRALE)\nRi
- tardo massimo rilevato: 3 min\nAffidabilità stima: 90%\nNota normativa/eu
- ristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24119--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T063116Z
 DTEND:20261219T064700Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:31 - 07:47 (primo: REG 24119) (+2 
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 07:22 - 07:47 (primo: REG 24120) (+3 
  min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 07:31:16 - 07:47:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24119 (SARONNO -> LODI) [Transito]\n  - REG 10856 
- (PIACENZA -> MILANO GRECO PIRELLI)\n  - IC 605 (MILANO CENTRALE -> LECCE) 
- (+2m)\n  - IC 605 (MILANO CENTRALE -> LECCE) (+2m)\n  - REG 2455 (MILANO C
- ENTRALE -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 2 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ - 8 TRENI\nChiusura sbarre stimata: 07:22:30 - 07:47:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24120 (LODI -> SARONNO) (+3m)\n  - REG 24120 (LODI
+  -> SARONNO) (+3m)\n  - REG 2454 (BOLOGNA CENTRALE -> MILANO CENTRALE) (+2
+ m)\n  - REG 2454 (BOLOGNA CENTRALE -> MILANO CENTRALE) (+2m)\n  - REG 2411
+ 9 (SARONNO -> LODI) [Transito]\n  - REG 10856 (PIACENZA -> MILANO GRECO PI
+ RELLI)\n  - IC 605 (MILANO CENTRALE -> LECCE) (+2m)\n  - REG 2455 (MILANO 
+ CENTRALE -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 3 min\nAffidabili
+ tà stima: 78%\nNota normativa/euristica: Chiusura continua per 8 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2456--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T065330Z
-DTEND:20261219T070800Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:53 - 08:08 (primo: REG 2456) (+15 
+DTEND:20261219T070000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:53 - 08:00 (primo: REG 2456) (+15 
  min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 07:53:30 - 08:08:00\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 07:53:30 - 08:00:00\nTreni coinvolti n
  ella chiusura:\n  - REG 2456 (BOLOGNA CENTRALE -> MILANO PORTA GARIBALDI) 
  (+15m)\n  - REG 2456 (BOLOGNA CENTRALE -> MILANO PORTA GARIBALDI) (+15m)\n
-   - REG 24121 (SARONNO -> LODI) [Transito]\n  - REG 24119 (SARONNO -> LODI
- )\nRitardo massimo rilevato: 15 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 4 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ Ritardo massimo rilevato: 15 min\nAffidabilità stima: 99%\nNota normativa
+ /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:15
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10858--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T071106Z
+UID:train-24119--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T070330Z
 DTEND:20261219T072200Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:11 - 08:22 (primo: REG 10858) (+4 
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 08:03 - 08:22 (primo: REG 24119) (+4 
  min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 08:11:06 - 08:22:00\nTreni coinvolti n
- ella chiusura:\n  - REG 10858 (PIACENZA -> MILANO GRECO PIRELLI) (+4m) [Tr
- ansito]\n  - REG 10858 (PIACENZA -> MILANO GRECO PIRELLI) (+4m) [Transito]
- \n  - REG 10857 (MILANO GRECO PIRELLI -> PIACENZA)\nRitardo massimo rileva
- to: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
- ntinua per 3 treni: intervallo utile tra i passaggi (53s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ - 6 TRENI\nChiusura sbarre stimata: 08:03:30 - 08:22:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24119 (SARONNO -> LODI)\n  - REG 24121 (SARONNO ->
+  LODI) (+3m) [Transito]\n  - REG 24121 (SARONNO -> LODI) (+3m) [Transito]\
+ n  - REG 10858 (PIACENZA -> MILANO GRECO PIRELLI) (+4m) [Transito]\n  - RE
+ G 10858 (PIACENZA -> MILANO GRECO PIRELLI) (+4m) [Transito]\n  - REG 10857
+  (MILANO GRECO PIRELLI -> PIACENZA)\nRitardo massimo rilevato: 4 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 6 tr
+ eni: intervallo utile tra i passaggi (51s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24123--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T073200Z
-DTEND:20261219T074530Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 08:32 - 08:45 (primo: REG 24123) (+6 
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T073202Z
+DTEND:20261219T074700Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 08:32 - 08:47 (primo: REG 24123) (+6 
  min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 08:32:00 - 08:45:30\nTreni coinvolti n
+ - 8 TRENI\nChiusura sbarre stimata: 08:32:02 - 08:47:00\nTreni coinvolti n
  ella chiusura:\n  - REG 24123 (SARONNO -> LODI) [Transito]\n  - REG 24123 
- (SARONNO -> LODI) [Transito]\n  - REG 24121 (SARONNO -> LODI)\n  - REG 108
- 58 (PIACENZA -> MILANO GRECO PIRELLI) (+6m)\n  - REG 10858 (PIACENZA -> MI
- LANO GRECO PIRELLI) (+6m)\nRitardo massimo rilevato: 6 min\nAffidabilità 
- stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
+ (SARONNO -> LODI) [Transito]\n  - REG 24121 (SARONNO -> LODI) (+3m)\n  - R
+ EG 24121 (SARONNO -> LODI) (+3m)\n  - REG 10858 (PIACENZA -> MILANO GRECO 
+ PIRELLI) (+6m)\n  - REG 10858 (PIACENZA -> MILANO GRECO PIRELLI) (+6m)\n  
+ - REG 2457 (MILANO CENTRALE -> PIACENZA) (+4m)\n  - REG 2457 (MILANO CENTR
+ ALE -> PIACENZA) (+4m)\nRitardo massimo rilevato: 6 min\nAffidabilità sti
+ ma: 78%\nNota normativa/euristica: Chiusura continua per 8 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8802--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T075825Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T075813Z
 DTEND:20261219T080730Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:58 - 09:07 (primo: TRENO 8802)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 08:58:25 - 09:07:30\nTreni coinvolti n
+ - 4 TRENI\nChiusura sbarre stimata: 08:58:13 - 09:07:30\nTreni coinvolti n
  ella chiusura:\n  - TRENO 8802 (ANCONA -> MILANO CENTRALE) [Transito]\n  -
   TRENO 8802 (ANCONA -> MILANO CENTRALE) [Transito]\n  - REG 24123 (SARONNO
   -> LODI)\n  - REG 24123 (SARONNO -> LODI)\nRitardo massimo rilevato: -1 m
@@ -301,8 +267,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2460--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T080930Z
 DTEND:20261219T081400Z
 SUMMARY:[FERMATA] REG 2460 (BOLOGNA CENTRALE -> MILANO CENTRALE) ore 09:13
@@ -321,8 +287,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24128--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T081930Z
 DTEND:20261219T082400Z
 SUMMARY:[FERMATA] REG 24128 (LODI -> SARONNO) ore 09:23
@@ -341,39 +307,41 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2499--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T084230Z
-DTEND:20261219T085200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:42 - 09:52 (primo: REG 2499)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T084730Z
+DTEND:20261219T085900Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:47 - 09:59 (primo: REG 2499) (+7 m
+ in)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 09:42:30 - 09:52:00\nTreni coinvolti n
- ella chiusura:\n  - REG 2499 (MILANO CENTRALE -> RIMINI)\n  - IC 607 (MILA
- NO PORTA GARIBALDI -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (15s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+ - 4 TRENI\nChiusura sbarre stimata: 09:47:30 - 09:59:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 2499 (MILANO CENTRALE -> RIMINI) (+7m)\n  - REG 24
+ 99 (MILANO CENTRALE -> RIMINI) (+7m)\n  - IC 607 (MILANO PORTA GARIBALDI -
+ > LECCE) (+5m)\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) (+5m)\nRitard
+ o massimo rilevato: 7 min\nAffidabilità stima: 99%\nNota normativa/eurist
+ ica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2462--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T090130Z
-DTEND:20261219T090700Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T090123Z
+DTEND:20261219T090653Z
 SUMMARY:[TRANSITO VELOCE] REG 2462 (RIMINI -> MILANO CENTRALE) ore 10:05 (+
  8 min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 10:01:30 - 10:07:00\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 10:01:23 - 10:06:53\nTreni coinvolti nella chiusur
  a:\n  - REG 2462 (RIMINI -> MILANO CENTRALE) (+8m) [Transito]\nRitardo mas
  simo rilevato: 8 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (70% tratta PIACENZA -> CASALPUSTERLENGO\; 
+ Transito stimato senza fermata (69% tratta PIACENZA -> CASALPUSTERLENGO\; 
  pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
@@ -384,40 +352,42 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2462--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T091730Z
+UID:train-2162--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T091113Z
 DTEND:20261219T092700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:17 - 10:27 (primo: REG 2462) (+8 m
- in)
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 10:11 - 10:27 (primo: REG 2162) (+40 
+ min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 10:17:30 - 10:27:00\nTreni coinvolti n
- ella chiusura:\n  - REG 2462 (RIMINI -> MILANO CENTRALE) (+8m)\n  - REG 24
- 132 (LODI -> SARONNO)\n  - IC 1545 (MILANO CENTRALE -> LECCE)\nRitardo mas
- simo rilevato: 8 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ - 6 TRENI\nChiusura sbarre stimata: 10:11:13 - 10:27:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 2162 (PIADENA -> MILANO CENTRALE) (+40m) [Transito
+ ]\n  - REG 2162 (PIADENA -> MILANO CENTRALE) (+40m) [Transito]\n  - REG 24
+ 62 (RIMINI -> MILANO CENTRALE) (+8m)\n  - REG 24132 (LODI -> SARONNO) (+2m
+ )\n  - REG 24132 (LODI -> SARONNO) (+2m)\n  - IC 1545 (MILANO CENTRALE -> 
+ LECCE)\nRitardo massimo rilevato: 40 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 6 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:8
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:40
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24131--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T093116Z
-DTEND:20261219T093646Z
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T093120Z
+DTEND:20261219T093650Z
 SUMMARY:[TRANSITO VELOCE] REG 24131 (SARONNO -> LODI) ore 10:35
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 10:31:16 - 10:36:46\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 10:31:20 - 10:36:50\nTreni coinvolti nella chiusur
  a:\n  - REG 24131 (SARONNO -> LODI) [Transito]\nRitardo massimo rilevato: 
  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stimat
- o senza fermata (42% tratta MILANO ROGOREDO -> S.DONATO MILANESE\; pedale 
+ o senza fermata (43% tratta MILANO ROGOREDO -> S.DONATO MILANESE\; pedale 
  annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
@@ -429,8 +399,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24134--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T094930Z
 DTEND:20261219T095530Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:49 - 10:55 (primo: REG 24134) (+46
@@ -452,8 +422,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24131--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T100330Z
 DTEND:20261219T100800Z
 SUMMARY:[FERMATA] REG 24131 (SARONNO -> LODI) ore 11:07
@@ -472,44 +442,442 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24136--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T102130Z
 DTEND:20261219T102600Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:21 - 11:26 (primo: REG 24136) (+2 
- min)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 11:21:30 - 11:26:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24136 (LODI -> SARONNO) (+2m)\n  - REG 24136 (LODI
-  -> SARONNO) (+2m)\n  - EC 120 (BOLOGNA CENTRALE -> CHIASSO) [Transito]\nR
- itardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 24136 (LODI -> SARONNO) ore 11:24 (+2 min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 11:21:30 - 11:26:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 24136 (LODI -> SARONNO) (+2m)\nRitardo massimo rilevato: 2 min\nAffida
+ bilità stima: 99%\nNota normativa/euristica: Rilevamento reale da circuit
+ o di binario
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24135--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T103227Z
+DTEND:20261219T104500Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:32 - 11:45 (primo: REG 24135)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 5 TRENI\nChiusura sbarre stimata: 11:32:27 - 11:45:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24135 (SARONNO -> LODI) [Transito]\n  - REG 2166 (
+ PIADENA -> MILANO CENTRALE) [Transito]\n  - IC 580 (TERNI -> MILANO CENTRA
+ LE) [Arrivo]\n  - IC 609 (MILANO CENTRALE -> LECCE)\n  - IC 580 (TERNI -> 
+ MILANO CENTRALE) [Partenza]\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24138--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T105030Z
+DTEND:20261219T105853Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 11:58 (primo: REG 24138) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 11:50:30 - 11:58:53\nTreni coinvolti n
+ ella chiusura:\n  - REG 24138 (LODI -> SARONNO) (+1m)\n  - REG 2466 (BOLOG
+ NA CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 1 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24135--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T103227Z
-DTEND:20261219T104500Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 11:32 - 11:45 (primo: REG 24135)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T110130Z
+DTEND:20261219T111400Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 12:01 - 12:14 (primo: REG 24135) (+22
+  min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 7 TRENI\nChiusura sbarre stimata: 11:32:27 - 11:45:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24135 (SARONNO -> LODI) [Transito]\n  - REG 24135 
- (SARONNO -> LODI) [Transito]\n  - IC 580 (TERNI -> MILANO CENTRALE) [Arriv
- o]\n  - IC 580 (TERNI -> MILANO CENTRALE) [Arrivo]\n  - IC 609 (MILANO CEN
- TRALE -> LECCE)\n  - IC 580 (TERNI -> MILANO CENTRALE) [Partenza]\n  - IC 
- 580 (TERNI -> MILANO CENTRALE) [Partenza]\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
- r 7 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ - 5 TRENI\nChiusura sbarre stimata: 12:01:30 - 12:14:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24135 (SARONNO -> LODI)\n  - REG 24137 (SARONNO ->
+  LODI) [Transito]\n  - REG 2166 (PIADENA -> MILANO CENTRALE)\n  - REG 2463
+  (MILANO CENTRALE -> BOLOGNA CENTRALE) (+22m)\n  - REG 2466 (BOLOGNA CENTR
+ ALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 22 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: interv
+ allo utile tra i passaggi (30s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:22
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10865--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T112230Z
+DTEND:20261219T114530Z
+SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 12:22 - 12:45 (primo: REG 10865) (+6 
+ min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 9 TRENI\nChiusura sbarre stimata: 12:22:30 - 12:45:30\nTreni coinvolti n
+ ella chiusura:\n  - REG 10865 (MILANO GRECO PIRELLI -> PIACENZA) (+5m)\n  
+ - REG 10866 (PIACENZA -> MILANO GRECO PIRELLI) (+1m) [Transito]\n  - REG 1
+ 0866 (PIACENZA -> MILANO GRECO PIRELLI) (+1m) [Transito]\n  - REG 24139 (S
+ ARONNO -> LODI) (+1m) [Transito]\n  - REG 24137 (SARONNO -> LODI)\n  - REG
+  2465 (MILANO CENTRALE -> PARMA)\n  - REG 2168 (CREMONA -> MILANO CENTRALE
+ ) [Transito]\n  - REG 10866 (PIACENZA -> MILANO GRECO PIRELLI) (+6m)\n  - 
+ REG 10866 (PIACENZA -> MILANO GRECO PIRELLI) (+6m)\nRitardo massimo rileva
+ to: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
+ ntinua per 9 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24142--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T114930Z
+DTEND:20261219T115400Z
+SUMMARY:[FERMATA] REG 24142 (LODI -> SARONNO) ore 12:53
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 12:49:30 - 12:54:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 24142 (LODI -> SARONNO)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Previsione da traccia oraria rego
+ lare
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2168--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T120430Z
+DTEND:20261219T121212Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:04 - 13:12 (primo: REG 2168) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 3 TRENI\nChiusura sbarre stimata: 13:04:30 - 13:12:12\nTreni coinvolti n
+ ella chiusura:\n  - REG 2168 (CREMONA -> MILANO CENTRALE)\n  - REG 24139 (
+ SARONNO -> LODI) (+1m)\n  - REG 10868 (PIACENZA -> MILANO GRECO PIRELLI) [
+ Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10867--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T121730Z
+DTEND:20261219T122200Z
+SUMMARY:[FERMATA] REG 10867 (MILANO GRECO PIRELLI -> PIACENZA) ore 13:21
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 13:17:30 - 13:22:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 10867 (MILANO GRECO PIRELLI -> PIACENZA)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
+ ccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24143--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T123120Z
+DTEND:20261219T124200Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:31 - 13:42 (primo: REG 24143)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 3 TRENI\nChiusura sbarre stimata: 13:31:20 - 13:42:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24143 (SARONNO -> LODI) [Transito]\n  - REG 10868 
+ (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 2167 (MILANO CENTRALE -> CREMO
+ NA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 3 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24143--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T130330Z
+DTEND:20261219T132030Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 14:03 - 14:20 (primo: REG 24143) (+3 
+ min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 6 TRENI\nChiusura sbarre stimata: 14:03:30 - 14:20:30\nTreni coinvolti n
+ ella chiusura:\n  - REG 24143 (SARONNO -> LODI)\n  - REG 2470 (BOLOGNA CEN
+ TRALE -> MILANO CENTRALE)\n  - IC 597 (MILANO CENTRALE -> SALERNO) (+3m) [
+ Arrivo]\n  - IC 597 (MILANO CENTRALE -> SALERNO) (+3m) [Arrivo]\n  - IC 59
+ 7 (MILANO CENTRALE -> SALERNO) (+3m) [Partenza]\n  - IC 597 (MILANO CENTRA
+ LE -> SALERNO) (+3m) [Partenza]\nRitardo massimo rilevato: 3 min\nAffidabi
+ lità stima: 90%\nNota normativa/euristica: Chiusura continua per 6 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24150--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T135230Z
+DTEND:20261219T135700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:52 - 14:57 (primo: REG 24150) (+3 
+ min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 14:52:30 - 14:57:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24150 (LODI -> SARONNO) (+3m)\n  - REG 24150 (LODI
+  -> SARONNO) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 
+ 99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-606--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T140215Z
+DTEND:20261219T141400Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:02 - 15:14 (primo: IC 606) (+10 mi
+ n)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 3 TRENI\nChiusura sbarre stimata: 15:02:15 - 15:14:00\nTreni coinvolti n
+ ella chiusura:\n  - IC 606 (BARI CENTRALE -> MILANO CENTRALE) (+10m)\n  - 
+ REG 10872 (PIACENZA -> MILANO GRECO PIRELLI) [Transito]\n  - REG 2472 (PAR
+ MA -> MILANO CENTRALE)\nRitardo massimo rilevato: 10 min\nAffidabilità st
+ ima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-613--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T142815Z
+DTEND:20261219T144700Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 15:28 - 15:47 (primo: IC 613)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 5 TRENI\nChiusura sbarre stimata: 15:28:15 - 15:47:00\nTreni coinvolti n
+ ella chiusura:\n  - IC 613 (MILANO CENTRALE -> PESCARA)\n  - REG 24151 (SA
+ RONNO -> LODI) [Transito]\n  - REG 10872 (PIACENZA -> MILANO GRECO PIRELLI
+ )\n  - REG 2174 (PIADENA -> MILANO CENTRALE) [Transito]\n  - REG 2471 (MIL
+ ANO CENTRALE -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 5 tren
+ i: intervallo utile tra i passaggi (31s) inferiore alla soglia minima di s
+ gombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24154--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T144930Z
+DTEND:20261219T145853Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:49 - 15:58 (primo: REG 24154)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 15:49:30 - 15:58:53\nTreni coinvolti n
+ ella chiusura:\n  - REG 24154 (LODI -> SARONNO)\n  - REG 2474 (BOLOGNA CEN
+ TRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24151--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T150330Z
+DTEND:20261219T151400Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 16:03 - 16:14 (primo: REG 24151) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 5 TRENI\nChiusura sbarre stimata: 16:03:30 - 16:14:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24151 (SARONNO -> LODI)\n  - REG 2174 (PIADENA -> 
+ MILANO CENTRALE)\n  - REG 24153 (SARONNO -> LODI) (+1m) [Transito]\n  - RE
+ G 24153 (SARONNO -> LODI) (+1m) [Transito]\n  - REG 2474 (BOLOGNA CENTRALE
+  -> MILANO CENTRALE)\nRitardo massimo rilevato: 1 min\nAffidabilità stima
+ : 78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo
+  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
+ le (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10873--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T151730Z
+DTEND:20261219T152908Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:17 - 16:29 (primo: REG 10873) (+2 
+ min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 16:17:30 - 16:29:08\nTreni coinvolti n
+ ella chiusura:\n  - REG 10873 (MILANO GRECO PIRELLI -> PIACENZA)\n  - REG 
+ 24156 (LODI -> SARONNO) (+2m)\n  - REG 24156 (LODI -> SARONNO) (+2m)\n  - 
+ REG 10874 (PIACENZA -> MILANO GRECO PIRELLI) [Transito]\nRitardo massimo r
+ ilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24155--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T153310Z
+DTEND:20261219T153900Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 16:33 - 16:39 (primo: REG 24155) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 5 TRENI\nChiusura sbarre stimata: 16:33:10 - 16:39:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24155 (SARONNO -> LODI) [Transito]\n  - REG 24155 
+ (SARONNO -> LODI) [Transito]\n  - REG 24153 (SARONNO -> LODI) (+1m)\n  - R
+ EG 24153 (SARONNO -> LODI) (+1m)\n  - REG 10874 (PIACENZA -> MILANO GRECO 
+ PIRELLI)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2473--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T154100Z
+DTEND:20261219T155400Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 16:41 - 16:54 (primo: REG 2473) (+5 m
+ in)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 6 TRENI\nChiusura sbarre stimata: 16:41:00 - 16:54:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 2473 (MILANO CENTRALE -> PARMA) (+5m)\n  - REG 247
+ 3 (MILANO CENTRALE -> PARMA) (+5m)\n  - REG 2173 (MILANO CENTRALE -> PIADE
+ NA) (+3m)\n  - REG 2173 (MILANO CENTRALE -> PIADENA) (+3m)\n  - REG 24158 
+ (LODI -> SARONNO)\n  - REG 24158 (LODI -> SARONNO)\nRitardo massimo rileva
+ to: 5 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
+ ntinua per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24155--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T160230Z
+DTEND:20261219T162400Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 17:02 - 17:24 (primo: REG 24155)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 7 TRENI\nChiusura sbarre stimata: 17:02:30 - 17:24:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24155 (SARONNO -> LODI)\n  - REG 24155 (SARONNO ->
+  LODI)\n  - IC 608 (LECCE -> MILANO CENTRALE)\n  - REG 10876 (PIACENZA -> 
+ MILANO GRECO PIRELLI) [Transito]\n  - REG 10875 (MILANO GRECO PIRELLI -> P
+ IACENZA)\n  - REG 24160 (LODI -> SARONNO)\n  - REG 24160 (LODI -> SARONNO)
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 7 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -519,277 +887,107 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-24138--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T105030Z
-DTEND:20261219T105900Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:50 - 11:59 (primo: REG 24138) (+1 
- min)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 11:50:30 - 11:59:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24138 (LODI -> SARONNO) (+1m)\n  - REG 24138 (LODI
-  -> SARONNO) (+1m)\n  - REG 2466 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Tr
- ansito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24135--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
+UID:train-24159--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
 SEQUENCE:1
-DTSTART:20261219T110130Z
-DTEND:20261219T111400Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 12:01 - 12:14 (primo: REG 24135) (+2
- 2 min)
+DTSTART:20261219T163120Z
+DTEND:20261219T164200Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:31 - 17:42 (primo: REG 24159)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 10 TRENI\nChiusura sbarre stimata: 12:01:30 - 12:14:00\nTreni coinvolti 
- nella chiusura:\n  - REG 24135 (SARONNO -> LODI)\n  - REG 24135 (SARONNO -
- > LODI)\n  - REG 24137 (SARONNO -> LODI) [Transito]\n  - REG 2166 (PIADENA
-  -> MILANO CENTRALE)\n  - REG 2166 (PIADENA -> MILANO CENTRALE)\n  - REG 2
- 463 (MILANO CENTRALE -> BOLOGNA CENTRALE) (+22m)\n  - REG 2463 (MILANO CEN
- TRALE -> BOLOGNA CENTRALE) (+22m)\n  - REG 10866 (PIACENZA -> MILANO GRECO
-  PIRELLI) [Transito]\n  - REG 10866 (PIACENZA -> MILANO GRECO PIRELLI) [Tr
- ansito]\n  - REG 2466 (BOLOGNA CENTRALE -> MILANO CENTRALE)\nRitardo massi
- mo rilevato: 22 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 10 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
-X-PL-DELAY-MIN:22
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10865--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T112230Z
-DTEND:20261219T112700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:22 - 12:27 (primo: REG 10865) (+5 
- min)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 12:22:30 - 12:27:00\nTreni coinvolti n
- ella chiusura:\n  - REG 10865 (MILANO GRECO PIRELLI -> PIACENZA) (+5m)\n  
- - REG 10865 (MILANO GRECO PIRELLI -> PIACENZA) (+5m)\nRitardo massimo rile
- vato: 5 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:5
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24139--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T113216Z
-DTEND:20261219T114200Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:32 - 12:42 (primo: REG 24139) (+1 
- min)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 6 TRENI\nChiusura sbarre stimata: 12:32:16 - 12:42:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24139 (SARONNO -> LODI) (+1m) [Transito]\n  - REG 
- 24139 (SARONNO -> LODI) (+1m) [Transito]\n  - REG 24137 (SARONNO -> LODI)\
- n  - REG 10866 (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 10866 (PIACENZA
-  -> MILANO GRECO PIRELLI)\n  - REG 2465 (MILANO CENTRALE -> PARMA)\nRitard
- o massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24142--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T114930Z
-DTEND:20261219T115400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:49 - 12:54 (primo: REG 24142)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 12:49:30 - 12:54:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24142 (LODI -> SARONNO)\n  - REG 24142 (LODI -> SA
- RONNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota no
- rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
- assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2168--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T120430Z
-DTEND:20261219T121209Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 13:04 - 13:12 (primo: REG 2168) (+1 m
- in)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 6 TRENI\nChiusura sbarre stimata: 13:04:30 - 13:12:09\nTreni coinvolti n
- ella chiusura:\n  - REG 2168 (CREMONA -> MILANO CENTRALE)\n  - REG 2168 (C
- REMONA -> MILANO CENTRALE)\n  - REG 24139 (SARONNO -> LODI) (+1m)\n  - REG
-  24139 (SARONNO -> LODI) (+1m)\n  - REG 10868 (PIACENZA -> MILANO GRECO PI
- RELLI) [Transito]\n  - REG 10868 (PIACENZA -> MILANO GRECO PIRELLI) [Trans
- ito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 6 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10867--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T121730Z
-DTEND:20261219T122200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:17 - 13:22 (primo: REG 10867)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 13:17:30 - 13:22:00\nTreni coinvolti n
- ella chiusura:\n  - REG 10867 (MILANO GRECO PIRELLI -> PIACENZA)\n  - REG 
- 10867 (MILANO GRECO PIRELLI -> PIACENZA)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
-  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
- a di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24143--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T123116Z
-DTEND:20261219T124200Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 13:31 - 13:42 (primo: REG 24143)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 6 TRENI\nChiusura sbarre stimata: 13:31:16 - 13:42:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24143 (SARONNO -> LODI) [Transito]\n  - REG 24143 
- (SARONNO -> LODI) [Transito]\n  - REG 10868 (PIACENZA -> MILANO GRECO PIRE
- LLI)\n  - REG 10868 (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 2167 (MILA
- NO CENTRALE -> CREMONA)\n  - REG 2167 (MILANO CENTRALE -> CREMONA)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24143--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T130330Z
-DTEND:20261219T131400Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:03 - 14:14 (primo: REG 24143)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 14:03:30 - 14:14:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24143 (SARONNO -> LODI)\n  - REG 24143 (SARONNO ->
-  LODI)\n  - REG 2470 (BOLOGNA CENTRALE -> MILANO CENTRALE)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 3 treni: intervallo utile tra i passaggi (90s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ - 3 TRENI\nChiusura sbarre stimata: 17:31:20 - 17:42:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24159 (SARONNO -> LODI) [Transito]\n  - REG 10876 
+ (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 2175 (MILANO CENTRALE -> PIADE
+ NA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 3 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-606--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T140215Z
-DTEND:20261219T141400Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 15:02 - 15:14 (primo: IC 606) (+10 mi
- n)
+UID:train-24159--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T170330Z
+DTEND:20261219T172200Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 18:03 - 18:22 (primo: REG 24159)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 15:02:15 - 15:14:00\nTreni coinvolti n
- ella chiusura:\n  - IC 606 (BARI CENTRALE -> MILANO CENTRALE) (+10m)\n  - 
- IC 606 (BARI CENTRALE -> MILANO CENTRALE) (+10m)\n  - REG 10872 (PIACENZA 
- -> MILANO GRECO PIRELLI) [Transito]\n  - REG 2472 (PARMA -> MILANO CENTRAL
- E)\n  - REG 2472 (PARMA -> MILANO CENTRALE)\nRitardo massimo rilevato: 10 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+ - 8 TRENI\nChiusura sbarre stimata: 18:03:30 - 18:22:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24159 (SARONNO -> LODI)\n  - REG 10878 (PIACENZA -
+ > MILANO GRECO PIRELLI) [Transito]\n  - REG 2478 (BOLOGNA CENTRALE -> MILA
+ NO CENTRALE)\n  - REG 2478 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n  - IC 5
+ 99 (MILANO CENTRALE -> TERNI)\n  - REG 10878 (PIACENZA -> MILANO GRECO PIR
+ ELLI) [Transito]\n  - REG 10877 (MILANO GRECO PIRELLI -> PIACENZA)\n  - RE
+ G 10877 (MILANO GRECO PIRELLI -> PIACENZA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 8 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:10
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-613--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
+UID:train-10878--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
 SEQUENCE:0
-DTSTART:20261219T142815Z
-DTEND:20261219T143900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:28 - 15:39 (primo: IC 613)
+DTSTART:20261219T173430Z
+DTEND:20261219T174800Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:34 - 18:48 (primo: REG 10878)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 15:28:15 - 15:39:00\nTreni coinvolti n
- ella chiusura:\n  - IC 613 (MILANO CENTRALE -> PESCARA)\n  - REG 24151 (SA
- RONNO -> LODI) [Transito]\n  - REG 24151 (SARONNO -> LODI) [Transito]\n  -
-  REG 10872 (PIACENZA -> MILANO GRECO PIRELLI)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ - 4 TRENI\nChiusura sbarre stimata: 18:34:30 - 18:48:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 10878 (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 
+ 10878 (PIACENZA -> MILANO GRECO PIRELLI)\n  - REG 2477 (MILANO CENTRALE ->
+  RIMINI)\n  - IC 590 (SALERNO -> MILANO CENTRALE)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 4 treni: intervallo utile tra i passaggi (75s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2471--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T144230Z
-DTEND:20261219T144700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:42 - 15:47 (primo: REG 2471)
+UID:train-24168--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T181930Z
+DTEND:20261219T182400Z
+SUMMARY:[FERMATA] REG 24168 (LODI -> SARONNO) ore 19:23
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 19:19:30 - 19:24:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 24168 (LODI -> SARONNO)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Previsione da traccia oraria rego
+ lare
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2479--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T184230Z
+DTEND:20261219T184700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:42 - 19:47 (primo: REG 2479)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 15:42:30 - 15:47:00\nTreni coinvolti n
- ella chiusura:\n  - REG 2471 (MILANO CENTRALE -> BOLOGNA CENTRALE)\n  - RE
- G 2471 (MILANO CENTRALE -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 
+ - 2 TRENI\nChiusura sbarre stimata: 19:42:30 - 19:47:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 2479 (MILANO CENTRALE -> BOLOGNA CENTRALE)\n  - RE
+ G 2479 (MILANO CENTRALE -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 0 
  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua
   per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
  inima di sgombero stradale (120s)
@@ -802,135 +1000,20 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-24154--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T144930Z
-DTEND:20261219T145900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:49 - 15:59 (primo: REG 24154)
+UID:train-24170--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T184930Z
+DTEND:20261219T185853Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:49 - 19:58 (primo: REG 24170)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 15:49:30 - 15:59:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24154 (LODI -> SARONNO)\n  - REG 24154 (LODI -> SA
- RONNO)\n  - REG 2474 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\n  -
-  REG 2474 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24153--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T150116Z
-DTEND:20261219T151400Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 16:01 - 16:14 (primo: REG 24153)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 9 TRENI\nChiusura sbarre stimata: 16:01:16 - 16:14:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24153 (SARONNO -> LODI) [Transito]\n  - REG 24153 
- (SARONNO -> LODI) [Transito]\n  - REG 24151 (SARONNO -> LODI)\n  - REG 241
- 51 (SARONNO -> LODI)\n  - REG 2174 (PIADENA -> MILANO CENTRALE)\n  - REG 2
- 174 (PIADENA -> MILANO CENTRALE)\n  - REG 10874 (PIACENZA -> MILANO GRECO 
- PIRELLI) [Transito]\n  - REG 2474 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n 
-  - REG 2474 (BOLOGNA CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 9 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10873--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T151730Z
-DTEND:20261219T152200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:17 - 16:22 (primo: REG 10873)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 16:17:30 - 16:22:00\nTreni coinvolti n
- ella chiusura:\n  - REG 10873 (MILANO GRECO PIRELLI -> PIACENZA)\n  - REG 
- 10873 (MILANO GRECO PIRELLI -> PIACENZA)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
-  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
- a di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24155--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T153116Z
-DTEND:20261219T153900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:31 - 16:39 (primo: REG 24155)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 16:31:16 - 16:39:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24155 (SARONNO -> LODI) [Transito]\n  - REG 24153 
- (SARONNO -> LODI)\n  - REG 24153 (SARONNO -> LODI)\n  - REG 10874 (PIACENZ
- A -> MILANO GRECO PIRELLI)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2173--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T154230Z
-DTEND:20261219T154700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:42 - 16:47 (primo: REG 2173)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 16:42:30 - 16:47:00\nTreni coinvolti n
- ella chiusura:\n  - REG 2173 (MILANO CENTRALE -> PIADENA)\n  - REG 2173 (M
- ILANO CENTRALE -> PIADENA)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24155--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T160330Z
-DTEND:20261219T161300Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:03 - 17:13 (primo: REG 24155)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 3 TRENI\nChiusura sbarre stimata: 17:03:30 - 17:13:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24155 (SARONNO -> LODI)\n  - REG 10876 (PIACENZA -
- > MILANO GRECO PIRELLI) [Transito]\n  - IC 608 (LECCE -> MILANO CENTRALE)\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ - 3 TRENI\nChiusura sbarre stimata: 19:49:30 - 19:58:53\nTreni coinvolti n
+ ella chiusura:\n  - REG 24170 (LODI -> SARONNO)\n  - REG 2482 (BOLOGNA CEN
+ TRALE -> MILANO CENTRALE) [Transito]\n  - REG 2482 (BOLOGNA CENTRALE -> MI
+ LANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -940,161 +1023,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10875--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T161730Z
-DTEND:20261219T162200Z
-SUMMARY:[FERMATA] REG 10875 (MILANO GRECO PIRELLI -> PIACENZA) ore 17:21
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 17:17:30 - 17:22:00\nTreni coinvolti nella chiusura:\n  - 
- REG 10875 (MILANO GRECO PIRELLI -> PIACENZA)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
- ccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24159--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T163116Z
-DTEND:20261219T164200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:31 - 17:42 (primo: REG 24159)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 17:31:16 - 17:42:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24159 (SARONNO -> LODI) [Transito]\n  - REG 24159 
- (SARONNO -> LODI) [Transito]\n  - REG 10876 (PIACENZA -> MILANO GRECO PIRE
- LLI)\n  - REG 2175 (MILANO CENTRALE -> PIADENA)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24159--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T170330Z
-DTEND:20261219T171600Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 18:03 - 18:16 (primo: REG 24159)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 5 TRENI\nChiusura sbarre stimata: 18:03:30 - 18:16:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24159 (SARONNO -> LODI)\n  - REG 24159 (SARONNO ->
-  LODI)\n  - REG 2478 (BOLOGNA CENTRALE -> MILANO CENTRALE)\n  - IC 599 (MI
- LANO CENTRALE -> TERNI)\n  - IC 599 (MILANO CENTRALE -> TERNI)\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
-  Chiusura continua per 5 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2477--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T173730Z
-DTEND:20261219T174800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:37 - 18:48 (primo: REG 2477)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 18:37:30 - 18:48:00\nTreni coinvolti n
- ella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI)\n  - IC 590 (SALE
- RNO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (75s) inferiore alla soglia minima di sgombero st
- radale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24168--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T181930Z
-DTEND:20261219T182400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:19 - 19:24 (primo: REG 24168)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 19:19:30 - 19:24:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24168 (LODI -> SARONNO)\n  - REG 24168 (LODI -> SA
- RONNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota no
- rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
- assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2479--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T184230Z
-DTEND:20261219T184700Z
-SUMMARY:[FERMATA] REG 2479 (MILANO CENTRALE -> BOLOGNA CENTRALE) ore 19:46
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 19:42:30 - 19:47:00\nTreni coinvolti nella chiusura:\n  - 
- REG 2479 (MILANO CENTRALE -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
- raccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24170--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T184930Z
-DTEND:20261219T185900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:49 - 19:59 (primo: REG 24170)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 19:49:30 - 19:59:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24170 (LODI -> SARONNO)\n  - REG 24170 (LODI -> SA
- RONNO)\n  - REG 2482 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\n  -
-  REG 2482 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-2482--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T190930Z
 DTEND:20261219T191400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:09 - 20:14 (primo: REG 2482)
@@ -1115,191 +1046,153 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24172--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T191930Z
 DTEND:20261219T192400Z
-SUMMARY:[FERMATA] REG 24172 (LODI -> SARONNO) ore 20:23
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 20:19:30 - 20:24:00\nTreni coinvolti nella chiusura:\n  - 
- REG 24172 (LODI -> SARONNO)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Previsione da traccia oraria rego
- lare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:19 - 20:24 (primo: REG 24172)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 20:19:30 - 20:24:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24172 (LODI -> SARONNO)\n  - REG 24172 (LODI -> SA
+ RONNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24171--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T193116Z
-DTEND:20261219T193646Z
-SUMMARY:[TRANSITO VELOCE] REG 24171 (SARONNO -> LODI) ore 20:35
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 20:31:16 - 20:36:46\nTreni coinvolti nella chiusur
- a:\n  - REG 24171 (SARONNO -> LODI) [Transito]\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stimat
- o senza fermata (42% tratta MILANO ROGOREDO -> S.DONATO MILANESE\; pedale 
- annuncio fisso Vmax)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T193120Z
+DTEND:20261219T194007Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:31 - 20:40 (primo: REG 24171) (+9 
+ min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 20:31:20 - 20:40:07\nTreni coinvolti n
+ ella chiusura:\n  - REG 24171 (SARONNO -> LODI) [Transito]\n  - REG 3924 (
+ RIMINI -> MILANO PORTA GARIBALDI) (+9m) [Transito]\nRitardo massimo rileva
+ to: 9 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2181--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T194230Z
-DTEND:20261219T194700Z
-SUMMARY:[FERMATA] REG 2181 (MILANO CENTRALE -> PIADENA) ore 20:46
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 20:42:30 - 20:47:00\nTreni coinvolti nella chiusura:\n  - 
- REG 2181 (MILANO CENTRALE -> PIADENA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
- aria regolare
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24174--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
+DTSTAMP:20261219T154632Z
 SEQUENCE:2
-DTSTART:20261219T194930Z
+DTSTART:20261219T194230Z
 DTEND:20261219T195400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:49 - 20:54 (primo: REG 24174)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:42 - 20:54 (primo: REG 2181)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 20:49:30 - 20:54:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24174 (LODI -> MILANO BOVISA POLITECNICO)\n  - REG
-  24174 (LODI -> MILANO BOVISA POLITECNICO)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+ - 4 TRENI\nChiusura sbarre stimata: 20:42:30 - 20:54:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 2181 (MILANO CENTRALE -> PIADENA)\n  - REG 10883 (
+ MILANO GRECO PIRELLI -> PIACENZA)\n  - REG 10883 (MILANO GRECO PIRELLI -> 
+ PIACENZA)\n  - REG 24174 (LODI -> MILANO BOVISA POLITECNICO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
+ hiusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24171--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T200330Z
-DTEND:20261219T201209Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:03 - 21:12 (primo: REG 24171)
+DTEND:20261219T200900Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:03 - 21:09 (primo: REG 24171) (+1 
+ min)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 21:03:30 - 21:12:09\nTreni coinvolti n
- ella chiusura:\n  - REG 24171 (SARONNO -> LODI)\n  - REG 10884 (PIACENZA -
- > MILANO GRECO PIRELLI) [Transito]\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
+ - 3 TRENI\nChiusura sbarre stimata: 21:03:30 - 21:09:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24171 (SARONNO -> LODI)\n  - IC 612 (LECCE -> MILA
+ NO CENTRALE) (+1m)\n  - IC 612 (LECCE -> MILANO CENTRALE) (+1m)\nRitardo m
+ assimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24176--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T201930Z
-DTEND:20261219T202400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:19 - 21:24 (primo: REG 24176)
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 21:19:30 - 21:24:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24176 (LODI -> MILANO BOVISA POLITECNICO)\n  - REG
-  24176 (LODI -> MILANO BOVISA POLITECNICO)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10884--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T203430Z
-DTEND:20261219T203900Z
-SUMMARY:[FERMATA] REG 10884 (PIACENZA -> MILANO GRECO PIRELLI) ore 21:38
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 21:34:30 - 21:39:00\nTreni coinvolti nella chiusura:\n  - 
- REG 10884 (PIACENZA -> MILANO GRECO PIRELLI)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
- ccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione LODI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2483--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T204230Z
-DTEND:20261219T205900Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 21:42 - 21:59 (primo: REG 2483)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T201400Z
+DTEND:20261219T202400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:14 - 21:24 (primo: REG 10884)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 6 TRENI\nChiusura sbarre stimata: 21:42:30 - 21:59:00\nTreni coinvolti n
- ella chiusura:\n  - REG 2483 (MILANO CENTRALE -> PARMA)\n  - REG 2483 (MIL
- ANO CENTRALE -> PARMA)\n  - REG 10885 (MILANO GRECO PIRELLI -> PIACENZA)\n
-   - REG 10885 (MILANO GRECO PIRELLI -> PIACENZA)\n  - REG 2486 (BOLOGNA CE
- NTRALE -> MILANO CENTRALE) [Transito]\n  - REG 2486 (BOLOGNA CENTRALE -> M
- ILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 21:14:00 - 21:24:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 10884 (PIACENZA -> MILANO GRECO PIRELLI) [Transito
+ ]\n  - REG 24176 (LODI -> MILANO BOVISA POLITECNICO)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-24177--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T210116Z
-DTEND:20261219T211400Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:01 - 22:14 (primo: REG 24177)
+UID:train-24175--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T203120Z
+DTEND:20261219T203900Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:31 - 21:39 (primo: REG 24175)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 22:01:16 - 22:14:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24177 (SARONNO -> LODI) [Transito]\n  - REG 10886 
- (PIACENZA -> MILANO GRECO PIRELLI) [Transito]\n  - REG 2486 (BOLOGNA CENTR
- ALE -> MILANO CENTRALE)\n  - REG 2486 (BOLOGNA CENTRALE -> MILANO CENTRALE
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 4 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ - 3 TRENI\nChiusura sbarre stimata: 21:31:20 - 21:39:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24175 (SARONNO -> LODI) [Transito]\n  - REG 24175 
+ (SARONNO -> LODI) [Transito]\n  - REG 10884 (PIACENZA -> MILANO GRECO PIRE
+ LLI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2483--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T204230Z
+DTEND:20261219T205853Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:42 - 21:58 (primo: REG 2483)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 21:42:30 - 21:58:53\nTreni coinvolti n
+ ella chiusura:\n  - REG 2483 (MILANO CENTRALE -> PARMA)\n  - REG 10885 (MI
+ LANO GRECO PIRELLI -> PIACENZA)\n  - REG 10885 (MILANO GRECO PIRELLI -> PI
+ ACENZA)\n  - REG 2486 (BOLOGNA CENTRALE -> MILANO CENTRALE) [Transito]\nRi
+ tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (8
+ 3s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1310,33 +1203,77 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24177--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T213330Z
-DTEND:20261219T214300Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 22:33 - 22:43 (primo: REG 24177)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T210120Z
+DTEND:20261219T211400Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:01 - 22:14 (primo: REG 24177)
 DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 6 TRENI\nChiusura sbarre stimata: 22:33:30 - 22:43:00\nTreni coinvolti n
- ella chiusura:\n  - REG 24177 (SARONNO -> LODI)\n  - REG 10886 (PIACENZA -
- > MILANO GRECO PIRELLI)\n  - REG 2485 (MILANO PORTA GARIBALDI -> BOLOGNA C
- ENTRALE)\n  - REG 2485 (MILANO PORTA GARIBALDI -> BOLOGNA CENTRALE)\n  - I
- C 596 (NAPOLI CENTRALE -> MILANO CENTRALE)\n  - IC 596 (NAPOLI CENTRALE ->
-  MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 6 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ - 4 TRENI\nChiusura sbarre stimata: 22:01:20 - 22:14:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24177 (SARONNO -> LODI) [Transito]\n  - REG 24175 
+ (SARONNO -> LODI)\n  - REG 24175 (SARONNO -> LODI)\n  - REG 2486 (BOLOGNA 
+ CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: in
+ tervallo utile tra i passaggi (90s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10886--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T211825Z
+DTEND:20261219T212355Z
+SUMMARY:[TRANSITO VELOCE] REG 10886 (PIACENZA -> MILANO GRECO PIRELLI) ore 
+ 22:22
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 22:18:25 - 22:23:55\nTreni coinvolti nella chiusur
+ a:\n  - REG 10886 (PIACENZA -> MILANO GRECO PIRELLI) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (54% tratta CODOGNO -> CASALPUSTERLENGO\;
+  pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24177--20261218-S01825@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T213330Z
+DTEND:20261219T214300Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 22:33 - 22:43 (primo: REG 24177)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 5 TRENI\nChiusura sbarre stimata: 22:33:30 - 22:43:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 24177 (SARONNO -> LODI)\n  - REG 10886 (PIACENZA -
+ > MILANO GRECO PIRELLI)\n  - REG 2485 (MILANO PORTA GARIBALDI -> BOLOGNA C
+ ENTRALE)\n  - REG 2485 (MILANO PORTA GARIBALDI -> BOLOGNA CENTRALE)\n  - I
+ C 596 (NAPOLI CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
+ er 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LODI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2494--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T215230Z
 DTEND:20261219T215700Z
 SUMMARY:[FERMATA] REG 2494 (PESCARA -> MILANO CENTRALE) ore 22:56
@@ -1355,23 +1292,20 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-614--20261218-S01825@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T221215Z
 DTEND:20261219T221700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:12 - 23:17 (primo: IC 614) (+7 min
- )
-DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 23:12:15 - 23:17:00\nTreni coinvolti n
- ella chiusura:\n  - IC 614 (LECCE -> MILANO CENTRALE) (+7m)\n  - IC 614 (L
- ECCE -> MILANO CENTRALE) (+7m)\nRitardo massimo rilevato: 7 min\nAffidabil
- ità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+SUMMARY:[FERMATA] IC 614 (LECCE -> MILANO CENTRALE) ore 23:16 (+7 min)
+DESCRIPTION:Stazione/PL: LODI (S01825)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 23:12:15 - 23:17:00\nTreni coinvolti nella chiusura:\n  - 
+ IC 614 (LECCE -> MILANO CENTRALE) (+7m)\nRitardo massimo rilevato: 7 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione con ritardo
+  propagato (+7 min)
 LOCATION:Passaggio a Livello / Stazione LODI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC

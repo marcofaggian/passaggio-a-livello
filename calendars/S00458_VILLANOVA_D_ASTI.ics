@@ -9,32 +9,35 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:f78d6ee8eaf3e0af928054f1e39a14cccfcb597a30b619dae3a102ccc097
- 9eca
+X-CONTENT-HASH:376092f78680ba633635b6acca9aae801b8e77d89900857683bbf309ba7b
+ 7dfb
 BEGIN:VEVENT
 UID:train-26655--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T060430Z
-DTEND:20261219T060900Z
-SUMMARY:[FERMATA] REG 26655 (TORINO PORTA NUOVA -> ASTI) ore 07:08
-DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 07:04:30 - 07:09:00\nTreni coinvolti nella chi
- usura:\n  - REG 26655 (TORINO PORTA NUOVA -> ASTI)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
- da traccia oraria regolare
+DTEND:20261219T061200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:04 - 07:12 (primo: REG 26655) (+2 
+ min)
+DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:04:30 - 07:12:00\nTreni
+  coinvolti nella chiusura:\n  - REG 26655 (TORINO PORTA NUOVA -> ASTI) (+2
+ m)\n  - REG 26655 (TORINO PORTA NUOVA -> ASTI) (+2m)\nRitardo massimo rile
+ vato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2116--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T070419Z
 DTEND:20261219T070949Z
 SUMMARY:[TRANSITO VELOCE] REG 2116 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
@@ -55,8 +58,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-500--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T071947Z
 DTEND:20261219T072417Z
 SUMMARY:[TRANSITO VELOCE] IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) or
@@ -76,163 +79,184 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2122--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
+UID:train-2118--20261218-S00458@pl-tracker.local
+DTSTAMP:20261219T154632Z
 SEQUENCE:0
-DTSTART:20261219T100415Z
-DTEND:20261219T100945Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:04 - 11:09 (primo: REG 2122)
+DTSTART:20261219T080353Z
+DTEND:20261219T080923Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:03 - 09:09 (primo: REG 2118) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:04:15 - 11:09:45\nTreni
-  coinvolti nella chiusura:\n  - REG 2122 (GENOVA BRIGNOLE -> TORINO PORTA 
- NUOVA) [Transito]\n  - REG 2122 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [T
- ransito]\nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:03:53 - 09:09:23\nTreni
+  coinvolti nella chiusura:\n  - REG 2118 (GENOVA BRIGNOLE -> TORINO PORTA 
+ NUOVA) (+1m) [Transito]\n  - REG 2118 (GENOVA BRIGNOLE -> TORINO PORTA NUO
+ VA) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima
+ : 78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo
+  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
+ le (120s)
 LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2122--20261218-S00458@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T100415Z
+DTEND:20261219T100945Z
+SUMMARY:[TRANSITO VELOCE] REG 2122 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ ore 11:08
+DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 11:04:15 - 11:09:45\nTreni coinvolti n
+ ella chiusura:\n  - REG 2122 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Tran
+ sito]\nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (57% tratta ASTI -> TORI
+ NO LINGOTTO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-515--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T121504Z
 DTEND:20261219T121934Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:15 - 13:19 (primo: IC 515)
-DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:15:04 - 13:19:34\nTreni
-  coinvolti nella chiusura:\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA) [Tra
- nsito]\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\nRitardo mass
- imo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] IC 515 (SAVONA -> TORINO PORTA NUOVA) ore 13:18
+DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 13:15:04 - 13:19:34\nTreni coinvolti n
+ ella chiusura:\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\nRita
+ rdo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (57% tratta ASTI -> TORINO LINGOTTO
+ \; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2136--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T170419Z
 DTEND:20261219T170949Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:04 - 18:09 (primo: REG 2136)
-DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:04:19 - 18:09:49\nTreni
-  coinvolti nella chiusura:\n  - REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA 
- NUOVA) [Transito]\n  - REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ ore 18:08
+DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 18:04:19 - 18:09:49\nTreni coinvolti n
+ ella chiusura:\n  - REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (57% tratta ASTI -> TORIN
+ O LINGOTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-510--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T173821Z
 DTEND:20261219T174251Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:38 - 18:42 (primo: IC 510)
-DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:38:21 - 18:42:51\nTreni
-  coinvolti nella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Tr
- ansito]\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] IC 510 (SALERNO -> TORINO PORTA NUOVA) ore 18:41
+DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 18:38:21 - 18:42:51\nTreni coinvolti n
+ ella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (57% tratta ASTI -> TORINO LINGOTTO
+ \; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2144--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261219T210419Z
 DTEND:20261219T210949Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:04 - 22:09 (primo: REG 2144)
-DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:04:19 - 22:09:49\nTreni
-  coinvolti nella chiusura:\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA 
- NUOVA) [Transito]\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ ore 22:08
+DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 22:04:19 - 22:09:49\nTreni coinvolti n
+ ella chiusura:\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (57% tratta ASTI -> TORIN
+ O LINGOTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2146--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T215700Z
-DTEND:20261219T220230Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:57 - 23:02 (primo: REG 2146)
-DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:57:00 - 23:02:30\nTreni
-  coinvolti nella chiusura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA 
- NUOVA) [Transito]\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
+DTSTART:20261219T215719Z
+DTEND:20261219T220249Z
+SUMMARY:[TRANSITO VELOCE] REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ ore 23:01
+DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 22:57:19 - 23:02:49\nTreni coinvolti n
+ ella chiusura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (87% tratta ASTI -> VILLA
+ FRANCA-CANTARANA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2146--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261219T220830Z
 DTEND:20261219T221300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:08 - 23:13 (primo: REG 2146)
-DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:08:30 - 23:13:00\nTreni
-  coinvolti nella chiusura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA 
- NUOVA)\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) ore 23:1
+ 2
+DESCRIPTION:Stazione/PL: VILLANOVA D'ASTI (S00458)\nRegime chiusura: FERMAT
+ A\nChiusura sbarre stimata: 23:08:30 - 23:13:00\nTreni coinvolti nella chi
+ usura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VILLANOVA D'ASTI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-754--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
 DTSTART:20261220T091321Z
 DTEND:20261220T091751Z
 SUMMARY:[TRANSITO VELOCE] ICN 754 (LECCE -> TORINO PORTA NUOVA) ore 10:16
@@ -252,8 +276,8 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-794--20261218-S00458@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
+DTSTAMP:20261219T154632Z
+SEQUENCE:3
 DTSTART:20261220T135938Z
 DTEND:20261220T140408Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:59 - 15:04 (primo: ICN 794)

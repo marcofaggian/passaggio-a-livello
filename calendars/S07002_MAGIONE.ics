@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:2c59a528c9516945b6838abadc5aac810ec22aa33a60d462717c31876703
- c687
+X-CONTENT-HASH:ef668caa0782fadb0a613667c724010fe7e349b424412aceef45f163ee2a
+ 2d1f
 BEGIN:VEVENT
 UID:train-9300--20261218-S07002@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T043453Z
 DTEND:20261219T044023Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9300 (PERUGIA -> TORINO PORTA NUOVA) ore 05
@@ -34,114 +34,160 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-7501--20261218-S07002@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:2
-DTSTART:20261219T054530Z
-DTEND:20261219T055618Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:45 - 06:56 (primo: REG 7501)
+UID:train-7501--20261218-S07002@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T054930Z
+DTEND:20261219T055930Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 06:49 - 06:59 (primo: REG 7501) (+9 m
+ in)
 DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 06:45:30 - 06:56:18\nTreni coinvolt
- i nella chiusura:\n  - REG 7501 (TERONTOLA CORTONA -> FOLIGNO)\n  - IC 580
-  (TERNI -> MILANO CENTRALE) [Transito]\n  - IC 580 (TERNI -> MILANO CENTRA
- LE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Chiusura continua per 3 treni: intervallo utile
-  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
- 0s)
+ UA - 5 TRENI\nChiusura sbarre stimata: 06:49:30 - 06:59:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 7501 (TERONTOLA CORTONA -> FOLIGNO) (+9m) [Arri
+ vo]\n  - REG 7501 (TERONTOLA CORTONA -> FOLIGNO) (+9m) [Arrivo]\n  - IC 58
+ 0 (TERNI -> MILANO CENTRALE) [Transito]\n  - REG 7501 (TERONTOLA CORTONA -
+ > FOLIGNO) (+9m) [Partenza]\n  - REG 7501 (TERONTOLA CORTONA -> FOLIGNO) (
+ +9m) [Partenza]\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 5 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
 LOCATION:Passaggio a Livello / Stazione MAGIONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-7508--20261218-S07002@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
-DTSTART:20261219T112528Z
-DTEND:20261219T113058Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:25 - 12:30 (primo: REG 7508) (+1 m
- in)
-DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:25:28 - 12:30:58\nTreni coinvolt
- i nella chiusura:\n  - REG 7508 (FOLIGNO -> TERONTOLA CORTONA) (+1m) [Tran
- sito]\n  - REG 7508 (FOLIGNO -> TERONTOLA CORTONA) (+1m) [Transito]\nRitar
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
+DTSTART:20261219T112530Z
+DTEND:20261219T113100Z
+SUMMARY:[TRANSITO VELOCE] REG 7508 (FOLIGNO -> TERONTOLA CORTONA) ore 12:29
+  (+1 min)
+DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 12:25:30 - 12:31:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 7508 (FOLIGNO -> TERONTOLA CORTONA) (+1m) [Transito]\nRitar
  do massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ tica: Transito stimato senza fermata (75% tratta PERUGIA -> PERUGIA UNIVER
+ SITA'\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MAGIONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-7508--20261218-S07002@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:0
+DTSTAMP:20261219T154632Z
+SEQUENCE:1
 DTSTART:20261219T114430Z
 DTEND:20261219T114900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:44 - 12:49 (primo: REG 7508) (+1 m
- in)
-DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:44:30 - 12:49:00\nTreni coinvolt
- i nella chiusura:\n  - REG 7508 (FOLIGNO -> TERONTOLA CORTONA) (+1m)\n  - 
- REG 7508 (FOLIGNO -> TERONTOLA CORTONA) (+1m)\nRitardo massimo rilevato: 1
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 7508 (FOLIGNO -> TERONTOLA CORTONA) ore 12:48 (+1 min
+ )
+DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 12:44:30 - 12:49:00\nTreni coinvolti nella chiusura:\n 
+  - REG 7508 (FOLIGNO -> TERONTOLA CORTONA) (+1m)\nRitardo massimo rilevato
+ : 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione co
+ n ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione MAGIONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4081--20261218-S07002@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T165630Z
-DTEND:20261219T170100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:56 - 18:01 (primo: REG 4081)
+UID:train-4077--20261218-S07002@pl-tracker.local-arr
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T125600Z
+DTEND:20261219T130030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:56 - 14:00 (primo: REG 4077) (+13 
+ min)
 DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:56:30 - 18:01:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\n
-   - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 13:56:00 - 14:00:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 4077 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (
+ +13m) [Arrivo]\n  - REG 4077 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (+13
+ m) [Arrivo]\nRitardo massimo rilevato: 13 min\nAffidabilità stima: 99%\nN
+ ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
 LOCATION:Passaggio a Livello / Stazione MAGIONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:13
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4077--20261218-S07002@pl-tracker.local-dep
+DTSTAMP:20261219T154632Z
+SEQUENCE:0
+DTSTART:20261219T130730Z
+DTEND:20261219T131200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:07 - 14:12 (primo: REG 4077) (+13 
+ min)
+DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 14:07:30 - 14:12:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4077 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (
+ +13m) [Partenza]\n  - REG 4077 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (+
+ 13m) [Partenza]\nRitardo massimo rilevato: 13 min\nAffidabilità stima: 99
+ %\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo uti
+ le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
+ 120s)
+LOCATION:Passaggio a Livello / Stazione MAGIONE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:13
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4081--20261218-S07002@pl-tracker.local
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T165630Z
+DTEND:20261219T170100Z
+SUMMARY:[FERMATA] REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) ore 18:
+ 00
+DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 17:56:30 - 18:01:00\nTreni coinvolti nella chiusura:\n 
+  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione MAGIONE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-599--20261218-S07002@pl-tracker.local
-DTSTAMP:20261219T105655Z
-SEQUENCE:1
-DTSTART:20261219T215738Z
-DTEND:20261219T220208Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:57 - 23:02 (primo: IC 599)
-DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 22:57:38 - 23:02:08\nTreni coinvolt
- i nella chiusura:\n  - IC 599 (MILANO CENTRALE -> TERNI) [Transito]\n  - I
- C 599 (MILANO CENTRALE -> TERNI) [Transito]\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
+DTSTAMP:20261219T154632Z
+SEQUENCE:2
+DTSTART:20261219T215740Z
+DTEND:20261219T220210Z
+SUMMARY:[TRANSITO VELOCE] IC 599 (MILANO CENTRALE -> TERNI) ore 23:01
+DESCRIPTION:Stazione/PL: MAGIONE (S07002)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 22:57:40 - 23:02:10\nTreni coinvolti nella chiu
+ sura:\n  - IC 599 (MILANO CENTRALE -> TERNI) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
+ to stimato senza fermata (43% tratta TERONTOLA CORTONA -> PERUGIA\; pedale
+  annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MAGIONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
