@@ -9,33 +9,34 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:174e94f598cb76b53612538d78498e6255a3f2f1f9b725dc76b2dc522df9
- 5edc
+X-CONTENT-HASH:327bf7ca20f76306805fc8d848626106bb12e5c2da10fe6cd5c32f093cfa
+ 03ff
 BEGIN:VEVENT
 UID:train-8382--20261219-S09043@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T055051Z
-DTEND:20261220T055621Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8382 (NAPOLI CENTRALE -> LECCE) ore 06:55
-DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 06:50:51 - 06:56:21\nTreni coinvolti nella c
- hiusura:\n  - TRENO 8382 (NAPOLI CENTRALE -> LECCE) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (78% tratta NAPOLI CENTRALE -> NAPOLI AFRA
- GOLA PES\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T055147Z
+DTEND:20261220T055717Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:51 - 06:57 (primo: TRENO 8382)
+DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 06:51:47 - 06:57:17\nTreni coinv
+ olti nella chiusura:\n  - TRENO 8382 (NAPOLI CENTRALE -> LECCE) [Transito]
+ \n  - TRENO 8382 (NAPOLI CENTRALE -> LECCE) [Transito]\nRitardo massimo ri
+ levato: -6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASALNUOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5806--20261219-S09043@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T070930Z
 DTEND:20261220T071400Z
 SUMMARY:[FERMATA] REG 5806 (NAPOLI CENTRALE -> CASSINO) ore 08:13
@@ -53,42 +54,112 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5784--20261219-S09043@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T102730Z
-DTEND:20261220T103200Z
-SUMMARY:[FERMATA] REG 5784 (NAPOLI CENTRALE -> CASERTA) ore 11:31
-DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 11:27:30 - 11:32:00\nTreni coinvolti nella chiusura:
- \n  - REG 5784 (NAPOLI CENTRALE -> CASERTA)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
- cia oraria regolare
+UID:train-716--20261219-S09043@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T101120Z
+DTEND:20261220T101550Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:11 - 11:15 (primo: IC 716)
+DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 11:11:20 - 11:15:50\nTreni coinv
+ olti nella chiusura:\n  - IC 716 (BARI CENTRALE -> NAPOLI CENTRALE) [Trans
+ ito]\n  - IC 716 (BARI CENTRALE -> NAPOLI CENTRALE) [Transito]\nRitardo ma
+ ssimo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASALNUOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5784--20261219-S09043@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T102930Z
+DTEND:20261220T103430Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:29 - 11:34 (primo: REG 5784) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 11:29:30 - 11:34:30\nTreni coinv
+ olti nella chiusura:\n  - REG 5784 (NAPOLI CENTRALE -> CASERTA) (+2m)\n  -
+  REG 5784 (NAPOLI CENTRALE -> CASERTA) (+2m)\nRitardo massimo rilevato: 2 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASALNUOVO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5817--20261219-S09043@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T134030Z
+DTEND:20261220T134500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:40 - 14:45 (primo: REG 5817)
+DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 14:40:30 - 14:45:00\nTreni coinv
+ olti nella chiusura:\n  - REG 5817 (CASSINO -> NAPOLI CENTRALE)\n  - REG 5
+ 817 (CASSINO -> NAPOLI CENTRALE)\nRitardo massimo rilevato: -2 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASALNUOVO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5808--20261219-S09043@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T142430Z
+DTEND:20261220T142900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:24 - 15:29 (primo: REG 5808)
+DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 15:24:30 - 15:29:00\nTreni coinv
+ olti nella chiusura:\n  - REG 5808 (NAPOLI CENTRALE -> CASSINO)\n  - REG 5
+ 808 (NAPOLI CENTRALE -> CASSINO)\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASALNUOVO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5196--20261219-S09043@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T161545Z
-DTEND:20261220T162115Z
-SUMMARY:[TRANSITO VELOCE] REG 5196 (NAPOLI CENTRALE -> BOIANO) ore 17:20
-DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 17:15:45 - 17:21:15\nTreni coinvolti nella c
- hiusura:\n  - REG 5196 (NAPOLI CENTRALE -> BOIANO) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (78% tratta NAPOLI CENTRALE -> NAPOLI AFRAG
- OLA PES\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T161649Z
+DTEND:20261220T162219Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:16 - 17:22 (primo: REG 5196)
+DESCRIPTION:Stazione/PL: CASALNUOVO (S09043)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 17:16:49 - 17:22:19\nTreni coinv
+ olti nella chiusura:\n  - REG 5196 (NAPOLI CENTRALE -> BOIANO) [Transito]\
+ n  - REG 5196 (NAPOLI CENTRALE -> BOIANO) [Transito]\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASALNUOVO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG

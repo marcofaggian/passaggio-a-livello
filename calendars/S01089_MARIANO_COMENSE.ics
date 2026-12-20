@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:1b5e528a24d37609fc2e96069138dea36a0cdbda2c0ea0227e173c92a4ea
- 3060
+X-CONTENT-HASH:493a2d6c192b2a3b24f38175a6f9a4f737fbcc79a68ab574e497238b3339
+ de8b
 BEGIN:VEVENT
 UID:train-4611--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T054130Z
 DTEND:20261220T054600Z
 SUMMARY:[FERMATA] REG 4611 (MILANO CADORNA -> ASSO) ore 06:45
@@ -33,28 +33,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-618--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T061030Z
-DTEND:20261220T061500Z
-SUMMARY:[FERMATA] REG 618 (ASSO -> MILANO CADORNA) ore 07:14
-DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 07:10:30 - 07:15:00\nTreni coinvolti nella chiu
- sura:\n  - REG 618 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
- cia oraria regolare
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T061254Z
+DTEND:20261220T061907Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:12 - 07:19 (primo: REG 618) (+2 mi
+ n)
+DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:12:54 - 07:19:07\nTreni 
+ coinvolti nella chiusura:\n  - REG 618 (ASSO -> MILANO CADORNA) (+2m)\n  -
+  REG 618 (ASSO -> MILANO CADORNA) (+2m)\nRitardo massimo rilevato: 2 min\n
+ Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4615--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T064130Z
 DTEND:20261220T064600Z
 SUMMARY:[FERMATA] REG 4615 (MILANO CADORNA -> ASSO) ore 07:45
@@ -72,37 +75,40 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-636--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
+UID:train-632--20261219-S01089@pl-tracker.local-arr
+DTSTAMP:20261220T131044Z
 SEQUENCE:0
-DTSTART:20261220T101030Z
-DTEND:20261220T101500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:10 - 11:15 (primo: REG 636)
+DTSTART:20261220T090926Z
+DTEND:20261220T091734Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:09 - 10:17 (primo: REG 632) (+1 mi
+ n)
 DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:10:30 - 11:15:00\nTreni 
- coinvolti nella chiusura:\n  - REG 636 (ASSO -> MILANO CADORNA)\n  - REG 6
- 36 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:09:26 - 10:17:34\nTreni 
+ coinvolti nella chiusura:\n  - REG 632 (ASSO -> MILANO CADORNA) (+1m) [Arr
+ ivo]\n  - REG 632 (ASSO -> MILANO CADORNA) (+1m) [Arrivo]\n  - REG 632 (AS
+ SO -> MILANO CADORNA) (+1m) [Partenza]\n  - REG 632 (ASSO -> MILANO CADORN
+ A) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima:
+  99%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
 LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-635--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
+UID:train-636--20261219-S01089@pl-tracker.local
+DTSTAMP:20261220T131044Z
 SEQUENCE:1
-DTSTART:20261220T104130Z
-DTEND:20261220T104600Z
-SUMMARY:[FERMATA] REG 635 (MILANO CADORNA -> ASSO) ore 11:45
+DTSTART:20261220T101030Z
+DTEND:20261220T101500Z
+SUMMARY:[FERMATA] REG 636 (ASSO -> MILANO CADORNA) ore 11:14
 DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 11:41:30 - 11:46:00\nTreni coinvolti nella chiu
- sura:\n  - REG 635 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 m
+ \nChiusura sbarre stimata: 11:10:30 - 11:15:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 636 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 m
  in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
  cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
@@ -114,16 +120,62 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-651--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T144130Z
-DTEND:20261220T144600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:41 - 15:46 (primo: REG 651)
+UID:train-635--20261219-S01089@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T104453Z
+DTEND:20261220T105115Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:44 - 11:51 (primo: REG 635) (+3 mi
+ n)
 DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:41:30 - 15:46:00\nTreni 
- coinvolti nella chiusura:\n  - REG 651 (MILANO CADORNA -> ASSO)\n  - REG 6
- 51 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:44:53 - 11:51:15\nTreni 
+ coinvolti nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO) (+3m)\n  -
+  REG 635 (MILANO CADORNA -> ASSO) (+3m)\nRitardo massimo rilevato: 3 min\n
+ Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-647--20261219-S01089@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T134530Z
+DTEND:20261220T135000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:45 - 14:50 (primo: REG 647) (+4 mi
+ n)
+DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:45:30 - 14:50:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 647 (MILANO CADORNA -> ASSO) (+4m)\n  -
+  REG 647 (MILANO CADORNA -> ASSO) (+4m)\nRitardo massimo rilevato: 4 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-652--20261219-S01089@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T141030Z
+DTEND:20261220T141500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:10 - 15:15 (primo: REG 652)
+DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:10:30 - 15:15:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 652 (ASSO -> MILANO CADORNA)\n  - REG 6
+ 52 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilit
  à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
  tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
  o stradale (120s)
@@ -131,58 +183,74 @@ LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-651--20261219-S01089@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T144130Z
+DTEND:20261220T144600Z
+SUMMARY:[FERMATA] REG 651 (MILANO CADORNA -> ASSO) ore 15:45
+DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 15:41:30 - 15:46:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 651 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
+LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-656--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T151030Z
 DTEND:20261220T151500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:10 - 16:15 (primo: REG 656)
-DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:10:30 - 16:15:00\nTreni 
- coinvolti nella chiusura:\n  - REG 656 (ASSO -> MILANO CADORNA)\n  - REG 6
- 56 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] REG 656 (ASSO -> MILANO CADORNA) ore 16:14
+DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 16:10:30 - 16:15:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 656 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-657--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:0
+DTSTAMP:20261220T131044Z
+SEQUENCE:1
 DTSTART:20261220T154130Z
 DTEND:20261220T154600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:41 - 16:46 (primo: REG 657)
-DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:41:30 - 16:46:00\nTreni 
- coinvolti nella chiusura:\n  - REG 657 (MILANO CADORNA -> ASSO)\n  - REG 6
- 57 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] REG 657 (MILANO CADORNA -> ASSO) ore 16:45
+DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 16:41:30 - 16:46:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 657 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-678--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T191030Z
 DTEND:20261220T191500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:10 - 20:15 (primo: REG 678)
@@ -203,30 +271,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-680--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T201030Z
 DTEND:20261220T201500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:10 - 21:15 (primo: REG 680)
-DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:10:30 - 21:15:00\nTreni 
- coinvolti nella chiusura:\n  - REG 680 (ASSO -> MILANO CADORNA)\n  - REG 6
- 80 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] REG 680 (ASSO -> MILANO CADORNA) ore 21:14
+DESCRIPTION:Stazione/PL: MARIANO COMENSE (S01089)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 21:10:30 - 21:15:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 680 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MARIANO COMENSE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-685--20261219-S01089@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T204130Z
 DTEND:20261220T204600Z
 SUMMARY:[FERMATA] REG 685 (MILANO CADORNA -> ASSO) ore 21:45

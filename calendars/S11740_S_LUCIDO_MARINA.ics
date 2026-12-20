@@ -9,26 +9,74 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:e7d254511deb82418f083afadb6d53d5522d2e168e2077321a688bd5a75f
- cead
+X-CONTENT-HASH:79dec5bbbddfc2937634784aeabbd7bb5c16af21cca36f9817d177a96a9d
+ 81f2
 BEGIN:VEVENT
-UID:train-5560--20261219-S11740@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T125930Z
-DTEND:20261220T130400Z
-SUMMARY:[FERMATA] REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA) ore 14:03
-DESCRIPTION:Stazione/PL: S.LUCIDO MARINA (S11740)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 13:59:30 - 14:04:00\nTreni coinvolti nella chiu
- sura:\n  - REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
- visione da traccia oraria regolare
+UID:train-552--20261219-S11740@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T084457Z
+DTEND:20261220T084927Z
+SUMMARY:[TRANSITO VELOCE] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 09:48 (+1 min)
+DESCRIPTION:Stazione/PL: S.LUCIDO MARINA (S11740)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 09:44:57 - 09:49:27\nTreni coinvolti ne
+ lla chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) (+
+ 1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Transito stimato senza fermata (69% tratta AMAN
+ TEA -> PAOLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione S.LUCIDO MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5567--20261219-S11740@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T125100Z
+DTEND:20261220T130400Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:51 - 14:04 (primo: REG 5567) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: S.LUCIDO MARINA (S11740)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:51:00 - 14:04:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 5567 (PAOLA -> REGGIO DI CALABRIA CENTR
+ ALE) (+1m)\n  - REG 5567 (PAOLA -> REGGIO DI CALABRIA CENTRALE) (+1m)\n  -
+  REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA)\nRitardo massimo rilevato
+ : 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura cont
+ inua per 3 treni: intervallo utile tra i passaggi (90s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.LUCIDO MARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-555--20261219-S11740@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T192314Z
+DTEND:20261220T192744Z
+SUMMARY:[TRANSITO VELOCE] IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
+ LE) ore 20:26
+DESCRIPTION:Stazione/PL: S.LUCIDO MARINA (S11740)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 20:23:14 - 20:27:44\nTreni coinvolti ne
+ lla chiusura:\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (30% tratta PAOLA -> A
+ MANTEA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione S.LUCIDO MARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 END:VCALENDAR

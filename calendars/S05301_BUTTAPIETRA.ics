@@ -9,33 +9,34 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:48597174a8c144e45b765208a867002dbfb33e1e92c32ddd6a8b80644228
- c328
+X-CONTENT-HASH:6ca3b226a5afecf34000871dd9a7e6e653809b21eaa0c07dd4a33c78cbc5
+ d144
 BEGIN:VEVENT
 UID:train-3427--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T055918Z
-DTEND:20261220T060448Z
-SUMMARY:[TRANSITO VELOCE] REG 3427 (BOLZANO -> BOLOGNA CENTRALE) ore 07:03
-DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: TRANSITO VE
- LOCE\nChiusura sbarre stimata: 06:59:18 - 07:04:48\nTreni coinvolti nella 
- chiusura:\n  - REG 3427 (BOLZANO -> BOLOGNA CENTRALE) [Transito]\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (61% tratta VERONA PORTA NUOVA -> ISOLA 
- DELLA SCALA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T061557Z
+DTEND:20261220T062127Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:15 - 07:21 (primo: REG 3427)
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 07:15:57 - 07:21:27\nTreni coin
+ volti nella chiusura:\n  - REG 3427 (BOLZANO -> BOLOGNA CENTRALE) [Transit
+ o]\n  - REG 3427 (BOLZANO -> BOLOGNA CENTRALE) [Transito]\nRitardo massimo
+  rilevato: -4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16032--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T062800Z
 DTEND:20261220T063530Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:28 - 07:35 (primo: REG 16032) (+5 
@@ -57,31 +58,53 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-91507--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T065200Z
 DTEND:20261220T065800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:52 - 07:58 (primo: REG 91507) (+10
-  min)
-DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 07:52:00 - 07:58:00\nTreni coin
- volti nella chiusura:\n  - REG 91507 (VERONA PORTA NUOVA -> ROVIGO) (+10m)
- \n  - REG 91507 (VERONA PORTA NUOVA -> ROVIGO) (+10m)\nRitardo massimo ril
- evato: 10 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 91507 (VERONA PORTA NUOVA -> ROVIGO) ore 07:57 (+10 m
+ in)
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 07:52:00 - 07:58:00\nTreni coinvolti nella chiusura
+ :\n  - REG 91507 (VERONA PORTA NUOVA -> ROVIGO) (+10m)\nRitardo massimo ri
+ levato: 10 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rileva
+ mento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3464--20261219-S05301@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T072153Z
+DTEND:20261220T072723Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:21 - 08:27 (primo: REG 3464) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:21:53 - 08:27:23\nTreni coin
+ volti nella chiusura:\n  - REG 3464 (BOLOGNA CENTRALE -> VERONA PORTA NUOV
+ A) (+2m) [Transito]\n  - REG 3464 (BOLOGNA CENTRALE -> VERONA PORTA NUOVA)
+  (+2m) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3466--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T081749Z
 DTEND:20261220T082319Z
 SUMMARY:[TRANSITO VELOCE] REG 3466 (BOLOGNA CENTRALE -> VERONA PORTA NUOVA)
@@ -102,56 +125,82 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3753--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T092901Z
-DTEND:20261220T093431Z
-SUMMARY:[TRANSITO VELOCE] REG 3753 (VERONA PORTA NUOVA -> BOLOGNA CENTRALE)
-  ore 10:33
-DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: TRANSITO VE
- LOCE\nChiusura sbarre stimata: 10:29:01 - 10:34:31\nTreni coinvolti nella 
- chiusura:\n  - REG 3753 (VERONA PORTA NUOVA -> BOLOGNA CENTRALE) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Transito stimato senza fermata (61% tratta VERONA PORTA NUOV
- A -> ISOLA DELLA SCALA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T093232Z
+DTEND:20261220T093802Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:32 - 10:38 (primo: REG 3753)
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 10:32:32 - 10:38:02\nTreni coin
+ volti nella chiusura:\n  - REG 3753 (VERONA PORTA NUOVA -> BOLOGNA CENTRAL
+ E) [Transito]\n  - REG 3753 (VERONA PORTA NUOVA -> BOLOGNA CENTRALE) [Tran
+ sito]\nRitardo massimo rilevato: -6 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-91511--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T104730Z
-DTEND:20261220T105200Z
-SUMMARY:[FERMATA] REG 91511 (VERONA PORTA NUOVA -> ROVIGO) ore 11:51
-DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: FERMATA\nCh
- iusura sbarre stimata: 11:47:30 - 11:52:00\nTreni coinvolti nella chiusura
- :\n  - REG 91511 (VERONA PORTA NUOVA -> ROVIGO)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
- traccia oraria regolare
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T105030Z
+DTEND:20261220T105630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 11:56 (primo: REG 91511) (+4 
+ min)
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:50:30 - 11:56:30\nTreni coin
+ volti nella chiusura:\n  - REG 91511 (VERONA PORTA NUOVA -> ROVIGO) (+4m)\
+ n  - REG 91511 (VERONA PORTA NUOVA -> ROVIGO) (+4m)\nRitardo massimo rilev
+ ato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3850--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T122252Z
-DTEND:20261220T122822Z
-SUMMARY:[TRANSITO VELOCE] REG 3850 (BOLOGNA CENTRALE -> BRENNERO) ore 13:27
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T122757Z
+DTEND:20261220T123327Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:27 - 13:33 (primo: REG 3850) (+5 m
+ in)
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 13:27:57 - 13:33:27\nTreni coin
+ volti nella chiusura:\n  - REG 3850 (BOLOGNA CENTRALE -> BRENNERO) (+5m) [
+ Transito]\n  - REG 3850 (BOLOGNA CENTRALE -> BRENNERO) (+5m) [Transito]\nR
+ itardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3844--20261219-S05301@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T141749Z
+DTEND:20261220T142319Z
+SUMMARY:[TRANSITO VELOCE] REG 3844 (BOLOGNA CENTRALE -> BRENNERO) ore 15:22
 DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: TRANSITO VE
- LOCE\nChiusura sbarre stimata: 13:22:52 - 13:28:22\nTreni coinvolti nella 
- chiusura:\n  - REG 3850 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo
+ LOCE\nChiusura sbarre stimata: 15:17:49 - 15:23:19\nTreni coinvolti nella 
+ chiusura:\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
  ca: Transito stimato senza fermata (32% tratta ISOLA DELLA SCALA -> VERONA
   PORTA NUOVA\; pedale annuncio fisso Vmax)
@@ -164,16 +213,57 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3844--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T141749Z
-DTEND:20261220T142319Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:17 - 15:23 (primo: REG 3844)
+UID:train-91519--20261219-S05301@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T144730Z
+DTEND:20261220T145200Z
+SUMMARY:[FERMATA] REG 91519 (VERONA PORTA NUOVA -> ROVIGO) ore 15:51
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 15:47:30 - 15:52:00\nTreni coinvolti nella chiusura
+ :\n  - REG 91519 (VERONA PORTA NUOVA -> ROVIGO)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3843--20261219-S05301@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T152547Z
+DTEND:20261220T153117Z
+SUMMARY:[TRANSITO VELOCE] REG 3843 (BRENNERO -> BOLOGNA CENTRALE) ore 16:30
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 16:25:47 - 16:31:17\nTreni coinvolti nella 
+ chiusura:\n  - REG 3843 (BRENNERO -> BOLOGNA CENTRALE) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (62% tratta VERONA PORTA NUOVA -> ISOLA
+  DELLA SCALA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3846--20261219-S05301@pl-tracker.local
+DTSTAMP:20261220T131044Z
+SEQUENCE:0
+DTSTART:20261220T161749Z
+DTEND:20261220T162319Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:17 - 17:23 (primo: REG 3846)
 DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 15:17:49 - 15:23:19\nTreni coin
- volti nella chiusura:\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO) [Transi
- to]\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo massi
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 17:17:49 - 17:23:19\nTreni coin
+ volti nella chiusura:\n  - REG 3846 (BOLOGNA CENTRALE -> BRENNERO) [Transi
+ to]\n  - REG 3846 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
  iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
  e alla soglia minima di sgombero stradale (120s)
@@ -186,57 +276,14 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-91519--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T144730Z
-DTEND:20261220T145200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:47 - 15:52 (primo: REG 91519)
-DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 15:47:30 - 15:52:00\nTreni coin
- volti nella chiusura:\n  - REG 91519 (VERONA PORTA NUOVA -> ROVIGO)\n  - R
- EG 91519 (VERONA PORTA NUOVA -> ROVIGO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3843--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T152529Z
-DTEND:20261220T153059Z
-SUMMARY:[TRANSITO VELOCE] REG 3843 (BRENNERO -> BOLOGNA CENTRALE) ore 16:29
-DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: TRANSITO VE
- LOCE\nChiusura sbarre stimata: 16:25:29 - 16:30:59\nTreni coinvolti nella 
- chiusura:\n  - REG 3843 (BRENNERO -> BOLOGNA CENTRALE) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (61% tratta VERONA PORTA NUOVA -> ISOLA
-  DELLA SCALA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-3847--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T195027Z
-DTEND:20261220T195557Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:50 - 20:55 (primo: REG 3847)
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T195104Z
+DTEND:20261220T195634Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:51 - 20:56 (primo: REG 3847)
 DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 20:50:27 - 20:55:57\nTreni coin
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 20:51:04 - 20:56:34\nTreni coin
  volti nella chiusura:\n  - REG 3847 (BRENNERO -> BOLOGNA CENTRALE) [Transi
  to]\n  - REG 3847 (BRENNERO -> BOLOGNA CENTRALE) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
@@ -252,52 +299,51 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3760--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:0
+DTSTAMP:20261220T131044Z
+SEQUENCE:1
 DTSTART:20261220T201830Z
 DTEND:20261220T202400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:18 - 21:24 (primo: REG 3760)
-DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 21:18:30 - 21:24:00\nTreni coin
- volti nella chiusura:\n  - REG 3760 (BOLOGNA CENTRALE -> BOLZANO) [Transit
- o]\n  - REG 3760 (BOLOGNA CENTRALE -> BOLZANO) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 3760 (BOLOGNA CENTRALE -> BOLZANO) ore 21:22
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 21:18:30 - 21:24:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 3760 (BOLOGNA CENTRALE -> BOLZANO) [Transito]\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (32% tratta ISOLA DELLA SCALA -> VERONA 
+ PORTA NUOVA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-91531--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
-DTSTART:20261220T204450Z
-DTEND:20261220T205020Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:44 - 21:50 (primo: REG 91531)
-DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 21:44:50 - 21:50:20\nTreni coin
- volti nella chiusura:\n  - REG 91531 (VERONA PORTA NUOVA -> ROVIGO) [Trans
- ito]\n  - REG 91531 (VERONA PORTA NUOVA -> ROVIGO) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
+DTSTART:20261220T204500Z
+DTEND:20261220T205030Z
+SUMMARY:[TRANSITO VELOCE] REG 91531 (VERONA PORTA NUOVA -> ROVIGO) ore 21:4
+ 9
+DESCRIPTION:Stazione/PL: BUTTAPIETRA (S05301)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 21:45:00 - 21:50:30\nTreni coinvolti nella 
+ chiusura:\n  - REG 91531 (VERONA PORTA NUOVA -> ROVIGO) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (62% tratta VERONA PORTA NUOVA -> ISOL
+ A DELLA SCALA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BUTTAPIETRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3470--20261219-S05301@pl-tracker.local
-DTSTAMP:20261220T065924Z
-SEQUENCE:1
+DTSTAMP:20261220T131044Z
+SEQUENCE:2
 DTSTART:20261220T211830Z
 DTEND:20261220T212400Z
 SUMMARY:[TRANSITO VELOCE] REG 3470 (BOLOGNA CENTRALE -> VERONA PORTA NUOVA)
