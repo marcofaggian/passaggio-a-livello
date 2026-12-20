@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:b3d08084bba348357e0348d5c7016db27816932f0c3a148256e482fab7dd
- 7253
+X-CONTENT-HASH:e0ad39428be026e5088d24254dea9a4ed5c46eb232543e6edc47f2fbe671
+ b796
 BEGIN:VEVENT
 UID:train-2813--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T052428Z
 DTEND:20261220T052958Z
 SUMMARY:[TRANSITO VELOCE] REG 2813 (SONDRIO -> MILANO CENTRALE) ore 06:28
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10353--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T060200Z
 DTEND:20261220T060630Z
 SUMMARY:[FERMATA] REG 10353 (SONDRIO -> MILANO PORTA GARIBALDI) ore 07:05
@@ -54,29 +54,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2812--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T061709Z
-DTEND:20261220T062239Z
-SUMMARY:[TRANSITO VELOCE] REG 2812 (MILANO CENTRALE -> TIRANO) ore 07:21
-DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 07:17:09 - 07:22:39\nTreni coinvolti nella c
- hiusura:\n  - REG 2812 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (80% tratta MANDELLO DEL LARIO -> VARENNA E
- SINO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T061931Z
+DTEND:20261220T062501Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:19 - 07:25 (primo: REG 2812)
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 07:19:31 - 07:25:01\nTreni coinv
+ olti nella chiusura:\n  - REG 2812 (MILANO CENTRALE -> TIRANO) [Transito]\
+ n  - REG 2812 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rile
+ vato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2815--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T063458Z
 DTEND:20261220T064028Z
 SUMMARY:[TRANSITO VELOCE] REG 2815 (TIRANO -> MILANO CENTRALE) ore 07:39
@@ -96,16 +97,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2814--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T071609Z
-DTEND:20261220T072139Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T071624Z
+DTEND:20261220T072154Z
 SUMMARY:[TRANSITO VELOCE] REG 2814 (MILANO CENTRALE -> TIRANO) ore 08:20
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 08:16:09 - 08:21:39\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 08:16:24 - 08:21:54\nTreni coinvolti nella c
  hiusura:\n  - REG 2814 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo mas
  simo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (80% tratta MANDELLO DEL LARIO -> VARENNA 
+  Transito stimato senza fermata (82% tratta MANDELLO DEL LARIO -> VARENNA 
  ESINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
@@ -117,59 +118,61 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10354--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T072752Z
-DTEND:20261220T073322Z
-SUMMARY:[TRANSITO VELOCE] REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) o
- re 08:32 (+1 min)
-DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 08:27:52 - 08:33:22\nTreni coinvolti nella c
- hiusura:\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+1m) [Trans
- ito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Transito stimato senza fermata (62% tratta MANDELLO DEL L
- ARIO -> OLCIO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T072854Z
+DTEND:20261220T073424Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:28 - 08:34 (primo: REG 10354)
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 08:28:54 - 08:34:24\nTreni coinv
+ olti nella chiusura:\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) 
+ [Transito]\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:1
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10354--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T074530Z
-DTEND:20261220T075000Z
-SUMMARY:[FERMATA] REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) ore 08:49
-  (+1 min)
-DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 08:45:30 - 08:50:00\nTreni coinvolti nella chiusura:
- \n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+1m)\nRitardo massi
- mo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
- evisione con ritardo propagato (+1 min)
+DTEND:20261220T075030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:45 - 08:50 (primo: REG 10354) (+1 
+ min)
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 08:45:30 - 08:50:30\nTreni coinv
+ olti nella chiusura:\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) 
+ (+1m)\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+1m)\nRitardo 
+ massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2816--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T081709Z
-DTEND:20261220T082239Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T081724Z
+DTEND:20261220T082254Z
 SUMMARY:[TRANSITO VELOCE] REG 2816 (MILANO CENTRALE -> TIRANO) ore 09:21
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 09:17:09 - 09:22:39\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 09:17:24 - 09:22:54\nTreni coinvolti nella c
  hiusura:\n  - REG 2816 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (80% tratta MANDELLO DEL LARIO -> VARENNA E
+ Transito stimato senza fermata (82% tratta MANDELLO DEL LARIO -> VARENNA E
  SINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
@@ -181,14 +184,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10358--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T092652Z
-DTEND:20261220T093222Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T092649Z
+DTEND:20261220T093219Z
 SUMMARY:[TRANSITO VELOCE] REG 10358 (MILANO PORTA GARIBALDI -> SONDRIO) ore
   10:31
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 10:26:52 - 10:32:22\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 10:26:49 - 10:32:19\nTreni coinvolti nella c
  hiusura:\n  - REG 10358 (MILANO PORTA GARIBALDI -> SONDRIO) [Transito]\nRi
  tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
  ristica: Transito stimato senza fermata (62% tratta MANDELLO DEL LARIO -> 
@@ -203,8 +206,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10358--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T094430Z
 DTEND:20261220T094900Z
 SUMMARY:[FERMATA] REG 10358 (MILANO PORTA GARIBALDI -> SONDRIO) ore 10:48
@@ -223,14 +226,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2820--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T101851Z
-DTEND:20261220T102421Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:18 - 11:24 (primo: REG 2820) (+1 m
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T101901Z
+DTEND:20261220T102431Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:19 - 11:24 (primo: REG 2820) (+1 m
  in)
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 11:18:51 - 11:24:21\nTreni coinv
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 11:19:01 - 11:24:31\nTreni coinv
  olti nella chiusura:\n  - REG 2820 (MILANO CENTRALE -> TIRANO) (+1m) [Tran
  sito]\n  - REG 2820 (MILANO CENTRALE -> TIRANO) (+1m) [Transito]\nRitardo 
  massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristic
@@ -246,14 +249,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10360--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T102652Z
-DTEND:20261220T103222Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T102649Z
+DTEND:20261220T103219Z
 SUMMARY:[TRANSITO VELOCE] REG 10360 (MILANO PORTA GARIBALDI -> COLICO) ore 
  11:31
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 11:26:52 - 11:32:22\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 11:26:49 - 11:32:19\nTreni coinvolti nella c
  hiusura:\n  - REG 10360 (MILANO PORTA GARIBALDI -> COLICO) [Transito]\nRit
  ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
  istica: Transito stimato senza fermata (62% tratta MANDELLO DEL LARIO -> O
@@ -268,8 +271,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10360--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T104430Z
 DTEND:20261220T104900Z
 SUMMARY:[FERMATA] REG 10360 (MILANO PORTA GARIBALDI -> COLICO) ore 11:48
@@ -288,16 +291,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2822--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T111709Z
-DTEND:20261220T112239Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T111724Z
+DTEND:20261220T112254Z
 SUMMARY:[TRANSITO VELOCE] REG 2822 (MILANO CENTRALE -> TIRANO) ore 12:21
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 12:17:09 - 12:22:39\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 12:17:24 - 12:22:54\nTreni coinvolti nella c
  hiusura:\n  - REG 2822 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (80% tratta MANDELLO DEL LARIO -> VARENNA E
+ Transito stimato senza fermata (82% tratta MANDELLO DEL LARIO -> VARENNA E
  SINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
@@ -309,14 +312,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10362--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T112652Z
-DTEND:20261220T113222Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T112649Z
+DTEND:20261220T113219Z
 SUMMARY:[TRANSITO VELOCE] REG 10362 (MILANO PORTA GARIBALDI -> SONDRIO) ore
   12:31
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 12:26:52 - 12:32:22\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 12:26:49 - 12:32:19\nTreni coinvolti nella c
  hiusura:\n  - REG 10362 (MILANO PORTA GARIBALDI -> SONDRIO) [Transito]\nRi
  tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
  ristica: Transito stimato senza fermata (62% tratta MANDELLO DEL LARIO -> 
@@ -331,8 +334,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10362--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T114430Z
 DTEND:20261220T114900Z
 SUMMARY:[FERMATA] REG 10362 (MILANO PORTA GARIBALDI -> SONDRIO) ore 12:48
@@ -351,82 +354,79 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10368--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T142652Z
-DTEND:20261220T143222Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:26 - 15:32 (primo: REG 10368)
-DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 15:26:52 - 15:32:22\nTreni coinv
- olti nella chiusura:\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) [T
- ransito]\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) [Transito]\nRi
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T142649Z
+DTEND:20261220T143219Z
+SUMMARY:[TRANSITO VELOCE] REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) ore
+  15:31
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 15:26:49 - 15:32:19\nTreni coinvolti nella c
+ hiusura:\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) [Transito]\nRi
  tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+ ristica: Transito stimato senza fermata (62% tratta MANDELLO DEL LARIO -> 
+ OLCIO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10368--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T144430Z
 DTEND:20261220T144900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:44 - 15:49 (primo: REG 10368)
-DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 15:44:30 - 15:49:00\nTreni coinv
- olti nella chiusura:\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO)\n 
-  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) ore 15:48
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 15:44:30 - 15:49:00\nTreni coinvolti nella chiusura:
+ \n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2830--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T151709Z
-DTEND:20261220T152239Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:17 - 16:22 (primo: REG 2830)
-DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 16:17:09 - 16:22:39\nTreni coinv
- olti nella chiusura:\n  - REG 2830 (MILANO CENTRALE -> TIRANO) [Transito]\
- n  - REG 2830 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T151724Z
+DTEND:20261220T152254Z
+SUMMARY:[TRANSITO VELOCE] REG 2830 (MILANO CENTRALE -> TIRANO) ore 16:21
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 16:17:24 - 16:22:54\nTreni coinvolti nella c
+ hiusura:\n  - REG 2830 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (82% tratta MANDELLO DEL LARIO -> VARENNA E
+ SINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2832--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T161709Z
-DTEND:20261220T162239Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T161724Z
+DTEND:20261220T162254Z
 SUMMARY:[TRANSITO VELOCE] REG 2832 (MILANO CENTRALE -> TIRANO) ore 17:21
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 17:17:09 - 17:22:39\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 17:17:24 - 17:22:54\nTreni coinvolti nella c
  hiusura:\n  - REG 2832 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (80% tratta MANDELLO DEL LARIO -> VARENNA E
+ Transito stimato senza fermata (82% tratta MANDELLO DEL LARIO -> VARENNA E
  SINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
@@ -438,57 +438,83 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10372--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T162652Z
-DTEND:20261220T163222Z
-SUMMARY:[TRANSITO VELOCE] REG 10372 (MILANO PORTA GARIBALDI -> COLICO) ore 
- 17:31
-DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 17:26:52 - 17:32:22\nTreni coinvolti nella c
- hiusura:\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (62% tratta MANDELLO DEL LARIO -> O
- LCIO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T163324Z
+DTEND:20261220T163854Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:33 - 17:38 (primo: REG 10372)
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 17:33:24 - 17:38:54\nTreni coinv
+ olti nella chiusura:\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) [Tr
+ ansito]\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) [Transito]\nRita
+ rdo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10372--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T164430Z
-DTEND:20261220T164900Z
-SUMMARY:[FERMATA] REG 10372 (MILANO PORTA GARIBALDI -> COLICO) ore 17:48
-DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 17:44:30 - 17:49:00\nTreni coinvolti nella chiusura:
- \n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
- da traccia oraria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T164830Z
+DTEND:20261220T165330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:48 - 17:53 (primo: REG 10372) (+4 
+ min)
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 17:48:30 - 17:53:30\nTreni coinv
+ olti nella chiusura:\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) (+4
+ m)\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) (+4m)\nRitardo massim
+ o rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2840--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
+UID:train-2837--20261219-S01412@pl-tracker.local
+DTSTAMP:20261220T174757Z
 SEQUENCE:0
-DTSTART:20261220T201709Z
-DTEND:20261220T202239Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:17 - 21:22 (primo: REG 2840)
+DTSTART:20261220T174003Z
+DTEND:20261220T174533Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:40 - 18:45 (primo: REG 2837) (+7 m
+ in)
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 21:17:09 - 21:22:39\nTreni coinv
- olti nella chiusura:\n  - REG 2840 (MILANO CENTRALE -> TIRANO) [Transito]\
- n  - REG 2840 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rile
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 18:40:03 - 18:45:33\nTreni coinv
+ olti nella chiusura:\n  - REG 2837 (TIRANO -> MILANO CENTRALE) (+7m) [Tran
+ sito]\n  - REG 2837 (TIRANO -> MILANO CENTRALE) (+7m) [Transito]\nRitardo 
+ massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FIUMELATTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2838--20261219-S01412@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T191724Z
+DTEND:20261220T192254Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:17 - 20:22 (primo: REG 2838)
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 20:17:24 - 20:22:54\nTreni coinv
+ olti nella chiusura:\n  - REG 2838 (MILANO CENTRALE -> TIRANO) [Transito]\
+ n  - REG 2838 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rile
  vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
  soglia minima di sgombero stradale (120s)
@@ -501,17 +527,38 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-2840--20261219-S01412@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T201724Z
+DTEND:20261220T202254Z
+SUMMARY:[TRANSITO VELOCE] REG 2840 (MILANO CENTRALE -> TIRANO) ore 21:21
+DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 21:17:24 - 21:22:54\nTreni coinvolti nella c
+ hiusura:\n  - REG 2840 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (82% tratta MANDELLO DEL LARIO -> VARENNA E
+ SINO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione FIUMELATTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-2842--20261219-S01412@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T211709Z
-DTEND:20261220T212239Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T211724Z
+DTEND:20261220T212254Z
 SUMMARY:[TRANSITO VELOCE] REG 2842 (MILANO CENTRALE -> SONDRIO) ore 22:21
 DESCRIPTION:Stazione/PL: FIUMELATTE (S01412)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 22:17:09 - 22:22:39\nTreni coinvolti nella c
+ OCE\nChiusura sbarre stimata: 22:17:24 - 22:22:54\nTreni coinvolti nella c
  hiusura:\n  - REG 2842 (MILANO CENTRALE -> SONDRIO) [Transito]\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (80% tratta MANDELLO DEL LARIO -> VARENNA 
+  Transito stimato senza fermata (82% tratta MANDELLO DEL LARIO -> VARENNA 
  ESINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione FIUMELATTE
 STATUS:CONFIRMED

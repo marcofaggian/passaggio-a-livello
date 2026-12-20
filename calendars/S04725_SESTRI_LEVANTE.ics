@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:94b5df1d741a6a6e877fe25d8862c25105291c8b89d64b455e64f03574ac
- 587f
+X-CONTENT-HASH:e076655a12ceed9d14edfdd980db0b54314f8fa728b9c42a675267d89ca4
+ c23a
 BEGIN:VEVENT
 UID:train-3016--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T032830Z
 DTEND:20261220T033300Z
 SUMMARY:[FERMATA] REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE) ore 04:32
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-652--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T044015Z
 DTEND:20261220T044500Z
 SUMMARY:[FERMATA] IC 652 (SESTRI LEVANTE -> MILANO CENTRALE) ore 05:43 (+4 
@@ -54,99 +54,108 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12316--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T050530Z
 DTEND:20261220T051000Z
-SUMMARY:[FERMATA] REG 12316 (SESTRI LEVANTE -> SAVONA) ore 06:08 (+4 min)
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 06:05:30 - 06:10:00\nTreni coinvolti nella chius
- ura:\n  - REG 12316 (SESTRI LEVANTE -> SAVONA) (+4m)\nRitardo massimo rile
- vato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamen
- to reale da circuito di binario
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:05 - 06:10 (primo: REG 12316) (+4 
+ min)
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:05:30 - 06:10:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 12316 (SESTRI LEVANTE -> SAVONA) (+4m)\n
+   - REG 12316 (SESTRI LEVANTE -> SAVONA) (+4m)\nRitardo massimo rilevato: 
+ 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12322--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T054241Z
 DTEND:20261220T054811Z
-SUMMARY:[TRANSITO VELOCE] REG 12322 (DEIVA MARINA -> SAVONA) ore 06:46
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 06:42:41 - 06:48:11\nTreni coinvolti nel
- la chiusura:\n  - REG 12322 (DEIVA MARINA -> SAVONA) [Transito]\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Transito stimato senza fermata (79% tratta DEIVA MARINA -> MONEGLIA\; pe
- dale annuncio fisso Vmax)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:42 - 06:48 (primo: REG 12322) (+4 
+ min)
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:42:41 - 06:48:11\nTreni c
+ oinvolti nella chiusura:\n  - REG 12322 (DEIVA MARINA -> SAVONA) (+4m) [Tr
+ ansito]\n  - REG 12322 (DEIVA MARINA -> SAVONA) (+4m) [Transito]\nRitardo 
+ massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12322--20261219-S04725@pl-tracker.local-arr
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T055200Z
 DTEND:20261220T060000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:52 - 07:00 (primo: REG 12322) (+2 
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:52 - 07:00 (primo: REG 12322) (+2 
  min)
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:52:00 - 07:00:00\nTreni c
+  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:52:00 - 07:00:00\nTreni c
  oinvolti nella chiusura:\n  - REG 12322 (DEIVA MARINA -> SAVONA) (+2m) [Ar
- rivo]\n  - REG 12322 (DEIVA MARINA -> SAVONA) (+2m) [Partenza]\nRitardo ma
- ssimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+ rivo]\n  - REG 12322 (DEIVA MARINA -> SAVONA) (+2m) [Arrivo]\n  - REG 1232
+ 2 (DEIVA MARINA -> SAVONA) (+2m) [Partenza]\n  - REG 12322 (DEIVA MARINA -
+ > SAVONA) (+2m) [Partenza]\nRitardo massimo rilevato: 2 min\nAffidabilità
+  stima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-658--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T061415Z
 DTEND:20261220T061900Z
-SUMMARY:[FERMATA] IC 658 (SESTRI LEVANTE -> MILANO CENTRALE) ore 07:17 (+2 
- min)
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 07:14:15 - 07:19:00\nTreni coinvolti nella chius
- ura:\n  - IC 658 (SESTRI LEVANTE -> MILANO CENTRALE) (+2m)\nRitardo massim
- o rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ril
- evamento reale da circuito di binario
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:14 - 07:19 (primo: IC 658) (+2 min
+ )
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:14:15 - 07:19:00\nTreni c
+ oinvolti nella chiusura:\n  - IC 658 (SESTRI LEVANTE -> MILANO CENTRALE) (
+ +2m)\n  - IC 658 (SESTRI LEVANTE -> MILANO CENTRALE) (+2m)\nRitardo massim
+ o rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12311--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T063056Z
-DTEND:20261220T063626Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T063057Z
+DTEND:20261220T063627Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:30 - 07:36 (primo: REG 12311) (+4 
  min)
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:30:56 - 07:36:26\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:30:57 - 07:36:27\nTreni c
  oinvolti nella chiusura:\n  - REG 12311 (SAVONA -> SESTRI LEVANTE) (+4m) [
  Transito]\n  - REG 12311 (SAVONA -> SESTRI LEVANTE) (+4m) [Transito]\nRita
  rdo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euri
@@ -162,8 +171,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12311--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T064030Z
 DTEND:20261220T064500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:40 - 07:45 (primo: REG 12311) (+4 
@@ -185,14 +194,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12323--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T070956Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T070957Z
 DTEND:20261220T072330Z
 SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 08:09 - 08:23 (primo: REG 12323) (+3 
  min)
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 6 TRENI\nChiusura sbarre stimata: 08:09:56 - 08:23:30\nTreni c
+  CONTINUA - 6 TRENI\nChiusura sbarre stimata: 08:09:57 - 08:23:30\nTreni c
  oinvolti nella chiusura:\n  - REG 12323 (SAVONA -> LEVANTO) (+1m) [Transit
  o]\n  - REG 12323 (SAVONA -> LEVANTO) (+1m) [Transito]\n  - REG 12323 (SAV
  ONA -> LEVANTO) (+3m) [Arrivo]\n  - REG 12323 (SAVONA -> LEVANTO) (+3m) [A
@@ -211,8 +220,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12352--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T082330Z
 DTEND:20261220T082800Z
 SUMMARY:[FERMATA] REG 12352 (SESTRI LEVANTE -> SAVONA) ore 09:27
@@ -231,8 +240,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-657--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T100445Z
 DTEND:20261220T101000Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:04 - 11:10 (primo: IC 657) (+32 mi
@@ -254,55 +263,40 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3015--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T101930Z
-DTEND:20261220T102400Z
-SUMMARY:[FERMATA] REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE) ore 11:
- 23
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 11:19:30 - 11:24:00\nTreni coinvolti nella chius
- ura:\n  - REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
- evisione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3265--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T103030Z
+UID:train-12353--20261219-S04725@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T101728Z
 DTEND:20261220T103500Z
-SUMMARY:[FERMATA] REG 3265 (GENOVA BRIGNOLE -> CORNIGLIA) ore 11:34
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 11:30:30 - 11:35:00\nTreni coinvolti nella chius
- ura:\n  - REG 3265 (GENOVA BRIGNOLE -> CORNIGLIA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
- a traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 11:17 - 11:35 (primo: REG 12353) (+1 
+ min)
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
+  CONTINUA - 6 TRENI\nChiusura sbarre stimata: 11:17:28 - 11:35:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 12353 (SAVONA -> SESTRI LEVANTE) (+1m) [
+ Transito]\n  - REG 12353 (SAVONA -> SESTRI LEVANTE) (+1m) [Transito]\n  - 
+ REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE)\n  - REG 12353 (SAVONA -
+ > SESTRI LEVANTE) (+1m)\n  - REG 12353 (SAVONA -> SESTRI LEVANTE) (+1m)\n 
+  - REG 3265 (GENOVA BRIGNOLE -> CORNIGLIA)\nRitardo massimo rilevato: 1 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 6 treni: intervallo utile tra i passaggi (30s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12373--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T121427Z
-DTEND:20261220T121957Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T121428Z
+DTEND:20261220T121958Z
 SUMMARY:[TRANSITO VELOCE] REG 12373 (SAVONA -> SESTRI LEVANTE) ore 13:18
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 13:14:27 - 13:19:57\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 13:14:28 - 13:19:58\nTreni coinvolti nel
  la chiusura:\n  - REG 12373 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
  ca: Transito stimato senza fermata (68% tratta CHIAVARI -> LAVAGNA\; pedal
@@ -317,8 +311,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12373--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T122530Z
 DTEND:20261220T123000Z
 SUMMARY:[FERMATA] REG 12373 (SAVONA -> SESTRI LEVANTE) ore 13:29
@@ -337,32 +331,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3270--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T132030Z
 DTEND:20261220T133100Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:20 - 14:31 (primo: REG 3270) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:20 - 14:31 (primo: REG 3270) (+1 m
  in)
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 14:20:30 - 14:31:00\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:20:30 - 14:31:00\nTreni c
  oinvolti nella chiusura:\n  - REG 3270 (LEVANTO -> GENOVA BRIGNOLE) (+1m)\
- n  - REG 3270 (LEVANTO -> GENOVA BRIGNOLE) (+1m)\n  - REG 12402 (SESTRI LE
- VANTE -> SAVONA)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90
- %\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo uti
- le tra i passaggi (90s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ n  - REG 12402 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 1 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (90s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-665--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T133915Z
 DTEND:20261220T134400Z
 SUMMARY:[FERMATA] IC 665 (MILANO CENTRALE -> SESTRI LEVANTE) ore 14:43
@@ -381,39 +374,37 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-674--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T142015Z
 DTEND:20261220T143600Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 15:20 - 15:36 (primo: IC 674) (+6 min
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:20 - 15:36 (primo: IC 674) (+6 min
  )
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 6 TRENI\nChiusura sbarre stimata: 15:20:15 - 15:36:00\nTreni c
+  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:20:15 - 15:36:00\nTreni c
  oinvolti nella chiusura:\n  - IC 674 (SESTRI LEVANTE -> MILANO CENTRALE)\n
-   - REG 12393 (SAVONA -> SESTRI LEVANTE) (+6m) [Transito]\n  - REG 12393 (
- SAVONA -> SESTRI LEVANTE) (+6m) [Transito]\n  - REG 12412 (SESTRI LEVANTE 
- -> SAVONA)\n  - REG 12393 (SAVONA -> SESTRI LEVANTE) (+6m)\n  - REG 12393 
- (SAVONA -> SESTRI LEVANTE) (+6m)\nRitardo massimo rilevato: 6 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+   - REG 12393 (SAVONA -> SESTRI LEVANTE) (+6m) [Transito]\n  - REG 12412 (
+ SESTRI LEVANTE -> SAVONA)\n  - REG 12393 (SAVONA -> SESTRI LEVANTE) (+6m)\
+ nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12403--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T151727Z
-DTEND:20261220T152257Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T151728Z
+DTEND:20261220T152258Z
 SUMMARY:[TRANSITO VELOCE] REG 12403 (SAVONA -> SESTRI LEVANTE) ore 16:21
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 16:17:27 - 16:22:57\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 16:17:28 - 16:22:58\nTreni coinvolti nel
  la chiusura:\n  - REG 12403 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
  ca: Transito stimato senza fermata (68% tratta CHIAVARI -> LAVAGNA\; pedal
@@ -428,8 +419,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12403--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T152630Z
 DTEND:20261220T153100Z
 SUMMARY:[FERMATA] REG 12403 (SAVONA -> SESTRI LEVANTE) ore 16:30
@@ -448,8 +439,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-669--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T153715Z
 DTEND:20261220T154200Z
 SUMMARY:[FERMATA] IC 669 (MILANO CENTRALE -> SESTRI LEVANTE) ore 16:41
@@ -468,13 +459,13 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12413--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T161427Z
-DTEND:20261220T161957Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T161428Z
+DTEND:20261220T161958Z
 SUMMARY:[TRANSITO VELOCE] REG 12413 (SAVONA -> SESTRI LEVANTE) ore 17:18
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 17:14:27 - 17:19:57\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 17:14:28 - 17:19:58\nTreni coinvolti nel
  la chiusura:\n  - REG 12413 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
  ca: Transito stimato senza fermata (68% tratta CHIAVARI -> LAVAGNA\; pedal
@@ -489,8 +480,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12413--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T162530Z
 DTEND:20261220T163000Z
 SUMMARY:[FERMATA] REG 12413 (SAVONA -> SESTRI LEVANTE) ore 17:29
@@ -509,8 +500,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3277--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T164030Z
 DTEND:20261220T164500Z
 SUMMARY:[FERMATA] REG 3277 (GENOVA BRIGNOLE -> LEVANTO) ore 17:44
@@ -529,52 +520,49 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12423--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T171427Z
-DTEND:20261220T171957Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:14 - 18:19 (primo: REG 12423)
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:14:27 - 18:19:57\nTreni c
- oinvolti nella chiusura:\n  - REG 12423 (SAVONA -> SESTRI LEVANTE) [Transi
- to]\n  - REG 12423 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
- ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T171428Z
+DTEND:20261220T171958Z
+SUMMARY:[TRANSITO VELOCE] REG 12423 (SAVONA -> SESTRI LEVANTE) ore 18:18
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 18:14:28 - 18:19:58\nTreni coinvolti nel
+ la chiusura:\n  - REG 12423 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (68% tratta CHIAVARI -> LAVAGNA\; pedal
+ e annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12423--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T172430Z
 DTEND:20261220T172900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:24 - 18:29 (primo: REG 12423)
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:24:30 - 18:29:00\nTreni c
- oinvolti nella chiusura:\n  - REG 12423 (SAVONA -> SESTRI LEVANTE)\n  - RE
- G 12423 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
+SUMMARY:[FERMATA] REG 12423 (SAVONA -> SESTRI LEVANTE) ore 18:28
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 18:24:30 - 18:29:00\nTreni coinvolti nella chius
+ ura:\n  - REG 12423 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12448--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T175830Z
 DTEND:20261220T180300Z
 SUMMARY:[FERMATA] REG 12448 (SESTRI LEVANTE -> SAVONA) ore 19:02
@@ -592,95 +580,147 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12452--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T182630Z
-DTEND:20261220T183100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:26 - 19:31 (primo: REG 12452)
+UID:train-684--20261219-S04725@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T182115Z
+DTEND:20261220T183700Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 19:21 - 19:37 (primo: IC 684)
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:26:30 - 19:31:00\nTreni c
- oinvolti nella chiusura:\n  - REG 12452 (SESTRI LEVANTE -> SAVONA)\n  - RE
- G 12452 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
+  CONTINUA - 5 TRENI\nChiusura sbarre stimata: 19:21:15 - 19:37:00\nTreni c
+ oinvolti nella chiusura:\n  - IC 684 (SESTRI LEVANTE -> MILANO CENTRALE)\n
+   - IC 684 (SESTRI LEVANTE -> MILANO CENTRALE)\n  - REG 12452 (SESTRI LEVA
+ NTE -> SAVONA)\n  - REG 3271 (GENOVA BRIGNOLE -> CORNIGLIA)\n  - REG 3271 
+ (GENOVA BRIGNOLE -> CORNIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabil
+ ità stima: 90%\nNota normativa/euristica: Chiusura continua per 5 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12443--20261219-S04725@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T191528Z
+DTEND:20261220T192158Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:15 - 20:21 (primo: REG 12443) (+5 
+ min)
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
+  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:15:28 - 20:21:58\nTreni c
+ oinvolti nella chiusura:\n  - REG 12443 (SAVONA -> SESTRI LEVANTE) (+5m) [
+ Transito]\n  - REG 12443 (SAVONA -> SESTRI LEVANTE) (+5m) [Transito]\n  - 
+ REG 3263 (GENOVA BRIGNOLE -> SESTRI LEVANTE) [Transito]\n  - REG 3263 (GEN
+ OVA BRIGNOLE -> SESTRI LEVANTE) [Transito]\nRitardo massimo rilevato: 5 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12443--20261219-S04725@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T192530Z
+DTEND:20261220T193000Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:25 - 20:30 (primo: REG 12443) (+5 
+ min)
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
+  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:25:30 - 20:30:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 12443 (SAVONA -> SESTRI LEVANTE) (+5m)\n
+   - REG 12443 (SAVONA -> SESTRI LEVANTE) (+5m)\n  - REG 3263 (GENOVA BRIGN
+ OLE -> SESTRI LEVANTE)\n  - REG 3263 (GENOVA BRIGNOLE -> SESTRI LEVANTE)\n
+ Ritardo massimo rilevato: 5 min\nAffidabilità stima: 90%\nNota normativa/
+ euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-518--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T193515Z
 DTEND:20261220T194000Z
-SUMMARY:[FERMATA] IC 518 (SESTRI LEVANTE -> VENTIMIGLIA) ore 20:39
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 20:35:15 - 20:40:00\nTreni coinvolti nella chius
- ura:\n  - IC 518 (SESTRI LEVANTE -> VENTIMIGLIA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:35 - 20:40 (primo: IC 518)
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:35:15 - 20:40:00\nTreni c
+ oinvolti nella chiusura:\n  - IC 518 (SESTRI LEVANTE -> VENTIMIGLIA)\n  - 
+ IC 518 (SESTRI LEVANTE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12453--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T201627Z
-DTEND:20261220T202157Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:16 - 21:21 (primo: REG 12453)
-DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:16:27 - 21:21:57\nTreni c
- oinvolti nella chiusura:\n  - REG 12453 (SAVONA -> SESTRI LEVANTE) [Transi
- to]\n  - REG 12453 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
- ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T201628Z
+DTEND:20261220T202158Z
+SUMMARY:[TRANSITO VELOCE] REG 12453 (SAVONA -> SESTRI LEVANTE) ore 21:20
+DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 21:16:28 - 21:21:58\nTreni coinvolti nel
+ la chiusura:\n  - REG 12453 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (68% tratta CHIAVARI -> LAVAGNA\; pedal
+ e annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12453--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T202630Z
 DTEND:20261220T203300Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:26 - 21:33 (primo: REG 12453)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:26 - 21:33 (primo: REG 12453)
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:26:30 - 21:33:00\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:26:30 - 21:33:00\nTreni c
  oinvolti nella chiusura:\n  - REG 12453 (SAVONA -> SESTRI LEVANTE)\n  - RE
- G 12453 (SAVONA -> SESTRI LEVANTE)\n  - REG 3287 (GENOVA BRIGNOLE -> LEVAN
- TO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota norma
- tiva/euristica: Chiusura continua per 3 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ G 3287 (GENOVA BRIGNOLE -> LEVANTO)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SESTRI LEVANTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-685--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T204115Z
 DTEND:20261220T204600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:41 - 21:46 (primo: IC 685)
@@ -701,13 +741,13 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12463--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T212027Z
-DTEND:20261220T212557Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T212028Z
+DTEND:20261220T212558Z
 SUMMARY:[TRANSITO VELOCE] REG 12463 (SAVONA -> SESTRI LEVANTE) ore 22:24
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 22:20:27 - 22:25:57\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 22:20:28 - 22:25:58\nTreni coinvolti nel
  la chiusura:\n  - REG 12463 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
  ca: Transito stimato senza fermata (68% tratta CHIAVARI -> LAVAGNA\; pedal
@@ -722,8 +762,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12463--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T213230Z
 DTEND:20261220T213700Z
 SUMMARY:[FERMATA] REG 12463 (SAVONA -> SESTRI LEVANTE) ore 22:36
@@ -742,14 +782,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12471--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T221427Z
-DTEND:20261220T221957Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T221428Z
+DTEND:20261220T221958Z
 SUMMARY:[TRANSITO VELOCE] REG 12471 (GENOVA PIAZZA PRINCIPE -> SESTRI LEVAN
  TE) ore 23:18
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 23:14:27 - 23:19:57\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 23:14:28 - 23:19:58\nTreni coinvolti nel
  la chiusura:\n  - REG 12471 (GENOVA PIAZZA PRINCIPE -> SESTRI LEVANTE) [Tr
  ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
  ormativa/euristica: Transito stimato senza fermata (68% tratta CHIAVARI ->
@@ -764,13 +804,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-687--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T223053Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T223054Z
 DTEND:20261220T223600Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 23:30 - 23:36 (primo: IC 687)
 DESCRIPTION:Stazione/PL: SESTRI LEVANTE (S04725)\nRegime chiusura: CHIUSURA
-  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 23:30:53 - 23:36:00\nTreni c
+  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 23:30:54 - 23:36:00\nTreni c
  oinvolti nella chiusura:\n  - IC 687 (MILANO CENTRALE -> SESTRI LEVANTE) [
  Transito]\n  - IC 687 (MILANO CENTRALE -> SESTRI LEVANTE) [Transito]\n  - 
  REG 12471 (GENOVA PIAZZA PRINCIPE -> SESTRI LEVANTE)\nRitardo massimo rile
@@ -787,8 +827,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-687--20261219-S04725@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T224415Z
 DTEND:20261220T224900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:44 - 23:49 (primo: IC 687)

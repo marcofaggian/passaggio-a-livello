@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:07719134a946acada445a9463092116b8f14c68f5dc7daad6ec58b3a21ba
- 4336
+X-CONTENT-HASH:2bcd9172a443e64b56bc7bc95a63f59da70d6e11932b2100e2c14cfedef8
+ b2ee
 BEGIN:VEVENT
 UID:train-2462--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T054630Z
 DTEND:20261220T055100Z
 SUMMARY:[FERMATA] REG 2462 (RIMINI -> MILANO CENTRALE) ore 06:50
@@ -33,57 +33,63 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17543--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T073209Z
-DTEND:20261220T073739Z
-SUMMARY:[TRANSITO VELOCE] REG 17543 (BOLOGNA CENTRALE -> RIMINI) ore 08:36
-DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 08:32:09 - 08:37:39\nTreni coinvolti nella chiusur
- a:\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (77% tratta CASTELBOLOGNESE-RIOLO TERME -> SOLA
- ROLO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T073223Z
+DTEND:20261220T073753Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:32 - 08:37 (primo: REG 17543)
+DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 08:32:23 - 08:37:53\nTreni coinvolti n
+ ella chiusura:\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) [Transito]\n  -
+  REG 17543 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitardo massimo rileva
+ to: -4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17543--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T074230Z
-DTEND:20261220T074700Z
-SUMMARY:[FERMATA] REG 17543 (BOLOGNA CENTRALE -> RIMINI) ore 08:46
-DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 08:42:30 - 08:47:00\nTreni coinvolti nella chiusura:\n  - 
- REG 17543 (BOLOGNA CENTRALE -> RIMINI)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
- raria regolare
+UID:train-17543--20261219-S05951@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T074130Z
+DTEND:20261220T074930Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:41 - 08:49 (primo: REG 17543) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 08:41:30 - 08:49:30\nTreni coinvolti n
+ ella chiusura:\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+1m) [Arrivo]\
+ n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+1m) [Arrivo]\n  - REG 17543 
+ (BOLOGNA CENTRALE -> RIMINI) (+1m) [Partenza]\n  - REG 17543 (BOLOGNA CENT
+ RALE -> RIMINI) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidab
+ ilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17545--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T083209Z
-DTEND:20261220T083739Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T083201Z
+DTEND:20261220T083731Z
 SUMMARY:[TRANSITO VELOCE] REG 17545 (BOLOGNA CENTRALE -> RAVENNA) ore 09:36
 DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 09:32:09 - 09:37:39\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 09:32:01 - 09:37:31\nTreni coinvolti nella chiusur
  a:\n  - REG 17545 (BOLOGNA CENTRALE -> RAVENNA) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (77% tratta CASTELBOLOGNESE-RIOLO TERME -> SOL
+ nsito stimato senza fermata (75% tratta CASTELBOLOGNESE-RIOLO TERME -> SOL
  AROLO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
@@ -95,8 +101,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17545--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T084230Z
 DTEND:20261220T084700Z
 SUMMARY:[FERMATA] REG 17545 (BOLOGNA CENTRALE -> RAVENNA) ore 09:46
@@ -115,62 +121,58 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17551--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T113520Z
-DTEND:20261220T114050Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:35 - 12:40 (primo: REG 17551) (+1 
- min)
-DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 12:35:20 - 12:40:50\nTreni coinvolti n
- ella chiusura:\n  - REG 17551 (BOLOGNA CENTRALE -> RIMINI) (+1m) [Transito
- ]\n  - REG 17551 (BOLOGNA CENTRALE -> RIMINI) (+1m) [Transito]\nRitardo ma
- ssimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T113515Z
+DTEND:20261220T114045Z
+SUMMARY:[TRANSITO VELOCE] REG 17551 (BOLOGNA CENTRALE -> RIMINI) ore 12:39 
+ (+1 min)
+DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 12:35:15 - 12:40:45\nTreni coinvolti nella chiusur
+ a:\n  - REG 17551 (BOLOGNA CENTRALE -> RIMINI) (+1m) [Transito]\nRitardo m
+ assimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (75% tratta CASTELBOLOGNESE-RIOLO TERME -
+ > SOLAROLO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17551--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T114500Z
 DTEND:20261220T115130Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:45 - 12:51 (primo: REG 17551) (+3 
- min)
-DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 12:45:00 - 12:51:30\nTreni coinvolti n
- ella chiusura:\n  - REG 17551 (BOLOGNA CENTRALE -> RIMINI) (+3m)\n  - REG 
- 17551 (BOLOGNA CENTRALE -> RIMINI) (+3m)\nRitardo massimo rilevato: 3 min\
- nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per
-  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
- a di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 17551 (BOLOGNA CENTRALE -> RIMINI) ore 12:50 (+3 min)
+DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 12:45:00 - 12:51:30\nTreni coinvolti nella chiusura:\n  - 
+ REG 17551 (BOLOGNA CENTRALE -> RIMINI) (+3m)\nRitardo massimo rilevato: 3 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale
+  da circuito di binario
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17559--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T153209Z
-DTEND:20261220T153739Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T153201Z
+DTEND:20261220T153731Z
 SUMMARY:[TRANSITO VELOCE] REG 17559 (BOLOGNA CENTRALE -> RIMINI) ore 16:36
 DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 16:32:09 - 16:37:39\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 16:32:01 - 16:37:31\nTreni coinvolti nella chiusur
  a:\n  - REG 17559 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (77% tratta CASTELBOLOGNESE-RIOLO TERME -> SOLA
+ sito stimato senza fermata (75% tratta CASTELBOLOGNESE-RIOLO TERME -> SOLA
  ROLO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
@@ -182,8 +184,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17559--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T154230Z
 DTEND:20261220T154700Z
 SUMMARY:[FERMATA] REG 17559 (BOLOGNA CENTRALE -> RIMINI) ore 16:46
@@ -202,16 +204,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17561--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T163209Z
-DTEND:20261220T163739Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T163201Z
+DTEND:20261220T163731Z
 SUMMARY:[TRANSITO VELOCE] REG 17561 (BOLOGNA CENTRALE -> RIMINI) ore 17:36
 DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 17:32:09 - 17:37:39\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 17:32:01 - 17:37:31\nTreni coinvolti nella chiusur
  a:\n  - REG 17561 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (77% tratta CASTELBOLOGNESE-RIOLO TERME -> SOLA
+ sito stimato senza fermata (75% tratta CASTELBOLOGNESE-RIOLO TERME -> SOLA
  ROLO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
@@ -223,8 +225,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17561--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T164230Z
 DTEND:20261220T164700Z
 SUMMARY:[FERMATA] REG 17561 (BOLOGNA CENTRALE -> RIMINI) ore 17:46
@@ -243,60 +245,62 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2477--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T203509Z
-DTEND:20261220T204039Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:35 - 21:40 (primo: REG 2477)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T203901Z
+DTEND:20261220T204431Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:39 - 21:44 (primo: REG 2477) (+4 m
+ in)
 DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 21:35:09 - 21:40:39\nTreni coinvolti n
- ella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) [Transito]\n  - R
- EG 2477 (MILANO CENTRALE -> RIMINI) [Transito]\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 21:39:01 - 21:44:31\nTreni coinvolti n
+ ella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m) [Transito]\
+ n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m) [Transito]\nRitardo massim
+ o rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2477--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T204430Z
-DTEND:20261220T204900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:44 - 21:49 (primo: REG 2477)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T204830Z
+DTEND:20261220T205300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:48 - 21:53 (primo: REG 2477) (+4 m
+ in)
 DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 21:44:30 - 21:49:00\nTreni coinvolti n
- ella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI)\n  - REG 2477 (MI
- LANO CENTRALE -> RIMINI)\nRitardo massimo rilevato: 0 min\nAffidabilità s
- tima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
- allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
- radale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 21:48:30 - 21:53:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m)\n  - REG 24
+ 77 (MILANO CENTRALE -> RIMINI) (+4m)\nRitardo massimo rilevato: 4 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17569--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T214423Z
-DTEND:20261220T214953Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T214416Z
+DTEND:20261220T214946Z
 SUMMARY:[TRANSITO VELOCE] REG 17569 (BOLOGNA CENTRALE -> RAVENNA) ore 22:48
 DESCRIPTION:Stazione/PL: LUGO (S05951)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 22:44:23 - 22:49:53\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 22:44:16 - 22:49:46\nTreni coinvolti nella chiusur
  a:\n  - REG 17569 (BOLOGNA CENTRALE -> RAVENNA) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (77% tratta CASTELBOLOGNESE-RIOLO TERME -> SOL
+ nsito stimato senza fermata (75% tratta CASTELBOLOGNESE-RIOLO TERME -> SOL
  AROLO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LUGO
 STATUS:CONFIRMED
@@ -308,8 +312,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17569--20261219-S05951@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T215630Z
 DTEND:20261220T220100Z
 SUMMARY:[FERMATA] REG 17569 (BOLOGNA CENTRALE -> RAVENNA) ore 23:00

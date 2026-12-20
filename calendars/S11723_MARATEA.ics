@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a2c06e205b857bcd1fd1a40bf4b44a3781519149b84265f7d1ae94d59560
- 115c
+X-CONTENT-HASH:5b0cdc5716024848c36b7622765ffd52cfc6f77160b2f0e7858121013857
+ cc64
 BEGIN:VEVENT
 UID:train-550--20261219-S11723@pl-tracker.local-arr
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T074445Z
 DTEND:20261220T075400Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:44 - 08:54 (primo: IC 550) (+1 min
@@ -39,63 +39,79 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9584--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T080030Z
 DTEND:20261220T080800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:00 - 09:08 (primo: TRENO 9584) (+1
-  min)
-DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 09:00:30 - 09:08:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO P
- ORTA NUOVA) (+1m)\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO P
- ORTA NUOVA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
- 9%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+SUMMARY:[FERMATA] TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA N
+ UOVA) ore 09:07 (+1 min)
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 09:00:30 - 09:08:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) (+1m)\nR
+ itardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5577--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T081416Z
-DTEND:20261220T082600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:14 - 09:26 (primo: REG 5577)
-DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 09:14:16 - 09:26:00\nTreni coinvolt
- i nella chiusura:\n  - REG 5577 (NAPOLI CENTRALE -> PAOLA) [Transito]\n  -
-  REG 5577 (NAPOLI CENTRALE -> PAOLA)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 t
- reni: intervallo utile tra i passaggi (103s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T081305Z
+DTEND:20261220T081835Z
+SUMMARY:[TRANSITO VELOCE] REG 5577 (NAPOLI CENTRALE -> PAOLA) ore 09:17
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 09:13:05 - 09:18:35\nTreni coinvolti nella chiu
+ sura:\n  - REG 5577 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (56% tratta SAPRI -> ACQUAFREDDA\; pedale annun
+ cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-5577--20261219-S11723@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T082130Z
+DTEND:20261220T082600Z
+SUMMARY:[FERMATA] REG 5577 (NAPOLI CENTRALE -> PAOLA) ore 09:25
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 09:21:30 - 09:26:00\nTreni coinvolti nella chiusura:\n 
+  - REG 5577 (NAPOLI CENTRALE -> PAOLA)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
+LOCATION:Passaggio a Livello / Stazione MARATEA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-552--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T092911Z
-DTEND:20261220T093341Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T092921Z
+DTEND:20261220T093351Z
 SUMMARY:[TRANSITO VELOCE] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
  NI) ore 10:32 (+1 min)
 DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 10:29:11 - 10:33:41\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 10:29:21 - 10:33:51\nTreni coinvolti nella chiu
  sura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) (+1m) [Tra
  nsito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Transito stimato senza fermata (59% tratta SCALEA S.DOM
+ rmativa/euristica: Transito stimato senza fermata (61% tratta SCALEA S.DOM
  ENICA TALAO -> PRAJA AJETA TORTORA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
@@ -107,8 +123,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T094315Z
 DTEND:20261220T094800Z
 SUMMARY:[FERMATA] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
@@ -127,18 +143,40 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-8863--20261219-S11723@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T110623Z
+DTEND:20261220T111153Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CE
+ NTRALE) ore 12:10 (+3 min)
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 12:06:23 - 12:11:53\nTreni coinvolti nella chiu
+ sura:\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (+3m) 
+ [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (36% tratta SAPRI ->
+  SCALEA S.DOMENICA TALAO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione MARATEA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-556--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T112746Z
-DTEND:20261220T113216Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T112757Z
+DTEND:20261220T113227Z
 SUMMARY:[TRANSITO VELOCE] IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
  NI) ore 12:31
 DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 12:27:46 - 12:32:16\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 12:27:57 - 12:32:27\nTreni coinvolti nella chiu
  sura:\n  - IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (59% tratta SCALEA S.DOMENICA 
+ a/euristica: Transito stimato senza fermata (61% tratta SCALEA S.DOMENICA 
  TALAO -> PRAJA AJETA TORTORA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
@@ -150,8 +188,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-556--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T114215Z
 DTEND:20261220T114700Z
 SUMMARY:[FERMATA] IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
@@ -171,30 +209,30 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5592--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T120658Z
-DTEND:20261220T121228Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:06 - 13:12 (primo: REG 5592)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T120705Z
+DTEND:20261220T121235Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:07 - 13:12 (primo: REG 5592)
 DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:06:58 - 13:12:28\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 13:07:05 - 13:12:35\nTreni coinvolt
  i nella chiusura:\n  - REG 5592 (PAOLA -> NAPOLI CENTRALE) [Transito]\n  -
   REG 5592 (PAOLA -> NAPOLI CENTRALE) [Transito]\nRitardo massimo rilevato:
-  -3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
+  -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
  inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
  ia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-3
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5592--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T122130Z
 DTEND:20261220T122800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:21 - 13:28 (primo: REG 5592) (+1 m
@@ -215,61 +253,113 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-551--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T130115Z
-DTEND:20261220T130600Z
-SUMMARY:[FERMATA] IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
- 14:05
-DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 14:01:15 - 14:06:00\nTreni coinvolti nella chiusura:\n 
-  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
- ione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione MARATEA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-5580--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T132251Z
-DTEND:20261220T134300Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:22 - 14:43 (primo: REG 5580)
+UID:train-551--20261219-S11723@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T125845Z
+DTEND:20261220T130830Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:58 - 14:08 (primo: IC 551) (+1 min
+ )
 DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 14:22:51 - 14:43:00\nTreni coinvolt
- i nella chiusura:\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE) [Transito]\n  -
-  REG 5655 (NAPOLI CENTRALE -> PAOLA) [Transito]\n  - REG 5580 (PAOLA -> NA
- POLI CENTRALE)\n  - REG 5655 (NAPOLI CENTRALE -> PAOLA)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ UA - 4 TRENI\nChiusura sbarre stimata: 13:58:45 - 14:08:30\nTreni coinvolt
+ i nella chiusura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
+ ) (+1m) [Arrivo]\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)
+  (+1m) [Arrivo]\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
+ (+1m) [Partenza]\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)
+  (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
+ 9%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5580--20261219-S11723@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T132447Z
+DTEND:20261220T133408Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:24 - 14:34 (primo: REG 5580) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 14:24:47 - 14:34:08\nTreni coinvolt
+ i nella chiusura:\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE) (+6m) [Transito
+ ]\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE) (+6m) [Transito]\n  - REG 5655 
+ (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo massimo rilevato: 6 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MARATEA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-5655--20261219-S11723@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T133830Z
+DTEND:20261220T134400Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:38 - 14:44 (primo: REG 5655) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 14:38:30 - 14:44:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 5655 (NAPOLI CENTRALE -> PAOLA)\n  - REG 5580 (
+ PAOLA -> NAPOLI CENTRALE) (+1m)\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE) (
+ +1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota norm
+ ativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MARATEA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-553--20261219-S11723@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T160715Z
+DTEND:20261220T161500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:07 - 17:15 (primo: IC 553) (+3 min
+ )
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:07:15 - 17:15:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
+ ) (+3m)\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (+3m)\nR
+ itardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MARATEA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-5576--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T170533Z
-DTEND:20261220T171103Z
-SUMMARY:[TRANSITO VELOCE] REG 5576 (PAOLA -> NAPOLI CENTRALE) ore 18:09
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T170551Z
+DTEND:20261220T171121Z
+SUMMARY:[TRANSITO VELOCE] REG 5576 (PAOLA -> NAPOLI CENTRALE) ore 18:10
 DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 18:05:33 - 18:11:03\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 18:05:51 - 18:11:21\nTreni coinvolti nella chiu
  sura:\n  - REG 5576 (PAOLA -> NAPOLI CENTRALE) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (59% tratta SCALEA S.DOMENICA TALAO -> PRAJA AJ
+ sito stimato senza fermata (61% tratta SCALEA S.DOMENICA TALAO -> PRAJA AJ
  ETA TORTORA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
@@ -281,8 +371,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5576--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T172430Z
 DTEND:20261220T172900Z
 SUMMARY:[FERMATA] REG 5576 (PAOLA -> NAPOLI CENTRALE) ore 18:28
@@ -301,29 +391,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9587--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T174930Z
-DTEND:20261220T175400Z
-SUMMARY:[FERMATA] TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENT
- RALE) ore 18:53
-DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 18:49:30 - 18:54:00\nTreni coinvolti nella chiusura:\n 
-  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE)\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
- ca: Previsione da traccia oraria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T174630Z
+DTEND:20261220T175100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:46 - 18:51 (primo: TRENO 9587)
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:46:30 - 18:51:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRI
+ A CENTRALE)\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENT
+ RALE)\nRitardo massimo rilevato: -3 min\nAffidabilità stima: 99%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-555--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T181515Z
 DTEND:20261220T182000Z
 SUMMARY:[FERMATA] IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
@@ -343,8 +434,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-579--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T202215Z
 DTEND:20261220T202700Z
 SUMMARY:[FERMATA] IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
@@ -364,16 +455,36 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T202915Z
 DTEND:20261220T203400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:29 - 21:34 (primo: ICN 1962)
+SUMMARY:[FERMATA] ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) ore 21:33
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 21:29:15 - 21:34:00\nTreni coinvolti nella chiusura:\n 
+  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione MARATEA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5585--20261219-S11723@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T210838Z
+DTEND:20261220T211408Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:08 - 22:14 (primo: REG 5585)
 DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:29:15 - 21:34:00\nTreni coinvolt
- i nella chiusura:\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE)\n  -
-  ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
+ UA - 2 TRENI\nChiusura sbarre stimata: 22:08:38 - 22:14:08\nTreni coinvolt
+ i nella chiusura:\n  - REG 5585 (NAPOLI CENTRALE -> PAOLA) [Transito]\n  -
+  REG 5585 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
  nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
  a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MARATEA
@@ -381,22 +492,44 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5585--20261219-S11723@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T211830Z
+DTEND:20261220T212300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:18 - 22:23 (primo: REG 5585)
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 22:18:30 - 22:23:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 5585 (NAPOLI CENTRALE -> PAOLA)\n  - REG 5585 (
+ NAPOLI CENTRALE -> PAOLA)\nRitardo massimo rilevato: 0 min\nAffidabilità 
+ stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
+LOCATION:Passaggio a Livello / Stazione MARATEA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:ICN
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-794--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261221T003413Z
-DTEND:20261221T003843Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261221T003405Z
+DTEND:20261221T003835Z
 SUMMARY:[TRANSITO VELOCE] ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PO
  RTA NUOVA) ore 01:37
 DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 01:34:13 - 01:38:43\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 01:34:05 - 01:38:35\nTreni coinvolti nella chiu
  sura:\n  - ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) [Tr
  ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Transito stimato senza fermata (60% tratta SCALEA S.DO
+ ormativa/euristica: Transito stimato senza fermata (59% tratta SCALEA S.DO
  MENICA TALAO -> SAPRI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MARATEA
 STATUS:CONFIRMED
@@ -407,9 +540,32 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
+UID:train-885--20261219-S11723@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261221T041209Z
+DTEND:20261221T041639Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:12 - 05:16 (primo: ICN 885)
+DESCRIPTION:Stazione/PL: MARATEA (S11723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 05:12:09 - 05:16:39\nTreni coinvolt
+ i nella chiusura:\n  - ICN 885 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA C
+ ENTRALE) [Transito]\n  - ICN 885 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA
+  CENTRALE) [Transito]\nRitardo massimo rilevato: -6 min\nAffidabilità sti
+ ma: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
+LOCATION:Passaggio a Livello / Stazione MARATEA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
 UID:train-1963--20261219-S11723@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261221T065315Z
 DTEND:20261221T065800Z
 SUMMARY:[FERMATA] ICN 1963 (MILANO CENTRALE -> CATANIA CENTRALE) ore 07:57

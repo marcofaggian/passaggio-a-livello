@@ -9,20 +9,43 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:1bce1369278960cb4d97a0bd6abe0383767bbc19a871c34b7a2868f56d74
- d55e
+X-CONTENT-HASH:d2c7f0ae728764ef11a35f53ea0de5319e44de5ff6a2e5ea7b8d53551a9d
+ 92af
 BEGIN:VEVENT
-UID:train-9301--20261129-S05268@pl-tracker.local
-DTSTAMP:20261130T102400Z
+UID:train-22454--20261219-S05268@pl-tracker.local
+DTSTAMP:20261220T174757Z
 SEQUENCE:0
-DTSTART:20261130T053307Z
-DTEND:20261130T053837Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9301 (MANTOVA -> ROMA TERMINI) ore 06:37
+DTSTART:20261220T181330Z
+DTEND:20261220T181800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:13 - 19:18 (primo: REG 22454) (+5 
+ min)
+DESCRIPTION:Stazione/PL: QUATTRO VILLE (S05268)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:13:30 - 19:18:00\nTreni co
+ involti nella chiusura:\n  - REG 22454 (BOLOGNA CENTRALE -> MANTOVA) (+5m)
+ \n  - REG 22454 (BOLOGNA CENTRALE -> MANTOVA) (+5m)\nRitardo massimo rilev
+ ato: 5 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione QUATTRO VILLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9328--20261219-S05268@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T211731Z
+DTEND:20261220T212301Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9328 (ROMA TERMINI -> MANTOVA) ore 22:21
 DESCRIPTION:Stazione/PL: QUATTRO VILLE (S05268)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 06:33:07 - 06:38:37\nTreni coinvolti nell
- a chiusura:\n  - TRENO 9301 (MANTOVA -> ROMA TERMINI) [Transito]\nRitardo 
+ VELOCE\nChiusura sbarre stimata: 22:17:31 - 22:23:01\nTreni coinvolti nell
+ a chiusura:\n  - TRENO 9328 (ROMA TERMINI -> MANTOVA) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (52% tratta CARPI -> MODENA\; pedale ann
+ a: Transito stimato senza fermata (44% tratta MODENA -> CARPI\; pedale ann
  uncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione QUATTRO VILLE
 STATUS:CONFIRMED
@@ -31,30 +54,5 @@ CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-22453--20261129-S05268@pl-tracker.local-arr
-DTSTAMP:20261130T102400Z
-SEQUENCE:0
-DTSTART:20261130T092930Z
-DTEND:20261130T093800Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:29 - 10:38 (primo: REG 22453) (+1 
- min)
-DESCRIPTION:Stazione/PL: QUATTRO VILLE (S05268)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:29:30 - 10:38:00\nTreni co
- involti nella chiusura:\n  - REG 22453 (MANTOVA -> BOLOGNA CENTRALE) (+1m)
-  [Arrivo]\n  - REG 22453 (MANTOVA -> BOLOGNA CENTRALE) (+1m) [Arrivo]\n  -
-  REG 22453 (MANTOVA -> BOLOGNA CENTRALE) (+1m) [Partenza]\n  - REG 22453 (
- MANTOVA -> BOLOGNA CENTRALE) (+1m) [Partenza]\nRitardo massimo rilevato: 1
-  min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continu
- a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione QUATTRO VILLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.99
-X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

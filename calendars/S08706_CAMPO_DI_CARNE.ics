@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:11aa31e05c12d0f030a302feb5da58f27c73d9c6f16e722f191bbf0e794c
- 4344
+X-CONTENT-HASH:afe1413a20eb235da5991b58f9b342ff848bc93e8169fa9ba37e80e7f72b
+ bfe5
 BEGIN:VEVENT
 UID:train-20224--20261219-S08706@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T055500Z
 DTEND:20261220T060130Z
 SUMMARY:[FERMATA] REG 20224 (NETTUNO -> ROMA TERMINI) ore 07:00 (+1 min)
@@ -33,28 +33,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20235--20261219-S08706@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T074830Z
-DTEND:20261220T075300Z
-SUMMARY:[FERMATA] REG 20235 (ROMA TERMINI -> NETTUNO) ore 08:52
-DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 08:48:30 - 08:53:00\nTreni coinvolti nella chius
- ura:\n  - REG 20235 (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
- accia oraria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T074730Z
+DTEND:20261220T075430Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:47 - 08:54 (primo: REG 20235) (+1 
+ min)
+DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:47:30 - 08:54:30\nTreni c
+ oinvolti nella chiusura:\n  - REG 20235 (ROMA TERMINI -> NETTUNO) (+1m)\n 
+  - REG 20235 (ROMA TERMINI -> NETTUNO) (+1m)\nRitardo massimo rilevato: 1 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPO DI CARNE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5869--20261219-S08706@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T084630Z
 DTEND:20261220T085100Z
 SUMMARY:[FERMATA] REG 5869 (ROMA TERMINI -> NETTUNO) ore 09:50
@@ -73,8 +76,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20243--20261219-S08706@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T111700Z
 DTEND:20261220T112330Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:17 - 12:23 (primo: REG 20243) (+2 
@@ -96,59 +99,34 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20242--20261219-S08706@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T123130Z
 DTEND:20261220T123800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:31 - 13:38 (primo: REG 20242) (+2 
- min)
-DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:31:30 - 13:38:00\nTreni c
- oinvolti nella chiusura:\n  - REG 20242 (NETTUNO -> ROMA TERMINI) (+2m)\n 
-  - REG 20242 (NETTUNO -> ROMA TERMINI) (+2m)\nRitardo massimo rilevato: 2 
- min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
-  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 20242 (NETTUNO -> ROMA TERMINI) ore 13:37 (+2 min)
+DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 13:31:30 - 13:38:00\nTreni coinvolti nella chius
+ ura:\n  - REG 20242 (NETTUNO -> ROMA TERMINI) (+2m)\nRitardo massimo rilev
+ ato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevament
+ o reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione CAMPO DI CARNE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20255--20261219-S08706@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T141430Z
 DTEND:20261220T141900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:14 - 15:19 (primo: REG 20255)
-DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:14:30 - 15:19:00\nTreni c
- oinvolti nella chiusura:\n  - REG 20255 (ROMA TERMINI -> NETTUNO)\n  - REG
-  20255 (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAMPO DI CARNE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20261--20261219-S08706@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T161730Z
-DTEND:20261220T162200Z
-SUMMARY:[FERMATA] REG 20261 (ROMA TERMINI -> NETTUNO) ore 17:21
+SUMMARY:[FERMATA] REG 20255 (ROMA TERMINI -> NETTUNO) ore 15:18
 DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 17:17:30 - 17:22:00\nTreni coinvolti nella chius
- ura:\n  - REG 20261 (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: 0
+ nChiusura sbarre stimata: 15:14:30 - 15:19:00\nTreni coinvolti nella chius
+ ura:\n  - REG 20255 (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: 0
   min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
  accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMPO DI CARNE
@@ -160,9 +138,78 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20281--20261219-S08706@pl-tracker.local
-DTSTAMP:20261220T131044Z
+UID:train-20261--20261219-S08706@pl-tracker.local
+DTSTAMP:20261220T174757Z
 SEQUENCE:2
+DTSTART:20261220T161930Z
+DTEND:20261220T162530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:19 - 17:25 (primo: REG 20261) (+3 
+ min)
+DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:19:30 - 17:25:30\nTreni c
+ oinvolti nella chiusura:\n  - REG 20261 (ROMA TERMINI -> NETTUNO) (+3m)\n 
+  - REG 20261 (ROMA TERMINI -> NETTUNO) (+3m)\nRitardo massimo rilevato: 3 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMPO DI CARNE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20260--20261219-S08706@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T173400Z
+DTEND:20261220T174030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:34 - 18:40 (primo: REG 20260) (+5 
+ min)
+DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:34:00 - 18:40:30\nTreni c
+ oinvolti nella chiusura:\n  - REG 20260 (NETTUNO -> ROMA TERMINI) (+5m)\n 
+  - REG 20260 (NETTUNO -> ROMA TERMINI) (+5m)\nRitardo massimo rilevato: 5 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMPO DI CARNE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20269--20261219-S08706@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T181830Z
+DTEND:20261220T182300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:18 - 19:23 (primo: REG 20269) (+1 
+ min)
+DESCRIPTION:Stazione/PL: CAMPO DI CARNE (S08706)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:18:30 - 19:23:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 20269 (ROMA TERMINI -> NETTUNO) (+1m)\n 
+  - REG 20269 (ROMA TERMINI -> NETTUNO) (+1m)\nRitardo massimo rilevato: 1 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMPO DI CARNE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20281--20261219-S08706@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T211230Z
 DTEND:20261220T211700Z
 SUMMARY:[FERMATA] REG 20281 (ROMA TERMINI -> NETTUNO) ore 22:16

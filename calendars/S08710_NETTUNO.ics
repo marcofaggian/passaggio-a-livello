@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ce2c9d1701a27f737e0477c5ef7454bc0c482d9bdee6dc5b136493d2e7a7
- e7ee
+X-CONTENT-HASH:fe7e66d36e7a0e32343058a253397bccee5244ef7b9e2938f8862472069c
+ 1248
 BEGIN:VEVENT
 UID:train-20224--20261219-S08710@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T052730Z
 DTEND:20261220T053200Z
 SUMMARY:[FERMATA] REG 20224 (NETTUNO -> ROMA TERMINI) ore 06:30 (+1 min)
@@ -33,28 +33,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20235--20261219-S08710@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T083130Z
-DTEND:20261220T083600Z
-SUMMARY:[FERMATA] REG 20235 (ROMA TERMINI -> NETTUNO) ore 09:35
-DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 09:31:30 - 09:36:00\nTreni coinvolti nella chiusura:\n 
-  - REG 20235 (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
- raria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T082700Z
+DTEND:20261220T083130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:27 - 09:31 (primo: REG 20235)
+DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:27:00 - 09:31:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 20235 (ROMA TERMINI -> NETTUNO)\n  - REG 20235 
+ (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: -5 min\nAffidabilità
+  stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NETTUNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-5
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5869--20261219-S08710@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T092830Z
 DTEND:20261220T093300Z
 SUMMARY:[FERMATA] REG 5869 (ROMA TERMINI -> NETTUNO) ore 10:32
@@ -73,8 +75,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20243--20261219-S08710@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T114700Z
 DTEND:20261220T115130Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:47 - 12:51 (primo: REG 20243)
@@ -95,59 +97,34 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20242--20261219-S08710@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T120330Z
 DTEND:20261220T120800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:03 - 13:08 (primo: REG 20242) (+2 
- min)
-DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:03:30 - 13:08:00\nTreni coinvolt
- i nella chiusura:\n  - REG 20242 (NETTUNO -> ROMA TERMINI) (+2m)\n  - REG 
- 20242 (NETTUNO -> ROMA TERMINI) (+2m)\nRitardo massimo rilevato: 2 min\nAf
- fidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 20242 (NETTUNO -> ROMA TERMINI) ore 13:06 (+2 min)
+DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 13:03:30 - 13:08:00\nTreni coinvolti nella chiusura:\n 
+  - REG 20242 (NETTUNO -> ROMA TERMINI) (+2m)\nRitardo massimo rilevato: 2 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale
+  da circuito di binario
 LOCATION:Passaggio a Livello / Stazione NETTUNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20255--20261219-S08710@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T144930Z
 DTEND:20261220T145400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:49 - 15:54 (primo: REG 20255)
-DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 15:49:30 - 15:54:00\nTreni coinvolt
- i nella chiusura:\n  - REG 20255 (ROMA TERMINI -> NETTUNO)\n  - REG 20255 
- (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: 0 min\nAffidabilità 
- stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
-LOCATION:Passaggio a Livello / Stazione NETTUNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20261--20261219-S08710@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T165130Z
-DTEND:20261220T165600Z
-SUMMARY:[FERMATA] REG 20261 (ROMA TERMINI -> NETTUNO) ore 17:55
+SUMMARY:[FERMATA] REG 20255 (ROMA TERMINI -> NETTUNO) ore 15:53
 DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 17:51:30 - 17:56:00\nTreni coinvolti nella chiusura:\n 
-  - REG 20261 (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: 0 min\nA
+ ra sbarre stimata: 15:49:30 - 15:54:00\nTreni coinvolti nella chiusura:\n 
+  - REG 20255 (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: 0 min\nA
  ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
  raria regolare
 LOCATION:Passaggio a Livello / Stazione NETTUNO
@@ -159,9 +136,77 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20281--20261219-S08710@pl-tracker.local
-DTSTAMP:20261220T131044Z
+UID:train-20261--20261219-S08710@pl-tracker.local
+DTSTAMP:20261220T174757Z
 SEQUENCE:2
+DTSTART:20261220T164930Z
+DTEND:20261220T165400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:49 - 17:54 (primo: REG 20261)
+DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:49:30 - 17:54:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 20261 (ROMA TERMINI -> NETTUNO)\n  - REG 20261 
+ (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato: -2 min\nAffidabilità
+  stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NETTUNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20260--20261219-S08710@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T170230Z
+DTEND:20261220T170700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:02 - 18:07 (primo: REG 20260) (+1 
+ min)
+DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:02:30 - 18:07:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 20260 (NETTUNO -> ROMA TERMINI) (+1m)\n  - REG 
+ 20260 (NETTUNO -> ROMA TERMINI) (+1m)\nRitardo massimo rilevato: 1 min\nAf
+ fidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NETTUNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20269--20261219-S08710@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T185230Z
+DTEND:20261220T185700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:52 - 19:57 (primo: REG 20269) (+1 
+ min)
+DESCRIPTION:Stazione/PL: NETTUNO (S08710)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:52:30 - 19:57:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 20269 (ROMA TERMINI -> NETTUNO) (+1m)\n  - REG 
+ 20269 (ROMA TERMINI -> NETTUNO) (+1m)\nRitardo massimo rilevato: 1 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NETTUNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20281--20261219-S08710@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T213930Z
 DTEND:20261220T214400Z
 SUMMARY:[FERMATA] REG 20281 (ROMA TERMINI -> NETTUNO) ore 22:43

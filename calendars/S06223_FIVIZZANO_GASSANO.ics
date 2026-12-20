@@ -9,26 +9,52 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:03442d8bbd9b252754208fc74dc5c6185b54586083ab34b062b6952b5883
- b1dd
+X-CONTENT-HASH:842517563cfb20fc3d93e296457d1e99168cd432f3d862155ec9d2837d0c
+ c844
 BEGIN:VEVENT
 UID:train-19155--20261219-S06223@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T091600Z
-DTEND:20261220T092030Z
-SUMMARY:[FERMATA] REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) ore 10:19
-DESCRIPTION:Stazione/PL: FIVIZZANO-GASSANO (S06223)\nRegime chiusura: FERMA
- TA\nChiusura sbarre stimata: 10:16:00 - 10:20:30\nTreni coinvolti nella ch
- iusura:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
- isione da traccia oraria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T092030Z
+DTEND:20261220T092530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:20 - 10:25 (primo: REG 19155) (+5 
+ min)
+DESCRIPTION:Stazione/PL: FIVIZZANO-GASSANO (S06223)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:20:30 - 10:25:30\nTren
+ i coinvolti nella chiusura:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIA
+ NA) (+5m)\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+5m)\nRitardo
+  massimo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FIVIZZANO-GASSANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19169--20261219-S06223@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T155030Z
+DTEND:20261220T155530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:50 - 16:55 (primo: REG 19169) (+23
+  min)
+DESCRIPTION:Stazione/PL: FIVIZZANO-GASSANO (S06223)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:50:30 - 16:55:30\nTren
+ i coinvolti nella chiusura:\n  - REG 19169 (AULLA LUNIGIANA -> PISA CENTRA
+ LE) (+23m)\n  - REG 19169 (AULLA LUNIGIANA -> PISA CENTRALE) (+23m)\nRitar
+ do massimo rilevato: 23 min\nAffidabilità stima: 99%\nNota normativa/euri
+ stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FIVIZZANO-GASSANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:23
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

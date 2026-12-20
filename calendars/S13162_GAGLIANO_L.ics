@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:2b9770bd9cfd3632a62832fff6be6e70a52527994b0b82a7e19c06e8879c
- 132e
+X-CONTENT-HASH:0b043dc12e7ce17bd68b0cab2f5544fd9cf595627fccfa41637b3570dc4c
+ c108
 BEGIN:VEVENT
 UID:train-90943--20261219-S13162@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T114630Z
 DTEND:20261220T115100Z
 SUMMARY:[FERMATA] REG 90943 (LECCE -> GAGLIANO L.) ore 12:50
@@ -33,24 +33,45 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90945--20261219-S13162@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T155230Z
 DTEND:20261220T155700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:52 - 16:57 (primo: REG 90945)
+SUMMARY:[FERMATA] REG 90945 (LECCE -> GAGLIANO L.) ore 16:56
+DESCRIPTION:Stazione/PL: GAGLIANO L. (S13162)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 16:52:30 - 16:57:00\nTreni coinvolti nella chiusura
+ :\n  - REG 90945 (LECCE -> GAGLIANO L.)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
+LOCATION:Passaggio a Livello / Stazione GAGLIANO L.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90950--20261219-S13162@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T162330Z
+DTEND:20261220T162800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:23 - 17:28 (primo: REG 90950) (+3 
+ min)
 DESCRIPTION:Stazione/PL: GAGLIANO L. (S13162)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 16:52:30 - 16:57:00\nTreni coin
- volti nella chiusura:\n  - REG 90945 (LECCE -> GAGLIANO L.)\n  - REG 90945
-  (LECCE -> GAGLIANO L.)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 17:23:30 - 17:28:00\nTreni coin
+ volti nella chiusura:\n  - REG 90950 (GAGLIANO L. -> LECCE) (+3m)\n  - REG
+  90950 (GAGLIANO L. -> LECCE) (+3m)\nRitardo massimo rilevato: 3 min\nAffi
+ dabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GAGLIANO L.
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

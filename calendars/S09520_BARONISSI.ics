@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:42fa72f63f13c9e67c13601b63a83165edcfda571f5424851eec12b61fcb
- f12a
+X-CONTENT-HASH:56b04ae4c324b397123e33fcb0ffc15b0ce20b06d151646cecb2376534b5
+ a2ee
 BEGIN:VEVENT
 UID:train-5021--20261219-S09520@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T063430Z
 DTEND:20261220T064130Z
 SUMMARY:[FERMATA] REG 5021 (MERCATO S.SEVERINO -> SALERNO) ore 07:40 (+17 m
@@ -34,28 +34,33 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5010--20261219-S09520@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T065630Z
-DTEND:20261220T070100Z
-SUMMARY:[FERMATA] REG 5010 (SALERNO -> MERCATO S.SEVERINO) ore 08:00
-DESCRIPTION:Stazione/PL: BARONISSI (S09520)\nRegime chiusura: FERMATA\nChiu
- sura sbarre stimata: 07:56:30 - 08:01:00\nTreni coinvolti nella chiusura:\
- n  - REG 5010 (SALERNO -> MERCATO S.SEVERINO)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento real
- e da circuito di binario
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T065050Z
+DTEND:20261220T070300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:50 - 08:03 (primo: REG 5010) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: BARONISSI (S09520)\nRegime chiusura: CHIUSURA CONT
+ INUA - 4 TRENI\nChiusura sbarre stimata: 07:50:50 - 08:03:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 5010 (SALERNO -> MERCATO S.SEVERINO) [Transit
+ o]\n  - REG 5010 (SALERNO -> MERCATO S.SEVERINO) [Transito]\n  - REG 5010 
+ (SALERNO -> MERCATO S.SEVERINO) (+1m)\n  - REG 5010 (SALERNO -> MERCATO S.
+ SEVERINO) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 4 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
 LOCATION:Passaggio a Livello / Stazione BARONISSI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.99
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5001--20261219-S09520@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T072830Z
 DTEND:20261220T073300Z
 SUMMARY:[FERMATA] REG 5001 (MERCATO S.SEVERINO -> SALERNO) ore 08:32
@@ -74,18 +79,40 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21184--20261219-S09520@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T150230Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T145529Z
 DTEND:20261220T150700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:02 - 16:07 (primo: REG 21184)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:55 - 16:07 (primo: REG 21184)
 DESCRIPTION:Stazione/PL: BARONISSI (S09520)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 16:02:30 - 16:07:00\nTreni coinvo
- lti nella chiusura:\n  - REG 21184 (SALERNO -> NOCERA INFERIORE)\n  - REG 
- 21184 (SALERNO -> NOCERA INFERIORE)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ INUA - 2 TRENI\nChiusura sbarre stimata: 15:55:29 - 16:07:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 21184 (SALERNO -> NOCERA INFERIORE) [Transito
+ ]\n  - REG 21184 (SALERNO -> NOCERA INFERIORE)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (90s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARONISSI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5018--20261219-S09520@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T181030Z
+DTEND:20261220T181500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:10 - 19:15 (primo: REG 5018)
+DESCRIPTION:Stazione/PL: BARONISSI (S09520)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 19:10:30 - 19:15:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 5018 (SALERNO -> MERCATO S.SEVERINO)\n  - REG
+  5018 (SALERNO -> MERCATO S.SEVERINO)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARONISSI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -96,22 +123,24 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5020--20261219-S09520@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T195730Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T195029Z
 DTEND:20261220T200200Z
-SUMMARY:[FERMATA] REG 5020 (SALERNO -> MERCATO S.SEVERINO) ore 21:01
-DESCRIPTION:Stazione/PL: BARONISSI (S09520)\nRegime chiusura: FERMATA\nChiu
- sura sbarre stimata: 20:57:30 - 21:02:00\nTreni coinvolti nella chiusura:\
- n  - REG 5020 (SALERNO -> MERCATO S.SEVERINO)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
- accia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:50 - 21:02 (primo: REG 5020)
+DESCRIPTION:Stazione/PL: BARONISSI (S09520)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 20:50:29 - 21:02:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 5020 (SALERNO -> MERCATO S.SEVERINO) [Transit
+ o]\n  - REG 5020 (SALERNO -> MERCATO S.SEVERINO)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (90s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARONISSI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

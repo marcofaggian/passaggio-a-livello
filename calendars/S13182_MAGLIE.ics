@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:d0e94fda0bd1e193d0b3988de59fc2f2e3925588c47a2de2461a60a03223
- c4c2
+X-CONTENT-HASH:43a16a4e395a17bdeb5aedc8616eed2611a3cf3a5b6cefbb556e97516ae4
+ f8ec
 BEGIN:VEVENT
 UID:train-90941--20261219-S13182@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T085430Z
 DTEND:20261220T085900Z
 SUMMARY:[FERMATA] REG 90941 (LECCE -> OTRANTO) ore 09:58
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90943--20261219-S13182@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T104530Z
 DTEND:20261220T105000Z
 SUMMARY:[FERMATA] REG 90943 (LECCE -> GAGLIANO L.) ore 11:49
@@ -53,24 +53,46 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90945--20261219-S13182@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T145030Z
 DTEND:20261220T145500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:50 - 15:55 (primo: REG 90945)
-DESCRIPTION:Stazione/PL: MAGLIE (S13182)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 15:50:30 - 15:55:00\nTreni coinvolti
-  nella chiusura:\n  - REG 90945 (LECCE -> GAGLIANO L.)\n  - REG 90945 (LEC
- CE -> GAGLIANO L.)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
+SUMMARY:[FERMATA] REG 90945 (LECCE -> GAGLIANO L.) ore 15:54
+DESCRIPTION:Stazione/PL: MAGLIE (S13182)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 15:50:30 - 15:55:00\nTreni coinvolti nella chiusura:\n  
+ - REG 90945 (LECCE -> GAGLIANO L.)\nRitardo massimo rilevato: 0 min\nAffid
+ abilità stima: 90%\nNota normativa/euristica: Previsione da traccia orari
+ a regolare
 LOCATION:Passaggio a Livello / Stazione MAGLIE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90950--20261219-S13182@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T172230Z
+DTEND:20261220T173200Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:22 - 18:32 (primo: REG 90950) (+4 
+ min)
+DESCRIPTION:Stazione/PL: MAGLIE (S13182)\nRegime chiusura: CHIUSURA CONTINU
+ A - 4 TRENI\nChiusura sbarre stimata: 18:22:30 - 18:32:00\nTreni coinvolti
+  nella chiusura:\n  - REG 90950 (GAGLIANO L. -> LECCE) (+4m) [Arrivo]\n  -
+  REG 90950 (GAGLIANO L. -> LECCE) (+4m) [Arrivo]\n  - REG 90950 (GAGLIANO 
+ L. -> LECCE) (+4m) [Partenza]\n  - REG 90950 (GAGLIANO L. -> LECCE) (+4m) 
+ [Partenza]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNot
+ a normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MAGLIE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

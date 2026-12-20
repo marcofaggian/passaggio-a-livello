@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:19b69918fd130d009b54a4f2900eecc620a43ea47bd84cc67928e0161f7d
- 5883
+X-CONTENT-HASH:eb74c76de17d60963025854efe084e2b351d83a32de89d87f872699dc1df
+ 631d
 BEGIN:VEVENT
 UID:train-2813--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T060729Z
 DTEND:20261220T061259Z
 SUMMARY:[TRANSITO VELOCE] REG 2813 (SONDRIO -> MILANO CENTRALE) ore 07:11
@@ -34,49 +34,56 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24820--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T062330Z
-DTEND:20261220T062800Z
-SUMMARY:[FERMATA] REG 24820 (MILANO PORTA GARIBALDI -> LECCO) ore 07:27
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 07:23:30 - 07:28:00\nTreni coinvolti nella chiu
- sura:\n  - REG 24820 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T062309Z
+DTEND:20261220T063330Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:23 - 07:33 (primo: REG 24820) (+5 
+ min)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:23:09 - 07:33:30\nTreni 
+ coinvolti nella chiusura:\n  - REG 24820 (MILANO PORTA GARIBALDI -> LECCO)
+  (+1m) [Transito]\n  - REG 24820 (MILANO PORTA GARIBALDI -> LECCO) (+1m) [
+ Transito]\n  - REG 24820 (MILANO PORTA GARIBALDI -> LECCO) (+5m)\n  - REG 
+ 24820 (MILANO PORTA GARIBALDI -> LECCO) (+5m)\nRitardo massimo rilevato: 5
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10354--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T065230Z
 DTEND:20261220T065800Z
-SUMMARY:[FERMATA] REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) ore 07:57
-  (+1 min)
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 07:52:30 - 07:58:00\nTreni coinvolti nella chiu
- sura:\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+1m)\nRitardo 
- massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristic
- a: Rilevamento reale da circuito di binario
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:52 - 07:58 (primo: REG 10354) (+1 
+ min)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:52:30 - 07:58:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVE
+ NNA) (+1m)\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+1m)\nRit
+ ardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10353--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T070030Z
 DTEND:20261220T070500Z
 SUMMARY:[FERMATA] REG 10353 (SONDRIO -> MILANO PORTA GARIBALDI) ore 08:04 (
@@ -96,8 +103,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2815--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T070750Z
 DTEND:20261220T071320Z
 SUMMARY:[TRANSITO VELOCE] REG 2815 (TIRANO -> MILANO CENTRALE) ore 08:12
@@ -117,28 +124,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24828--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T082330Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T081659Z
 DTEND:20261220T082800Z
-SUMMARY:[FERMATA] REG 24828 (MILANO PORTA GARIBALDI -> LECCO) ore 09:27
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 09:23:30 - 09:28:00\nTreni coinvolti nella chiu
- sura:\n  - REG 24828 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:16 - 09:28 (primo: REG 24828)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:16:59 - 09:28:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 24828 (MILANO PORTA GARIBALDI -> LECCO)
+  [Transito]\n  - REG 24828 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (60s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10358--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T085130Z
 DTEND:20261220T085600Z
 SUMMARY:[FERMATA] REG 10358 (MILANO PORTA GARIBALDI -> SONDRIO) ore 09:55
@@ -157,8 +166,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10360--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T095130Z
 DTEND:20261220T095600Z
 SUMMARY:[FERMATA] REG 10360 (MILANO PORTA GARIBALDI -> COLICO) ore 10:55
@@ -177,31 +186,33 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24836--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T102430Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T101939Z
 DTEND:20261220T103000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:24 - 11:30 (primo: REG 24836) (+1 
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:19 - 11:30 (primo: REG 24836) (+1 
  min)
 DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:24:30 - 11:30:00\nTreni 
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:19:39 - 11:30:00\nTreni 
  coinvolti nella chiusura:\n  - REG 24836 (MILANO PORTA GARIBALDI -> LECCO)
-  (+1m)\n  - REG 24836 (MILANO PORTA GARIBALDI -> LECCO) (+1m)\nRitardo mas
- simo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+  [Transito]\n  - REG 24836 (MILANO PORTA GARIBALDI -> LECCO) [Transito]\n 
+  - REG 24836 (MILANO PORTA GARIBALDI -> LECCO) (+1m)\n  - REG 24836 (MILAN
+ O PORTA GARIBALDI -> LECCO) (+1m)\nRitardo massimo rilevato: 1 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.99
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10362--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T105130Z
 DTEND:20261220T105600Z
 SUMMARY:[FERMATA] REG 10362 (MILANO PORTA GARIBALDI -> SONDRIO) ore 11:55
@@ -220,121 +231,177 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24840--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T112330Z
-DTEND:20261220T112800Z
-SUMMARY:[FERMATA] REG 24840 (MILANO PORTA GARIBALDI -> LECCO) ore 12:27
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 12:23:30 - 12:28:00\nTreni coinvolti nella chiu
- sura:\n  - REG 24840 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T111839Z
+DTEND:20261220T113000Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:18 - 12:30 (primo: REG 24840) (+1 
+ min)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:18:39 - 12:30:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 24840 (MILANO PORTA GARIBALDI -> LECCO)
+  [Transito]\n  - REG 24840 (MILANO PORTA GARIBALDI -> LECCO) [Transito]\n 
+  - REG 24840 (MILANO PORTA GARIBALDI -> LECCO) (+1m)\n  - REG 24840 (MILAN
+ O PORTA GARIBALDI -> LECCO) (+1m)\nRitardo massimo rilevato: 1 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10368--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T135130Z
 DTEND:20261220T135600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:51 - 14:56 (primo: REG 10368)
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:51:30 - 14:56:00\nTreni 
- coinvolti nella chiusura:\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRI
- O)\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) ore 14:55
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 14:51:30 - 14:56:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO)\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24852--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T142330Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T141659Z
 DTEND:20261220T142800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:23 - 15:28 (primo: REG 24852)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:16 - 15:28 (primo: REG 24852)
 DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:23:30 - 15:28:00\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:16:59 - 15:28:00\nTreni 
  coinvolti nella chiusura:\n  - REG 24852 (MILANO PORTA GARIBALDI -> LECCO)
- \n  - REG 24852 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+  [Transito]\n  - REG 24852 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (60s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24856--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T152330Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T151659Z
 DTEND:20261220T152800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:23 - 16:28 (primo: REG 24856)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:16 - 16:28 (primo: REG 24856)
 DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:23:30 - 16:28:00\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:16:59 - 16:28:00\nTreni 
  coinvolti nella chiusura:\n  - REG 24856 (MILANO PORTA GARIBALDI -> LECCO)
- \n  - REG 24856 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+  [Transito]\n  - REG 24856 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (60s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10372--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T155130Z
-DTEND:20261220T155600Z
-SUMMARY:[FERMATA] REG 10372 (MILANO PORTA GARIBALDI -> COLICO) ore 16:55
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 16:51:30 - 16:56:00\nTreni coinvolti nella chiu
- sura:\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
- ione da traccia oraria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T155530Z
+DTEND:20261220T160100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:55 - 17:01 (primo: REG 10372) (+4 
+ min)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:55:30 - 17:01:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO
+ ) (+4m)\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) (+4m)\nRitardo m
+ assimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24860--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T162330Z
-DTEND:20261220T162800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:23 - 17:28 (primo: REG 24860)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T162239Z
+DTEND:20261220T163300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:22 - 17:33 (primo: REG 24860) (+4 
+ min)
 DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:23:30 - 17:28:00\nTreni 
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:22:39 - 17:33:00\nTreni 
  coinvolti nella chiusura:\n  - REG 24860 (MILANO PORTA GARIBALDI -> LECCO)
- \n  - REG 24860 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo rilevat
+  (+2m) [Transito]\n  - REG 24860 (MILANO PORTA GARIBALDI -> LECCO) (+2m) [
+ Transito]\n  - REG 24860 (MILANO PORTA GARIBALDI -> LECCO) (+4m)\n  - REG 
+ 24860 (MILANO PORTA GARIBALDI -> LECCO) (+4m)\nRitardo massimo rilevato: 4
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24873--20261219-S01513@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T181448Z
+DTEND:20261220T182105Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:14 - 19:21 (primo: REG 24873) (+7 
+ min)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:14:48 - 19:21:05\nTreni 
+ coinvolti nella chiusura:\n  - REG 24873 (LECCO -> MILANO PORTA GARIBALDI)
+  [Transito]\n  - REG 24873 (LECCO -> MILANO PORTA GARIBALDI) [Transito]\n 
+  - REG 2837 (TIRANO -> MILANO CENTRALE) (+7m) [Transito]\n  - REG 2837 (TI
+ RANO -> MILANO CENTRALE) (+7m) [Transito]\nRitardo massimo rilevato: 7 min
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24873--20261219-S01513@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T182630Z
+DTEND:20261220T183100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:26 - 19:31 (primo: REG 24873)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:26:30 - 19:31:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 24873 (LECCO -> MILANO PORTA GARIBALDI)
+ \n  - REG 24873 (LECCO -> MILANO PORTA GARIBALDI)\nRitardo massimo rilevat
  o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
  tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
  lia minima di sgombero stradale (120s)
@@ -348,62 +415,68 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10380--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T195130Z
 DTEND:20261220T195600Z
-SUMMARY:[FERMATA] REG 10380 (MILANO PORTA GARIBALDI -> LECCO) ore 20:55
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 20:51:30 - 20:56:00\nTreni coinvolti nella chiu
- sura:\n  - REG 10380 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:51 - 20:56 (primo: REG 10380)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:51:30 - 20:56:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 10380 (MILANO PORTA GARIBALDI -> LECCO)
+ \n  - REG 10380 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24876--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T202330Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T201659Z
 DTEND:20261220T202800Z
-SUMMARY:[FERMATA] REG 24876 (MILANO PORTA GARIBALDI -> LECCO) ore 21:27
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 21:23:30 - 21:28:00\nTreni coinvolti nella chiu
- sura:\n  - REG 24876 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:16 - 21:28 (primo: REG 24876)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:16:59 - 21:28:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 24876 (MILANO PORTA GARIBALDI -> LECCO)
+  [Transito]\n  - REG 24876 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (60s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24880--20261219-S01513@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T212330Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T211659Z
 DTEND:20261220T212800Z
-SUMMARY:[FERMATA] REG 24880 (MILANO PORTA GARIBALDI -> LECCO) ore 22:27
-DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 22:23:30 - 22:28:00\nTreni coinvolti nella chiu
- sura:\n  - REG 24880 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:16 - 22:28 (primo: REG 24880)
+DESCRIPTION:Stazione/PL: CERNUSCO-MERATE (S01513)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:16:59 - 22:28:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 24880 (MILANO PORTA GARIBALDI -> LECCO)
+  [Transito]\n  - REG 24880 (MILANO PORTA GARIBALDI -> LECCO)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (60s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CERNUSCO-MERATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

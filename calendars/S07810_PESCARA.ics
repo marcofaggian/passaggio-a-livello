@@ -9,33 +9,35 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6942cee0333513202a3f39383d6f301f68a679d9651943a1e6cdd1b72a55
- a730
+X-CONTENT-HASH:72e04b95fda7c9a3a1cc60224c0f3d87785bcf0266a5b305cb8b6c3a0eec
+ a889
 BEGIN:VEVENT
 UID:train-9802--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T035330Z
 DTEND:20261220T035800Z
-SUMMARY:[FERMATA] TRENO 9802 (PESCARA -> MILANO CENTRALE) ore 04:56 (+2 min
- )
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 04:53:30 - 04:58:00\nTreni coinvolti nella chiusura:\n 
-  - TRENO 9802 (PESCARA -> MILANO CENTRALE) (+2m)\nRitardo massimo rilevato
- : 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento r
- eale da circuito di binario
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 04:53 - 04:58 (primo: TRENO 9802) (+2
+  min)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 04:53:30 - 04:58:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9802 (PESCARA -> MILANO CENTRALE) (+2m)\n  - 
+ TRENO 9802 (PESCARA -> MILANO CENTRALE) (+2m)\nRitardo massimo rilevato: 2
+  min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8806--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T050030Z
 DTEND:20261220T050500Z
 SUMMARY:[FERMATA] TRENO 8806 (PESCARA -> MILANO CENTRALE) ore 06:04 (+4 min
@@ -55,14 +57,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8810--20261219-S07810@pl-tracker.local-arr
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T065330Z
-DTEND:20261220T070455Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:53 - 08:04 (primo: TRENO 8810) (+1
+DTEND:20261220T070508Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:53 - 08:05 (primo: TRENO 8810) (+1
   min)
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 5 TRENI\nChiusura sbarre stimata: 07:53:30 - 08:04:55\nTreni coinvolt
+ UA - 5 TRENI\nChiusura sbarre stimata: 07:53:30 - 08:05:08\nTreni coinvolt
  i nella chiusura:\n  - TRENO 8810 (BARI CENTRALE -> MILANO CENTRALE) (+1m)
   [Arrivo]\n  - TRENO 8810 (BARI CENTRALE -> MILANO CENTRALE) (+1m) [Arrivo
  ]\n  - TRENO 8810 (BARI CENTRALE -> MILANO CENTRALE) (+1m) [Partenza]\n  -
@@ -81,8 +83,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-606--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T074915Z
 DTEND:20261220T075400Z
 SUMMARY:[FERMATA] IC 606 (BARI CENTRALE -> MILANO CENTRALE) ore 08:53
@@ -101,8 +103,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9806--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T080530Z
 DTEND:20261220T081000Z
 SUMMARY:[FERMATA] TRENO 9806 (BARI CENTRALE -> MILANO CENTRALE) ore 09:09
@@ -120,31 +122,56 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8814--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T090330Z
-DTEND:20261220T091100Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:03 - 10:11 (primo: TRENO 8814)
+UID:train-8814--20261219-S07810@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T085930Z
+DTEND:20261220T090400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:59 - 10:04 (primo: TRENO 8814) (+1
+  min)
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 10:03:30 - 10:11:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8814 (LECCE -> MILANO CENTRALE)\n  - IC 608 (
- LECCE -> MILANO CENTRALE) [Transito]\n  - REG 4211 (ANCONA -> PESCARA)\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:59:30 - 10:04:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8814 (LECCE -> MILANO CENTRALE) (+1m) [Arrivo
+ ]\n  - TRENO 8814 (LECCE -> MILANO CENTRALE) (+1m) [Arrivo]\nRitardo massi
+ mo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-608--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T090625Z
+DTEND:20261220T091130Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:06 - 10:11 (primo: IC 608) (+1 min
+ )
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 10:06:25 - 10:11:30\nTreni coinvolt
+ i nella chiusura:\n  - IC 608 (LECCE -> MILANO CENTRALE) [Transito]\n  - R
+ EG 4211 (ANCONA -> PESCARA)\n  - TRENO 8814 (LECCE -> MILANO CENTRALE) (+1
+ m) [Partenza]\n  - TRENO 8814 (LECCE -> MILANO CENTRALE) (+1m) [Partenza]\
+ nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-608--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T095115Z
 DTEND:20261220T095600Z
 SUMMARY:[FERMATA] IC 608 (LECCE -> MILANO CENTRALE) ore 10:55
@@ -163,8 +190,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20790--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T101500Z
 DTEND:20261220T101930Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:15 - 11:19 (primo: REG 20790)
@@ -184,143 +211,106 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8801--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T104230Z
-DTEND:20261220T105023Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:42 - 11:50 (primo: TRENO 8801) (+1
- 7 min)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 11:42:30 - 11:50:23\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8801 (VENEZIA S.LUCIA -> LECCE)\n  - IC 603 (
- MILANO CENTRALE -> LECCE) (+17m) [Transito]\nRitardo massimo rilevato: 17 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:17
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8818--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T110330Z
-DTEND:20261220T111142Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:03 - 12:11 (primo: TRENO 8818)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:03:30 - 12:11:42\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8818 (LECCE -> MILANO CENTRALE)\n  - IC 610 (
- LECCE -> BOLZANO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-603--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T111615Z
-DTEND:20261220T112100Z
-SUMMARY:[FERMATA] IC 603 (MILANO CENTRALE -> LECCE) ore 12:20 (+17 min)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 12:16:15 - 12:21:00\nTreni coinvolti nella chiusura:\n 
-  - IC 603 (MILANO CENTRALE -> LECCE) (+17m)\nRitardo massimo rilevato: 17 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con ri
- tardo propagato (+17 min)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T103730Z
+DTEND:20261220T104700Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:37 - 11:47 (primo: IC 603)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 11:37:30 - 11:47:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) [Transito]\n  - I
+ C 603 (MILANO CENTRALE -> LECCE) [Transito]\n  - TRENO 8801 (VENEZIA S.LUC
+ IA -> LECCE)\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 3 treni: intervallo utile 
+ tra i passaggi (29s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:17
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-610--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T115615Z
-DTEND:20261220T121100Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:56 - 13:11 (primo: IC 610) (+20 mi
- n)
+UID:train-603--20261219-S07810@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T110145Z
+DTEND:20261220T111155Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:01 - 12:11 (primo: IC 603) (+5 min
+ )
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 6 TRENI\nChiusura sbarre stimata: 12:56:15 - 13:11:00\nTreni coinvolt
- i nella chiusura:\n  - IC 610 (LECCE -> BOLZANO)\n  - TRENO 8803 (MILANO C
- ENTRALE -> BARI CENTRALE) (+20m) [Arrivo]\n  - TRENO 8803 (MILANO CENTRALE
-  -> BARI CENTRALE) (+20m) [Arrivo]\n  - TRENO 8820 (TARANTO -> MILANO CENT
- RALE)\n  - TRENO 8803 (MILANO CENTRALE -> BARI CENTRALE) (+20m) [Partenza]
- \n  - TRENO 8803 (MILANO CENTRALE -> BARI CENTRALE) (+20m) [Partenza]\nRit
- ardo massimo rilevato: 20 min\nAffidabilità stima: 90%\nNota normativa/eu
- ristica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+ UA - 6 TRENI\nChiusura sbarre stimata: 12:01:45 - 12:11:55\nTreni coinvolt
+ i nella chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) (+5m) [Arrivo]\n 
+  - IC 603 (MILANO CENTRALE -> LECCE) (+5m) [Arrivo]\n  - TRENO 8818 (LECCE
+  -> MILANO CENTRALE)\n  - IC 603 (MILANO CENTRALE -> LECCE) (+5m) [Partenz
+ a]\n  - IC 603 (MILANO CENTRALE -> LECCE) (+5m) [Partenza]\n  - IC 610 (LE
+ CCE -> BOLZANO) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-610--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T115615Z
+DTEND:20261220T121100Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:56 - 13:11 (primo: IC 610) (+20 mi
+ n)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 12:56:15 - 13:11:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 610 (LECCE -> BOLZANO)\n  - TRENO 8803 (MILANO C
+ ENTRALE -> BARI CENTRALE) (+20m) [Arrivo]\n  - TRENO 8820 (TARANTO -> MILA
+ NO CENTRALE)\n  - TRENO 8803 (MILANO CENTRALE -> BARI CENTRALE) (+20m) [Pa
+ rtenza]\nRitardo massimo rilevato: 20 min\nAffidabilità stima: 90%\nNota 
+ normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:20
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-605--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T122553Z
-DTEND:20261220T123023Z
-SUMMARY:[TRANSITO VELOCE] IC 605 (MILANO CENTRALE -> LECCE) ore 13:29
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 13:25:53 - 13:30:23\nTreni coinvolti nella chiu
- sura:\n  - IC 605 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (60% tratta S.BENEDETTO DEL TRONTO -> GIULIANOVA\
- ; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-1546--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T123706Z
-DTEND:20261220T124136Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:37 - 13:41 (primo: IC 1546)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T123430Z
+DTEND:20261220T124147Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:34 - 13:41 (primo: IC 605) (+3 min
+ )
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:37:06 - 13:41:36\nTreni coinvolt
- i nella chiusura:\n  - IC 1546 (LECCE -> MILANO CENTRALE) [Transito]\n  - 
- IC 1546 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: -
- 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ UA - 4 TRENI\nChiusura sbarre stimata: 13:34:30 - 13:41:47\nTreni coinvolt
+ i nella chiusura:\n  - IC 605 (MILANO CENTRALE -> LECCE) [Transito]\n  - I
+ C 605 (MILANO CENTRALE -> LECCE) [Transito]\n  - IC 1546 (LECCE -> MILANO 
+ CENTRALE) (+3m) [Transito]\n  - IC 1546 (LECCE -> MILANO CENTRALE) (+3m) [
+ Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-4
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4213--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T124630Z
 DTEND:20261220T125100Z
 SUMMARY:[FERMATA] REG 4213 (ANCONA -> PESCARA) ore 13:50
@@ -338,146 +328,155 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-605--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T125615Z
-DTEND:20261220T130100Z
-SUMMARY:[FERMATA] IC 605 (MILANO CENTRALE -> LECCE) ore 14:00
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 13:56:15 - 14:01:00\nTreni coinvolti nella chiusura:\n 
-  - IC 605 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
- ria regolare
+UID:train-605--20261219-S07810@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T125845Z
+DTEND:20261220T131300Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 13:58 - 14:13 (primo: IC 605) (+5 min
+ )
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 6 TRENI\nChiusura sbarre stimata: 13:58:45 - 14:13:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 605 (MILANO CENTRALE -> LECCE) (+5m) [Arrivo]\n 
+  - IC 605 (MILANO CENTRALE -> LECCE) (+5m) [Arrivo]\n  - IC 605 (MILANO CE
+ NTRALE -> LECCE) (+5m) [Partenza]\n  - IC 605 (MILANO CENTRALE -> LECCE) (
+ +5m) [Partenza]\n  - TRENO 8824 (LECCE -> MILANO CENTRALE) (+2m) [Arrivo]\
+ n  - TRENO 8824 (LECCE -> MILANO CENTRALE) (+2m) [Partenza]\nRitardo massi
+ mo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 6 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8824--20261219-S07810@pl-tracker.local-arr
-DTSTAMP:20261220T131044Z
+UID:train-1546--20261219-S07810@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
 SEQUENCE:0
-DTSTART:20261220T130400Z
-DTEND:20261220T131300Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:04 - 14:13 (primo: TRENO 8824) (+2
-  min)
+DTSTART:20261220T131545Z
+DTEND:20261220T132100Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:15 - 14:21 (primo: IC 1546) (+2 mi
+ n)
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 14:04:00 - 14:13:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8824 (LECCE -> MILANO CENTRALE) (+2m) [Arrivo
- ]\n  - TRENO 8824 (LECCE -> MILANO CENTRALE) (+2m) [Arrivo]\n  - TRENO 882
- 4 (LECCE -> MILANO CENTRALE) (+2m) [Partenza]\n  - TRENO 8824 (LECCE -> MI
- LANO CENTRALE) (+2m) [Partenza]\nRitardo massimo rilevato: 2 min\nAffidabi
- lità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.99
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-1728--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T131630Z
-DTEND:20261220T132700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:16 - 14:27 (primo: REG 1728)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 14:16:30 - 14:27:00\nTreni coinvolt
- i nella chiusura:\n  - REG 1728 (PESCARA -> BOLOGNA CENTRALE)\n  - IC 1546
-  (LECCE -> MILANO CENTRALE)\n  - IC 1546 (LECCE -> MILANO CENTRALE)\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euris
- tica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ UA - 3 TRENI\nChiusura sbarre stimata: 14:15:45 - 14:21:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 1546 (LECCE -> MILANO CENTRALE) (+2m) [Arrivo]\n
+   - IC 1546 (LECCE -> MILANO CENTRALE) (+2m) [Arrivo]\n  - REG 1728 (PESCA
+ RA -> BOLOGNA CENTRALE)\nRitardo massimo rilevato: 2 min\nAffidabilità st
+ ima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9805--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
+UID:train-1546--20261219-S07810@pl-tracker.local-dep
+DTSTAMP:20261220T174757Z
 SEQUENCE:0
-DTSTART:20261220T135330Z
-DTEND:20261220T135800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:53 - 14:58 (primo: TRENO 9805) (+1
- 0 min)
+DTSTART:20261220T132945Z
+DTEND:20261220T133430Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:29 - 14:34 (primo: IC 1546) (+2 mi
+ n)
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 14:53:30 - 14:58:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) (+10m)\n  
- - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) (+10m)\nRitardo massimo rilevat
- o: 10 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 14:29:45 - 14:34:30\nTreni coinvolt
+ i nella chiusura:\n  - IC 1546 (LECCE -> MILANO CENTRALE) (+2m) [Partenza]
+ \n  - IC 1546 (LECCE -> MILANO CENTRALE) (+2m) [Partenza]\nRitardo massimo
+  rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:10
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9805--20261219-S07810@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T134630Z
+DTEND:20261220T135500Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:46 - 14:55 (primo: TRENO 9805) (+4
+  min)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 14:46:30 - 14:55:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) (+4m) [Arr
+ ivo]\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) (+4m) [Arrivo]\n  - TRE
+ NO 9805 (TORINO PORTA NUOVA -> LECCE) (+4m) [Partenza]\n  - TRENO 9805 (TO
+ RINO PORTA NUOVA -> LECCE) (+4m) [Partenza]\nRitardo massimo rilevato: 4 m
+ in\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua 
+ per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-607--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T142353Z
-DTEND:20261220T142823Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:23 - 15:28 (primo: IC 607)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 15:23:53 - 15:28:23\nTreni coinvolt
- i nella chiusura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) [Transito]
- \n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) [Transito]\nRitardo massimo
-  rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T142346Z
+DTEND:20261220T142816Z
+SUMMARY:[TRANSITO VELOCE] IC 607 (MILANO PORTA GARIBALDI -> LECCE) ore 15:2
+ 7
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 15:23:46 - 15:28:16\nTreni coinvolti nella chiu
+ sura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) [Transito]\nRitardo ma
+ ssimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (59% tratta S.BENEDETTO DEL TRONTO -> GIU
+ LIANOVA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2494--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T145330Z
+UID:train-8807--20261219-S07810@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T144430Z
 DTEND:20261220T145900Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 15:53 - 15:59 (primo: REG 2494) (+10 
- min)
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 15:44 - 15:59 (primo: TRENO 8807) (+3
+  min)
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 6 TRENI\nChiusura sbarre stimata: 15:53:30 - 15:59:00\nTreni coinvolt
- i nella chiusura:\n  - REG 2494 (PESCARA -> MILANO CENTRALE)\n  - REG 2494
-  (PESCARA -> MILANO CENTRALE)\n  - TRENO 8807 (MILANO CENTRALE -> TARANTO)
-  (+10m)\n  - TRENO 8807 (MILANO CENTRALE -> TARANTO) (+10m)\n  - IC 607 (M
- ILANO PORTA GARIBALDI -> LECCE)\n  - IC 607 (MILANO PORTA GARIBALDI -> LEC
- CE)\nRitardo massimo rilevato: 10 min\nAffidabilità stima: 90%\nNota norm
- ativa/euristica: Chiusura continua per 6 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ UA - 6 TRENI\nChiusura sbarre stimata: 15:44:30 - 15:59:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8807 (MILANO CENTRALE -> TARANTO) (+3m) [Arri
+ vo]\n  - TRENO 8807 (MILANO CENTRALE -> TARANTO) (+3m) [Arrivo]\n  - TRENO
+  8807 (MILANO CENTRALE -> TARANTO) (+3m) [Partenza]\n  - TRENO 8807 (MILAN
+ O CENTRALE -> TARANTO) (+3m) [Partenza]\n  - REG 2494 (PESCARA -> MILANO C
+ ENTRALE)\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE)\nRitardo massimo ri
+ levato: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
+ a continua per 6 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:10
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9808--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T150330Z
 DTEND:20261220T150800Z
 SUMMARY:[FERMATA] TRENO 9808 (LECCE -> TORINO PORTA NUOVA) ore 16:07
@@ -495,184 +494,38 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8809--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T154330Z
-DTEND:20261220T154800Z
-SUMMARY:[FERMATA] TRENO 8809 (MILANO CENTRALE -> LECCE) ore 16:47
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 16:43:30 - 16:48:00\nTreni coinvolti nella chiusura:\n 
-  - TRENO 8809 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
-  oraria regolare
+UID:train-614--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T151621Z
+DTEND:20261220T152051Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:16 - 16:20 (primo: IC 614) (+10 mi
+ n)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:16:21 - 16:20:51\nTreni coinvolt
+ i nella chiusura:\n  - IC 614 (LECCE -> MILANO CENTRALE) (+10m) [Transito]
+ \n  - IC 614 (LECCE -> MILANO CENTRALE) (+10m) [Transito]\nRitardo massimo
+  rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4227--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T155230Z
 DTEND:20261220T155700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:52 - 16:57 (primo: REG 4227)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:52:30 - 16:57:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4227 (ANCONA -> PESCARA)\n  - REG 4227 (ANCONA 
- -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8828--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T160330Z
-DTEND:20261220T160800Z
-SUMMARY:[FERMATA] TRENO 8828 (LECCE -> VENEZIA S.LUCIA) ore 17:07
+SUMMARY:[FERMATA] REG 4227 (ANCONA -> PESCARA) ore 16:56
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 17:03:30 - 17:08:00\nTreni coinvolti nella chiusura:\n 
-  - TRENO 8828 (LECCE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
-  oraria regolare
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-609--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T162553Z
-DTEND:20261220T163023Z
-SUMMARY:[TRANSITO VELOCE] IC 609 (MILANO CENTRALE -> LECCE) ore 17:29
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 17:25:53 - 17:30:23\nTreni coinvolti nella chiu
- sura:\n  - IC 609 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (60% tratta S.BENEDETTO DEL TRONTO -> GIULIANOVA\
- ; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8811--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T164630Z
-DTEND:20261220T165100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:46 - 17:51 (primo: TRENO 8811) (+3
-  min)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:46:30 - 17:51:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8811 (MILANO CENTRALE -> LECCE) (+3m)\n  - TR
- ENO 8811 (MILANO CENTRALE -> LECCE) (+3m)\nRitardo massimo rilevato: 3 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-609--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T165615Z
-DTEND:20261220T170100Z
-SUMMARY:[FERMATA] IC 609 (MILANO CENTRALE -> LECCE) ore 18:00
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 17:56:15 - 18:01:00\nTreni coinvolti nella chiusura:\n 
-  - IC 609 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
- ria regolare
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9821--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T170736Z
-DTEND:20261220T171306Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9821 (TORINO PORTA NUOVA -> LECCE) ore 18:1
- 1
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 18:07:36 - 18:13:06\nTreni coinvolti nella chiu
- sura:\n  - TRENO 9821 (TORINO PORTA NUOVA -> LECCE) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (68% tratta BOLOGNA CENTRALE -> FOGGIA\; p
- edale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8813--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T174330Z
-DTEND:20261220T174800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:43 - 18:48 (primo: TRENO 8813)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:43:30 - 18:48:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8813 (MILANO CENTRALE -> LECCE)\n  - TRENO 88
- 13 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PESCARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4223--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T180130Z
-DTEND:20261220T180600Z
-SUMMARY:[FERMATA] REG 4223 (ANCONA -> PESCARA) ore 19:05
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 19:01:30 - 19:06:00\nTreni coinvolti nella chiusura:\n 
-  - REG 4223 (ANCONA -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffidabi
+ ra sbarre stimata: 16:52:30 - 16:57:00\nTreni coinvolti nella chiusura:\n 
+  - REG 4227 (ANCONA -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffidabi
  lità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria r
  egolare
 LOCATION:Passaggio a Livello / Stazione PESCARA
@@ -684,81 +537,201 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-611--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T183429Z
-DTEND:20261220T183859Z
-SUMMARY:[TRANSITO VELOCE] IC 611 (BOLZANO -> BARI CENTRALE) ore 19:37
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 19:34:29 - 19:38:59\nTreni coinvolti nella chiu
- sura:\n  - IC 611 (BOLZANO -> BARI CENTRALE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (60% tratta S.BENEDETTO DEL TRONTO -> GIULIANOVA\
- ; pedale annuncio fisso Vmax)
+UID:train-8809--20261219-S07810@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T160030Z
+DTEND:20261220T162400Z
+SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 17:00 - 17:24 (primo: TRENO 8809) (+
+ 18 min)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 12 TRENI\nChiusura sbarre stimata: 17:00:30 - 17:24:00\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 8809 (MILANO CENTRALE -> LECCE) (+18m) [Arri
+ vo]\n  - TRENO 8809 (MILANO CENTRALE -> LECCE) (+18m) [Arrivo]\n  - IC 614
+  (LECCE -> MILANO CENTRALE) (+11m) [Arrivo]\n  - IC 614 (LECCE -> MILANO C
+ ENTRALE) (+11m) [Arrivo]\n  - TRENO 8809 (MILANO CENTRALE -> LECCE) (+18m)
+  [Partenza]\n  - TRENO 8809 (MILANO CENTRALE -> LECCE) (+18m) [Partenza]\n
+   - IC 614 (LECCE -> MILANO CENTRALE) (+11m) [Partenza]\n  - IC 614 (LECCE
+  -> MILANO CENTRALE) (+11m) [Partenza]\n  - TRENO 8828 (LECCE -> VENEZIA S
+ .LUCIA) (+13m) [Arrivo]\n  - TRENO 8828 (LECCE -> VENEZIA S.LUCIA) (+13m) 
+ [Arrivo]\n  - TRENO 8828 (LECCE -> VENEZIA S.LUCIA) (+13m) [Partenza]\n  -
+  TRENO 8828 (LECCE -> VENEZIA S.LUCIA) (+13m) [Partenza]\nRitardo massimo 
+ rilevato: 18 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiu
+ sura continua per 12 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 12 TRENI,FERROVIA
+X-PL-DELAY-MIN:18
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-609--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T163223Z
+DTEND:20261220T163653Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:32 - 17:36 (primo: IC 609) (+4 min
+ )
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:32:23 - 17:36:53\nTreni coinvolt
+ i nella chiusura:\n  - IC 609 (MILANO CENTRALE -> LECCE) (+4m) [Transito]\
+ n  - IC 609 (MILANO CENTRALE -> LECCE) (+4m) [Transito]\nRitardo massimo r
+ ilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8811--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T164630Z
+DTEND:20261220T165100Z
+SUMMARY:[FERMATA] TRENO 8811 (MILANO CENTRALE -> LECCE) ore 17:50 (+3 min)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 17:46:30 - 17:51:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8811 (MILANO CENTRALE -> LECCE) (+3m)\nRitardo massimo rilevato: 
+ 3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con 
+ ritardo propagato (+3 min)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-609--20261219-S07810@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T165715Z
+DTEND:20261220T171207Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 17:57 - 18:12 (primo: IC 609) (+4 min
+ )
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 6 TRENI\nChiusura sbarre stimata: 17:57:15 - 18:12:07\nTreni coinvolt
+ i nella chiusura:\n  - IC 609 (MILANO CENTRALE -> LECCE) (+4m) [Arrivo]\n 
+  - IC 609 (MILANO CENTRALE -> LECCE) (+4m) [Arrivo]\n  - IC 609 (MILANO CE
+ NTRALE -> LECCE) (+4m) [Partenza]\n  - IC 609 (MILANO CENTRALE -> LECCE) (
+ +4m) [Partenza]\n  - TRENO 9821 (TORINO PORTA NUOVA -> LECCE) (+2m) [Trans
+ ito]\n  - TRENO 9821 (TORINO PORTA NUOVA -> LECCE) (+2m) [Transito]\nRitar
+ do massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8813--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T175930Z
+DTEND:20261220T180600Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:59 - 19:06 (primo: TRENO 8813) (+1
+ 6 min)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 18:59:30 - 19:06:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8813 (MILANO CENTRALE -> LECCE) (+16m)\n  - T
+ RENO 8813 (MILANO CENTRALE -> LECCE) (+16m)\n  - REG 4223 (ANCONA -> PESCA
+ RA)\nRitardo massimo rilevato: 16 min\nAffidabilità stima: 90%\nNota norm
+ ativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:16
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-611--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T183319Z
+DTEND:20261220T183749Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:33 - 19:37 (primo: IC 611)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:33:19 - 19:37:49\nTreni coinvolt
+ i nella chiusura:\n  - IC 611 (BOLZANO -> BARI CENTRALE) [Transito]\n  - I
+ C 611 (BOLZANO -> BARI CENTRALE) [Transito]\nRitardo massimo rilevato: -1 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8815--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T184330Z
 DTEND:20261220T184800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:43 - 19:48 (primo: TRENO 8815)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 19:43:30 - 19:48:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE)\n  - TRENO 88
- 15 (VENEZIA S.LUCIA -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+SUMMARY:[FERMATA] TRENO 8815 (VENEZIA S.LUCIA -> LECCE) ore 19:47
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 19:43:30 - 19:48:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
+  oraria regolare
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9809--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T185530Z
 DTEND:20261220T190000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:55 - 20:00 (primo: TRENO 9809)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 19:55:30 - 20:00:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 9809 (MILANO CENTRALE -> BARI CENTRALE)\n  - 
- TRENO 9809 (MILANO CENTRALE -> BARI CENTRALE)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 9809 (MILANO CENTRALE -> BARI CENTRALE) ore 19:59
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 19:55:30 - 20:00:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 9809 (MILANO CENTRALE -> BARI CENTRALE)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4266--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T190330Z
-DTEND:20261220T191000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:03 - 20:10 (primo: REG 4266)
+UID:train-611--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T190415Z
+DTEND:20261220T190900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:04 - 20:09 (primo: IC 611)
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 20:03:30 - 20:10:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4266 (ROMA TERMINI -> PESCARA)\n  - IC 611 (BOL
- ZANO -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:04:15 - 20:09:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 611 (BOLZANO -> BARI CENTRALE)\n  - IC 611 (BOLZ
+ ANO -> BARI CENTRALE)\nRitardo massimo rilevato: -1 min\nAffidabilità sti
  ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
  lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
  dale (120s)
@@ -766,14 +739,37 @@ LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4266--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T191330Z
+DTEND:20261220T191800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:13 - 20:18 (primo: REG 4266) (+10 
+ min)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:13:30 - 20:18:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4266 (ROMA TERMINI -> PESCARA) (+10m)\n  - REG 
+ 4266 (ROMA TERMINI -> PESCARA) (+10m)\nRitardo massimo rilevato: 10 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8819--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T195030Z
 DTEND:20261220T195500Z
 SUMMARY:[FERMATA] TRENO 8819 (MILANO CENTRALE -> BARI CENTRALE) ore 20:54
@@ -792,16 +788,16 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9811--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T200246Z
-DTEND:20261220T200816Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T200258Z
+DTEND:20261220T200828Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9811 (MILANO CENTRALE -> PESCARA) ore 21:07
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 21:02:46 - 21:08:16\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 21:02:58 - 21:08:28\nTreni coinvolti nella chiu
  sura:\n  - TRENO 9811 (MILANO CENTRALE -> PESCARA) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (57% tratta CIVITANOVA MARCHE-MONTEGRANARO 
+ Transito stimato senza fermata (58% tratta CIVITANOVA MARCHE-MONTEGRANARO 
  -> S.BENEDETTO DEL TRONTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
@@ -812,9 +808,33 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-4259--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T204630Z
+DTEND:20261220T205152Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:46 - 21:51 (primo: REG 4259) (+11 
+ min)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 21:46:30 - 21:51:52\nTreni coinvolt
+ i nella chiusura:\n  - REG 4259 (ANCONA -> PESCARA)\n  - REG 4259 (ANCONA 
+ -> PESCARA)\n  - IC 613 (MILANO CENTRALE -> PESCARA) (+11m) [Transito]\n  
+ - IC 613 (MILANO CENTRALE -> PESCARA) (+11m) [Transito]\nRitardo massimo r
+ ilevato: 11 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-9811--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T205630Z
 DTEND:20261220T210100Z
 SUMMARY:[FERMATA] TRENO 9811 (MILANO CENTRALE -> PESCARA) ore 22:00
@@ -832,53 +852,75 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8823--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T212708Z
-DTEND:20261220T213238Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:27 - 22:32 (primo: TRENO 8823)
+UID:train-19762--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T210930Z
+DTEND:20261220T211400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:09 - 22:14 (primo: REG 19762)
 DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 22:27:08 - 22:32:38\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8823 (MILANO CENTRALE -> PESCARA) [Transito]\
- n  - TRENO 8823 (MILANO CENTRALE -> PESCARA) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 22:09:30 - 22:14:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 19762 (ROMA TIBURTINA -> PESCARA)\n  - REG 1976
+ 2 (ROMA TIBURTINA -> PESCARA)\nRitardo massimo rilevato: -4 min\nAffidabil
+ ità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-613--20261219-S07810@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T212215Z
+DTEND:20261220T213231Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:22 - 22:32 (primo: IC 613) (+11 mi
+ n)
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 22:22:15 - 22:32:31\nTreni coinvolt
+ i nella chiusura:\n  - IC 613 (MILANO CENTRALE -> PESCARA) (+11m)\n  - IC 
+ 613 (MILANO CENTRALE -> PESCARA) (+11m)\n  - TRENO 8823 (MILANO CENTRALE -
+ > PESCARA) [Transito]\nRitardo massimo rilevato: 11 min\nAffidabilità sti
+ ma: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interval
+ lo utile tra i passaggi (1s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
+LOCATION:Passaggio a Livello / Stazione PESCARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8823--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T220630Z
 DTEND:20261220T221100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:06 - 23:11 (primo: TRENO 8823)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 23:06:30 - 23:11:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8823 (MILANO CENTRALE -> PESCARA)\n  - TRENO 
- 8823 (MILANO CENTRALE -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 8823 (MILANO CENTRALE -> PESCARA) ore 23:10
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 23:06:30 - 23:11:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8823 (MILANO CENTRALE -> PESCARA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-758--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261221T004115Z
 DTEND:20261221T004600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 01:41 - 01:46 (primo: ICN 758)
@@ -899,30 +941,28 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-752--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261221T005015Z
 DTEND:20261221T005500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 01:50 - 01:55 (primo: ICN 752)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 01:50:15 - 01:55:00\nTreni coinvolt
- i nella chiusura:\n  - ICN 752 (LECCE -> MILANO CENTRALE)\n  - ICN 752 (LE
- CCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+SUMMARY:[FERMATA] ICN 752 (LECCE -> MILANO CENTRALE) ore 01:54
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 01:50:15 - 01:55:00\nTreni coinvolti nella chiusura:\n 
+  - ICN 752 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
+ aria regolare
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-754--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261221T005815Z
 DTEND:20261221T010300Z
 SUMMARY:[FERMATA] ICN 754 (LECCE -> TORINO PORTA NUOVA) ore 02:02
@@ -941,8 +981,8 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-765--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261221T030015Z
 DTEND:20261221T030500Z
 SUMMARY:[FERMATA] ICN 765 (MILANO CENTRALE -> LECCE) ore 04:04
@@ -961,22 +1001,20 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-755--20261219-S07810@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261221T030715Z
 DTEND:20261221T031200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 04:07 - 04:12 (primo: ICN 755)
-DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 04:07:15 - 04:12:00\nTreni coinvolt
- i nella chiusura:\n  - ICN 755 (MILANO CENTRALE -> LECCE)\n  - ICN 755 (MI
- LANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+SUMMARY:[FERMATA] ICN 755 (MILANO CENTRALE -> LECCE) ore 04:11
+DESCRIPTION:Stazione/PL: PESCARA (S07810)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 04:07:15 - 04:12:00\nTreni coinvolti nella chiusura:\n 
+  - ICN 755 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
+ aria regolare
 LOCATION:Passaggio a Livello / Stazione PESCARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN

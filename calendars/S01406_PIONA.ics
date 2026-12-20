@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a71709173a66e5035f0de69e3bf55ab9bdd70a8fa214b5e35d5b2b579e16
- 1838
+X-CONTENT-HASH:0a4ac76cdbdc199542eb8588f82d0d8fd2248252a7e4f71b0c20495b985e
+ 1a0b
 BEGIN:VEVENT
 UID:train-2813--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T050632Z
 DTEND:20261220T051202Z
 SUMMARY:[TRANSITO VELOCE] REG 2813 (SONDRIO -> MILANO CENTRALE) ore 06:10
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10353--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T052730Z
 DTEND:20261220T053330Z
 SUMMARY:[FERMATA] REG 10353 (SONDRIO -> MILANO PORTA GARIBALDI) ore 06:32 (
@@ -55,8 +55,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2815--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T061619Z
 DTEND:20261220T062149Z
 SUMMARY:[TRANSITO VELOCE] REG 2815 (TIRANO -> MILANO CENTRALE) ore 07:20
@@ -76,37 +76,38 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2812--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T063538Z
-DTEND:20261220T064108Z
-SUMMARY:[TRANSITO VELOCE] REG 2812 (MILANO CENTRALE -> TIRANO) ore 07:39
-DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 07:35:38 - 07:41:08\nTreni coinvolti nella chiusu
- ra:\n  - REG 2812 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (64% tratta BELLANO TARTAVALLE TERME -> COLICO\;
-  pedale annuncio fisso Vmax)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T063921Z
+DTEND:20261220T064451Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:39 - 07:44 (primo: REG 2812)
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 07:39:21 - 07:44:51\nTreni coinvolti 
+ nella chiusura:\n  - REG 2812 (MILANO CENTRALE -> TIRANO) [Transito]\n  - 
+ REG 2812 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rilevato:
+  -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2814--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T073438Z
-DTEND:20261220T074008Z
-SUMMARY:[TRANSITO VELOCE] REG 2814 (MILANO CENTRALE -> TIRANO) ore 08:38
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T073551Z
+DTEND:20261220T074121Z
+SUMMARY:[TRANSITO VELOCE] REG 2814 (MILANO CENTRALE -> TIRANO) ore 08:40
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 08:34:38 - 08:40:08\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 08:35:51 - 08:41:21\nTreni coinvolti nella chiusu
  ra:\n  - REG 2814 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo 
  rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (64% tratta BELLANO TARTAVALLE TERME -> COLICO\
+ sito stimato senza fermata (71% tratta BELLANO TARTAVALLE TERME -> COLICO\
  ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
@@ -118,59 +119,63 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10354--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T075954Z
-DTEND:20261220T080524Z
-SUMMARY:[TRANSITO VELOCE] REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) o
- re 09:04 (+1 min)
-DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 08:59:54 - 09:05:24\nTreni coinvolti nella chiusu
- ra:\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+1m) [Transito]\
- nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (69% tratta BELLANO TARTAVALLE 
- TERME -> DERVIO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T075959Z
+DTEND:20261220T080529Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:59 - 09:05 (primo: REG 10354)
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 08:59:59 - 09:05:29\nTreni coinvolti 
+ nella chiusura:\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) [Tran
+ sito]\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:1
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10354--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T081130Z
-DTEND:20261220T081600Z
-SUMMARY:[FERMATA] REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) ore 09:15
-  (+1 min)
-DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 09:11:30 - 09:16:00\nTreni coinvolti nella chiusura:\n  -
-  REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+1m)\nRitardo massimo ri
- levato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one con ritardo propagato (+1 min)
+UID:train-10354--20261219-S01406@pl-tracker.local-arr
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T081100Z
+DTEND:20261220T082030Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:11 - 09:20 (primo: REG 10354) (+5 
+ min)
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
+  - 4 TRENI\nChiusura sbarre stimata: 09:11:00 - 09:20:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+5m)
+  [Arrivo]\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+5m) [Arri
+ vo]\n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+5m) [Partenza]\
+ n  - REG 10354 (MILANO PORTA GARIBALDI -> CHIAVENNA) (+5m) [Partenza]\nRit
+ ardo massimo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2816--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T083538Z
-DTEND:20261220T084108Z
-SUMMARY:[TRANSITO VELOCE] REG 2816 (MILANO CENTRALE -> TIRANO) ore 09:39
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T083651Z
+DTEND:20261220T084221Z
+SUMMARY:[TRANSITO VELOCE] REG 2816 (MILANO CENTRALE -> TIRANO) ore 09:41
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 09:35:38 - 09:41:08\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 09:36:51 - 09:42:21\nTreni coinvolti nella chiusu
  ra:\n  - REG 2816 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo 
  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (64% tratta BELLANO TARTAVALLE TERME -> COLICO\;
+ ito stimato senza fermata (71% tratta BELLANO TARTAVALLE TERME -> COLICO\;
   pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
@@ -182,14 +187,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10358--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T095854Z
-DTEND:20261220T100424Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T095852Z
+DTEND:20261220T100422Z
 SUMMARY:[TRANSITO VELOCE] REG 10358 (MILANO PORTA GARIBALDI -> SONDRIO) ore
   11:03
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 10:58:54 - 11:04:24\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 10:58:52 - 11:04:22\nTreni coinvolti nella chiusu
  ra:\n  - REG 10358 (MILANO PORTA GARIBALDI -> SONDRIO) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
  ca: Transito stimato senza fermata (69% tratta BELLANO TARTAVALLE TERME ->
@@ -204,8 +209,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10358--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T101030Z
 DTEND:20261220T101500Z
 SUMMARY:[FERMATA] REG 10358 (MILANO PORTA GARIBALDI -> SONDRIO) ore 11:14
@@ -224,14 +229,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2820--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T103617Z
-DTEND:20261220T104147Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:36 - 11:41 (primo: REG 2820) (+1 m
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T103704Z
+DTEND:20261220T104234Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:37 - 11:42 (primo: REG 2820) (+1 m
  in)
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 11:36:17 - 11:41:47\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 11:37:04 - 11:42:34\nTreni coinvolti 
  nella chiusura:\n  - REG 2820 (MILANO CENTRALE -> TIRANO) (+1m) [Transito]
  \n  - REG 2820 (MILANO CENTRALE -> TIRANO) (+1m) [Transito]\nRitardo massi
  mo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
@@ -247,14 +252,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10360--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T105854Z
-DTEND:20261220T110424Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T105852Z
+DTEND:20261220T110422Z
 SUMMARY:[TRANSITO VELOCE] REG 10360 (MILANO PORTA GARIBALDI -> COLICO) ore 
  12:03
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 11:58:54 - 12:04:24\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 11:58:52 - 12:04:22\nTreni coinvolti nella chiusu
  ra:\n  - REG 10360 (MILANO PORTA GARIBALDI -> COLICO) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
  a: Transito stimato senza fermata (69% tratta BELLANO TARTAVALLE TERME -> 
@@ -269,8 +274,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10360--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T111030Z
 DTEND:20261220T111500Z
 SUMMARY:[FERMATA] REG 10360 (MILANO PORTA GARIBALDI -> COLICO) ore 12:14
@@ -289,16 +294,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2822--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T113538Z
-DTEND:20261220T114108Z
-SUMMARY:[TRANSITO VELOCE] REG 2822 (MILANO CENTRALE -> TIRANO) ore 12:39
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T113651Z
+DTEND:20261220T114221Z
+SUMMARY:[TRANSITO VELOCE] REG 2822 (MILANO CENTRALE -> TIRANO) ore 12:41
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 12:35:38 - 12:41:08\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 12:36:51 - 12:42:21\nTreni coinvolti nella chiusu
  ra:\n  - REG 2822 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo 
  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (64% tratta BELLANO TARTAVALLE TERME -> COLICO\;
+ ito stimato senza fermata (71% tratta BELLANO TARTAVALLE TERME -> COLICO\;
   pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
@@ -310,14 +315,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10362--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T115854Z
-DTEND:20261220T120424Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T115852Z
+DTEND:20261220T120422Z
 SUMMARY:[TRANSITO VELOCE] REG 10362 (MILANO PORTA GARIBALDI -> SONDRIO) ore
   13:03
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 12:58:54 - 13:04:24\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 12:58:52 - 13:04:22\nTreni coinvolti nella chiusu
  ra:\n  - REG 10362 (MILANO PORTA GARIBALDI -> SONDRIO) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
  ca: Transito stimato senza fermata (69% tratta BELLANO TARTAVALLE TERME ->
@@ -332,8 +337,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10362--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T121030Z
 DTEND:20261220T121500Z
 SUMMARY:[FERMATA] REG 10362 (MILANO PORTA GARIBALDI -> SONDRIO) ore 13:14
@@ -352,82 +357,79 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10368--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T145854Z
-DTEND:20261220T150424Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:58 - 16:04 (primo: REG 10368)
-DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 15:58:54 - 16:04:24\nTreni coinvolti 
- nella chiusura:\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) [Transi
- to]\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) [Transito]\nRitardo
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T145852Z
+DTEND:20261220T150422Z
+SUMMARY:[TRANSITO VELOCE] REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) ore
+  16:03
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 15:58:52 - 16:04:22\nTreni coinvolti nella chiusu
+ ra:\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+ ca: Transito stimato senza fermata (69% tratta BELLANO TARTAVALLE TERME ->
+  DERVIO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10368--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T151030Z
 DTEND:20261220T151500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:10 - 16:15 (primo: REG 10368)
-DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 16:10:30 - 16:15:00\nTreni coinvolti 
- nella chiusura:\n  - REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO)\n  - RE
- G 10368 (MILANO PORTA GARIBALDI -> SONDRIO)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO) ore 16:14
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 16:10:30 - 16:15:00\nTreni coinvolti nella chiusura:\n  -
+  REG 10368 (MILANO PORTA GARIBALDI -> SONDRIO)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2830--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
-DTSTART:20261220T153538Z
-DTEND:20261220T154108Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:35 - 16:41 (primo: REG 2830)
-DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 16:35:38 - 16:41:08\nTreni coinvolti 
- nella chiusura:\n  - REG 2830 (MILANO CENTRALE -> TIRANO) [Transito]\n  - 
- REG 2830 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T153651Z
+DTEND:20261220T154221Z
+SUMMARY:[TRANSITO VELOCE] REG 2830 (MILANO CENTRALE -> TIRANO) ore 16:41
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 16:36:51 - 16:42:21\nTreni coinvolti nella chiusu
+ ra:\n  - REG 2830 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
+ ito stimato senza fermata (71% tratta BELLANO TARTAVALLE TERME -> COLICO\;
+  pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2832--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T163538Z
-DTEND:20261220T164108Z
-SUMMARY:[TRANSITO VELOCE] REG 2832 (MILANO CENTRALE -> TIRANO) ore 17:39
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T163651Z
+DTEND:20261220T164221Z
+SUMMARY:[TRANSITO VELOCE] REG 2832 (MILANO CENTRALE -> TIRANO) ore 17:41
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 17:35:38 - 17:41:08\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 17:36:51 - 17:42:21\nTreni coinvolti nella chiusu
  ra:\n  - REG 2832 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo 
  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (64% tratta BELLANO TARTAVALLE TERME -> COLICO\;
+ ito stimato senza fermata (71% tratta BELLANO TARTAVALLE TERME -> COLICO\;
   pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
@@ -439,57 +441,83 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10372--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T165854Z
-DTEND:20261220T170424Z
-SUMMARY:[TRANSITO VELOCE] REG 10372 (MILANO PORTA GARIBALDI -> COLICO) ore 
- 18:03
-DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 17:58:54 - 18:04:24\nTreni coinvolti nella chiusu
- ra:\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) [Transito]\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (69% tratta BELLANO TARTAVALLE TERME -> 
- DERVIO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T170259Z
+DTEND:20261220T170829Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:02 - 18:08 (primo: REG 10372)
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 18:02:59 - 18:08:29\nTreni coinvolti 
+ nella chiusura:\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) [Transit
+ o]\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) [Transito]\nRitardo m
+ assimo rilevato: -4 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10372--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T171030Z
-DTEND:20261220T171500Z
-SUMMARY:[FERMATA] REG 10372 (MILANO PORTA GARIBALDI -> COLICO) ore 18:14
-DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 18:10:30 - 18:15:00\nTreni coinvolti nella chiusura:\n  -
-  REG 10372 (MILANO PORTA GARIBALDI -> COLICO)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
- accia oraria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T171230Z
+DTEND:20261220T171800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:12 - 18:18 (primo: REG 10372) (+2 
+ min)
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 18:12:30 - 18:18:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) (+2m)\n 
+  - REG 10372 (MILANO PORTA GARIBALDI -> COLICO) (+2m)\nRitardo massimo ril
+ evato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2840--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
+UID:train-2837--20261219-S01406@pl-tracker.local
+DTSTAMP:20261220T174757Z
 SEQUENCE:0
-DTSTART:20261220T203538Z
-DTEND:20261220T204108Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:35 - 21:41 (primo: REG 2840)
+DTSTART:20261220T172036Z
+DTEND:20261220T172606Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:20 - 18:26 (primo: REG 2837) (+7 m
+ in)
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 21:35:38 - 21:41:08\nTreni coinvolti 
- nella chiusura:\n  - REG 2840 (MILANO CENTRALE -> TIRANO) [Transito]\n  - 
- REG 2840 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rilevato:
+  - 2 TRENI\nChiusura sbarre stimata: 18:20:36 - 18:26:06\nTreni coinvolti 
+ nella chiusura:\n  - REG 2837 (TIRANO -> MILANO CENTRALE) (+7m) [Transito]
+ \n  - REG 2837 (TIRANO -> MILANO CENTRALE) (+7m) [Transito]\nRitardo massi
+ mo rilevato: 7 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2838--20261219-S01406@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T193651Z
+DTEND:20261220T194221Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:36 - 20:42 (primo: REG 2838)
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 20:36:51 - 20:42:21\nTreni coinvolti 
+ nella chiusura:\n  - REG 2838 (MILANO CENTRALE -> TIRANO) [Transito]\n  - 
+ REG 2838 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rilevato:
   0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
  nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
  a minima di sgombero stradale (120s)
@@ -502,17 +530,38 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2842--20261219-S01406@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T213538Z
-DTEND:20261220T214108Z
-SUMMARY:[TRANSITO VELOCE] REG 2842 (MILANO CENTRALE -> SONDRIO) ore 22:39
+UID:train-2840--20261219-S01406@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
+DTSTART:20261220T203651Z
+DTEND:20261220T204221Z
+SUMMARY:[TRANSITO VELOCE] REG 2840 (MILANO CENTRALE -> TIRANO) ore 21:41
 DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 22:35:38 - 22:41:08\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 21:36:51 - 21:42:21\nTreni coinvolti nella chiusu
+ ra:\n  - REG 2840 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
+ ito stimato senza fermata (71% tratta BELLANO TARTAVALLE TERME -> COLICO\;
+  pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PIONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2842--20261219-S01406@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T213651Z
+DTEND:20261220T214221Z
+SUMMARY:[TRANSITO VELOCE] REG 2842 (MILANO CENTRALE -> SONDRIO) ore 22:41
+DESCRIPTION:Stazione/PL: PIONA (S01406)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 22:36:51 - 22:42:21\nTreni coinvolti nella chiusu
  ra:\n  - REG 2842 (MILANO CENTRALE -> SONDRIO) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (64% tratta BELLANO TARTAVALLE TERME -> COLICO\
+ sito stimato senza fermata (71% tratta BELLANO TARTAVALLE TERME -> COLICO\
  ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIONA
 STATUS:CONFIRMED

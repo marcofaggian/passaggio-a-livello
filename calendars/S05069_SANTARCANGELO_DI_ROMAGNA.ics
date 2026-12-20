@@ -9,20 +9,20 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:0d3861014ecd8f3b98359d9dcbebcbbda12ebffde3f6226b6e44633fb3ff
- 456e
+X-CONTENT-HASH:21834abcf53fbb0dd11395d252aa51061fe8425c2d9301e114cd9909bf54
+ b78b
 BEGIN:VEVENT
 UID:train-3901--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T064912Z
-DTEND:20261220T065442Z
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T064909Z
+DTEND:20261220T065439Z
 SUMMARY:[TRANSITO VELOCE] REG 3901 (BOLOGNA CENTRALE -> ANCONA) ore 07:53
 DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
- : TRANSITO VELOCE\nChiusura sbarre stimata: 07:49:12 - 07:54:42\nTreni coi
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 07:49:09 - 07:54:39\nTreni coi
  nvolti nella chiusura:\n  - REG 3901 (BOLOGNA CENTRALE -> ANCONA) [Transit
  o]\nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Transito stimato senza fermata (33% tratta SAVIGNANO SUL R
+ tiva/euristica: Transito stimato senza fermata (32% tratta SAVIGNANO SUL R
  UBICONE -> RIMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
 STATUS:CONFIRMED
@@ -34,28 +34,53 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17437--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T071930Z
-DTEND:20261220T072400Z
-SUMMARY:[FERMATA] REG 17437 (BOLOGNA CENTRALE -> RIMINI) ore 08:23
+DTEND:20261220T072600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:19 - 08:26 (primo: REG 17437) (+1 
+ min)
 DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
- : FERMATA\nChiusura sbarre stimata: 08:19:30 - 08:24:00\nTreni coinvolti n
- ella chiusura:\n  - REG 17437 (BOLOGNA CENTRALE -> RIMINI)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
- visione da traccia oraria regolare
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:19:30 - 08:26:0
+ 0\nTreni coinvolti nella chiusura:\n  - REG 17437 (BOLOGNA CENTRALE -> RIM
+ INI) (+1m)\n  - REG 17437 (BOLOGNA CENTRALE -> RIMINI) (+1m)\nRitardo mass
+ imo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2067--20261219-S05069@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T100837Z
+DTEND:20261220T101407Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:08 - 11:14 (primo: REG 2067)
+DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:08:37 - 11:14:0
+ 7\nTreni coinvolti nella chiusura:\n  - REG 2067 (VOGHERA -> RIMINI) [Tran
+ sito]\n  - REG 2067 (VOGHERA -> RIMINI) [Transito]\nRitardo massimo rileva
+ to: -2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3919--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
 DTSTART:20261220T115530Z
 DTEND:20261220T120000Z
 SUMMARY:[FERMATA] REG 3919 (PIACENZA -> ANCONA) ore 12:59
@@ -74,119 +99,136 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3920--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T134430Z
 DTEND:20261220T134900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:44 - 14:49 (primo: REG 3920)
+SUMMARY:[FERMATA] REG 3920 (RIMINI -> PIACENZA) ore 14:48
 DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:44:30 - 14:49:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 3920 (RIMINI -> PIACENZA)\n  -
-  REG 3920 (RIMINI -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabil
- ità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+ : FERMATA\nChiusura sbarre stimata: 14:44:30 - 14:49:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 3920 (RIMINI -> PIACENZA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3924--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T154430Z
-DTEND:20261220T155410Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:44 - 16:54 (primo: REG 3924)
+DTEND:20261220T155549Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:44 - 16:55 (primo: REG 3924)
 DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:44:30 - 16:54:1
- 0\nTreni coinvolti nella chiusura:\n  - REG 3924 (RIMINI -> MILANO PORTA G
- ARIBALDI)\n  - REG 3927 (PIACENZA -> PESARO) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ : CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:44:30 - 16:55:4
+ 9\nTreni coinvolti nella chiusura:\n  - REG 3924 (RIMINI -> MILANO PORTA G
+ ARIBALDI)\n  - REG 3927 (PIACENZA -> PESARO) [Transito]\n  - REG 3927 (PIA
+ CENZA -> PESARO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3931--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
-DTSTART:20261220T175001Z
-DTEND:20261220T180200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:50 - 19:02 (primo: REG 3931)
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
+DTSTART:20261220T174958Z
+DTEND:20261220T175528Z
+SUMMARY:[TRANSITO VELOCE] REG 3931 (PIACENZA -> ANCONA) ore 18:54
 DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
- : CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:50:01 - 19:02:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 3931 (PIACENZA -> ANCONA) [Tra
- nsito]\n  - REG 3931 (PIACENZA -> ANCONA) [Transito]\n  - REG 3928 (PESARO
-  -> PIACENZA)\n  - REG 3928 (PESARO -> PIACENZA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 18:49:58 - 18:55:28\nTreni coi
+ nvolti nella chiusura:\n  - REG 3931 (PIACENZA -> ANCONA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (32% tratta SAVIGNANO SUL RUBICONE -
+ > RIMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3935--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T184840Z
-DTEND:20261220T185410Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:48 - 19:54 (primo: REG 3935)
+UID:train-3928--20261219-S05069@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T175730Z
+DTEND:20261220T180200Z
+SUMMARY:[FERMATA] REG 3928 (PESARO -> PIACENZA) ore 19:01
 DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:48:40 - 19:54:1
- 0\nTreni coinvolti nella chiusura:\n  - REG 3935 (PIACENZA -> ANCONA) [Tra
- nsito]\n  - REG 3935 (PIACENZA -> ANCONA) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ : FERMATA\nChiusura sbarre stimata: 18:57:30 - 19:02:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 3928 (PESARO -> PIACENZA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3935--20261219-S05069@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T185536Z
+DTEND:20261220T190106Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:55 - 20:01 (primo: REG 3935) (+7 m
+ in)
+DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:55:36 - 20:01:0
+ 6\nTreni coinvolti nella chiusura:\n  - REG 3935 (PIACENZA -> ANCONA) (+7m
+ ) [Transito]\n  - REG 3935 (PIACENZA -> ANCONA) (+7m) [Transito]\nRitardo 
+ massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3939--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T204840Z
-DTEND:20261220T205410Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:48 - 21:54 (primo: REG 3939)
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T204836Z
+DTEND:20261220T205406Z
+SUMMARY:[TRANSITO VELOCE] REG 3939 (PIACENZA -> ANCONA) ore 21:52
 DESCRIPTION:Stazione/PL: SANTARCANGELO DI ROMAGNA (S05069)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:48:40 - 21:54:1
- 0\nTreni coinvolti nella chiusura:\n  - REG 3939 (PIACENZA -> ANCONA) [Tra
- nsito]\n  - REG 3939 (PIACENZA -> ANCONA) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 21:48:36 - 21:54:06\nTreni coi
+ nvolti nella chiusura:\n  - REG 3939 (PIACENZA -> ANCONA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (32% tratta SAVIGNANO SUL RUBICONE -
+ > RIMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SANTARCANGELO DI ROMAGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2090--20261219-S05069@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:2
+DTSTAMP:20261220T174757Z
+SEQUENCE:3
 DTSTART:20261220T220330Z
 DTEND:20261220T220800Z
 SUMMARY:[FERMATA] REG 2090 (GENOVA BRIGNOLE -> RIMINI) ore 23:07

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:8c2bc952313f592f0a3b96e9877ccf58e0ec687e16cdcfee6a008b5ecfe0
- f379
+X-CONTENT-HASH:8eaf6dd3b88d4e0a7f09b6ff3aa854a8532e259180ece84ea852d38c7943
+ de32
 BEGIN:VEVENT
 UID:train-20790--20261219-S08539@pl-tracker.local-arr
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T091130Z
 DTEND:20261220T092030Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:11 - 10:20 (primo: REG 20790)
@@ -36,21 +36,46 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4266--20261219-S08539@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T180330Z
-DTEND:20261220T180800Z
-SUMMARY:[FERMATA] REG 4266 (ROMA TERMINI -> PESCARA) ore 19:07
-DESCRIPTION:Stazione/PL: SULMONA (S08539)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 19:03:30 - 19:08:00\nTreni coinvolti nella chiusura:\n 
-  - REG 4266 (ROMA TERMINI -> PESCARA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
- aria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T181330Z
+DTEND:20261220T181800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:13 - 19:18 (primo: REG 4266) (+10 
+ min)
+DESCRIPTION:Stazione/PL: SULMONA (S08539)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:13:30 - 19:18:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4266 (ROMA TERMINI -> PESCARA) (+10m)\n  - REG 
+ 4266 (ROMA TERMINI -> PESCARA) (+10m)\nRitardo massimo rilevato: 10 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SULMONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19762--20261219-S08539@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T200230Z
+DTEND:20261220T200700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:02 - 21:07 (primo: REG 19762)
+DESCRIPTION:Stazione/PL: SULMONA (S08539)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 21:02:30 - 21:07:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 19762 (ROMA TIBURTINA -> PESCARA)\n  - REG 1976
+ 2 (ROMA TIBURTINA -> PESCARA)\nRitardo massimo rilevato: -4 min\nAffidabil
+ ità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SULMONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:41665843d090bf08548845a0b891859f11c64d0451759ef4d478809b2747
- a3ad
+X-CONTENT-HASH:c2f1739f42ad6f3b13bedaca9556cdc41c01c4d0a70f2265a14a6438aa8f
+ b639
 BEGIN:VEVENT
 UID:train-20790--20261219-S07712@pl-tracker.local-arr
-DTSTAMP:20261220T131044Z
-SEQUENCE:0
+DTSTAMP:20261220T174757Z
+SEQUENCE:1
 DTSTART:20261220T100030Z
 DTEND:20261220T100830Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:00 - 11:08 (primo: REG 20790) (+1 
@@ -38,21 +38,46 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4266--20261219-S07712@pl-tracker.local
-DTSTAMP:20261220T131044Z
-SEQUENCE:1
-DTSTART:20261220T184730Z
-DTEND:20261220T185200Z
-SUMMARY:[FERMATA] REG 4266 (ROMA TERMINI -> PESCARA) ore 19:51
-DESCRIPTION:Stazione/PL: CHIETI (S07712)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 19:47:30 - 19:52:00\nTreni coinvolti nella chiusura:\n  
- - REG 4266 (ROMA TERMINI -> PESCARA)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
- ria regolare
+DTSTAMP:20261220T174757Z
+SEQUENCE:2
+DTSTART:20261220T185730Z
+DTEND:20261220T190200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:57 - 20:02 (primo: REG 4266) (+10 
+ min)
+DESCRIPTION:Stazione/PL: CHIETI (S07712)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 19:57:30 - 20:02:00\nTreni coinvolti
+  nella chiusura:\n  - REG 4266 (ROMA TERMINI -> PESCARA) (+10m)\n  - REG 4
+ 266 (ROMA TERMINI -> PESCARA) (+10m)\nRitardo massimo rilevato: 10 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CHIETI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19762--20261219-S07712@pl-tracker.local
+DTSTAMP:20261220T174757Z
+SEQUENCE:0
+DTSTART:20261220T205330Z
+DTEND:20261220T205800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:53 - 21:58 (primo: REG 19762)
+DESCRIPTION:Stazione/PL: CHIETI (S07712)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 21:53:30 - 21:58:00\nTreni coinvolti
+  nella chiusura:\n  - REG 19762 (ROMA TIBURTINA -> PESCARA)\n  - REG 19762
+  (ROMA TIBURTINA -> PESCARA)\nRitardo massimo rilevato: -4 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIETI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
