@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:78a0c6f1da5ac9230e1c87906b532c409aa463b19501026be941bb1cc9d2
- 807b
+X-CONTENT-HASH:7270f4253d4f06aa31a3afc701f33ac6ff984beefdf50d3ebf8fb45f914d
+ d444
 BEGIN:VEVENT
 UID:train-5212--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T043130Z
 DTEND:20261220T043600Z
 SUMMARY:[FERMATA] REG 5212 (SAPRI -> NAPOLI CENTRALE) ore 05:35
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5214--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T045130Z
 DTEND:20261220T045600Z
 SUMMARY:[FERMATA] REG 5214 (SAPRI -> NAPOLI CENTRALE) ore 05:55
@@ -53,8 +53,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9635--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T065046Z
 DTEND:20261220T065616Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) ore 07:5
@@ -74,58 +74,60 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5577--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
-DTSTART:20261220T074739Z
-DTEND:20261220T075309Z
-SUMMARY:[TRANSITO VELOCE] REG 5577 (NAPOLI CENTRALE -> PAOLA) ore 08:51
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 08:47:39 - 08:53:09\nTreni coinvolti nella chiusu
- ra:\n  - REG 5577 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (54% tratta PISCIOTTA PALINURO -> CENTOLA-PALINUR
- O-MARINA DI CAMEROTA\; pedale annuncio fisso Vmax)
+UID:train-550--20261219-S11721@pl-tracker.local
+DTSTAMP:20261220T211558Z
+SEQUENCE:0
+DTSTART:20261220T074205Z
+DTEND:20261220T075310Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:42 - 08:53 (primo: IC 550)
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 08:42:05 - 08:53:10\nTreni coinvolti 
+ nella chiusura:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) 
+ [Transito]\n  - REG 5577 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (65s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-550--20261219-S11721@pl-tracker.local-arr
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T075515Z
 DTEND:20261220T080500Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 08:55 - 09:05 (primo: IC 550) (+8 min
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 08:55 - 09:05 (primo: IC 550) (+8 min
  )
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 08:55:15 - 09:05:00\nTreni coinvolti 
+  - 7 TRENI\nChiusura sbarre stimata: 08:55:15 - 09:05:00\nTreni coinvolti 
  nella chiusura:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) 
  (+1m) [Arrivo]\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) (
  +1m) [Arrivo]\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA S.LU
  CIA) (+8m) [Transito]\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENE
- ZIA S.LUCIA) (+8m) [Transito]\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> 
- ROMA TERMINI) (+1m) [Partenza]\n  - IC 550 (REGGIO DI CALABRIA CENTRALE ->
-  ROMA TERMINI) (+1m) [Partenza]\nRitardo massimo rilevato: 8 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+ ZIA S.LUCIA) (+8m) [Transito]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE
+  -> TORINO PORTA NUOVA) [Transito]\n  - IC 550 (REGGIO DI CALABRIA CENTRAL
+ E -> ROMA TERMINI) (+1m) [Partenza]\n  - IC 550 (REGGIO DI CALABRIA CENTRA
+ LE -> ROMA TERMINI) (+1m) [Partenza]\nRitardo massimo rilevato: 8 min\nAff
+ idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 7 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
 X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9584--20261219-S11721@pl-tracker.local-arr
-DTSTAMP:20261220T174757Z
-SEQUENCE:1
+DTSTAMP:20261220T211558Z
+SEQUENCE:2
 DTSTART:20261220T081000Z
 DTEND:20261220T081900Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:10 - 09:19 (primo: TRENO 9584) (+1
@@ -148,78 +150,75 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5211--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
-DTSTART:20261220T083520Z
-DTEND:20261220T084050Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:35 - 09:40 (primo: REG 5211) (+1 m
- in)
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 09:35:20 - 09:40:50\nTreni coinvolti 
- nella chiusura:\n  - REG 5211 (NAPOLI CENTRALE -> SAPRI) (+1m) [Transito]\
- n  - REG 5211 (NAPOLI CENTRALE -> SAPRI) (+1m) [Transito]\nRitardo massimo
-  rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
+DTSTART:20261220T083521Z
+DTEND:20261220T084051Z
+SUMMARY:[TRANSITO VELOCE] REG 5211 (NAPOLI CENTRALE -> SAPRI) ore 09:39 (+1
+  min)
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 09:35:21 - 09:40:51\nTreni coinvolti nella chiusu
+ ra:\n  - REG 5211 (NAPOLI CENTRALE -> SAPRI) (+1m) [Transito]\nRitardo mas
+ simo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (55% tratta PISCIOTTA PALINURO -> CENTOLA-P
+ ALINURO-MARINA DI CAMEROTA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5202--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T090230Z
 DTEND:20261220T091200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:02 - 10:12 (primo: REG 5202) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:02 - 10:12 (primo: REG 5202) (+1 m
  in)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 10:02:30 - 10:12:00\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 10:02:30 - 10:12:00\nTreni coinvolti 
  nella chiusura:\n  - REG 5202 (SAPRI -> NAPOLI CENTRALE)\n  - REG 5215 (NA
  POLI CENTRALE -> SAPRI) [Transito]\n  - REG 5211 (NAPOLI CENTRALE -> SAPRI
- ) (+1m)\n  - REG 5211 (NAPOLI CENTRALE -> SAPRI) (+1m)\nRitardo massimo ri
- levato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
- a continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ ) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8333--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
-DTSTART:20261220T091416Z
-DTEND:20261220T092038Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:14 - 10:20 (primo: TRENO 8333)
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 10:14:16 - 10:20:38\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
- LE) [Transito]\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRAL
- E) [Transito]\nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Chiusura continua per 2 treni: intervallo utile
-  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
- 0s)
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
+DTSTART:20261220T091550Z
+DTEND:20261220T092120Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CE
+ NTRALE) ore 10:20
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 10:15:50 - 10:21:20\nTreni coinvolti nella chiusu
+ ra:\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Transit
+ o]\nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (63% tratta SALERNO -> PAOL
+ A\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9540--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T093130Z
 DTEND:20261220T093600Z
 SUMMARY:[FERMATA] TRENO 9540 (REGGIO DI CALABRIA CENTRALE -> MILANO CENTRAL
@@ -239,8 +238,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5215--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:2
+DTSTAMP:20261220T211558Z
+SEQUENCE:3
 DTSTART:20261220T093830Z
 DTEND:20261220T094300Z
 SUMMARY:[FERMATA] REG 5215 (NAPOLI CENTRALE -> SAPRI) ore 10:42
@@ -259,8 +258,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T095315Z
 DTEND:20261220T095800Z
 SUMMARY:[FERMATA] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
@@ -280,8 +279,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9642--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:2
+DTSTAMP:20261220T211558Z
+SEQUENCE:3
 DTSTART:20261220T103130Z
 DTEND:20261220T103600Z
 SUMMARY:[FERMATA] TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA N
@@ -301,34 +300,32 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-723--20261219-S11721@pl-tracker.local-arr
-DTSTAMP:20261220T174757Z
-SEQUENCE:1
+DTSTAMP:20261220T211558Z
+SEQUENCE:2
 DTSTART:20261220T104315Z
 DTEND:20261220T105700Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:43 - 11:57 (primo: IC 723) (+2 min
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:43 - 11:57 (primo: IC 723) (+2 min
  )
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 5 TRENI\nChiusura sbarre stimata: 11:43:15 - 11:57:00\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 11:43:15 - 11:57:00\nTreni coinvolti 
  nella chiusura:\n  - IC 723 (ROMA TERMINI -> PALERMO CENTRALE) (+2m) [Arri
- vo]\n  - IC 723 (ROMA TERMINI -> PALERMO CENTRALE) (+2m) [Arrivo]\n  - IC 
- 723 (ROMA TERMINI -> PALERMO CENTRALE) (+2m) [Partenza]\n  - IC 723 (ROMA 
- TERMINI -> PALERMO CENTRALE) (+2m) [Partenza]\n  - TRENO 8863 (ROMA TERMIN
- I -> REGGIO DI CALABRIA CENTRALE) (+2m) [Arrivo]\nRitardo massimo rilevato
- : 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
- inua per 5 treni: intervallo utile tra i passaggi (60s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+ vo]\n  - IC 723 (ROMA TERMINI -> PALERMO CENTRALE) (+2m) [Partenza]\n  - T
+ RENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (+2m) [Arrivo]\nRi
+ tardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (6
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8863--20261219-S11721@pl-tracker.local-dep
-DTSTAMP:20261220T174757Z
-SEQUENCE:1
+DTSTAMP:20261220T211558Z
+SEQUENCE:2
 DTSTART:20261220T110100Z
 DTEND:20261220T110530Z
 SUMMARY:[FERMATA] TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
@@ -349,8 +346,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9588--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T113004Z
 DTEND:20261220T113534Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO
@@ -371,8 +368,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-556--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T115415Z
 DTEND:20261220T115900Z
 SUMMARY:[FERMATA] IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
@@ -392,13 +389,13 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-551--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
-DTSTART:20261220T122043Z
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
+DTSTART:20261220T122049Z
 DTEND:20261220T122957Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:20 - 13:29 (primo: IC 551)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 13:20:43 - 13:29:57\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 13:20:49 - 13:29:57\nTreni coinvolti 
  nella chiusura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
  [Transito]\n  - REG 5592 (PAOLA -> NAPOLI CENTRALE) [Transito]\n  - REG 55
  92 (PAOLA -> NAPOLI CENTRALE) [Transito]\nRitardo massimo rilevato: -1 min
@@ -415,8 +412,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5592--20261219-S11721@pl-tracker.local-arr
-DTSTAMP:20261220T174757Z
-SEQUENCE:1
+DTSTAMP:20261220T211558Z
+SEQUENCE:2
 DTSTART:20261220T123300Z
 DTEND:20261220T124300Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:33 - 13:43 (primo: REG 5592) (+1 m
@@ -440,20 +437,20 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-551--20261219-S11721@pl-tracker.local-arr
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T124545Z
-DTEND:20261220T130241Z
+DTEND:20261220T130243Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 13:45 - 14:02 (primo: IC 551)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 5 TRENI\nChiusura sbarre stimata: 13:45:45 - 14:02:41\nTreni coinvolti 
+  - 5 TRENI\nChiusura sbarre stimata: 13:45:45 - 14:02:43\nTreni coinvolti 
  nella chiusura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
  [Arrivo]\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Arrivo
  ]\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Partenza]\n  
  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Partenza]\n  - REG
   5655 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo massimo rilevato: 0 m
  in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
- per 5 treni: intervallo utile tra i passaggi (11s) inferiore alla soglia m
+ per 5 treni: intervallo utile tra i passaggi (13s) inferiore alla soglia m
  inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
@@ -465,8 +462,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-734--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T130915Z
 DTEND:20261220T131400Z
 SUMMARY:[FERMATA] IC 734 (PALERMO CENTRALE -> ROMA TERMINI) ore 14:13
@@ -485,38 +482,37 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9658--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T132304Z
 DTEND:20261220T133000Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:23 - 14:30 (primo: TRENO 9658) (+1
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:23 - 14:30 (primo: TRENO 9658) (+1
  2 min)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 14:23:04 - 14:30:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 14:23:04 - 14:30:00\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE -> MILANO CEN
- TRALE) (+12m) [Transito]\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE -> M
- ILANO CENTRALE) (+12m) [Transito]\n  - REG 5655 (NAPOLI CENTRALE -> PAOLA)
- \nRitardo massimo rilevato: 12 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 3 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TRALE) (+12m) [Transito]\n  - REG 5655 (NAPOLI CENTRALE -> PAOLA)\nRitardo
+  massimo rilevato: 12 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:12
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5580--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
-DTSTART:20261220T134426Z
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
+DTSTART:20261220T134428Z
 DTEND:20261220T135700Z
 SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 14:44 - 14:57 (primo: REG 5580) (+6 m
  in)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 14:44:26 - 14:57:00\nTreni coinvolti 
+  - 6 TRENI\nChiusura sbarre stimata: 14:44:28 - 14:57:00\nTreni coinvolti 
  nella chiusura:\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE) (+6m) [Transito]\
  n  - REG 5580 (PAOLA -> NAPOLI CENTRALE) (+6m) [Transito]\n  - REG 5580 (P
  AOLA -> NAPOLI CENTRALE) (+1m) [Arrivo]\n  - REG 5580 (PAOLA -> NAPOLI CEN
@@ -535,8 +531,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-727--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T143615Z
 DTEND:20261220T144100Z
 SUMMARY:[FERMATA] IC 727 (ROMA TERMINI -> PALERMO CENTRALE) ore 15:40
@@ -555,17 +551,17 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9583--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:2
-DTSTART:20261220T151922Z
-DTEND:20261220T152452Z
+DTSTAMP:20261220T211558Z
+SEQUENCE:3
+DTSTART:20261220T152007Z
+DTEND:20261220T152537Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALAB
- RIA CENTRALE) ore 16:23
+ RIA CENTRALE) ore 16:24
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 16:19:22 - 16:24:52\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 16:20:07 - 16:25:37\nTreni coinvolti nella chiusu
  ra:\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) [T
  ransito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Transito stimato senza fermata (62% tratta SALERNO -
+  normativa/euristica: Transito stimato senza fermata (63% tratta SALERNO -
  > PAOLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
@@ -577,155 +573,145 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-553--20261219-S11721@pl-tracker.local-arr
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T155145Z
 DTEND:20261220T155630Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:51 - 16:56 (primo: IC 553) (+4 min
- )
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 16:51:45 - 16:56:30\nTreni coinvolti 
- nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
- (+4m) [Arrivo]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (
- +4m) [Arrivo]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 99%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+SUMMARY:[FERMATA] IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
+ 16:55 (+4 min)
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 16:51:45 - 16:56:30\nTreni coinvolti nella chiusura:\n  -
+  IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (+4m) [Arrivo]\nRita
+ rdo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euri
+ stica: Rilevamento reale da circuito di binario (impegno itinerario ingres
+ so stazione)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-553--20261219-S11721@pl-tracker.local-dep
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T155945Z
-DTEND:20261220T160749Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:59 - 17:07 (primo: IC 553) (+4 min
+DTEND:20261220T160921Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:59 - 17:09 (primo: IC 553) (+4 min
  )
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 16:59:45 - 17:07:49\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 16:59:45 - 17:09:21\nTreni coinvolti 
  nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
- (+4m) [Partenza]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)
-  (+4m) [Partenza]\n  - IC 539 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
- ) [Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Chiusura continua per 3 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ (+4m) [Partenza]\n  - IC 539 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)
+  [Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (21s) inferiore alla soglia minima di sgombero stradale (120s
  )
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5228--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T161930Z
 DTEND:20261220T162400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:19 - 17:24 (primo: REG 5228) (+2 m
- in)
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 17:19:30 - 17:24:00\nTreni coinvolti 
- nella chiusura:\n  - REG 5228 (SAPRI -> NAPOLI CENTRALE) (+2m)\n  - REG 52
- 28 (SAPRI -> NAPOLI CENTRALE) (+2m)\nRitardo massimo rilevato: 2 min\nAffi
- dabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 5228 (SAPRI -> NAPOLI CENTRALE) ore 17:23 (+2 min)
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:19:30 - 17:24:00\nTreni coinvolti nella chiusura:\n  -
+  REG 5228 (SAPRI -> NAPOLI CENTRALE) (+2m)\nRitardo massimo rilevato: 2 mi
+ n\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale d
+ a circuito di binario
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9623--20261219-S11721@pl-tracker.local-arr
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T170200Z
 DTEND:20261220T171000Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:02 - 18:10 (primo: TRENO 9623) (+2
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:02 - 18:10 (primo: TRENO 9623) (+2
  3 min)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 18:02:00 - 18:10:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 18:02:00 - 18:10:00\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9623 (MILANO CENTRALE -> REGGIO DI CALABRIA CEN
  TRALE) (+23m) [Arrivo]\n  - TRENO 9623 (MILANO CENTRALE -> REGGIO DI CALAB
- RIA CENTRALE) (+23m) [Arrivo]\n  - TRENO 9623 (MILANO CENTRALE -> REGGIO D
- I CALABRIA CENTRALE) (+23m) [Partenza]\n  - TRENO 9623 (MILANO CENTRALE ->
-  REGGIO DI CALABRIA CENTRALE) (+23m) [Partenza]\nRitardo massimo rilevato:
-  23 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
- inua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ RIA CENTRALE) (+23m) [Partenza]\nRitardo massimo rilevato: 23 min\nAffidab
+ ilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:23
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8332--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T172508Z
 DTEND:20261220T173430Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:25 - 18:34 (primo: TRENO 8332) (+1
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:25 - 18:34 (primo: TRENO 8332) (+1
   min)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 18:25:08 - 18:34:30\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 18:25:08 - 18:34:30\nTreni coinvolti 
  nella chiusura:\n  - TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
  NI) [Transito]\n  - REG 5576 (PAOLA -> NAPOLI CENTRALE) [Transito]\n  - TR
  ENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Arrivo
- ]\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+1m
- ) [Arrivo]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 3 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5576--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T173630Z
 DTEND:20261220T174430Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:36 - 18:44 (primo: REG 5576) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:36 - 18:44 (primo: REG 5576) (+1 m
  in)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 18:36:30 - 18:44:30\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 18:36:30 - 18:44:30\nTreni coinvolti 
  nella chiusura:\n  - REG 5576 (PAOLA -> NAPOLI CENTRALE)\n  - TRENO 9587 (
- TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Partenza]\n  - T
- RENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Parte
- nza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota norm
- ativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Partenza]\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-555--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T180515Z
 DTEND:20261220T181000Z
 SUMMARY:[FERMATA] IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
@@ -744,17 +730,17 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8419--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
-DTSTART:20261220T182829Z
-DTEND:20261220T183436Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:28 - 19:34 (primo: TRENO 8419) (+5
-  min)
+UID:train-5337--20261219-S11721@pl-tracker.local
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
+DTSTART:20261220T182907Z
+DTEND:20261220T183546Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:29 - 19:35 (primo: REG 5337) (+5 m
+ in)
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 19:28:29 - 19:34:36\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA CEN
- TRALE) (+5m) [Transito]\n  - REG 5337 (NAPOLI CENTRALE -> SAPRI) [Transito
+  - 2 TRENI\nChiusura sbarre stimata: 19:29:07 - 19:35:46\nTreni coinvolti 
+ nella chiusura:\n  - REG 5337 (NAPOLI CENTRALE -> SAPRI) [Transito]\n  - T
+ RENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA CENTRALE) (+5m) [Transito
  ]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normati
  va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
  gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
@@ -764,12 +750,12 @@ TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5337--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T185630Z
 DTEND:20261220T190100Z
 SUMMARY:[FERMATA] REG 5337 (NAPOLI CENTRALE -> SAPRI) ore 20:00
@@ -788,150 +774,144 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5208--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:1
+DTSTAMP:20261220T211558Z
+SEQUENCE:2
 DTSTART:20261220T191130Z
 DTEND:20261220T191600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:11 - 20:16 (primo: REG 5208)
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 20:11:30 - 20:16:00\nTreni coinvolti 
- nella chiusura:\n  - REG 5208 (SAPRI -> NAPOLI CENTRALE)\n  - REG 5208 (SA
- PRI -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
-LOCATION:Passaggio a Livello / Stazione SAPRI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9639--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
-DTSTART:20261220T195002Z
-DTEND:20261220T195532Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:50 - 20:55 (primo: TRENO 9639) (+1
- 9 min)
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 20:50:02 - 20:55:32\nTreni coinvolti 
- nella chiusura:\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA CEN
- TRALE) (+19m) [Transito]\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO DI CAL
- ABRIA CENTRALE) (+19m) [Transito]\nRitardo massimo rilevato: 19 min\nAffid
- abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SAPRI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:19
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9641--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
-DTSTART:20261220T200407Z
-DTEND:20261220T200937Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) ore 21:0
- 8
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 21:04:07 - 21:09:37\nTreni coinvolti nella chiusu
- ra:\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
- ransito stimato senza fermata (76% tratta SALERNO -> SCALEA S.DOMENICA TAL
- AO\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SAPRI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-579--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
-DTSTART:20261220T201215Z
-DTEND:20261220T201700Z
-SUMMARY:[FERMATA] IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
- 21:16
+SUMMARY:[FERMATA] REG 5208 (SAPRI -> NAPOLI CENTRALE) ore 20:15
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 21:12:15 - 21:17:00\nTreni coinvolti nella chiusura:\n  -
-  IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
- ne da traccia oraria regolare
+  sbarre stimata: 20:11:30 - 20:16:00\nTreni coinvolti nella chiusura:\n  -
+  REG 5208 (SAPRI -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
+ ria regolare
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5585--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
-DTSTART:20261220T204011Z
-DTEND:20261220T204700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:40 - 21:47 (primo: REG 5585)
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 21:40:11 - 21:47:00\nTreni coinvolti 
- nella chiusura:\n  - REG 5585 (NAPOLI CENTRALE -> PAOLA) [Transito]\n  - R
- EG 5585 (NAPOLI CENTRALE -> PAOLA) [Transito]\n  - ICN 1962 (CATANIA CENTR
- ALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+UID:train-9639--20261219-S11721@pl-tracker.local
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
+DTSTART:20261220T195145Z
+DTEND:20261220T195715Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA
+  CENTRALE) ore 20:56 (+19 min)
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 20:51:45 - 20:57:15\nTreni coinvolti nella chiusu
+ ra:\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA CENTRALE) (+19m
+ ) [Transito]\nRitardo massimo rilevato: 19 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Transito stimato senza fermata (63% tratta SALER
+ NO -> PAOLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:19
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9641--20261219-S11721@pl-tracker.local
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
+DTSTART:20261220T200536Z
+DTEND:20261220T201700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:05 - 21:17 (primo: TRENO 9641)
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 21:05:36 - 21:17:00\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) [Transito]\n
+   - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (68s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SAPRI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-1962--20261219-S11721@pl-tracker.local
+DTSTAMP:20261220T211558Z
+SEQUENCE:0
+DTSTART:20261220T202459Z
+DTEND:20261220T202929Z
+SUMMARY:[TRANSITO VELOCE] ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) or
+ e 21:28
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 21:24:59 - 21:29:29\nTreni coinvolti nella chiusu
+ ra:\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (74% tratta SCALEA S.DOMENICA TALAO ->
+  MARATEA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SAPRI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5585--20261219-S11721@pl-tracker.local
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
+DTSTART:20261220T204013Z
+DTEND:20261220T204700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:40 - 21:47 (primo: REG 5585)
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 21:40:13 - 21:47:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 5585 (NAPOLI CENTRALE -> PAOLA) [Transito]\n  - I
+ CN 1962 (CATANIA CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SAPRI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5585--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261220T210530Z
 DTEND:20261220T211000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:05 - 22:10 (primo: REG 5585)
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 22:05:30 - 22:10:00\nTreni coinvolti 
- nella chiusura:\n  - REG 5585 (NAPOLI CENTRALE -> PAOLA)\n  - REG 5585 (NA
- POLI CENTRALE -> PAOLA)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+SUMMARY:[FERMATA] REG 5585 (NAPOLI CENTRALE -> PAOLA) ore 22:09
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 22:05:30 - 22:10:00\nTreni coinvolti nella chiusura:\n  -
+  REG 5585 (NAPOLI CENTRALE -> PAOLA)\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
+ ria regolare
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5247--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
-DTSTART:20261220T213211Z
-DTEND:20261220T213741Z
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
+DTSTART:20261220T213213Z
+DTEND:20261220T213743Z
 SUMMARY:[TRANSITO VELOCE] REG 5247 (NAPOLI CENTRALE -> SAPRI) ore 22:36
 DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 22:32:11 - 22:37:41\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 22:32:13 - 22:37:43\nTreni coinvolti nella chiusu
  ra:\n  - REG 5247 (NAPOLI CENTRALE -> SAPRI) [Transito]\nRitardo massimo r
  ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (54% tratta PISCIOTTA PALINURO -> CENTOLA-PALINUR
+ to stimato senza fermata (55% tratta PISCIOTTA PALINURO -> CENTOLA-PALINUR
  O-MARINA DI CAMEROTA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
@@ -943,8 +923,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5247--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261220T220030Z
 DTEND:20261220T220500Z
 SUMMARY:[FERMATA] REG 5247 (NAPOLI CENTRALE -> SAPRI) ore 23:04
@@ -963,8 +943,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-794--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261221T004315Z
 DTEND:20261221T004800Z
 SUMMARY:[FERMATA] ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOV
@@ -984,30 +964,29 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-885--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:0
+DTSTAMP:20261220T211558Z
+SEQUENCE:1
 DTSTART:20261221T040315Z
 DTEND:20261221T040800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:03 - 05:08 (primo: ICN 885)
-DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 05:03:15 - 05:08:00\nTreni coinvolti 
- nella chiusura:\n  - ICN 885 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CEN
- TRALE)\n  - ICN 885 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE)\nR
- itardo massimo rilevato: -6 min\nAffidabilità stima: 90%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] ICN 885 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRAL
+ E) ore 05:07
+DESCRIPTION:Stazione/PL: SAPRI (S11721)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 05:03:15 - 05:08:00\nTreni coinvolti nella chiusura:\n  -
+  ICN 885 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE)\nRitardo mass
+ imo rilevato: -6 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Previsione con anticipo (-6 min)
 LOCATION:Passaggio a Livello / Stazione SAPRI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-6
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1963--20261219-S11721@pl-tracker.local
-DTSTAMP:20261220T174757Z
-SEQUENCE:3
+DTSTAMP:20261220T211558Z
+SEQUENCE:4
 DTSTART:20261221T064215Z
 DTEND:20261221T064700Z
 SUMMARY:[FERMATA] ICN 1963 (MILANO CENTRALE -> CATANIA CENTRALE) ore 07:46
