@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:852991edccede6ccbc7cc01b2e3ec5a4be9298de8b22c5b640f5899f1bea
- ab8d
+X-CONTENT-HASH:81bb6e5c250883d61ee25f6a048f000888c343d4917ef1d80e8d879e7df8
+ cb4f
 BEGIN:VEVENT
 UID:train-18391--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
+DTSTAMP:20261221T225616Z
+SEQUENCE:2
 DTSTART:20261221T035330Z
 DTEND:20261221T040000Z
 SUMMARY:[FERMATA] REG 18391 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVE
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19339--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T045734Z
 DTEND:20261221T050304Z
 SUMMARY:[TRANSITO VELOCE] REG 19339 (LA SPEZIA CENTRALE -> LIVORNO CENTRALE
@@ -56,8 +56,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19339--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T051030Z
 DTEND:20261221T051500Z
 SUMMARY:[FERMATA] REG 19339 (LA SPEZIA CENTRALE -> LIVORNO CENTRALE) ore 06
@@ -77,8 +77,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18425--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
+DTSTAMP:20261221T225616Z
+SEQUENCE:2
 DTSTART:20261221T053400Z
 DTEND:20261221T055330Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:34 - 06:53 (primo: REG 18425) (+7 
@@ -102,8 +102,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19234--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T060334Z
 DTEND:20261221T060904Z
 SUMMARY:[TRANSITO VELOCE] REG 19234 (LA SPEZIA CENTRALE -> PARMA) ore 07:07
@@ -123,8 +123,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19332--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T064922Z
 DTEND:20261221T065452Z
 SUMMARY:[TRANSITO VELOCE] REG 19332 (PISA CENTRALE -> LA SPEZIA CENTRALE) o
@@ -145,43 +145,63 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19332--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T065830Z
-DTEND:20261221T070904Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:58 - 08:09 (primo: REG 19332) (+1 
+DTEND:20261221T070800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:58 - 08:08 (primo: REG 19332) (+1 
  min)
 DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 07:58:30 - 08:09:04\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 07:58:30 - 08:08:00\nTreni coinvolt
  i nella chiusura:\n  - REG 19332 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+1
- m)\n  - REG 18445 (PONTREMOLI -> PISA CENTRALE) (+1m)\n  - REG 19238 (LA S
- PEZIA CENTRALE -> PARMA) [Transito]\nRitardo massimo rilevato: 1 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ m)\n  - REG 18445 (PONTREMOLI -> PISA CENTRALE) (+1m)\nRitardo massimo ril
+ evato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (30s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19238--20261220-S06007@pl-tracker.local
+DTSTAMP:20261221T225616Z
+SEQUENCE:0
+DTSTART:20261221T071704Z
+DTEND:20261221T072234Z
+SUMMARY:[TRANSITO VELOCE] REG 19238 (LA SPEZIA CENTRALE -> PARMA) ore 08:21
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 08:17:04 - 08:22:34\nTreni coinvolti nella chiu
+ sura:\n  - REG 19238 (LA SPEZIA CENTRALE -> PARMA) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (46% tratta VEZZANO LIGURE -> S.STEFANO DI 
+ MAGRA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SARZANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18355--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T073230Z
-DTEND:20261221T074413Z
+DTEND:20261221T074405Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:32 - 08:44 (primo: REG 18355) (+7 
  min)
 DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 08:32:30 - 08:44:13\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:32:30 - 08:44:05\nTreni coinvolt
  i nella chiusura:\n  - REG 18355 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA
   CENTRALE)\n  - REG 19233 (PARMA -> LA SPEZIA CENTRALE) (+7m) [Transito]\n
  Ritardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota normativa/
  euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (103s) inferiore alla soglia minima di sgombero stradale (120s)
+ (95s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -192,74 +212,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12321--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
-DTSTART:20261221T081829Z
-DTEND:20261221T082359Z
-SUMMARY:[TRANSITO VELOCE] REG 12321 (SAVONA -> PISA CENTRALE) ore 09:22
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 09:18:29 - 09:23:59\nTreni coinvolti nella chiu
- sura:\n  - REG 12321 (SAVONA -> PISA CENTRALE) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (46% tratta LA SPEZIA CENTRALE -> LA SPEZIA MIG
- LIARINA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SARZANA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-651--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:0
-DTSTART:20261221T083524Z
+DTSTAMP:20261221T225616Z
+SEQUENCE:2
+DTSTART:20261221T083730Z
 DTEND:20261221T084200Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:35 - 09:42 (primo: IC 651)
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 09:35:24 - 09:42:00\nTreni coinvolt
- i nella chiusura:\n  - IC 651 (MILANO CENTRALE -> LIVORNO CENTRALE) [Trans
- ito]\n  - IC 651 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\n  - REG
-  12321 (SAVONA -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+SUMMARY:[FERMATA] REG 12321 (SAVONA -> PISA CENTRALE) ore 09:41
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 09:37:30 - 09:42:00\nTreni coinvolti nella chiusura:\n 
+  - REG 12321 (SAVONA -> PISA CENTRALE)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-19355--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
-DTSTART:20261221T091834Z
-DTEND:20261221T092404Z
-SUMMARY:[TRANSITO VELOCE] REG 19355 (LA SPEZIA CENTRALE -> PISA CENTRALE) o
- re 10:22
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 10:18:34 - 10:24:04\nTreni coinvolti nella chiu
- sura:\n  - REG 19355 (LA SPEZIA CENTRALE -> PISA CENTRALE) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (46% tratta LA SPEZIA CENTRALE -> L
- A SPEZIA MIGLIARINA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SARZANA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19355--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
+DTSTAMP:20261221T225616Z
+SEQUENCE:2
 DTSTART:20261221T093130Z
 DTEND:20261221T093600Z
 SUMMARY:[FERMATA] REG 19355 (LA SPEZIA CENTRALE -> PISA CENTRALE) ore 10:35
@@ -277,30 +251,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-657--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:0
-DTSTART:20261221T102840Z
-DTEND:20261221T103310Z
-SUMMARY:[TRANSITO VELOCE] IC 657 (MILANO CENTRALE -> GROSSETO) ore 11:32
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 11:28:40 - 11:33:10\nTreni coinvolti nella chiu
- sura:\n  - IC 657 (MILANO CENTRALE -> GROSSETO) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (51% tratta LA SPEZIA CENTRALE -> MASSA CENTRO
- \; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SARZANA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18361--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T105330Z
 DTEND:20261221T105800Z
 SUMMARY:[FERMATA] REG 18361 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTR
@@ -320,8 +273,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19246--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T110334Z
 DTEND:20261221T110904Z
 SUMMARY:[TRANSITO VELOCE] REG 19246 (LA SPEZIA CENTRALE -> PARMA) ore 12:07
@@ -341,8 +294,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-670--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:0
+DTSTAMP:20261221T225616Z
+SEQUENCE:1
 DTSTART:20261221T111905Z
 DTEND:20261221T112900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:19 - 12:29 (primo: IC 670)
@@ -363,8 +316,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18444--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
+DTSTAMP:20261221T225616Z
+SEQUENCE:2
 DTSTART:20261221T113930Z
 DTEND:20261221T114400Z
 SUMMARY:[FERMATA] REG 18444 (PISA CENTRALE -> BORGO VAL DI TARO) ore 12:43
@@ -382,9 +335,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-8613--20261220-S06007@pl-tracker.local
+DTSTAMP:20261221T225616Z
+SEQUENCE:0
+DTSTART:20261221T121953Z
+DTEND:20261221T122523Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8613 (GENOVA PIAZZA PRINCIPE -> ROMA TERMIN
+ I) ore 13:24
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 13:19:53 - 13:25:23\nTreni coinvolti nella chiu
+ sura:\n  - TRENO 8613 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (51% tratta LA SPEZIA CENTRALE 
+ -> MASSA CENTRO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SARZANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-18367--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T125330Z
 DTEND:20261221T125800Z
 SUMMARY:[FERMATA] REG 18367 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTR
@@ -404,17 +379,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-511--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
-DTSTART:20261221T131129Z
-DTEND:20261221T131559Z
-SUMMARY:[TRANSITO VELOCE] IC 511 (TORINO PORTA NUOVA -> SALERNO) ore 14:14
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
+DTSTART:20261221T130104Z
+DTEND:20261221T130534Z
+SUMMARY:[TRANSITO VELOCE] IC 511 (TORINO PORTA NUOVA -> SALERNO) ore 14:04
 DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 14:11:29 - 14:15:59\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 14:01:04 - 14:05:34\nTreni coinvolti nella chiu
  sura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo mass
  imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
- ransito stimato senza fermata (37% tratta CARRARA AVENZA -> MASSA CENTRO\;
-  pedale annuncio fisso Vmax)
+ ransito stimato senza fermata (61% tratta LA SPEZIA CENTRALE -> CARRARA AV
+ ENZA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SARZANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-674--20261220-S06007@pl-tracker.local
+DTSTAMP:20261221T225616Z
+SEQUENCE:0
+DTSTART:20261221T131325Z
+DTEND:20261221T131755Z
+SUMMARY:[TRANSITO VELOCE] IC 674 (LIVORNO CENTRALE -> MILANO CENTRALE) ore 
+ 14:16
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 14:13:25 - 14:17:55\nTreni coinvolti nella chiu
+ sura:\n  - IC 674 (LIVORNO CENTRALE -> MILANO CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (30% tratta CARRARA AVENZA -> LA SPEZI
+ A CENTRALE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -425,31 +422,30 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19252--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:0
-DTSTART:20261221T141007Z
-DTEND:20261221T141537Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:10 - 15:15 (primo: REG 19252) (+2 
- min)
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 15:10:07 - 15:15:37\nTreni coinvolt
- i nella chiusura:\n  - REG 19252 (LA SPEZIA CENTRALE -> PARMA) (+2m) [Tran
- sito]\n  - REG 19252 (LA SPEZIA CENTRALE -> PARMA) (+2m) [Transito]\nRitar
+DTSTAMP:20261221T225616Z
+SEQUENCE:1
+DTSTART:20261221T141558Z
+DTEND:20261221T142128Z
+SUMMARY:[TRANSITO VELOCE] REG 19252 (LA SPEZIA CENTRALE -> PARMA) ore 15:20
+  (+2 min)
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 15:15:58 - 15:21:28\nTreni coinvolti nella chiu
+ sura:\n  - REG 19252 (LA SPEZIA CENTRALE -> PARMA) (+2m) [Transito]\nRitar
  do massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+ tica: Transito stimato senza fermata (59% tratta LA SPEZIA MIGLIARINA -> V
+ EZZANO LIGURE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19254--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T150334Z
 DTEND:20261221T150904Z
 SUMMARY:[TRANSITO VELOCE] REG 19254 (LA SPEZIA CENTRALE -> PARMA) ore 16:07
@@ -469,253 +465,235 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19367--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
-DTSTART:20261221T151948Z
+DTSTAMP:20261221T225616Z
+SEQUENCE:2
+DTSTART:20261221T151947Z
 DTEND:20261221T155226Z
-SUMMARY:[CHIUSURA CONTINUA - 15 TRENI] 16:19 - 16:52 (primo: REG 19367) (+6
+SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 16:19 - 16:52 (primo: REG 19367) (+6
   min)
 DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 15 TRENI\nChiusura sbarre stimata: 16:19:48 - 16:52:26\nTreni coinvol
+ UA - 10 TRENI\nChiusura sbarre stimata: 16:19:47 - 16:52:26\nTreni coinvol
  ti nella chiusura:\n  - REG 19367 (LA SPEZIA CENTRALE -> PISA CENTRALE) (+
- 2m) [Transito]\n  - REG 19367 (LA SPEZIA CENTRALE -> PISA CENTRALE) (+2m) 
- [Transito]\n  - REG 19358 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+2m) [Arr
- ivo]\n  - REG 19358 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+2m) [Arrivo]\n
+ 2m) [Transito]\n  - REG 19358 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+2m) 
+ [Arrivo]\n  - REG 19358 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+2m) [Arriv
+ o]\n  - REG 19358 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+2m) [Partenza]\n
    - REG 19358 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+2m) [Partenza]\n  - 
- REG 19358 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+2m) [Partenza]\n  - REG 
- 19367 (LA SPEZIA CENTRALE -> PISA CENTRALE) (+1m)\n  - REG 19367 (LA SPEZI
- A CENTRALE -> PISA CENTRALE) (+1m)\n  - REG 19360 (PISA CENTRALE -> LA SPE
- ZIA CENTRALE) (+1m) [Transito]\n  - REG 19360 (PISA CENTRALE -> LA SPEZIA 
- CENTRALE) (+1m) [Transito]\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE S
- ANTA MARIA NOVELLA) (+6m) [Transito]\n  - REG 18401 (LA SPEZIA CENTRALE ->
-  FIRENZE SANTA MARIA NOVELLA) (+6m) [Transito]\n  - REG 19360 (PISA CENTRA
- LE -> LA SPEZIA CENTRALE) (+2m)\n  - REG 19360 (PISA CENTRALE -> LA SPEZIA
-  CENTRALE) (+2m)\n  - REG 12233 (SESTRI LEVANTE -> LA SPEZIA MIGLIARINA) [
- Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 15 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ REG 19367 (LA SPEZIA CENTRALE -> PISA CENTRALE) (+1m)\n  - REG 19360 (PISA
+  CENTRALE -> LA SPEZIA CENTRALE) (+1m) [Transito]\n  - REG 18401 (LA SPEZI
+ A CENTRALE -> FIRENZE SANTA MARIA NOVELLA) (+6m) [Transito]\n  - REG 19360
+  (PISA CENTRALE -> LA SPEZIA CENTRALE) (+2m)\n  - REG 12233 (SESTRI LEVANT
+ E -> LA SPEZIA MIGLIARINA) [Transito]\nRitardo massimo rilevato: 6 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 10
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 15 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18401--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:0
+DTSTAMP:20261221T225616Z
+SEQUENCE:1
 DTSTART:20261221T160130Z
-DTEND:20261221T160807Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 17:01 - 17:08 (primo: REG 18401) (+6 
+DTEND:20261221T160808Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:01 - 17:08 (primo: REG 18401) (+6 
  min)
 DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 6 TRENI\nChiusura sbarre stimata: 17:01:30 - 17:08:07\nTreni coinvolt
+ UA - 3 TRENI\nChiusura sbarre stimata: 17:01:30 - 17:08:08\nTreni coinvolt
  i nella chiusura:\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARI
- A NOVELLA) (+6m)\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA
-  NOVELLA) (+6m)\n  - REG 12236 (LA SPEZIA MIGLIARINA -> SESTRI LEVANTE) [T
- ransito]\n  - REG 12236 (LA SPEZIA MIGLIARINA -> SESTRI LEVANTE) [Transito
- ]\n  - REG 19398 (SARZANA -> LA SPEZIA CENTRALE)\n  - REG 19398 (SARZANA -
- > LA SPEZIA CENTRALE)\nRitardo massimo rilevato: 6 min\nAffidabilità stim
- a: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ A NOVELLA) (+6m)\n  - REG 12236 (LA SPEZIA MIGLIARINA -> SESTRI LEVANTE) [
+ Transito]\n  - REG 19398 (SARZANA -> LA SPEZIA CENTRALE)\nRitardo massimo 
+ rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18446--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
+DTSTAMP:20261221T225616Z
+SEQUENCE:2
 DTSTART:20261221T162830Z
-DTEND:20261221T163824Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:28 - 17:38 (primo: REG 18446)
+DTEND:20261221T163813Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:28 - 17:38 (primo: REG 18446)
 DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 17:28:30 - 17:38:24\nTreni coinvolt
- i nella chiusura:\n  - REG 18446 (PISA CENTRALE -> PONTREMOLI)\n  - REG 18
- 446 (PISA CENTRALE -> PONTREMOLI)\n  - REG 19249 (PARMA -> LA SPEZIA CENTR
- ALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%
- \nNota normativa/euristica: Chiusura continua per 3 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:28:30 - 17:38:13\nTreni coinvolt
+ i nella chiusura:\n  - REG 18446 (PISA CENTRALE -> PONTREMOLI)\n  - REG 19
+ 249 (PARMA -> LA SPEZIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19258--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:0
+DTSTAMP:20261221T225616Z
+SEQUENCE:1
 DTSTART:20261221T170334Z
-DTEND:20261221T171510Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:03 - 18:15 (primo: REG 19258)
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 18:03:34 - 18:15:10\nTreni coinvolt
- i nella chiusura:\n  - REG 19258 (LA SPEZIA CENTRALE -> PARMA) [Transito]\
- n  - REG 19258 (LA SPEZIA CENTRALE -> PARMA) [Transito]\n  - REG 19375 (LA
-  SPEZIA CENTRALE -> PISA CENTRALE) [Transito]\n  - REG 19375 (LA SPEZIA CE
- NTRALE -> PISA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+DTEND:20261221T170904Z
+SUMMARY:[TRANSITO VELOCE] REG 19258 (LA SPEZIA CENTRALE -> PARMA) ore 18:07
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 18:03:34 - 18:09:04\nTreni coinvolti nella chiu
+ sura:\n  - REG 19258 (LA SPEZIA CENTRALE -> PARMA) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (46% tratta LA SPEZIA CENTRALE -> LA SPEZIA
+  MIGLIARINA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8623--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T172530Z
-DTEND:20261221T173713Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 18:25 - 18:37 (primo: TRENO 8623) (+3
+DTEND:20261221T173705Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:25 - 18:37 (primo: TRENO 8623) (+3
   min)
 DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 5 TRENI\nChiusura sbarre stimata: 18:25:30 - 18:37:13\nTreni coinvolt
+ UA - 3 TRENI\nChiusura sbarre stimata: 18:25:30 - 18:37:05\nTreni coinvolt
  i nella chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) (+3
- m)\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) (+3m)\n  - REG 193
- 75 (LA SPEZIA CENTRALE -> PISA CENTRALE)\n  - REG 19375 (LA SPEZIA CENTRAL
- E -> PISA CENTRALE)\n  - REG 19251 (PARMA -> LA SPEZIA CENTRALE) [Transito
- ]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 5 treni: intervallo utile tra i passag
- gi (43s) inferiore alla soglia minima di sgombero stradale (120s)
+ m)\n  - REG 19375 (LA SPEZIA CENTRALE -> PISA CENTRALE)\n  - REG 19251 (PA
+ RMA -> LA SPEZIA CENTRALE) [Transito]\nRitardo massimo rilevato: 3 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
+ treni: intervallo utile tra i passaggi (35s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-673--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:1
-DTSTART:20261221T182939Z
-DTEND:20261221T183935Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:29 - 19:39 (primo: IC 673)
+DTSTAMP:20261221T225616Z
+SEQUENCE:2
+DTSTART:20261221T182941Z
+DTEND:20261221T183922Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:29 - 19:39 (primo: IC 673)
 DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 19:29:39 - 19:39:35\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:29:41 - 19:39:22\nTreni coinvolt
  i nella chiusura:\n  - IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) [Trans
- ito]\n  - REG 19253 (PARMA -> LA SPEZIA CENTRALE) [Transito]\n  - REG 1925
- 3 (PARMA -> LA SPEZIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
- er 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+ ito]\n  - REG 19253 (PARMA -> LA SPEZIA CENTRALE) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8591--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T185530Z
 DTEND:20261221T190000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:55 - 20:00 (primo: TRENO 8591)
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 19:55:30 - 20:00:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8591 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI)
- \n  - TRENO 8591 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 8591 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) ore 1
+ 9:59
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 19:55:30 - 20:00:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8591 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI)\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
+ one da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2295--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:0
+DTSTAMP:20261221T225616Z
+SEQUENCE:1
 DTSTART:20261221T200630Z
 DTEND:20261221T201100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:06 - 21:11 (primo: REG 2295)
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:06:30 - 21:11:00\nTreni coinvolt
- i nella chiusura:\n  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRAL
- E)\n  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRALE)\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRALE) ore
+  21:10
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 21:06:30 - 21:11:00\nTreni coinvolti nella chiusura:\n 
+  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRALE)\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3283--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:0
-DTSTART:20261221T201423Z
-DTEND:20261221T201953Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:14 - 21:19 (primo: REG 3283)
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:14:23 - 21:19:53\nTreni coinvolt
- i nella chiusura:\n  - REG 3283 (GENOVA BRIGNOLE -> PARMA) [Transito]\n  -
-  REG 3283 (GENOVA BRIGNOLE -> PARMA) [Transito]\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+DTSTAMP:20261221T225616Z
+SEQUENCE:1
+DTSTART:20261221T201436Z
+DTEND:20261221T202006Z
+SUMMARY:[TRANSITO VELOCE] REG 3283 (GENOVA BRIGNOLE -> PARMA) ore 21:18
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 21:14:36 - 21:20:06\nTreni coinvolti nella chiu
+ sura:\n  - REG 3283 (GENOVA BRIGNOLE -> PARMA) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (57% tratta LA SPEZIA CENTRALE -> S.STEFANO DI 
+ MAGRA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19380--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T202830Z
-DTEND:20261221T203310Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:28 - 21:33 (primo: REG 19380)
-DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:28:30 - 21:33:10\nTreni coinvolt
- i nella chiusura:\n  - REG 19380 (PISA CENTRALE -> LA SPEZIA CENTRALE)\n  
- - IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+DTEND:20261221T203300Z
+SUMMARY:[FERMATA] REG 19380 (PISA CENTRALE -> LA SPEZIA CENTRALE) ore 21:32
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 21:28:30 - 21:33:00\nTreni coinvolti nella chiusura:\n 
+  - REG 19380 (PISA CENTRALE -> LA SPEZIA CENTRALE)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SARZANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-685--20261220-S06007@pl-tracker.local
-DTSTAMP:20261221T155833Z
-SEQUENCE:2
+DTSTAMP:20261221T225616Z
+SEQUENCE:3
 DTSTART:20261221T212915Z
 DTEND:20261221T213900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:29 - 22:39 (primo: IC 685)
@@ -733,5 +711,114 @@ CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-505--20261221-S06007@pl-tracker.local
+DTSTAMP:20261221T225616Z
+SEQUENCE:0
+DTSTART:20261222T092208Z
+DTEND:20261222T092638Z
+SUMMARY:[TRANSITO VELOCE] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 10:25
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 10:22:08 - 10:26:38\nTreni coinvolti nella chiu
+ sura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
+ nsito stimato senza fermata (51% tratta LA SPEZIA CENTRALE -> MASSA CENTRO
+ \; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SARZANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19246--20261221-S06007@pl-tracker.local
+DTSTAMP:20261221T225616Z
+SEQUENCE:0
+DTSTART:20261222T110334Z
+DTEND:20261222T110904Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:03 - 12:09 (primo: REG 19246)
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 12:03:34 - 12:09:04\nTreni coinvolt
+ i nella chiusura:\n  - REG 19246 (LA SPEZIA CENTRALE -> PARMA) [Transito]\
+ n  - REG 19246 (LA SPEZIA CENTRALE -> PARMA) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SARZANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-674--20261221-S06007@pl-tracker.local
+DTSTAMP:20261221T225616Z
+SEQUENCE:0
+DTSTART:20261222T131325Z
+DTEND:20261222T131755Z
+SUMMARY:[TRANSITO VELOCE] IC 674 (LIVORNO CENTRALE -> MILANO CENTRALE) ore 
+ 14:16
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 14:13:25 - 14:17:55\nTreni coinvolti nella chiu
+ sura:\n  - IC 674 (LIVORNO CENTRALE -> MILANO CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (30% tratta CARRARA AVENZA -> LA SPEZI
+ A CENTRALE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SARZANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12233--20261221-S06007@pl-tracker.local
+DTSTAMP:20261221T225616Z
+SEQUENCE:0
+DTSTART:20261222T154656Z
+DTEND:20261222T155226Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:46 - 16:52 (primo: REG 12233)
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:46:56 - 16:52:26\nTreni coinvolt
+ i nella chiusura:\n  - REG 12233 (SESTRI LEVANTE -> LA SPEZIA MIGLIARINA) 
+ [Transito]\n  - REG 12233 (SESTRI LEVANTE -> LA SPEZIA MIGLIARINA) [Transi
+ to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SARZANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12236--20261221-S06007@pl-tracker.local
+DTSTAMP:20261221T225616Z
+SEQUENCE:0
+DTSTART:20261222T160238Z
+DTEND:20261222T160808Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:02 - 17:08 (primo: REG 12236)
+DESCRIPTION:Stazione/PL: SARZANA (S06007)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:02:38 - 17:08:08\nTreni coinvolt
+ i nella chiusura:\n  - REG 12236 (LA SPEZIA MIGLIARINA -> SESTRI LEVANTE) 
+ [Transito]\n  - REG 12236 (LA SPEZIA MIGLIARINA -> SESTRI LEVANTE) [Transi
+ to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SARZANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR
