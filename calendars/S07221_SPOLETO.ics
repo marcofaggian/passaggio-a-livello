@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:5c27ed3de978cab8787123f4aa9cf3d07d334450978a222627ebdca35467
- 28e0
+X-CONTENT-HASH:949a15b81a3e6ddca7a2dac8e79e087d882cd7f067414067d83477a1e66f
+ 913f
 BEGIN:VEVENT
 UID:train-580--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T043115Z
 DTEND:20261221T043900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:31 - 05:39 (primo: IC 580)
@@ -35,77 +35,94 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4070--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T050004Z
-DTEND:20261221T050534Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:00 - 06:05 (primo: REG 4070) (+1 m
- in)
-DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 06:00:04 - 06:05:34\nTreni coinvolt
- i nella chiusura:\n  - REG 4070 (FOLIGNO -> FIRENZE SANTA MARIA NOVELLA) (
- +1m) [Transito]\n  - REG 4070 (FOLIGNO -> FIRENZE SANTA MARIA NOVELLA) (+1
- m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T050014Z
+DTEND:20261221T050544Z
+SUMMARY:[TRANSITO VELOCE] REG 4070 (FOLIGNO -> FIRENZE SANTA MARIA NOVELLA)
+  ore 06:04 (+1 min)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 06:00:14 - 06:05:44\nTreni coinvolti nella chiu
+ sura:\n  - REG 4070 (FOLIGNO -> FIRENZE SANTA MARIA NOVELLA) (+1m) [Transi
+ to]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (20% tratta PERUGIA PONTE S
+ .GIOVANNI -> PERUGIA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SPOLETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-531--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T063215Z
-DTEND:20261221T063700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:32 - 07:37 (primo: IC 531) (+2 min
- )
-DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 07:32:15 - 07:37:00\nTreni coinvolt
- i nella chiusura:\n  - IC 531 (PERUGIA -> ROMA TERMINI) (+2m)\n  - IC 531 
- (PERUGIA -> ROMA TERMINI) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T054429Z
+DTEND:20261221T054859Z
+SUMMARY:[TRANSITO VELOCE] IC 531 (PERUGIA -> ROMA TERMINI) ore 06:47 (+2 mi
+ n)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 06:44:29 - 06:48:59\nTreni coinvolti nella chiu
+ sura:\n  - IC 531 (PERUGIA -> ROMA TERMINI) (+2m) [Transito]\nRitardo mass
+ imo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (78% tratta PERUGIA -> PERUGIA PONTE S.GIOVA
+ NNI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SPOLETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-531--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T063215Z
+DTEND:20261221T063700Z
+SUMMARY:[FERMATA] IC 531 (PERUGIA -> ROMA TERMINI) ore 07:36 (+2 min)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 07:32:15 - 07:37:00\nTreni coinvolti nella chiusura:\n 
+  - IC 531 (PERUGIA -> ROMA TERMINI) (+2m)\nRitardo massimo rilevato: 2 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con ritar
+ do propagato (+2 min)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4099--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
+UID:train-4720--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
 SEQUENCE:0
-DTSTART:20261221T072324Z
-DTEND:20261221T072854Z
-SUMMARY:[TRANSITO VELOCE] REG 4099 (FIRENZE SANTA MARIA NOVELLA -> ROMA TIB
- URTINA) ore 08:27
-DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 08:23:24 - 08:28:54\nTreni coinvolti nella chiu
- sura:\n  - REG 4099 (FIRENZE SANTA MARIA NOVELLA -> ROMA TIBURTINA) [Trans
- ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Transito stimato senza fermata (51% tratta CHIUSI-CHIANCI
- ANO TERME -> FABRO-FICULLE\; pedale annuncio fisso Vmax)
+DTSTART:20261221T070948Z
+DTEND:20261221T071518Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:09 - 08:15 (primo: REG 4720)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:09:48 - 08:15:18\nTreni coinvolt
+ i nella chiusura:\n  - REG 4720 (CHIUSI-CHIANCIANO TERME -> FOLIGNO) [Tran
+ sito]\n  - REG 4720 (CHIUSI-CHIANCIANO TERME -> FOLIGNO) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SPOLETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-534--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T081115Z
 DTEND:20261221T081600Z
 SUMMARY:[FERMATA] IC 534 (ROMA TERMINI -> ANCONA) ore 09:15
@@ -123,31 +140,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4103--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
+UID:train-4073--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
 SEQUENCE:0
-DTSTART:20261221T120053Z
-DTEND:20261221T120623Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:00 - 13:06 (primo: REG 4103)
-DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:00:53 - 13:06:23\nTreni coinvolt
- i nella chiusura:\n  - REG 4103 (FIRENZE SANTA MARIA NOVELLA -> ORTE) [Tra
- nsito]\n  - REG 4103 (FIRENZE SANTA MARIA NOVELLA -> ORTE) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTART:20261221T092204Z
+DTEND:20261221T092734Z
+SUMMARY:[TRANSITO VELOCE] REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)
+  ore 10:26
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 10:22:04 - 10:27:34\nTreni coinvolti nella chiu
+ sura:\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (78% tratta PERUGIA -> PERUGIA PO
+ NTE S.GIOVANNI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SPOLETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4512--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T124730Z
 DTEND:20261221T125200Z
 SUMMARY:[FERMATA] REG 4512 (ROMA TERMINI -> FOLIGNO) ore 13:51
@@ -165,18 +182,41 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-7518--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
+UID:train-4731--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
 SEQUENCE:0
-DTSTART:20261221T150531Z
-DTEND:20261221T151101Z
-SUMMARY:[TRANSITO VELOCE] REG 7518 (FOLIGNO -> TERONTOLA CORTONA) ore 16:09
+DTSTART:20261221T125511Z
+DTEND:20261221T130041Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:55 - 14:00 (primo: REG 4731)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 13:55:11 - 14:00:41\nTreni coinvolt
+ i nella chiusura:\n  - REG 4731 (PERUGIA -> ROMA TERMINI) [Transito]\n  - 
+ REG 4731 (PERUGIA -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4077--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T132831Z
+DTEND:20261221T133401Z
+SUMMARY:[TRANSITO VELOCE] REG 4077 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)
+  ore 14:32
 DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 16:05:31 - 16:11:01\nTreni coinvolti nella chiu
- sura:\n  - REG 7518 (FOLIGNO -> TERONTOLA CORTONA) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (18% tratta PERUGIA PONTE S.GIOVANNI -> PER
- UGIA\; pedale annuncio fisso Vmax)
+ \nChiusura sbarre stimata: 14:28:31 - 14:34:01\nTreni coinvolti nella chiu
+ sura:\n  - REG 4077 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (78% tratta PERUGIA -> PERUGIA PO
+ NTE S.GIOVANNI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SPOLETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -186,9 +226,107 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-540--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
+UID:train-4154--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T133859Z
+DTEND:20261221T134429Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:38 - 14:44 (primo: REG 4154) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 14:38:59 - 14:44:29\nTreni coinvolt
+ i nella chiusura:\n  - REG 4154 (ROMA TERMINI -> ANCONA) (+6m) [Transito]\
+ n  - REG 4154 (ROMA TERMINI -> ANCONA) (+6m) [Transito]\nRitardo massimo r
+ ilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4154--20261220-S07221@pl-tracker.local-arr
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T135000Z
+DTEND:20261221T140200Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 14:50 - 15:02 (primo: REG 4154) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 8 TRENI\nChiusura sbarre stimata: 14:50:00 - 15:02:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4154 (ROMA TERMINI -> ANCONA) (+3m) [Arrivo]\n 
+  - REG 4154 (ROMA TERMINI -> ANCONA) (+3m) [Arrivo]\n  - REG 4731 (PERUGIA
+  -> ROMA TERMINI) (+1m) [Arrivo]\n  - REG 4731 (PERUGIA -> ROMA TERMINI) (
+ +1m) [Arrivo]\n  - REG 4154 (ROMA TERMINI -> ANCONA) (+3m) [Partenza]\n  -
+  REG 4154 (ROMA TERMINI -> ANCONA) (+3m) [Partenza]\n  - REG 4731 (PERUGIA
+  -> ROMA TERMINI) (+1m) [Partenza]\n  - REG 4731 (PERUGIA -> ROMA TERMINI)
+  (+1m) [Partenza]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 9
+ 9%\nNota normativa/euristica: Chiusura continua per 8 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4080--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T142644Z
+DTEND:20261221T143214Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:26 - 15:32 (primo: REG 4080) (+4 m
+ in)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 15:26:44 - 15:32:14\nTreni coinvolt
+ i nella chiusura:\n  - REG 4080 (FOLIGNO -> FIRENZE SANTA MARIA NOVELLA) (
+ +4m) [Transito]\n  - REG 4080 (FOLIGNO -> FIRENZE SANTA MARIA NOVELLA) (+4
+ m) [Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-7518--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
 SEQUENCE:1
+DTSTART:20261221T150632Z
+DTEND:20261221T151202Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:06 - 16:12 (primo: REG 7518) (+4 m
+ in)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:06:32 - 16:12:02\nTreni coinvolt
+ i nella chiusura:\n  - REG 7518 (FOLIGNO -> TERONTOLA CORTONA) (+4m) [Tran
+ sito]\n  - REG 7518 (FOLIGNO -> TERONTOLA CORTONA) (+4m) [Transito]\nRitar
+ do massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-540--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T154215Z
 DTEND:20261221T154700Z
 SUMMARY:[FERMATA] IC 540 (ROMA TERMINI -> ANCONA) ore 16:46
@@ -207,28 +345,30 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8852--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T165230Z
-DTEND:20261221T165700Z
-SUMMARY:[FERMATA] TRENO 8852 (ROMA TERMINI -> RAVENNA) ore 17:56
-DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 17:52:30 - 17:57:00\nTreni coinvolti nella chiusura:\n 
-  - TRENO 8852 (ROMA TERMINI -> RAVENNA)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
- oraria regolare
+DTEND:20261221T165814Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:52 - 17:58 (primo: TRENO 8852)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:52:30 - 17:58:14\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8852 (ROMA TERMINI -> RAVENNA)\n  - REG 4735 
+ (PERUGIA -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SPOLETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-541--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T170915Z
 DTEND:20261221T171400Z
 SUMMARY:[FERMATA] IC 541 (ANCONA -> ROMA TERMINI) ore 18:13
@@ -247,8 +387,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4514--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T172730Z
 DTEND:20261221T173200Z
 SUMMARY:[FERMATA] REG 4514 (ROMA TERMINI -> FOLIGNO) ore 18:31
@@ -267,8 +407,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4735--20261220-S07221@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T174430Z
 DTEND:20261221T174900Z
 SUMMARY:[FERMATA] REG 4735 (PERUGIA -> ROMA TERMINI) ore 18:48
@@ -284,5 +424,71 @@ CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4085--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T192604Z
+DTEND:20261221T193134Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:26 - 20:31 (primo: REG 4085)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:26:04 - 20:31:34\nTreni coinvolt
+ i nella chiusura:\n  - REG 4085 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [
+ Transito]\n  - REG 4085 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Transito
+ ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-599--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T222116Z
+DTEND:20261221T222546Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:21 - 23:25 (primo: IC 599)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 23:21:16 - 23:25:46\nTreni coinvolt
+ i nella chiusura:\n  - IC 599 (MILANO CENTRALE -> TERNI) [Transito]\n  - I
+ C 599 (MILANO CENTRALE -> TERNI) [Transito]\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-599--20261220-S07221@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T230715Z
+DTEND:20261221T231200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 00:07 - 00:12 (primo: IC 599)
+DESCRIPTION:Stazione/PL: SPOLETO (S07221)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 00:07:15 - 00:12:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 599 (MILANO CENTRALE -> TERNI)\n  - IC 599 (MILA
+ NO CENTRALE -> TERNI)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione SPOLETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 END:VCALENDAR

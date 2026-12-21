@@ -9,42 +9,64 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:39916f19cecada7c23274e834d8fec27bfe4e4f39db7791fe4abc27a8941
- a9be
+X-CONTENT-HASH:a89bef9dbc0041e1710eef702ca331aacd1160d44809fb73ff8ed6b45f83
+ aa46
 BEGIN:VEVENT
-UID:train-3461--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T045059Z
-DTEND:20261221T045629Z
-SUMMARY:[TRANSITO VELOCE] REG 3461 (BOLZANO -> BOLOGNA CENTRALE) ore 05:55 
- (+3 min)
-DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 05:50:59 - 05:56:29\nTreni coinvolti nella chiusur
- a:\n  - REG 3461 (BOLZANO -> BOLOGNA CENTRALE) (+3m) [Transito]\nRitardo m
- assimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Transito stimato senza fermata (36% tratta ROVERETO -> ALA\; pedale annu
- ncio fisso Vmax)
+UID:train-16691--20261220-S02046@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T055630Z
+DTEND:20261221T060130Z
+SUMMARY:[FERMATA] REG 16691 (BOLZANO -> VERONA PORTA NUOVA) ore 07:00 (+2 m
+ in)
+DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 06:56:30 - 07:01:30\nTreni coinvolti nella chiusura:\n  - 
+ REG 16691 (BOLZANO -> VERONA PORTA NUOVA) (+2m)\nRitardo massimo rilevato:
+  2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento re
+ ale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:3
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16616--20261220-S02046@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T061545Z
+DTEND:20261221T062115Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:15 - 07:21 (primo: REG 16616) (+1 
+ min)
+DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 07:15:45 - 07:21:15\nTreni coinvolti n
+ ella chiusura:\n  - REG 16616 (VERONA PORTA NUOVA -> BOLZANO) (+1m) [Trans
+ ito]\n  - REG 16616 (VERONA PORTA NUOVA -> BOLZANO) (+1m) [Transito]\nRita
+ rdo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MORI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16691--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T055630Z
-DTEND:20261221T060130Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:56 - 07:01 (primo: REG 16691) (+2 
+UID:train-16616--20261220-S02046@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T062430Z
+DTEND:20261221T063000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:24 - 07:30 (primo: REG 16616) (+2 
  min)
 DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 06:56:30 - 07:01:30\nTreni coinvolti n
- ella chiusura:\n  - REG 16691 (BOLZANO -> VERONA PORTA NUOVA) (+2m)\n  - R
- EG 16691 (BOLZANO -> VERONA PORTA NUOVA) (+2m)\nRitardo massimo rilevato: 
+ - 2 TRENI\nChiusura sbarre stimata: 07:24:30 - 07:30:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 16616 (VERONA PORTA NUOVA -> BOLZANO) (+2m)\n  - R
+ EG 16616 (VERONA PORTA NUOVA -> BOLZANO) (+2m)\nRitardo massimo rilevato: 
  2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura contin
  ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
   minima di sgombero stradale (120s)
@@ -57,60 +79,18 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16616--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T061442Z
-DTEND:20261221T062012Z
-SUMMARY:[TRANSITO VELOCE] REG 16616 (VERONA PORTA NUOVA -> BOLZANO) ore 07:
- 18
-DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 07:14:42 - 07:20:12\nTreni coinvolti nella chiusur
- a:\n  - REG 16616 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
- ransito stimato senza fermata (79% tratta ALA -> SERRAVALLE ALL'ADIGE\; pe
- dale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione MORI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-16616--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T062230Z
-DTEND:20261221T062700Z
-SUMMARY:[FERMATA] REG 16616 (VERONA PORTA NUOVA -> BOLZANO) ore 07:26
-DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 07:22:30 - 07:27:00\nTreni coinvolti nella chiusura:\n  - 
- REG 16616 (VERONA PORTA NUOVA -> BOLZANO)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
- a oraria regolare
-LOCATION:Passaggio a Livello / Stazione MORI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-16604--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T064929Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T064926Z
 DTEND:20261221T070100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:49 - 08:01 (primo: REG 16604)
 DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 07:49:29 - 08:01:00\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 07:49:26 - 08:01:00\nTreni coinvolti n
  ella chiusura:\n  - REG 16604 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\n
    - REG 16604 (VERONA PORTA NUOVA -> BOLZANO)\nRitardo massimo rilevato: 0
   min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (90s) inferiore alla soglia
+ a per 2 treni: intervallo utile tra i passaggi (93s) inferiore alla soglia
   minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
@@ -122,60 +102,60 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3462--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T072914Z
-DTEND:20261221T073444Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:29 - 08:34 (primo: REG 3462)
-DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 08:29:14 - 08:34:44\nTreni coinvolti n
- ella chiusura:\n  - REG 3462 (VERONA PORTA NUOVA -> BRENNERO) [Transito]\n
-   - REG 3462 (VERONA PORTA NUOVA -> BRENNERO) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
- ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T072929Z
+DTEND:20261221T073459Z
+SUMMARY:[TRANSITO VELOCE] REG 3462 (VERONA PORTA NUOVA -> BRENNERO) ore 08:
+ 33
+DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 08:29:29 - 08:34:59\nTreni coinvolti nella chiusur
+ a:\n  - REG 3462 (VERONA PORTA NUOVA -> BRENNERO) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (67% tratta ALA -> ROVERETO\; pedale annunci
+ o fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16638--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T082656Z
-DTEND:20261221T083226Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:26 - 09:32 (primo: REG 16638)
-DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 09:26:56 - 09:32:26\nTreni coinvolti n
- ella chiusura:\n  - REG 16638 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\n
-   - REG 16638 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
- ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T082708Z
+DTEND:20261221T083238Z
+SUMMARY:[TRANSITO VELOCE] REG 16638 (VERONA PORTA NUOVA -> BOLZANO) ore 09:
+ 31
+DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 09:27:08 - 09:32:38\nTreni coinvolti nella chiusur
+ a:\n  - REG 16638 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (67% tratta ALA -> ROVERETO\; pedale annunci
+ o fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3842--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T132914Z
-DTEND:20261221T133444Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T132929Z
+DTEND:20261221T133459Z
 SUMMARY:[TRANSITO VELOCE] REG 3842 (BOLOGNA CENTRALE -> BRENNERO) ore 14:33
 DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 14:29:14 - 14:34:44\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 14:29:29 - 14:34:59\nTreni coinvolti nella chiusur
  a:\n  - REG 3842 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (65% tratta ALA -> ROVERETO\; pedale annuncio 
+ nsito stimato senza fermata (67% tratta ALA -> ROVERETO\; pedale annuncio 
  fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
@@ -186,63 +166,66 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3843--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
+UID:train-3844--20261220-S02046@pl-tracker.local
+DTSTAMP:20261221T155833Z
 SEQUENCE:0
-DTSTART:20261221T142021Z
-DTEND:20261221T142551Z
-SUMMARY:[TRANSITO VELOCE] REG 3843 (BRENNERO -> BOLOGNA CENTRALE) ore 15:24
+DTSTART:20261221T152948Z
+DTEND:20261221T153518Z
+SUMMARY:[TRANSITO VELOCE] REG 3844 (BOLOGNA CENTRALE -> BRENNERO) ore 16:34
+  (+1 min)
 DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 15:20:21 - 15:25:51\nTreni coinvolti nella chiusur
- a:\n  - REG 3843 (BRENNERO -> BOLOGNA CENTRALE) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (36% tratta ROVERETO -> ALA\; pedale annuncio 
- fisso Vmax)
+ hiusura sbarre stimata: 16:29:48 - 16:35:18\nTreni coinvolti nella chiusur
+ a:\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO) (+1m) [Transito]\nRitardo 
+ massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (67% tratta ALA -> ROVERETO\; pedale ann
+ uncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16708--20261220-S02046@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T155245Z
+DTEND:20261221T160400Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:52 - 17:04 (primo: REG 16708) (+3 
+ min)
+DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 4 TRENI\nChiusura sbarre stimata: 16:52:45 - 17:04:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 16708 (VERONA PORTA NUOVA -> BOLZANO) (+3m) [Trans
+ ito]\n  - REG 16708 (VERONA PORTA NUOVA -> BOLZANO) (+3m) [Transito]\n  - 
+ REG 16708 (VERONA PORTA NUOVA -> BOLZANO) (+3m)\n  - REG 16708 (VERONA POR
+ TA NUOVA -> BOLZANO) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MORI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16712--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T164929Z
-DTEND:20261221T170100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:49 - 18:01 (primo: REG 16712)
-DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 17:49:29 - 18:01:00\nTreni coinvolti n
- ella chiusura:\n  - REG 16712 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\n
-   - REG 16712 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\n  - REG 16712 (V
- ERONA PORTA NUOVA -> BOLZANO)\n  - REG 16712 (VERONA PORTA NUOVA -> BOLZAN
- O)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 4 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MORI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3846--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
+DTSTAMP:20261221T155833Z
 SEQUENCE:1
-DTSTART:20261221T172914Z
-DTEND:20261221T173444Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:29 - 18:34 (primo: REG 3846)
+DTSTART:20261221T164926Z
+DTEND:20261221T170100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:49 - 18:01 (primo: REG 16712)
 DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 18:29:14 - 18:34:44\nTreni coinvolti n
- ella chiusura:\n  - REG 3846 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\n  
- - REG 3846 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 17:49:26 - 18:01:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 16712 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\n
+   - REG 16712 (VERONA PORTA NUOVA -> BOLZANO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (93s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -252,17 +235,17 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3847--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T182321Z
-DTEND:20261221T182851Z
-SUMMARY:[TRANSITO VELOCE] REG 3847 (BRENNERO -> BOLOGNA CENTRALE) ore 19:27
+UID:train-3846--20261220-S02046@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T172929Z
+DTEND:20261221T173459Z
+SUMMARY:[TRANSITO VELOCE] REG 3846 (BOLOGNA CENTRALE -> BRENNERO) ore 18:33
 DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 19:23:21 - 19:28:51\nTreni coinvolti nella chiusur
- a:\n  - REG 3847 (BRENNERO -> BOLOGNA CENTRALE) [Transito]\nRitardo massim
+ hiusura sbarre stimata: 18:29:29 - 18:34:59\nTreni coinvolti nella chiusur
+ a:\n  - REG 3846 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (36% tratta ROVERETO -> ALA\; pedale annuncio 
+ nsito stimato senza fermata (67% tratta ALA -> ROVERETO\; pedale annuncio 
  fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
@@ -274,39 +257,38 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16690--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T204929Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T204926Z
 DTEND:20261221T210100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:49 - 22:01 (primo: REG 16690)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:49 - 22:01 (primo: REG 16690)
 DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: CHIUSURA CONTINUA 
- - 4 TRENI\nChiusura sbarre stimata: 21:49:29 - 22:01:00\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 21:49:26 - 22:01:00\nTreni coinvolti n
  ella chiusura:\n  - REG 16690 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\n
-   - REG 16690 (VERONA PORTA NUOVA -> BOLZANO) [Transito]\n  - REG 16690 (V
- ERONA PORTA NUOVA -> BOLZANO)\n  - REG 16690 (VERONA PORTA NUOVA -> BOLZAN
- O)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 4 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+   - REG 16690 (VERONA PORTA NUOVA -> BOLZANO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (93s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3760--20261220-S02046@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T213614Z
-DTEND:20261221T214144Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T213629Z
+DTEND:20261221T214159Z
 SUMMARY:[TRANSITO VELOCE] REG 3760 (BOLOGNA CENTRALE -> BOLZANO) ore 22:40
 DESCRIPTION:Stazione/PL: MORI (S02046)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 22:36:14 - 22:41:44\nTreni coinvolti nella chiusur
+ hiusura sbarre stimata: 22:36:29 - 22:41:59\nTreni coinvolti nella chiusur
  a:\n  - REG 3760 (BOLOGNA CENTRALE -> BOLZANO) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (65% tratta ALA -> ROVERETO\; pedale annuncio f
+ sito stimato senza fermata (67% tratta ALA -> ROVERETO\; pedale annuncio f
  isso Vmax)
 LOCATION:Passaggio a Livello / Stazione MORI
 STATUS:CONFIRMED

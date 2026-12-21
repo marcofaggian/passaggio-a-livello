@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:3b487cf48a7c4137896c4e4ba408a897eeeb6f657e73de3f1aacd2b5e6fd
- ae9c
+X-CONTENT-HASH:83fdb90f400b167b2a0d7de7e550d680890de17d1bebdc052b7669b7e752
+ 3792
 BEGIN:VEVENT
 UID:train-606--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T045115Z
 DTEND:20261221T045600Z
 SUMMARY:[FERMATA] IC 606 (BARI CENTRALE -> MILANO CENTRALE) ore 05:55
@@ -33,29 +33,31 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19828--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T050550Z
-DTEND:20261221T051120Z
-SUMMARY:[TRANSITO VELOCE] REG 19828 (TARANTO -> BARI CENTRALE) ore 06:10
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 06:05:50 - 06:11:20\nTreni coinvolti nell
- a chiusura:\n  - REG 19828 (TARANTO -> BARI CENTRALE) [Transito]\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (51% tratta GIOIA DEL COLLE -> ACQUAVIVA
-  DELLE FONTI\; pedale annuncio fisso Vmax)
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T050750Z
+DTEND:20261221T051320Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:07 - 06:13 (primo: REG 19828) (+1 
+ min)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:07:50 - 06:13:20\nTreni co
+ involti nella chiusura:\n  - REG 19828 (TARANTO -> BARI CENTRALE) (+1m) [T
+ ransito]\n  - REG 19828 (TARANTO -> BARI CENTRALE) (+1m) [Transito]\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19827--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T052130Z
 DTEND:20261221T052600Z
 SUMMARY:[FERMATA] REG 19827 (BARI CENTRALE -> TARANTO) ore 06:25
@@ -74,69 +76,72 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23506--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T053936Z
-DTEND:20261221T055100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:39 - 06:51 (primo: REG 23506)
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T054114Z
+DTEND:20261221T055200Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:41 - 06:52 (primo: REG 23506) (+1 
+ min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:39:36 - 06:51:00\nTreni co
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:41:14 - 06:52:00\nTreni co
  involti nella chiusura:\n  - REG 23506 (FASANO -> BARLETTA) [Transito]\n  
- - REG 19828 (TARANTO -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (83s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+ - REG 23506 (FASANO -> BARLETTA) [Transito]\n  - REG 19828 (TARANTO -> BAR
+ I CENTRALE) (+1m)\n  - REG 19828 (TARANTO -> BARI CENTRALE) (+1m)\nRitardo
+  massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4381--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T055530Z
-DTEND:20261221T060249Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 06:55 - 07:02 (primo: REG 4381) (+27 
+DTEND:20261221T060600Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 06:55 - 07:06 (primo: REG 4381) (+27 
  min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 5 TRENI\nChiusura sbarre stimata: 06:55:30 - 07:02:49\nTreni co
+ CONTINUA - 6 TRENI\nChiusura sbarre stimata: 06:55:30 - 07:06:00\nTreni co
  involti nella chiusura:\n  - REG 4381 (BARI CENTRALE -> LECCE) (+27m)\n  -
-  REG 4381 (BARI CENTRALE -> LECCE) (+27m)\n  - REG 23511 (BARLETTA -> FASA
- NO) [Transito]\n  - REG 19830 (TARANTO -> BARI CENTRALE) (+2m) [Transito]\
- n  - REG 19830 (TARANTO -> BARI CENTRALE) (+2m) [Transito]\nRitardo massim
- o rilevato: 27 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 5 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+  REG 23511 (BARLETTA -> FASANO) [Transito]\n  - REG 19830 (TARANTO -> BARI
+  CENTRALE) [Transito]\n  - REG 19830 (TARANTO -> BARI CENTRALE) [Transito]
+ \n  - REG 19939 (BARI CENTRALE -> BITRITTO) (+1m)\n  - REG 19939 (BARI CEN
+ TRALE -> BITRITTO) (+1m)\nRitardo massimo rilevato: 27 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:27
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23566--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T060930Z
-DTEND:20261221T062100Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 07:09 - 07:21 (primo: REG 23566) (+29
+DTEND:20261221T062030Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 07:09 - 07:20 (primo: REG 23566) (+29
   min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 6 TRENI\nChiusura sbarre stimata: 07:09:30 - 07:21:00\nTreni co
+ CONTINUA - 6 TRENI\nChiusura sbarre stimata: 07:09:30 - 07:20:30\nTreni co
  involti nella chiusura:\n  - REG 23566 (BARI CENTRALE -> BARLETTA) (+3m)\n
-   - REG 23566 (BARI CENTRALE -> BARLETTA) (+3m)\n  - REG 23510 (FASANO -> 
- BARLETTA) [Transito]\n  - REG 4307 (FOGGIA -> BARI CENTRALE) (+29m) [Trans
- ito]\n  - REG 4307 (FOGGIA -> BARI CENTRALE) (+29m) [Transito]\n  - REG 23
- 506 (FASANO -> BARLETTA)\nRitardo massimo rilevato: 29 min\nAffidabilità 
- stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
+   - REG 23510 (FASANO -> BARLETTA) [Transito]\n  - REG 23510 (FASANO -> BA
+ RLETTA) [Transito]\n  - REG 4307 (FOGGIA -> BARI CENTRALE) (+29m) [Transit
+ o]\n  - REG 23506 (FASANO -> BARLETTA) (+5m) [Arrivo]\n  - REG 23506 (FASA
+ NO -> BARLETTA) (+5m) [Arrivo]\nRitardo massimo rilevato: 29 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -147,441 +152,440 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-558--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T062415Z
-DTEND:20261221T063320Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 07:24 - 07:33 (primo: IC 558)
+DTEND:20261221T063321Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:24 - 07:33 (primo: IC 558)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 6 TRENI\nChiusura sbarre stimata: 07:24:15 - 07:33:20\nTreni co
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:24:15 - 07:33:21\nTreni co
  involti nella chiusura:\n  - IC 558 (BARI CENTRALE -> VILLA S.GIOVANNI)\n 
-  - IC 558 (BARI CENTRALE -> VILLA S.GIOVANNI)\n  - REG 23513 (BARLETTA -> 
- BARI CENTRALE) [Transito]\n  - REG 23513 (BARLETTA -> BARI CENTRALE) [Tran
- sito]\n  - REG 23602 (GIOIA DEL COLLE -> BARI CENTRALE) [Transito]\n  - RE
- G 23602 (GIOIA DEL COLLE -> BARI CENTRALE) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+  - REG 23513 (BARLETTA -> BARI CENTRALE) [Transito]\n  - REG 23602 (GIOIA 
+ DEL COLLE -> BARI CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-716--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
+UID:train-19830--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
 SEQUENCE:0
-DTSTART:20261221T063615Z
-DTEND:20261221T064900Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 07:36 - 07:49 (primo: IC 716) (+2 mi
- n)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 10 TRENI\nChiusura sbarre stimata: 07:36:15 - 07:49:00\nTreni c
- oinvolti nella chiusura:\n  - IC 716 (BARI CENTRALE -> NAPOLI CENTRALE)\n 
-  - IC 716 (BARI CENTRALE -> NAPOLI CENTRALE)\n  - REG 19830 (TARANTO -> BA
- RI CENTRALE) (+2m)\n  - REG 19830 (TARANTO -> BARI CENTRALE) (+2m)\n  - RE
- G 23603 (BARI CENTRALE -> GIOIA DEL COLLE)\n  - REG 23603 (BARI CENTRALE -
- > GIOIA DEL COLLE)\n  - REG 4319 (FOGGIA -> BARI CENTRALE) (+1m) [Transito
- ]\n  - REG 4319 (FOGGIA -> BARI CENTRALE) (+1m) [Transito]\n  - REG 23510 
- (FASANO -> BARLETTA)\n  - REG 23511 (BARLETTA -> FASANO)\nRitardo massimo 
- rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
- ura continua per 10 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4307--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T065230Z
+DTSTART:20261221T063630Z
 DTEND:20261221T071900Z
-SUMMARY:[CHIUSURA CONTINUA - 13 TRENI] 07:52 - 08:19 (primo: REG 4307) (+29
-  min)
+SUMMARY:[CHIUSURA CONTINUA - 22 TRENI] 07:36 - 08:19 (primo: REG 19830) (+2
+ 9 min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 13 TRENI\nChiusura sbarre stimata: 07:52:30 - 08:19:00\nTreni c
- oinvolti nella chiusura:\n  - REG 4307 (FOGGIA -> BARI CENTRALE) (+29m)\n 
-  - REG 4307 (FOGGIA -> BARI CENTRALE) (+29m)\n  - REG 23515 (BARLETTA -> B
- ARI CENTRALE) [Transito]\n  - REG 23515 (BARLETTA -> BARI CENTRALE) [Trans
- ito]\n  - REG 4387 (BARI CENTRALE -> LECCE)\n  - REG 4387 (BARI CENTRALE -
- > LECCE)\n  - IC 608 (LECCE -> MILANO CENTRALE)\n  - REG 4392 (LECCE -> BA
- RI CENTRALE)\n  - REG 19829 (BARI CENTRALE -> TARANTO)\n  - REG 23602 (GIO
- IA DEL COLLE -> BARI CENTRALE)\n  - REG 23602 (GIOIA DEL COLLE -> BARI CEN
- TRALE)\n  - REG 23513 (BARLETTA -> BARI CENTRALE)\n  - REG 23513 (BARLETTA
-  -> BARI CENTRALE)\nRitardo massimo rilevato: 29 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Chiusura continua per 13 treni: intervallo
-  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
- le (120s)
+ CONTINUA - 22 TRENI\nChiusura sbarre stimata: 07:36:30 - 08:19:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 19830 (TARANTO -> BARI CENTRALE)\n  - RE
+ G 19830 (TARANTO -> BARI CENTRALE)\n  - IC 716 (BARI CENTRALE -> NAPOLI CE
+ NTRALE)\n  - REG 23603 (BARI CENTRALE -> GIOIA DEL COLLE)\n  - REG 4319 (F
+ OGGIA -> BARI CENTRALE) (+1m) [Transito]\n  - REG 23510 (FASANO -> BARLETT
+ A) (+3m) [Arrivo]\n  - REG 23510 (FASANO -> BARLETTA) (+3m) [Arrivo]\n  - 
+ REG 23511 (BARLETTA -> FASANO)\n  - REG 23506 (FASANO -> BARLETTA) (+5m) [
+ Partenza]\n  - REG 23506 (FASANO -> BARLETTA) (+5m) [Partenza]\n  - REG 23
+ 510 (FASANO -> BARLETTA) (+3m) [Partenza]\n  - REG 23510 (FASANO -> BARLET
+ TA) (+3m) [Partenza]\n  - REG 4307 (FOGGIA -> BARI CENTRALE) (+29m)\n  - R
+ EG 23515 (BARLETTA -> BARI CENTRALE) [Transito]\n  - IC 608 (LECCE -> MILA
+ NO CENTRALE)\n  - REG 4392 (LECCE -> BARI CENTRALE)\n  - REG 19829 (BARI C
+ ENTRALE -> TARANTO) (+3m)\n  - REG 19829 (BARI CENTRALE -> TARANTO) (+3m)\
+ n  - REG 23602 (GIOIA DEL COLLE -> BARI CENTRALE)\n  - REG 4387 (BARI CENT
+ RALE -> LECCE) (+15m)\n  - REG 4387 (BARI CENTRALE -> LECCE) (+15m)\n  - R
+ EG 23513 (BARLETTA -> BARI CENTRALE)\nRitardo massimo rilevato: 29 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 22
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 13 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 22 TRENI,FERROVIA
 X-PL-DELAY-MIN:29
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4319--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T072230Z
-DTEND:20261221T073320Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 08:22 - 08:33 (primo: REG 4319) (+1 m
+DTEND:20261221T073330Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 08:22 - 08:33 (primo: REG 4319) (+2 m
  in)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 8 TRENI\nChiusura sbarre stimata: 08:22:30 - 08:33:20\nTreni co
+ CONTINUA - 6 TRENI\nChiusura sbarre stimata: 08:22:30 - 08:33:30\nTreni co
  involti nella chiusura:\n  - REG 4319 (FOGGIA -> BARI CENTRALE) (+1m)\n  -
-  REG 4319 (FOGGIA -> BARI CENTRALE) (+1m)\n  - TRENO 8816 (LECCE -> VENEZI
- A S.LUCIA) (+1m)\n  - TRENO 8816 (LECCE -> VENEZIA S.LUCIA) (+1m)\n  - REG
-  23512 (FASANO -> BARLETTA) [Transito]\n  - REG 23512 (FASANO -> BARLETTA)
-  [Transito]\n  - REG 23604 (GIOIA DEL COLLE -> BARI CENTRALE) [Transito]\n
-   - REG 23604 (GIOIA DEL COLLE -> BARI CENTRALE) [Transito]\nRitardo massi
- mo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 8 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+  TRENO 8816 (LECCE -> VENEZIA S.LUCIA) (+1m)\n  - REG 23512 (FASANO -> BAR
+ LETTA) [Transito]\n  - REG 23604 (GIOIA DEL COLLE -> BARI CENTRALE) [Trans
+ ito]\n  - TRENO 8306 (LECCE -> ROMA TERMINI) (+2m) [Arrivo]\n  - TRENO 830
+ 6 (LECCE -> ROMA TERMINI) (+2m) [Arrivo]\nRitardo massimo rilevato: 2 min\
+ nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
+  6 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4450--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T074230Z
+UID:train-8306--20261220-S11119@pl-tracker.local-dep
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T073630Z
 DTEND:20261221T074900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:42 - 08:49 (primo: REG 4450) (+1 m
- in)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:36 - 08:49 (primo: TRENO 8306) (+2
+  min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:42:30 - 08:49:00\nTreni co
- involti nella chiusura:\n  - REG 4450 (LECCE -> BARI CENTRALE) (+1m)\n  - 
- REG 4450 (LECCE -> BARI CENTRALE) (+1m)\n  - REG 23515 (BARLETTA -> BARI C
- ENTRALE)\n  - REG 23515 (BARLETTA -> BARI CENTRALE)\nRitardo massimo rilev
- ato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
- ontinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:36:30 - 08:49:00\nTreni co
+ involti nella chiusura:\n  - TRENO 8306 (LECCE -> ROMA TERMINI) (+2m) [Par
+ tenza]\n  - TRENO 8306 (LECCE -> ROMA TERMINI) (+2m) [Partenza]\n  - REG 4
+ 450 (LECCE -> BARI CENTRALE) (+1m)\n  - REG 23515 (BARLETTA -> BARI CENTRA
+ LE)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 90%\nNota norma
+ tiva/euristica: Chiusura continua per 4 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23512--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T075630Z
 DTEND:20261221T080100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:56 - 09:01 (primo: REG 23512)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:56:30 - 09:01:00\nTreni co
- involti nella chiusura:\n  - REG 23512 (FASANO -> BARLETTA)\n  - REG 23512
-  (FASANO -> BARLETTA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-23604--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T081130Z
-DTEND:20261221T081600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:11 - 09:16 (primo: REG 23604)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:11:30 - 09:16:00\nTreni co
- involti nella chiusura:\n  - REG 23604 (GIOIA DEL COLLE -> BARI CENTRALE)\
- n  - REG 23604 (GIOIA DEL COLLE -> BARI CENTRALE)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-612--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T082356Z
-DTEND:20261221T082826Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:23 - 09:28 (primo: IC 612)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:23:56 - 09:28:26\nTreni co
- involti nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\
- n  - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-610--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T084815Z
-DTEND:20261221T085300Z
-SUMMARY:[FERMATA] IC 610 (LECCE -> BOLZANO) ore 09:52
+SUMMARY:[FERMATA] REG 23512 (FASANO -> BARLETTA) ore 09:00
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
- Chiusura sbarre stimata: 09:48:15 - 09:53:00\nTreni coinvolti nella chiusu
- ra:\n  - IC 610 (LECCE -> BOLZANO)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Previsione da traccia orari
- a regolare
+ Chiusura sbarre stimata: 08:56:30 - 09:01:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 23512 (FASANO -> BARLETTA)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23604--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T081130Z
+DTEND:20261221T081600Z
+SUMMARY:[FERMATA] REG 23604 (GIOIA DEL COLLE -> BARI CENTRALE) ore 09:15
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 09:11:30 - 09:16:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 23604 (GIOIA DEL COLLE -> BARI CENTRALE)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-612--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T082326Z
+DTEND:20261221T082756Z
+SUMMARY:[TRANSITO VELOCE] IC 612 (LECCE -> MILANO CENTRALE) ore 09:26
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 09:23:26 - 09:27:56\nTreni coinvolti nell
+ a chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (39% tratta BRINDISI -> FRANCAVILLA FONTANA
+ \; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-610--20261220-S11119@pl-tracker.local-arr
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T085245Z
+DTEND:20261221T085730Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:52 - 09:57 (primo: IC 610) (+8 min
+ )
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:52:45 - 09:57:30\nTreni co
+ involti nella chiusura:\n  - IC 610 (LECCE -> BOLZANO) (+8m) [Arrivo]\n  -
+  IC 610 (LECCE -> BOLZANO) (+8m) [Arrivo]\nRitardo massimo rilevato: 8 min
+ \nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-610--20261220-S11119@pl-tracker.local-dep
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T085945Z
+DTEND:20261221T090430Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:59 - 10:04 (primo: IC 610) (+8 min
+ )
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:59:45 - 10:04:30\nTreni co
+ involti nella chiusura:\n  - IC 610 (LECCE -> BOLZANO) (+8m) [Partenza]\n 
+  - IC 610 (LECCE -> BOLZANO) (+8m) [Partenza]\nRitardo massimo rilevato: 8
+  min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8382--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T091530Z
 DTEND:20261221T092100Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:15 - 10:21 (primo: TRENO 8382)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:15 - 10:21 (primo: TRENO 8382)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 10:15:30 - 10:21:00\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:15:30 - 10:21:00\nTreni co
  involti nella chiusura:\n  - TRENO 8382 (NAPOLI CENTRALE -> LECCE)\n  - TR
- ENO 8820 (TARANTO -> MILANO CENTRALE)\n  - TRENO 8820 (TARANTO -> MILANO C
- ENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota 
- normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ENO 8820 (TARANTO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4318--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T093130Z
 DTEND:20261221T093600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:31 - 10:36 (primo: REG 4318)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:31:30 - 10:36:00\nTreni co
- involti nella chiusura:\n  - REG 4318 (BARI CENTRALE -> FOGGIA)\n  - REG 4
- 318 (BARI CENTRALE -> FOGGIA)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+SUMMARY:[FERMATA] REG 4318 (BARI CENTRALE -> FOGGIA) ore 10:35
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 10:31:30 - 10:36:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 4318 (BARI CENTRALE -> FOGGIA)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23520--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T095114Z
+DTEND:20261221T100328Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:51 - 11:03 (primo: REG 23520) (+7 
+ min)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:51:14 - 11:03:28\nTreni co
+ involti nella chiusura:\n  - REG 23520 (FASANO -> BARLETTA) [Transito]\n  
+ - REG 23520 (FASANO -> BARLETTA) [Transito]\n  - REG 23525 (BARLETTA -> FA
+ SANO) (+7m) [Transito]\n  - REG 23525 (BARLETTA -> FASANO) (+7m) [Transito
+ ]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 4 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19833--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T100630Z
 DTEND:20261221T101100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:06 - 11:11 (primo: REG 19833)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:06:30 - 11:11:00\nTreni co
- involti nella chiusura:\n  - REG 19833 (BARI CENTRALE -> TARANTO)\n  - REG
-  19833 (BARI CENTRALE -> TARANTO)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+SUMMARY:[FERMATA] REG 19833 (BARI CENTRALE -> TARANTO) ore 11:10
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 11:06:30 - 11:11:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 19833 (BARI CENTRALE -> TARANTO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23522--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T101811Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T101809Z
 DTEND:20261221T103100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:18 - 11:31 (primo: REG 23522)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:18 - 11:31 (primo: REG 23522)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:18:11 - 11:31:00\nTreni co
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:18:09 - 11:31:00\nTreni co
  involti nella chiusura:\n  - REG 23522 (FASANO -> BARLETTA) [Transito]\n  
- - REG 23522 (FASANO -> BARLETTA) [Transito]\n  - TRENO 8824 (LECCE -> MILA
- NO CENTRALE)\n  - REG 23527 (BARI CENTRALE -> FASANO)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ - TRENO 8824 (LECCE -> MILANO CENTRALE)\n  - REG 23527 (BARI CENTRALE -> F
+ ASANO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-612--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
+UID:train-23520--20261220-S11119@pl-tracker.local-arr
+DTSTAMP:20261221T155833Z
 SEQUENCE:0
-DTSTART:20261221T103615Z
-DTEND:20261221T104304Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:36 - 11:43 (primo: IC 612)
+DTSTART:20261221T103300Z
+DTEND:20261221T105030Z
+SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 11:33 - 11:50 (primo: REG 23520) (+3
+  min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:36:15 - 11:43:04\nTreni co
- involti nella chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE)\n  - IC 612
-  (LECCE -> MILANO CENTRALE)\n  - REG 4398 (LECCE -> BARI CENTRALE) [Transi
- to]\n  - REG 4398 (LECCE -> BARI CENTRALE) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ CONTINUA - 11 TRENI\nChiusura sbarre stimata: 11:33:00 - 11:50:30\nTreni c
+ oinvolti nella chiusura:\n  - REG 23520 (FASANO -> BARLETTA) (+3m) [Arrivo
+ ]\n  - REG 23520 (FASANO -> BARLETTA) (+3m) [Arrivo]\n  - IC 612 (LECCE ->
+  MILANO CENTRALE)\n  - REG 23520 (FASANO -> BARLETTA) (+3m) [Partenza]\n  
+ - REG 23520 (FASANO -> BARLETTA) (+3m) [Partenza]\n  - REG 4398 (LECCE -> 
+ BARI CENTRALE) (+2m) [Transito]\n  - REG 4398 (LECCE -> BARI CENTRALE) (+2
+ m) [Transito]\n  - REG 23525 (BARLETTA -> FASANO) [Arrivo]\n  - REG 23525 
+ (BARLETTA -> FASANO) [Arrivo]\n  - REG 23525 (BARLETTA -> FASANO) [Partenz
+ a]\n  - REG 23525 (BARLETTA -> FASANO) [Partenza]\nRitardo massimo rilevat
+ o: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
+ tinua per 11 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4398--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T105430Z
-DTEND:20261221T105900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:54 - 11:59 (primo: REG 4398)
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T105630Z
+DTEND:20261221T110100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:56 - 12:01 (primo: REG 4398) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:54:30 - 11:59:00\nTreni co
- involti nella chiusura:\n  - REG 4398 (LECCE -> BARI CENTRALE)\n  - REG 43
- 98 (LECCE -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:56:30 - 12:01:00\nTreni co
+ involti nella chiusura:\n  - REG 4398 (LECCE -> BARI CENTRALE) (+2m)\n  - 
+ REG 4398 (LECCE -> BARI CENTRALE) (+2m)\nRitardo massimo rilevato: 2 min\n
+ Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23522--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T110430Z
-DTEND:20261221T111120Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:04 - 12:11 (primo: REG 23522)
+DTEND:20261221T111121Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:04 - 12:11 (primo: REG 23522)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:04:30 - 12:11:20\nTreni co
- involti nella chiusura:\n  - REG 23522 (FASANO -> BARLETTA)\n  - REG 23522
-  (FASANO -> BARLETTA)\n  - REG 19838 (TARANTO -> BARI CENTRALE) [Transito]
- \n  - REG 19838 (TARANTO -> BARI CENTRALE) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:04:30 - 12:11:21\nTreni co
+ involti nella chiusura:\n  - REG 23522 (FASANO -> BARLETTA)\n  - REG 19838
+  (TARANTO -> BARI CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8303--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T113630Z
-DTEND:20261221T114304Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:36 - 12:43 (primo: TRENO 8303)
+DTEND:20261221T114322Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:36 - 12:43 (primo: TRENO 8303)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:36:30 - 12:43:04\nTreni co
- involti nella chiusura:\n  - TRENO 8303 (ROMA TERMINI -> LECCE)\n  - TRENO
-  8303 (ROMA TERMINI -> LECCE)\n  - REG 4404 (LECCE -> BARI CENTRALE) [Tran
- sito]\n  - REG 4404 (LECCE -> BARI CENTRALE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:36:30 - 12:43:22\nTreni co
+ involti nella chiusura:\n  - TRENO 8303 (ROMA TERMINI -> LECCE)\n  - REG 4
+ 404 (LECCE -> BARI CENTRALE) [Transito]\n  - REG 4404 (LECCE -> BARI CENTR
+ ALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 3 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19838--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T114630Z
-DTEND:20261221T115100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:46 - 12:51 (primo: REG 19838)
+DTEND:20261221T120032Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:46 - 13:00 (primo: REG 19838)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:46:30 - 12:51:00\nTreni co
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:46:30 - 13:00:32\nTreni co
  involti nella chiusura:\n  - REG 19838 (TARANTO -> BARI CENTRALE)\n  - REG
-  19838 (TARANTO -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4404--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T115430Z
-DTEND:20261221T120035Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:54 - 13:00 (primo: REG 4404)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:54:30 - 13:00:35\nTreni co
- involti nella chiusura:\n  - REG 4404 (LECCE -> BARI CENTRALE)\n  - REG 44
- 04 (LECCE -> BARI CENTRALE)\n  - IC 614 (LECCE -> MILANO CENTRALE) [Transi
- to]\n  - IC 614 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+  4404 (LECCE -> BARI CENTRALE)\n  - REG 4404 (LECCE -> BARI CENTRALE)\n  -
+  IC 614 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -592,124 +596,167 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9808--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T122230Z
 DTEND:20261221T122700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:22 - 13:27 (primo: TRENO 9808)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:22:30 - 13:27:00\nTreni co
- involti nella chiusura:\n  - TRENO 9808 (LECCE -> TORINO PORTA NUOVA)\n  -
-  TRENO 9808 (LECCE -> TORINO PORTA NUOVA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 9808 (LECCE -> TORINO PORTA NUOVA) ore 13:26
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 13:22:30 - 13:27:00\nTreni coinvolti nella chiusu
+ ra:\n  - TRENO 9808 (LECCE -> TORINO PORTA NUOVA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-614--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T124015Z
 DTEND:20261221T124500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:40 - 13:45 (primo: IC 614)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:40:15 - 13:45:00\nTreni co
- involti nella chiusura:\n  - IC 614 (LECCE -> MILANO CENTRALE)\n  - IC 614
-  (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] IC 614 (LECCE -> MILANO CENTRALE) ore 13:44
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 13:40:15 - 13:45:00\nTreni coinvolti nella chiusu
+ ra:\n  - IC 614 (LECCE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-603--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T132003Z
-DTEND:20261221T133218Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:20 - 14:32 (primo: IC 603)
+UID:train-9560--20261220-S11119@pl-tracker.local-arr
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T125730Z
+DTEND:20261221T130200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:57 - 14:02 (primo: TRENO 9560) (+2
+  min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 14:20:03 - 14:32:18\nTreni co
- involti nella chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) [Transito]\
- n  - TRENO 8828 (LECCE -> VENEZIA S.LUCIA)\n  - TRENO 8801 (VENEZIA S.LUCI
- A -> LECCE)\n  - REG 23541 (BARLETTA -> FASANO) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:57:30 - 14:02:00\nTreni co
+ involti nella chiusura:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) (+2m) [
+ Arrivo]\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) (+2m) [Arrivo]\nRitardo
+  massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9560--20261220-S11119@pl-tracker.local-dep
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T130830Z
+DTEND:20261221T131300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:08 - 14:13 (primo: TRENO 9560) (+2
+  min)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:08:30 - 14:13:00\nTreni co
+ involti nella chiusura:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) (+2m) [
+ Partenza]\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) (+2m) [Partenza]\nRit
+ ardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-603--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T132020Z
+DTEND:20261221T133730Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 14:20 - 14:37 (primo: IC 603) (+3 min
+ )
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 7 TRENI\nChiusura sbarre stimata: 14:20:20 - 14:37:30\nTreni co
+ involti nella chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) [Transito]\
+ n  - TRENO 8828 (LECCE -> VENEZIA S.LUCIA)\n  - REG 23541 (BARLETTA -> FAS
+ ANO) [Transito]\n  - TRENO 8801 (VENEZIA S.LUCIA -> LECCE) (+3m) [Arrivo]\
+ n  - TRENO 8801 (VENEZIA S.LUCIA -> LECCE) (+3m) [Arrivo]\n  - TRENO 8801 
+ (VENEZIA S.LUCIA -> LECCE) (+3m) [Partenza]\n  - TRENO 8801 (VENEZIA S.LUC
+ IA -> LECCE) (+3m) [Partenza]\nRitardo massimo rilevato: 3 min\nAffidabili
+ tà stima: 78%\nNota normativa/euristica: Chiusura continua per 7 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23609--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T134130Z
 DTEND:20261221T134600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:41 - 14:46 (primo: REG 23609)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:41:30 - 14:46:00\nTreni co
- involti nella chiusura:\n  - REG 23609 (BARI CENTRALE -> GIOIA DEL COLLE)\
- n  - REG 23609 (BARI CENTRALE -> GIOIA DEL COLLE)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 23609 (BARI CENTRALE -> GIOIA DEL COLLE) ore 14:45
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 14:41:30 - 14:46:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 23609 (BARI CENTRALE -> GIOIA DEL COLLE)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23536--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T134811Z
-DTEND:20261221T135341Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:48 - 14:53 (primo: REG 23536)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:48:11 - 14:53:41\nTreni co
- involti nella chiusura:\n  - REG 23536 (FASANO -> BARLETTA) [Transito]\n  
- - REG 23536 (FASANO -> BARLETTA) [Transito]\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T134809Z
+DTEND:20261221T135339Z
+SUMMARY:[TRANSITO VELOCE] REG 23536 (FASANO -> BARLETTA) ore 14:52
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 14:48:09 - 14:53:39\nTreni coinvolti nell
+ a chiusura:\n  - REG 23536 (FASANO -> BARLETTA) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
+ nsito stimato senza fermata (57% tratta MONOPOLI -> POLIGNANO A MARE\; ped
+ ale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23543--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T135648Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T135703Z
 DTEND:20261221T140600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:56 - 15:06 (primo: REG 23543)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:57 - 15:06 (primo: REG 23543)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:56:48 - 15:06:00\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:57:03 - 15:06:00\nTreni co
  involti nella chiusura:\n  - REG 23543 (BARLETTA -> FASANO) [Transito]\n  
  - IC 603 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffi
  dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
@@ -725,8 +772,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23541--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T141430Z
 DTEND:20261221T141900Z
 SUMMARY:[FERMATA] REG 23541 (BARLETTA -> FASANO) ore 15:18
@@ -745,196 +792,113 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8803--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T142230Z
 DTEND:20261221T143900Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 15:22 - 15:39 (primo: TRENO 8803)
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 15:22 - 15:39 (primo: TRENO 8803) (+3
+  min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
  CONTINUA - 5 TRENI\nChiusura sbarre stimata: 15:22:30 - 15:39:00\nTreni co
  involti nella chiusura:\n  - TRENO 8803 (MILANO CENTRALE -> BARI CENTRALE)
- \n  - REG 23610 (GIOIA DEL COLLE -> BARI CENTRALE) [Transito]\n  - REG 236
- 10 (GIOIA DEL COLLE -> BARI CENTRALE) [Transito]\n  - REG 23536 (FASANO ->
-  BARLETTA)\n  - REG 23536 (FASANO -> BARLETTA)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ \n  - REG 23610 (GIOIA DEL COLLE -> BARI CENTRALE) [Transito]\n  - REG 235
+ 45 (BARLETTA -> FASANO) (+3m) [Transito]\n  - REG 23545 (BARLETTA -> FASAN
+ O) (+3m) [Transito]\n  - REG 23536 (FASANO -> BARLETTA)\nRitardo massimo r
+ ilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 5 treni: intervallo utile tra i passaggi (61s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4447--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T144130Z
 DTEND:20261221T144900Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:41 - 15:49 (primo: REG 4447)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:41 - 15:49 (primo: REG 4447)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:41:30 - 15:49:00\nTreni co
- involti nella chiusura:\n  - REG 4447 (BARI CENTRALE -> LECCE)\n  - REG 44
- 47 (BARI CENTRALE -> LECCE)\n  - REG 23543 (BARLETTA -> FASANO)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:41:30 - 15:49:00\nTreni co
+ involti nella chiusura:\n  - REG 4447 (BARI CENTRALE -> LECCE)\n  - REG 23
+ 543 (BARLETTA -> FASANO)\nRitardo massimo rilevato: 0 min\nAffidabilità s
+ tima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19957--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T150030Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T150130Z
 DTEND:20261221T150600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:00 - 16:06 (primo: REG 19957)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:01 - 16:06 (primo: REG 19957) (+1 
+ min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:00:30 - 16:06:00\nTreni co
- involti nella chiusura:\n  - REG 19957 (BARI CENTRALE -> BITRITTO)\n  - IC
-  704 (BARI CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-23610--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T151130Z
-DTEND:20261221T151600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:11 - 16:16 (primo: REG 23610)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:11:30 - 16:16:00\nTreni co
- involti nella chiusura:\n  - REG 23610 (GIOIA DEL COLLE -> BARI CENTRALE)\
- n  - REG 23610 (GIOIA DEL COLLE -> BARI CENTRALE)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-23542--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T151811Z
-DTEND:20261221T152341Z
-SUMMARY:[TRANSITO VELOCE] REG 23542 (FASANO -> BARLETTA) ore 16:22
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 16:18:11 - 16:23:41\nTreni coinvolti nell
- a chiusura:\n  - REG 23542 (FASANO -> BARLETTA) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (57% tratta MONOPOLI -> POLIGNANO A MARE\; ped
- ale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8830--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T152630Z
-DTEND:20261221T153300Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:26 - 16:33 (primo: TRENO 8830)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:26:30 - 16:33:00\nTreni co
- involti nella chiusura:\n  - TRENO 8830 (BARI CENTRALE -> MILANO CENTRALE)
- \n  - TRENO 8830 (BARI CENTRALE -> MILANO CENTRALE)\n  - REG 4421 (BARI CE
- NTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90
- %\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:01:30 - 16:06:00\nTreni co
+ involti nella chiusura:\n  - REG 19957 (BARI CENTRALE -> BITRITTO) (+1m)\n
+   - REG 19957 (BARI CENTRALE -> BITRITTO) (+1m)\n  - IC 704 (BARI CENTRALE
+  -> ROMA TERMINI)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
+ 0%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4422--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T153734Z
-DTEND:20261221T154600Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:37 - 16:46 (primo: REG 4422)
+UID:train-23545--20261220-S11119@pl-tracker.local-arr
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T151130Z
+DTEND:20261221T153300Z
+SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 16:11 - 16:33 (primo: REG 23545)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:37:34 - 16:46:00\nTreni co
- involti nella chiusura:\n  - REG 4422 (LECCE -> BARI CENTRALE) [Transito]\
- n  - REG 4422 (LECCE -> BARI CENTRALE) [Transito]\n  - REG 23613 (BARI CEN
- TRALE -> GIOIA DEL COLLE)\n  - REG 23613 (BARI CENTRALE -> GIOIA DEL COLLE
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 4 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ CONTINUA - 10 TRENI\nChiusura sbarre stimata: 16:11:30 - 16:33:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 23545 (BARLETTA -> FASANO) [Arrivo]\n  -
+  REG 23545 (BARLETTA -> FASANO) [Arrivo]\n  - REG 23610 (GIOIA DEL COLLE -
+ > BARI CENTRALE)\n  - REG 23545 (BARLETTA -> FASANO) [Partenza]\n  - REG 2
+ 3545 (BARLETTA -> FASANO) [Partenza]\n  - REG 23542 (FASANO -> BARLETTA) [
+ Transito]\n  - IC 605 (MILANO CENTRALE -> LECCE) [Transito]\n  - IC 605 (M
+ ILANO CENTRALE -> LECCE) [Transito]\n  - TRENO 8830 (BARI CENTRALE -> MILA
+ NO CENTRALE)\n  - REG 4421 (BARI CENTRALE -> LECCE)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 10 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4422--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T155430Z
-DTEND:20261221T161100Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 16:54 - 17:11 (primo: REG 4422)
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T153730Z
+DTEND:20261221T154600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:37 - 16:46 (primo: REG 4422)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 6 TRENI\nChiusura sbarre stimata: 16:54:30 - 17:11:00\nTreni co
- involti nella chiusura:\n  - REG 4422 (LECCE -> BARI CENTRALE)\n  - REG 44
- 22 (LECCE -> BARI CENTRALE)\n  - REG 19959 (BARI CENTRALE -> BITRITTO)\n  
- - REG 19959 (BARI CENTRALE -> BITRITTO)\n  - REG 23542 (FASANO -> BARLETTA
- )\n  - REG 19843 (BARI CENTRALE -> TARANTO)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
- per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4428--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T163734Z
-DTEND:20261221T164304Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:37 - 17:43 (primo: REG 4428)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:37:34 - 17:43:04\nTreni co
- involti nella chiusura:\n  - REG 4428 (LECCE -> BARI CENTRALE) [Transito]\
- n  - REG 4428 (LECCE -> BARI CENTRALE) [Transito]\nRitardo massimo rilevat
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:37:30 - 16:46:00\nTreni co
+ involti nella chiusura:\n  - REG 4422 (LECCE -> BARI CENTRALE) [Transito]\
+ n  - REG 23613 (BARI CENTRALE -> GIOIA DEL COLLE)\nRitardo massimo rilevat
  o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
  tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
  lia minima di sgombero stradale (120s)
@@ -947,19 +911,132 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4428--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
+UID:train-4422--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T155430Z
+DTEND:20261221T161552Z
+SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 16:54 - 17:15 (primo: REG 4422) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 9 TRENI\nChiusura sbarre stimata: 16:54:30 - 17:15:52\nTreni co
+ involti nella chiusura:\n  - REG 4422 (LECCE -> BARI CENTRALE)\n  - IC 605
+  (MILANO CENTRALE -> LECCE)\n  - IC 605 (MILANO CENTRALE -> LECCE)\n  - RE
+ G 19959 (BARI CENTRALE -> BITRITTO)\n  - REG 19959 (BARI CENTRALE -> BITRI
+ TTO)\n  - REG 23542 (FASANO -> BARLETTA)\n  - REG 19843 (BARI CENTRALE -> 
+ TARANTO)\n  - REG 4426 (LECCE -> BARI CENTRALE) (+3m) [Transito]\n  - REG 
+ 4426 (LECCE -> BARI CENTRALE) (+3m) [Transito]\nRitardo massimo rilevato: 
+ 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 9 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23568--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
 SEQUENCE:0
+DTSTART:20261221T161809Z
+DTEND:20261221T162339Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:18 - 17:23 (primo: REG 23568)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:18:09 - 17:23:39\nTreni co
+ involti nella chiusura:\n  - REG 23568 (FASANO -> BARLETTA) [Transito]\n  
+ - REG 23568 (FASANO -> BARLETTA) [Transito]\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4426--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T162730Z
+DTEND:20261221T163200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:27 - 17:32 (primo: REG 4426) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:27:30 - 17:32:00\nTreni co
+ involti nella chiusura:\n  - REG 4426 (LECCE -> BARI CENTRALE) (+3m)\n  - 
+ REG 4426 (LECCE -> BARI CENTRALE) (+3m)\nRitardo massimo rilevato: 3 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4428--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
+DTSTART:20261221T163730Z
+DTEND:20261221T164300Z
+SUMMARY:[TRANSITO VELOCE] REG 4428 (LECCE -> BARI CENTRALE) ore 17:41
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 17:37:30 - 17:43:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 4428 (LECCE -> BARI CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (75% tratta MONOPOLI -> BARI TORRE A MARE\;
+  pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4428--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T165430Z
 DTEND:20261221T165900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:54 - 17:59 (primo: REG 4428)
+SUMMARY:[FERMATA] REG 4428 (LECCE -> BARI CENTRALE) ore 17:58
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 17:54:30 - 17:59:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 4428 (LECCE -> BARI CENTRALE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23568--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T170430Z
+DTEND:20261221T170900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:04 - 18:09 (primo: REG 23568)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:54:30 - 17:59:00\nTreni co
- involti nella chiusura:\n  - REG 4428 (LECCE -> BARI CENTRALE)\n  - REG 44
- 28 (LECCE -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:04:30 - 18:09:00\nTreni co
+ involti nella chiusura:\n  - REG 23568 (FASANO -> BARLETTA)\n  - REG 23568
+  (FASANO -> BARLETTA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -970,102 +1047,120 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-607--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T171703Z
-DTEND:20261221T172800Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:17 - 18:28 (primo: IC 607)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 18:17:03 - 18:28:00\nTreni co
- involti nella chiusura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) [Tra
- nsito]\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) [Transito]\n  - TRENO
-  8807 (MILANO CENTRALE -> TARANTO)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tre
- ni: intervallo utile tra i passaggi (116s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T171720Z
+DTEND:20261221T172150Z
+SUMMARY:[TRANSITO VELOCE] IC 607 (MILANO PORTA GARIBALDI -> LECCE) ore 18:2
+ 0
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 18:17:20 - 18:21:50\nTreni coinvolti nell
+ a chiusura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (54% tratta BARLETTA -> TRANI\; peda
+ le annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-607--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T175415Z
-DTEND:20261221T175900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:54 - 18:59 (primo: IC 607)
+UID:train-8807--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T172530Z
+DTEND:20261221T173000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:25 - 18:30 (primo: TRENO 8807) (+2
+  min)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:54:15 - 18:59:00\nTreni co
- involti nella chiusura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE)\n  -
-  IC 607 (MILANO PORTA GARIBALDI -> LECCE)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:25:30 - 18:30:00\nTreni co
+ involti nella chiusura:\n  - TRENO 8807 (MILANO CENTRALE -> TARANTO) (+2m)
+ \n  - TRENO 8807 (MILANO CENTRALE -> TARANTO) (+2m)\nRitardo massimo rilev
+ ato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-607--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T175415Z
+DTEND:20261221T175900Z
+SUMMARY:[FERMATA] IC 607 (MILANO PORTA GARIBALDI -> LECCE) ore 18:58
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 18:54:15 - 18:59:00\nTreni coinvolti nella chiusu
+ ra:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8809--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
+DTSTAMP:20261221T155833Z
+SEQUENCE:1
 DTSTART:20261221T182530Z
-DTEND:20261221T183000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:25 - 19:30 (primo: TRENO 8809)
+DTEND:20261221T183200Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:25 - 19:32 (primo: TRENO 8809)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:25:30 - 19:30:00\nTreni co
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:25:30 - 19:32:00\nTreni co
  involti nella chiusura:\n  - TRENO 8809 (MILANO CENTRALE -> LECCE)\n  - TR
- ENO 8809 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ ENO 8380 (LECCE -> NAPOLI CENTRALE)\n  - TRENO 8380 (LECCE -> NAPOLI CENTR
+ ALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota norm
+ ativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23619--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T184130Z
 DTEND:20261221T184600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:41 - 19:46 (primo: REG 23619)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:41:30 - 19:46:00\nTreni co
- involti nella chiusura:\n  - REG 23619 (BARI CENTRALE -> GIOIA DEL COLLE)\
- n  - REG 23619 (BARI CENTRALE -> GIOIA DEL COLLE)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 23619 (BARI CENTRALE -> GIOIA DEL COLLE) ore 19:45
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 19:41:30 - 19:46:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 23619 (BARI CENTRALE -> GIOIA DEL COLLE)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23560--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T184811Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T184809Z
 DTEND:20261221T185700Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:48 - 19:57 (primo: REG 23560)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:48:11 - 19:57:00\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:48:09 - 19:57:00\nTreni co
  involti nella chiusura:\n  - REG 23560 (FASANO -> BARLETTA) [Transito]\n  
  - IC 562 (VILLA S.GIOVANNI -> BARI CENTRALE)\nRitardo massimo rilevato: 0 
  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
@@ -1081,8 +1176,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8317--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T191630Z
 DTEND:20261221T193600Z
 SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 20:16 - 20:36 (primo: TRENO 8317)
@@ -1090,12 +1185,12 @@ DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA
  CONTINUA - 7 TRENI\nChiusura sbarre stimata: 20:16:30 - 20:36:00\nTreni co
  involti nella chiusura:\n  - TRENO 8317 (ROMA TERMINI -> LECCE)\n  - IC 60
  9 (MILANO CENTRALE -> LECCE) [Transito]\n  - REG 23560 (FASANO -> BARLETTA
- )\n  - REG 23567 (BARLETTA -> FASANO) [Transito]\n  - REG 23567 (BARLETTA 
- -> FASANO) [Transito]\n  - REG 4360 (BARI CENTRALE -> FOGGIA)\n  - REG 436
- 0 (BARI CENTRALE -> FOGGIA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 7 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ )\n  - REG 23567 (BARLETTA -> FASANO) [Transito]\n  - REG 23620 (GIOIA DEL
+  COLLE -> BARI CENTRALE) [Transito]\n  - REG 23620 (GIOIA DEL COLLE -> BAR
+ I CENTRALE) [Transito]\n  - REG 4360 (BARI CENTRALE -> FOGGIA)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 7 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1106,40 +1201,18 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4441--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T195830Z
 DTEND:20261221T200600Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:58 - 21:06 (primo: REG 4441)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:58 - 21:06 (primo: REG 4441)
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:58:30 - 21:06:00\nTreni co
- involti nella chiusura:\n  - REG 4441 (BARI CENTRALE -> LECCE)\n  - REG 44
- 41 (BARI CENTRALE -> LECCE)\n  - IC 609 (MILANO CENTRALE -> LECCE)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-23567--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:0
-DTSTART:20261221T201630Z
-DTEND:20261221T202100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:16 - 21:21 (primo: REG 23567)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:16:30 - 21:21:00\nTreni co
- involti nella chiusura:\n  - REG 23567 (BARLETTA -> FASANO)\n  - REG 23567
-  (BARLETTA -> FASANO)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:58:30 - 21:06:00\nTreni co
+ involti nella chiusura:\n  - REG 4441 (BARI CENTRALE -> LECCE)\n  - IC 609
+  (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1149,9 +1222,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-23620--20261220-S11119@pl-tracker.local
+DTSTAMP:20261221T155833Z
+SEQUENCE:0
+DTSTART:20261221T201130Z
+DTEND:20261221T202100Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:11 - 21:21 (primo: REG 23620)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:11:30 - 21:21:00\nTreni co
+ involti nella chiusura:\n  - REG 23620 (GIOIA DEL COLLE -> BARI CENTRALE)\
+ n  - REG 23620 (GIOIA DEL COLLE -> BARI CENTRALE)\n  - REG 23567 (BARLETTA
+  -> FASANO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNo
+ ta normativa/euristica: Chiusura continua per 3 treni: intervallo utile tr
+ a i passaggi (30s) inferiore alla soglia minima di sgombero stradale (120s
+ )
+LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-19967--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T203030Z
 DTEND:20261221T203500Z
 SUMMARY:[FERMATA] REG 19967 (BARI CENTRALE -> BITRITTO) ore 21:34
@@ -1170,13 +1266,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4442--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T203734Z
-DTEND:20261221T204304Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T203730Z
+DTEND:20261221T204300Z
 SUMMARY:[TRANSITO VELOCE] REG 4442 (LECCE -> BARI CENTRALE) ore 21:41
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 21:37:34 - 21:43:04\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 21:37:30 - 21:43:00\nTreni coinvolti nell
  a chiusura:\n  - REG 4442 (LECCE -> BARI CENTRALE) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
  Transito stimato senza fermata (75% tratta MONOPOLI -> BARI TORRE A MARE\;
@@ -1191,8 +1287,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4442--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T205430Z
 DTEND:20261221T205900Z
 SUMMARY:[FERMATA] REG 4442 (LECCE -> BARI CENTRALE) ore 21:58
@@ -1211,8 +1307,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-754--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T210215Z
 DTEND:20261221T210700Z
 SUMMARY:[FERMATA] ICN 754 (LECCE -> TORINO PORTA NUOVA) ore 22:06
@@ -1231,52 +1327,49 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-611--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261221T213103Z
-DTEND:20261221T213533Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:31 - 22:35 (primo: IC 611)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:31:03 - 22:35:33\nTreni co
- involti nella chiusura:\n  - IC 611 (BOLZANO -> BARI CENTRALE) [Transito]\
- n  - IC 611 (BOLZANO -> BARI CENTRALE) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261221T213120Z
+DTEND:20261221T213550Z
+SUMMARY:[TRANSITO VELOCE] IC 611 (BOLZANO -> BARI CENTRALE) ore 22:34
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 22:31:20 - 22:35:50\nTreni coinvolti nell
+ a chiusura:\n  - IC 611 (BOLZANO -> BARI CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (54% tratta BARLETTA -> TRANI\; pedale annu
+ ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-611--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T221215Z
 DTEND:20261221T221700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:12 - 23:17 (primo: IC 611)
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:12:15 - 23:17:00\nTreni co
- involti nella chiusura:\n  - IC 611 (BOLZANO -> BARI CENTRALE)\n  - IC 611
-  (BOLZANO -> BARI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] IC 611 (BOLZANO -> BARI CENTRALE) ore 23:16
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 23:12:15 - 23:17:00\nTreni coinvolti nella chiusu
+ ra:\n  - IC 611 (BOLZANO -> BARI CENTRALE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8819--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261221T223230Z
 DTEND:20261221T223700Z
 SUMMARY:[FERMATA] TRENO 8819 (MILANO CENTRALE -> BARI CENTRALE) ore 23:36
@@ -1295,16 +1388,16 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-765--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261222T051403Z
-DTEND:20261222T051833Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261222T051420Z
+DTEND:20261222T051850Z
 SUMMARY:[TRANSITO VELOCE] ICN 765 (MILANO CENTRALE -> LECCE) ore 06:17
 DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 06:14:03 - 06:18:33\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 06:14:20 - 06:18:50\nTreni coinvolti nell
  a chiusura:\n  - ICN 765 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (51% tratta BARLETTA -> TRANI\; pedale ann
+  Transito stimato senza fermata (54% tratta BARLETTA -> TRANI\; pedale ann
  uncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
@@ -1316,61 +1409,45 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-755--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261222T054934Z
-DTEND:20261222T055404Z
-SUMMARY:[TRANSITO VELOCE] ICN 755 (MILANO CENTRALE -> LECCE) ore 06:53
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 06:49:34 - 06:54:04\nTreni coinvolti nell
- a chiusura:\n  - ICN 755 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (51% tratta BARLETTA -> TRANI\; pedale ann
- uncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:ICN
-END:VEVENT
-BEGIN:VEVENT
-UID:train-765--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
-DTSTART:20261222T055615Z
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
+DTSTART:20261222T054952Z
 DTEND:20261222T060100Z
-SUMMARY:[FERMATA] ICN 765 (MILANO CENTRALE -> LECCE) ore 07:00
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
- Chiusura sbarre stimata: 06:56:15 - 07:01:00\nTreni coinvolti nella chiusu
- ra:\n  - ICN 765 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
- cia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:49 - 07:01 (primo: ICN 755)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 06:49:52 - 07:01:00\nTreni co
+ involti nella chiusura:\n  - ICN 755 (MILANO CENTRALE -> LECCE) [Transito]
+ \n  - ICN 755 (MILANO CENTRALE -> LECCE) [Transito]\n  - ICN 765 (MILANO C
+ ENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo ut
+ ile tra i passaggi (112s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-755--20261220-S11119@pl-tracker.local
-DTSTAMP:20261221T062418Z
-SEQUENCE:1
+DTSTAMP:20261221T155833Z
+SEQUENCE:2
 DTSTART:20261222T063615Z
 DTEND:20261222T064100Z
-SUMMARY:[FERMATA] ICN 755 (MILANO CENTRALE -> LECCE) ore 07:40
-DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: FERMATA\n
- Chiusura sbarre stimata: 07:36:15 - 07:41:00\nTreni coinvolti nella chiusu
- ra:\n  - ICN 755 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
- cia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:36 - 07:41 (primo: ICN 755)
+DESCRIPTION:Stazione/PL: BARI CENTRALE (S11119)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:36:15 - 07:41:00\nTreni co
+ involti nella chiusura:\n  - ICN 755 (MILANO CENTRALE -> LECCE)\n  - ICN 7
+ 55 (MILANO CENTRALE -> LECCE)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BARI CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN
