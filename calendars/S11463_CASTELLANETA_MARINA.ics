@@ -9,17 +9,17 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:3ccfe3772eb9de4bd2fb212aba3546a6e2e8591669a1aac5e51f1fcf67f0
- 7dce
+X-CONTENT-HASH:03de249bef53f3b7b5f837efdde8a7f60ca987dde48fd2964e922f54ac50
+ 2583
 BEGIN:VEVENT
 UID:train-701--20261221-S11463@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T112450Z
-DTEND:20261222T112920Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:24 - 12:29 (primo: IC 701)
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T112930Z
+DTEND:20261222T113400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:29 - 12:34 (primo: IC 701)
 DESCRIPTION:Stazione/PL: CASTELLANETA MARINA (S11463)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:24:50 - 12:29:20\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:29:30 - 12:34:00\nTr
  eni coinvolti nella chiusura:\n  - IC 701 (ROMA TERMINI -> TARANTO) [Trans
  ito]\n  - IC 701 (ROMA TERMINI -> TARANTO) [Transito]\nRitardo massimo ril
  evato: -3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
@@ -35,32 +35,30 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-564--20261221-S11463@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T133510Z
 DTEND:20261222T133940Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:35 - 14:39 (primo: IC 564) (+25 mi
- n)
-DESCRIPTION:Stazione/PL: CASTELLANETA MARINA (S11463)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:35:10 - 14:39:40\nTr
- eni coinvolti nella chiusura:\n  - IC 564 (REGGIO DI CALABRIA CENTRALE -> 
- LECCE) (+25m) [Transito]\n  - IC 564 (REGGIO DI CALABRIA CENTRALE -> LECCE
- ) (+25m) [Transito]\nRitardo massimo rilevato: 25 min\nAffidabilità stima
- : 78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo
-  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
- le (120s)
+SUMMARY:[TRANSITO VELOCE] IC 564 (REGGIO DI CALABRIA CENTRALE -> LECCE) ore
+  14:38 (+25 min)
+DESCRIPTION:Stazione/PL: CASTELLANETA MARINA (S11463)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 14:35:10 - 14:39:40\nTreni coinvolt
+ i nella chiusura:\n  - IC 564 (REGGIO DI CALABRIA CENTRALE -> LECCE) (+25m
+ ) [Transito]\nRitardo massimo rilevato: 25 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Transito stimato senza fermata (33% tratta METAP
+ ONTO -> TARANTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASTELLANETA MARINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:25
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4297--20261221-S11463@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T191730Z
 DTEND:20261222T192200Z
 SUMMARY:[FERMATA] REG 4297 (NAPOLI CENTRALE -> TARANTO) ore 20:21
@@ -76,5 +74,27 @@ CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9547--20261221-S11463@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T221605Z
+DTEND:20261222T222135Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:16 - 23:21 (primo: TRENO 9547)
+DESCRIPTION:Stazione/PL: CASTELLANETA MARINA (S11463)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:16:05 - 23:21:35\nTr
+ eni coinvolti nella chiusura:\n  - TRENO 9547 (MILANO CENTRALE -> TARANTO)
+  [Transito]\n  - TRENO 9547 (MILANO CENTRALE -> TARANTO) [Transito]\nRitar
+ do massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTELLANETA MARINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 END:VCALENDAR

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:5f535b4afde43527b57fa8efecf68f5cdfca177f1db7add42e3728317a3f
- a2fa
+X-CONTENT-HASH:ef5ff0ebd99c2d79172637b45d4144111a719a9a0fa650cb598c78594d9b
+ f3ee
 BEGIN:VEVENT
 UID:train-12310--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T044330Z
 DTEND:20261222T044900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:43 - 05:49 (primo: REG 12310) (+7 
@@ -35,9 +35,31 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-22820--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T045921Z
+DTEND:20261222T050451Z
+SUMMARY:[TRANSITO VELOCE] REG 22820 (SESTRI LEVANTE -> GENOVA PIAZZA PRINCI
+ PE) ore 06:03
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 05:59:21 - 06:04:51\nTreni coinvolti nella chius
+ ura:\n  - REG 22820 (SESTRI LEVANTE -> GENOVA PIAZZA PRINCIPE) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (58% tratta CHIAVARI -> RAPALLO
+ \; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-22824--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T054630Z
 DTEND:20261222T055100Z
 SUMMARY:[FERMATA] REG 22824 (LA SPEZIA CENTRALE -> GENOVA SESTRI PONENTE AE
@@ -56,32 +78,55 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12311--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-12326--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T063430Z
+DTSTART:20261222T061725Z
+DTEND:20261222T062255Z
+SUMMARY:[TRANSITO VELOCE] REG 12326 (SESTRI LEVANTE -> SAVONA) ore 07:21 (+
+ 4 min)
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 07:17:25 - 07:22:55\nTreni coinvolti nella chius
+ ura:\n  - REG 12326 (SESTRI LEVANTE -> SAVONA) (+4m) [Transito]\nRitardo m
+ assimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (58% tratta CHIAVARI -> RAPALLO\; pedale 
+ annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8605--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T062803Z
 DTEND:20261222T063930Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:34 - 07:39 (primo: REG 12311) (+18
-  min)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:28 - 07:39 (primo: TRENO 8605) (+1
+ 8 min)
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 07:34:30 - 07:39:30\nTreni coinvolti
-  nella chiusura:\n  - REG 12311 (SAVONA -> SESTRI LEVANTE) (+18m)\n  - REG
+ A - 3 TRENI\nChiusura sbarre stimata: 07:28:03 - 07:39:30\nTreni coinvolti
+  nella chiusura:\n  - TRENO 8605 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) 
+ (+1m) [Transito]\n  - REG 12311 (SAVONA -> SESTRI LEVANTE) (+18m)\n  - REG
   12311 (SAVONA -> SESTRI LEVANTE) (+18m)\nRitardo massimo rilevato: 18 min
- \nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
  ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:18
-X-PL-CONFIDENCE:0.99
-X-PL-TRAIN-CATEGORY:REG
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12321--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T070730Z
 DTEND:20261222T071600Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:07 - 08:16 (primo: REG 12321) (+4 
@@ -104,42 +149,84 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12356--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T085630Z
-DTEND:20261222T090130Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:56 - 10:01 (primo: REG 12356) (+2 
- min)
+UID:train-651--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T072918Z
+DTEND:20261222T073348Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:29 - 08:33 (primo: IC 651) (+4 min
+ )
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 09:56:30 - 10:01:30\nTreni coinvolti
-  nella chiusura:\n  - REG 12356 (SESTRI LEVANTE -> SAVONA) (+2m)\n  - REG 
- 12356 (SESTRI LEVANTE -> SAVONA) (+2m)\nRitardo massimo rilevato: 2 min\nA
- ffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+ A - 2 TRENI\nChiusura sbarre stimata: 08:29:18 - 08:33:48\nTreni coinvolti
+  nella chiusura:\n  - IC 651 (MILANO CENTRALE -> LIVORNO CENTRALE) (+4m) [
+ Transito]\n  - IC 651 (MILANO CENTRALE -> LIVORNO CENTRALE) (+4m) [Transit
+ o]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12331--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T080630Z
+DTEND:20261222T081130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:06 - 09:11 (primo: REG 12331) (+3 
+ min)
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 09:06:30 - 09:11:30\nTreni coinvolti
+  nella chiusura:\n  - REG 12331 (VENTIMIGLIA -> SESTRI LEVANTE) (+3m)\n  -
+  REG 12331 (VENTIMIGLIA -> SESTRI LEVANTE) (+3m)\nRitardo massimo rilevato
+ : 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12356--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T085630Z
+DTEND:20261222T090130Z
+SUMMARY:[FERMATA] REG 12356 (SESTRI LEVANTE -> SAVONA) ore 10:00 (+2 min)
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 09:56:30 - 10:01:30\nTreni coinvolti nella chiusura:\n  
+ - REG 12356 (SESTRI LEVANTE -> SAVONA) (+2m)\nRitardo massimo rilevato: 2 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale
+  da circuito di binario
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3015--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T095638Z
-DTEND:20261222T100208Z
-SUMMARY:[TRANSITO VELOCE] REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE)
-  ore 11:00
+UID:train-12351--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T100803Z
+DTEND:20261222T101333Z
+SUMMARY:[TRANSITO VELOCE] REG 12351 (SAVONA -> SESTRI LEVANTE) ore 11:12
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 10:56:38 - 11:02:08\nTreni coinvolti nella chius
- ura:\n  - REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Transito stimato senza fermata (49% tratta RAPALLO -> CHIAVARI\; 
- pedale annuncio fisso Vmax)
+ nChiusura sbarre stimata: 11:08:03 - 11:13:33\nTreni coinvolti nella chius
+ ura:\n  - REG 12351 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\; pedale annunc
+ io fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -149,31 +236,33 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12351--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-3265--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T100741Z
-DTEND:20261222T101311Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:07 - 11:13 (primo: REG 12351)
+DTSTART:20261222T101946Z
+DTEND:20261222T103118Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:19 - 11:31 (primo: REG 3265) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 11:07:41 - 11:13:11\nTreni coinvolti
-  nella chiusura:\n  - REG 12351 (SAVONA -> SESTRI LEVANTE) [Transito]\n  -
-  REG 12351 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ A - 3 TRENI\nChiusura sbarre stimata: 11:19:46 - 11:31:18\nTreni coinvolti
+  nella chiusura:\n  - REG 3265 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Tr
+ ansito]\n  - REG 3265 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Transito]\n
+   - IC 666 (LIVORNO CENTRALE -> MILANO CENTRALE) (+2m) [Transito]\nRitardo
+  massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 3 treni: intervallo utile tra i passaggi (91s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12359--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T105030Z
 DTEND:20261222T105530Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 11:55 (primo: REG 12359) (+3 
@@ -195,16 +284,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12361--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T110909Z
-DTEND:20261222T111439Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T110942Z
+DTEND:20261222T111512Z
 SUMMARY:[TRANSITO VELOCE] REG 12361 (SAVONA -> SESTRI LEVANTE) ore 12:13
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 12:09:09 - 12:14:39\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 12:09:42 - 12:15:12\nTreni coinvolti nella chius
  ura:\n  - REG 12361 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (49% tratta RAPALLO -> CHIAVARI\; pedale annunc
+ sito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\; pedale annunc
  io fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
@@ -215,77 +304,93 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-511--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T120154Z
-DTEND:20261222T120624Z
-SUMMARY:[TRANSITO VELOCE] IC 511 (TORINO PORTA NUOVA -> SALERNO) ore 13:05
+UID:train-3266--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T113103Z
+DTEND:20261222T113633Z
+SUMMARY:[TRANSITO VELOCE] REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) 
+ ore 12:35
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 13:01:54 - 13:06:24\nTreni coinvolti nella chius
- ura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (49% tratta RAPALLO -> CHIAVARI\; pedale annu
- ncio fisso Vmax)
+ nChiusura sbarre stimata: 12:31:03 - 12:36:33\nTreni coinvolti nella chius
+ ura:\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito]\nRit
+ ardo massimo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Transito stimato senza fermata (58% tratta CHIAVARI -> RAPALLO\; 
+ pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12371--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T121209Z
-DTEND:20261222T122309Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:12 - 13:23 (primo: REG 12371) (+6 
- min)
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 13:12:09 - 13:23:09\nTreni coinvolti
-  nella chiusura:\n  - REG 12371 (SAVONA -> SESTRI LEVANTE) (+6m) [Transito
- ]\n  - REG 12371 (SAVONA -> SESTRI LEVANTE) (+6m) [Transito]\n  - REG 3269
-  (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Transito]\nRitardo massimo rilev
- ato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:6
+X-PL-DELAY-MIN:-5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12377--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-12367--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
+DTSTART:20261222T122630Z
+DTEND:20261222T123100Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 12367 (SAVONA -> GENOVA BRIGNOLE) ore 13:
+ 30 (+48 min)
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 13:26:30 - 13:31:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12367 (SAVONA -> GENOVA BRIGNOLE) (+48m)\nRitardo massimo rilevato: 
+ 48 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con
+  ritardo propagato (+48 min)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:48
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12367--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T122630Z
+DTEND:20261222T123100Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 12367 (SAVONA -> GENOVA BRIGNOLE) ore 13:
+ 30 (+48 min)
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 13:26:30 - 13:31:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12367 (SAVONA -> GENOVA BRIGNOLE) (+48m)\nRitardo massimo rilevato: 
+ 48 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con
+  ritardo propagato (+48 min)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:48
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12377--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T124930Z
 DTEND:20261222T125400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:49 - 13:54 (primo: REG 12377) (+2 
- min)
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 13:49:30 - 13:54:00\nTreni coinvolti
-  nella chiusura:\n  - REG 12377 (SAVONA -> SESTRI LEVANTE) (+2m)\n  - REG 
- 12377 (SAVONA -> SESTRI LEVANTE) (+2m)\nRitardo massimo rilevato: 2 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12377 (SAVONA -> SESTRI LEVANTE) ore 13:53 (+2 min)
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 13:49:30 - 13:54:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12377 (SAVONA -> SESTRI LEVANTE) (+2m)\nRitardo massimo rilevato: 2 
+ min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con ri
+ tardo propagato (+2 min)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12406--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T135330Z
 DTEND:20261222T135800Z
 SUMMARY:[FERMATA] REG 12406 (SESTRI LEVANTE -> SAVONA) ore 14:57
@@ -304,73 +409,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8619--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T142039Z
-DTEND:20261222T142609Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T142303Z
+DTEND:20261222T142833Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8619 (MILANO CENTRALE -> ROMA TERMINI) ore 
- 15:24
+ 15:27 (+6 min)
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 15:20:39 - 15:26:09\nTreni coinvolti nella chius
- ura:\n  - TRENO 8619 (MILANO CENTRALE -> ROMA TERMINI) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (49% tratta RAPALLO -> CHIAVARI\; pedal
- e annuncio fisso Vmax)
+ nChiusura sbarre stimata: 15:23:03 - 15:28:33\nTreni coinvolti nella chius
+ ura:\n  - TRENO 8619 (MILANO CENTRALE -> ROMA TERMINI) (+6m) [Transito]\nR
+ itardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\;
+  pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-674--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T143140Z
-DTEND:20261222T143610Z
-SUMMARY:[TRANSITO VELOCE] IC 674 (LIVORNO CENTRALE -> MILANO CENTRALE) ore 
- 15:35
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 15:31:40 - 15:36:10\nTreni coinvolti nella chius
- ura:\n  - IC 674 (LIVORNO CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (58% tratta CHIAVARI -> RAPALLO\; pedal
- e annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12410--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T144155Z
-DTEND:20261222T144725Z
-SUMMARY:[TRANSITO VELOCE] REG 12410 (SESTRI LEVANTE -> SAVONA) ore 15:46
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 15:41:55 - 15:47:25\nTreni coinvolti nella chius
- ura:\n  - REG 12410 (SESTRI LEVANTE -> SAVONA) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (58% tratta CHIAVARI -> RAPALLO\; pedale annunc
- io fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-12416--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T150030Z
 DTEND:20261222T150500Z
 SUMMARY:[FERMATA] REG 12416 (SESTRI LEVANTE -> SAVONA) ore 16:04
@@ -389,105 +451,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-669--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T151954Z
-DTEND:20261222T152424Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:19 - 16:24 (primo: IC 669)
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 16:19:54 - 16:24:24\nTreni coinvolti
-  nella chiusura:\n  - IC 669 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transi
- to]\n  - IC 669 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12411--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T160639Z
-DTEND:20261222T161209Z
-SUMMARY:[TRANSITO VELOCE] REG 12411 (SAVONA -> LA SPEZIA CENTRALE) ore 17:1
- 0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T152027Z
+DTEND:20261222T152457Z
+SUMMARY:[TRANSITO VELOCE] IC 669 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 
+ 16:23
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 17:06:39 - 17:12:09\nTreni coinvolti nella chius
- ura:\n  - REG 12411 (SAVONA -> LA SPEZIA CENTRALE) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (49% tratta RAPALLO -> CHIAVARI\; pedale an
- nuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3277--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T162109Z
-DTEND:20261222T162639Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:21 - 17:26 (primo: REG 3277)
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:21:09 - 17:26:39\nTreni coinvolti
-  nella chiusura:\n  - REG 3277 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Tr
- ansito]\n  - REG 3277 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12421--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T170638Z
-DTEND:20261222T171208Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:06 - 18:12 (primo: REG 12421)
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 18:06:38 - 18:12:08\nTreni coinvolti
-  nella chiusura:\n  - REG 12421 (SAVONA -> SESTRI LEVANTE) [Transito]\n  -
-  REG 12421 (SAVONA -> SESTRI LEVANTE) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-673--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T171954Z
-DTEND:20261222T172424Z
-SUMMARY:[TRANSITO VELOCE] IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 
- 18:23
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 18:19:54 - 18:24:24\nTreni coinvolti nella chius
- ura:\n  - IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitardo
+ nChiusura sbarre stimata: 16:20:27 - 16:24:57\nTreni coinvolti nella chius
+ ura:\n  - IC 669 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (49% tratta RAPALLO -> CHIAVARI\; pedal
+ ca: Transito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\; pedal
  e annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
@@ -498,9 +472,97 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3277--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T162142Z
+DTEND:20261222T162712Z
+SUMMARY:[TRANSITO VELOCE] REG 3277 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) 
+ ore 17:25
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 17:21:42 - 17:27:12\nTreni coinvolti nella chius
+ ura:\n  - REG 3277 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\; p
+ edale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-680--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T163141Z
+DTEND:20261222T163611Z
+SUMMARY:[TRANSITO VELOCE] IC 680 (LA SPEZIA CENTRALE -> MILANO CENTRALE) or
+ e 17:35
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 17:31:41 - 17:36:11\nTreni coinvolti nella chius
+ ura:\n  - IC 680 (LA SPEZIA CENTRALE -> MILANO CENTRALE) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (58% tratta CHIAVARI -> RAPALLO\; ped
+ ale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-673--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T172027Z
+DTEND:20261222T172457Z
+SUMMARY:[TRANSITO VELOCE] IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 
+ 18:23
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 18:20:27 - 18:24:57\nTreni coinvolti nella chius
+ ura:\n  - IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\; pedal
+ e annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12440--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T173537Z
+DTEND:20261222T174107Z
+SUMMARY:[TRANSITO VELOCE] REG 12440 (SESTRI LEVANTE -> SAVONA) ore 18:39 (+
+ 6 min)
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 18:35:37 - 18:41:07\nTreni coinvolti nella chius
+ ura:\n  - REG 12440 (SESTRI LEVANTE -> SAVONA) (+6m) [Transito]\nRitardo m
+ assimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (58% tratta CHIAVARI -> RAPALLO\; pedale 
+ annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-12456--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T190030Z
 DTEND:20261222T190500Z
 SUMMARY:[FERMATA] REG 12456 (SESTRI LEVANTE -> GENOVA PIAZZA PRINCIPE) ore 
@@ -520,16 +582,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3283--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T190909Z
-DTEND:20261222T191439Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T190942Z
+DTEND:20261222T191512Z
 SUMMARY:[TRANSITO VELOCE] REG 3283 (GENOVA BRIGNOLE -> PARMA) ore 20:13
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 20:09:09 - 20:14:39\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 20:09:42 - 20:15:12\nTreni coinvolti nella chius
  ura:\n  - REG 3283 (GENOVA BRIGNOLE -> PARMA) [Transito]\nRitardo massimo 
  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (49% tratta RAPALLO -> CHIAVARI\; pedale annunci
+ ito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\; pedale annunci
  o fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
@@ -541,57 +603,80 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-679--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T191954Z
-DTEND:20261222T192424Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T192427Z
+DTEND:20261222T192857Z
 SUMMARY:[TRANSITO VELOCE] IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 
- 20:23
+ 20:27 (+4 min)
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 20:19:54 - 20:24:24\nTreni coinvolti nella chius
- ura:\n  - IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (49% tratta RAPALLO -> CHIAVARI\; pedal
- e annuncio fisso Vmax)
+ nChiusura sbarre stimata: 20:24:27 - 20:28:57\nTreni coinvolti nella chius
+ ura:\n  - IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) (+4m) [Transito]\nR
+ itardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\;
+  pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-518--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T194706Z
+DTEND:20261222T195136Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:47 - 20:51 (primo: IC 518) (+1 min
+ )
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 20:47:06 - 20:51:36\nTreni coinvolti
+  nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) (+1m) [Transito
+ ]\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) (+1m) [Transito]\nRitardo mass
+ imo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ZOAGLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3285--20261221-S04721@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T201342Z
+DTEND:20261222T201912Z
+SUMMARY:[TRANSITO VELOCE] REG 3285 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) 
+ ore 21:17
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 21:13:42 - 21:19:12\nTreni coinvolti nella chius
+ ura:\n  - REG 3285 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\; p
+ edale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3285--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T201309Z
-DTEND:20261222T201839Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:13 - 21:18 (primo: REG 3285)
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:13:09 - 21:18:39\nTreni coinvolti
-  nella chiusura:\n  - REG 3285 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Tr
- ansito]\n  - REG 3285 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-685--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T202454Z
-DTEND:20261222T202924Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:24 - 21:29 (primo: IC 685)
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T202527Z
+DTEND:20261222T202957Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:25 - 21:29 (primo: IC 685)
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:24:54 - 21:29:24\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 21:25:27 - 21:29:57\nTreni coinvolti
   nella chiusura:\n  - IC 685 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transi
  to]\n  - IC 685 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
@@ -607,35 +692,33 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12461--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T211030Z
 DTEND:20261222T211500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:10 - 22:15 (primo: REG 12461)
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 22:10:30 - 22:15:00\nTreni coinvolti
-  nella chiusura:\n  - REG 12461 (SAVONA -> SESTRI LEVANTE)\n  - REG 12461 
- (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+SUMMARY:[FERMATA] REG 12461 (SAVONA -> SESTRI LEVANTE) ore 22:14
+DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 22:10:30 - 22:15:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12461 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-887--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T222123Z
-DTEND:20261222T222553Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:21 - 23:25 (primo: IC 887)
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T222200Z
+DTEND:20261222T222630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:22 - 23:26 (primo: IC 887)
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 23:21:23 - 23:25:53\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 23:22:00 - 23:26:30\nTreni coinvolti
   nella chiusura:\n  - IC 887 (MILANO CENTRALE -> LA SPEZIA CENTRALE) [Tran
  sito]\n  - IC 887 (MILANO CENTRALE -> LA SPEZIA CENTRALE) [Transito]\nRita
  rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
@@ -651,40 +734,17 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-799--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T232723Z
-DTEND:20261222T233153Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 00:27 - 00:31 (primo: ICN 799)
-DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 00:27:23 - 00:31:53\nTreni coinvolti
-  nella chiusura:\n  - ICN 799 (TORINO PORTA NUOVA -> SALERNO) [Transito]\n
-   - ICN 799 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ZOAGLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:ICN
-END:VEVENT
-BEGIN:VEVENT
-UID:train-884--20261221-S04721@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261223T114840Z
-DTEND:20261223T115310Z
-SUMMARY:[TRANSITO VELOCE] ICN 884 (REGGIO DI CALABRIA CENTRALE -> TORINO PO
- RTA NUOVA) ore 12:52
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T232800Z
+DTEND:20261222T233230Z
+SUMMARY:[TRANSITO VELOCE] ICN 799 (TORINO PORTA NUOVA -> SALERNO) ore 00:31
 DESCRIPTION:Stazione/PL: ZOAGLI (S04721)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 12:48:40 - 12:53:10\nTreni coinvolti nella chius
- ura:\n  - ICN 884 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) [Tra
- nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Transito stimato senza fermata (58% tratta CHIAVARI -> 
- RAPALLO\; pedale annuncio fisso Vmax)
+ nChiusura sbarre stimata: 00:28:00 - 00:32:30\nTreni coinvolti nella chius
+ ura:\n  - ICN 799 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (55% tratta RAPALLO -> CHIAVARI\; pedale ann
+ uncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ZOAGLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE

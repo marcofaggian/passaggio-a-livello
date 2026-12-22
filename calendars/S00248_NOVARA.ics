@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:5be6b77c04c0bee211d42bac987ff0e4156a60f3beff4896bb513af4bda1
- 2e63
+X-CONTENT-HASH:c2c5db0292764922390b13edc6052938e34781bc678ef831229a0d0b50d2
+ e9d9
 BEGIN:VEVENT
 UID:train-24613--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T041430Z
 DTEND:20261222T041900Z
 SUMMARY:[FERMATA] REG 24613 (NOVARA -> MILANO PORTA GARIBALDI) ore 05:18
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2012--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T053100Z
 DTEND:20261222T053630Z
 SUMMARY:[TRANSITO VELOCE] REG 2012 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
@@ -55,8 +55,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2001--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T053930Z
 DTEND:20261222T054400Z
 SUMMARY:[FERMATA] REG 2001 (TORINO PORTA NUOVA -> MILANO PORTA GARIBALDI) o
@@ -76,8 +76,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2012--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T055030Z
 DTEND:20261222T060400Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:50 - 07:04 (primo: REG 2012)
@@ -100,8 +100,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24614--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T060830Z
 DTEND:20261222T061300Z
 SUMMARY:[FERMATA] REG 24614 (MILANO PORTA GARIBALDI -> NOVARA) ore 07:12
@@ -120,8 +120,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2052--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T061630Z
 DTEND:20261222T062100Z
 SUMMARY:[FERMATA] REG 2052 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) o
@@ -141,96 +141,126 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2014--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T063100Z
-DTEND:20261222T063630Z
-SUMMARY:[TRANSITO VELOCE] REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
- ore 07:35
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 07:31:00 - 07:36:30\nTreni coinvolti nella chius
- ura:\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (61% tratta RHO FIERA -> MAGENTA\; 
- pedale annuncio fisso Vmax)
+DTEND:20261222T063715Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:31 - 07:37 (primo: REG 2014) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
+ A - 3 TRENI\nChiusura sbarre stimata: 07:31:00 - 07:37:15\nTreni coinvolti
+  nella chiusura:\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Tr
+ ansito]\n  - REG 24616 (MILANO PORTA GARIBALDI -> NOVARA) (+6m) [Transito]
+ \n  - REG 24616 (MILANO PORTA GARIBALDI -> NOVARA) (+6m) [Transito]\nRitar
+ do massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2014--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T065030Z
+UID:train-24616--20261221-S00248@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T064400Z
 DTEND:20261222T065500Z
-SUMMARY:[FERMATA] REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 07:5
- 4
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 07:50:30 - 07:55:00\nTreni coinvolti nella chiusura:\n  
- - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
- da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:44 - 07:55 (primo: REG 24616) (+6 
+ min)
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
+ A - 3 TRENI\nChiusura sbarre stimata: 07:44:00 - 07:55:00\nTreni coinvolti
+  nella chiusura:\n  - REG 24616 (MILANO PORTA GARIBALDI -> NOVARA) (+6m)\n
+   - REG 24616 (MILANO PORTA GARIBALDI -> NOVARA) (+6m)\n  - REG 2014 (MILA
+ NO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rilevato: 6 min\nAffid
+ abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 3 tre
+ ni: intervallo utile tra i passaggi (90s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9391--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T070934Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T070936Z
 DTEND:20261222T072058Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:09 - 08:20 (primo: TRENO 9391)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:09 - 08:20 (primo: TRENO 9391)
 DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 08:09:34 - 08:20:58\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 08:09:36 - 08:20:58\nTreni coinvolti
   nella chiusura:\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [
- Transito]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Transit
- o]\n  - TRENO 9600 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (24
- s) inferiore alla soglia minima di sgombero stradale (120s)
+ Transito]\n  - TRENO 9600 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
+ ggi (22s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9715--20261221-S00248@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T073736Z
+DTEND:20261222T074306Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:37 - 08:43 (primo: TRENO 9715) (+1
+  min)
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 08:37:36 - 08:43:06\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9715 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) (
+ +1m) [Transito]\n  - TRENO 9715 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) (+
+ 1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Chiusura continua per 2 treni: intervallo utile
+  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
+LOCATION:Passaggio a Livello / Stazione NOVARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9311--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T080741Z
-DTEND:20261222T081311Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE
- ) ore 09:11
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 09:07:41 - 09:13:11\nTreni coinvolti nella chius
- ura:\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Transito stimato senza fermata (63% tratta TORINO PORTA SUSA -> 
- RHO FIERA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T081020Z
+DTEND:20261222T081550Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:10 - 09:15 (primo: TRENO 9311) (+6
+  min)
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 09:10:20 - 09:15:50\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (
+ +6m) [Transito]\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+
+ 6m) [Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Chiusura continua per 2 treni: intervallo utile
+  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9300--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T084913Z
 DTEND:20261222T085443Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:49 - 09:54 (primo: TRENO 9300) (+1
@@ -252,8 +282,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9508--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T092052Z
 DTEND:20261222T092622Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9508 (ROMA TERMINI -> TORINO PORTA NUOVA) o
@@ -274,8 +304,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2020--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T093100Z
 DTEND:20261222T093630Z
 SUMMARY:[TRANSITO VELOCE] REG 2020 (MILANO PORTA GARIBALDI -> TORINO PORTA 
@@ -296,8 +326,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2020--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T095030Z
 DTEND:20261222T095500Z
 SUMMARY:[FERMATA] REG 2020 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) o
@@ -317,81 +347,78 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2023--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T110030Z
 DTEND:20261222T110500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:00 - 12:05 (primo: REG 2023) (+1 m
- in)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 12:00:30 - 12:05:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2023 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+1
- m)\n  - REG 2023 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+1m)\nRitardo ma
- ssimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2023 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 12:0
+ 4 (+1 min)
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 12:00:30 - 12:05:00\nTreni coinvolti nella chiusura:\n  
+ - REG 2023 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+1m)\nRitardo massimo 
+ rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione con ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2024--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T113100Z
 DTEND:20261222T113630Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:31 - 12:36 (primo: REG 2024)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 12:31:00 - 12:36:30\nTreni coinvolti
-  nella chiusura:\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Tr
- ansito]\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
+ ore 12:35
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 12:31:00 - 12:36:30\nTreni coinvolti nella chius
+ ura:\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (61% tratta RHO FIERA -> MAGENTA\; 
+ pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2024--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T115030Z
 DTEND:20261222T115500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:50 - 12:55 (primo: REG 2024)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 12:50:30 - 12:55:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n  
+SUMMARY:[FERMATA] REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 12:5
+ 4
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 12:50:30 - 12:55:00\nTreni coinvolti nella chiusura:\n  
  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9308--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T123347Z
-DTEND:20261222T123917Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T123346Z
+DTEND:20261222T123916Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) o
  re 13:38
 DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 13:33:47 - 13:39:17\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 13:33:46 - 13:39:16\nTreni coinvolti nella chius
  ura:\n  - TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\nRita
  rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
  stica: Transito stimato senza fermata (30% tratta RHO FIERA -> TORINO PORT
@@ -406,36 +433,58 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2027--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T125930Z
 DTEND:20261222T130400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:59 - 14:04 (primo: REG 2027)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 13:59:30 - 14:04:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2027 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n  
+SUMMARY:[FERMATA] REG 2027 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 14:0
+ 3
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 13:59:30 - 14:04:00\nTreni coinvolti nella chiusura:\n  
  - REG 2027 (TORINO PORTA NUOVA -> MILANO CENTRALE)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-9321--20261221-S00248@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T131155Z
+DTEND:20261222T131725Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:11 - 14:17 (primo: TRENO 9321) (+1
+  min)
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 14:11:55 - 14:17:25\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) (+1m
+ ) [Transito]\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) (+1m) [T
+ ransito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOVARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-9310--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T133347Z
-DTEND:20261222T133917Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T133346Z
+DTEND:20261222T133916Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9310 (NAPOLI CENTRALE -> TORINO PORTA NUOVA
  ) ore 14:38
 DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 14:33:47 - 14:39:17\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 14:33:46 - 14:39:16\nTreni coinvolti nella chius
  ura:\n  - TRENO 9310 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Transito stimato senza fermata (30% tratta RHO FIERA -> TORINO P
@@ -450,14 +499,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9743--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T143550Z
-DTEND:20261222T144120Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T143553Z
+DTEND:20261222T144123Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9743 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA
  ) ore 15:40
 DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 15:35:50 - 15:41:20\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 15:35:53 - 15:41:23\nTreni coinvolti nella chius
  ura:\n  - TRENO 9743 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Transito stimato senza fermata (63% tratta TORINO PORTA SUSA -> 
@@ -472,14 +521,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9325--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T150741Z
-DTEND:20261222T151311Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T150743Z
+DTEND:20261222T151313Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9325 (TORINO PORTA NUOVA -> NAPOLI CENTRALE
  ) ore 16:11
 DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 16:07:41 - 16:13:11\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 16:07:43 - 16:13:13\nTreni coinvolti nella chius
  ura:\n  - TRENO 9325 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Transito stimato senza fermata (63% tratta TORINO PORTA SUSA -> 
@@ -494,52 +543,51 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2032--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T153100Z
 DTEND:20261222T153630Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:31 - 16:36 (primo: REG 2032)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 16:31:00 - 16:36:30\nTreni coinvolti
-  nella chiusura:\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Tr
- ansito]\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
+ ore 16:35
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 16:31:00 - 16:36:30\nTreni coinvolti nella chius
+ ura:\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (61% tratta RHO FIERA -> MAGENTA\; 
+ pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2032--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T155030Z
 DTEND:20261222T155500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:50 - 16:55 (primo: REG 2032)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 16:50:30 - 16:55:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n  
+SUMMARY:[FERMATA] REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 16:5
+ 4
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 16:50:30 - 16:55:00\nTreni coinvolti nella chiusura:\n  
  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2033--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T155930Z
 DTEND:20261222T160400Z
 SUMMARY:[FERMATA] REG 2033 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 17:0
@@ -559,124 +607,121 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2034--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T163100Z
 DTEND:20261222T163630Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:31 - 17:36 (primo: REG 2034)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:31:00 - 17:36:30\nTreni coinvolti
-  nella chiusura:\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Tr
- ansito]\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
+ ore 17:35
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 17:31:00 - 17:36:30\nTreni coinvolti nella chius
+ ura:\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (61% tratta RHO FIERA -> MAGENTA\; 
+ pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2004--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T164230Z
 DTEND:20261222T164700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:42 - 17:47 (primo: REG 2004)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:42:30 - 17:47:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUO
- VA)\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA)\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristic
- a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) o
+ re 17:46
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 17:42:30 - 17:47:00\nTreni coinvolti nella chiusura:\n  
+ - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2034--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T165030Z
 DTEND:20261222T165500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:50 - 17:55 (primo: REG 2034)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:50:30 - 17:55:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n  
+SUMMARY:[FERMATA] REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 17:5
+ 4
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 17:50:30 - 17:55:00\nTreni coinvolti nella chiusura:\n  
  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2035--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T165930Z
 DTEND:20261222T170400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:59 - 18:04 (primo: REG 2035)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:59:30 - 18:04:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n  
+SUMMARY:[FERMATA] REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 18:0
+ 3
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 17:59:30 - 18:04:00\nTreni coinvolti nella chiusura:\n  
  - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9329--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T170741Z
-DTEND:20261222T171311Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:07 - 18:13 (primo: TRENO 9329)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 18:07:41 - 18:13:11\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA) [Transito
- ]\n  - TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T170743Z
+DTEND:20261222T171313Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA) ore 18
+ :11
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 18:07:43 - 18:13:13\nTreni coinvolti nella chius
+ ura:\n  - TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (63% tratta TORINO PORTA SUSA -> RHO FIER
+ A\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOVARA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9320--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T183347Z
-DTEND:20261222T183917Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T183346Z
+DTEND:20261222T183916Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9320 (NAPOLI CENTRALE -> TORINO PORTA NUOVA
  ) ore 19:38
 DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 19:33:47 - 19:39:17\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 19:33:46 - 19:39:16\nTreni coinvolti nella chius
  ura:\n  - TRENO 9320 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Transito stimato senza fermata (30% tratta RHO FIERA -> TORINO P
@@ -690,38 +735,16 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2042--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-2041--20261221-S00248@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T203100Z
-DTEND:20261222T203630Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:31 - 21:36 (primo: REG 2042)
+DTSTART:20261222T195930Z
+DTEND:20261222T200400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:59 - 21:04 (primo: REG 2041)
 DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:31:00 - 21:36:30\nTreni coinvolti
-  nella chiusura:\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Tr
- ansito]\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione NOVARA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2042--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T205030Z
-DTEND:20261222T205500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:50 - 21:55 (primo: REG 2042)
-DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:50:30 - 21:55:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n  
- - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rileva
+ A - 2 TRENI\nChiusura sbarre stimata: 20:59:30 - 21:04:00\nTreni coinvolti
+  nella chiusura:\n  - REG 2041 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n  
+ - REG 2041 (TORINO PORTA NUOVA -> MILANO CENTRALE)\nRitardo massimo rileva
  to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
  ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
  glia minima di sgombero stradale (120s)
@@ -734,9 +757,52 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2043--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-2042--20261221-S00248@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:1
+DTSTART:20261222T203100Z
+DTEND:20261222T203630Z
+SUMMARY:[TRANSITO VELOCE] REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
+ ore 21:35
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 21:31:00 - 21:36:30\nTreni coinvolti nella chius
+ ura:\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (61% tratta RHO FIERA -> MAGENTA\; 
+ pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione NOVARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2042--20261221-S00248@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T205030Z
+DTEND:20261222T205500Z
+SUMMARY:[FERMATA] REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 21:5
+ 4
+DESCRIPTION:Stazione/PL: NOVARA (S00248)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 21:50:30 - 21:55:00\nTreni coinvolti nella chiusura:\n  
+ - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione NOVARA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2043--20261221-S00248@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T205930Z
 DTEND:20261222T210400Z
 SUMMARY:[FERMATA] REG 2043 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 22:0
@@ -756,8 +822,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2044--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T213100Z
 DTEND:20261222T213630Z
 SUMMARY:[TRANSITO VELOCE] REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
@@ -778,8 +844,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2044--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T215030Z
 DTEND:20261222T215500Z
 SUMMARY:[FERMATA] REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 22:5
@@ -799,8 +865,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2045--20261221-S00248@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T215930Z
 DTEND:20261222T220400Z
 SUMMARY:[FERMATA] REG 2045 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 23:0

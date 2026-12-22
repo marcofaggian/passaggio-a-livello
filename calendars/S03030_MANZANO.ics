@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a5916acb3d809508e5342952a982c5867f1c10e7b6e8db271ed0165370cf
- 22f8
+X-CONTENT-HASH:b7fdcb60733d2b4d2c2f8f2656f44e5c3e1d66fa578c6d7eb8abc203e8ce
+ f21d
 BEGIN:VEVENT
 UID:train-16862--20261221-S03030@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T053330Z
 DTEND:20261222T053800Z
 SUMMARY:[FERMATA] REG 16862 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 06:37
@@ -33,64 +33,88 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17328--20261221-S03030@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T073330Z
-DTEND:20261222T073800Z
-SUMMARY:[FERMATA] REG 17328 (TRIESTE CENTRALE -> UDINE) ore 08:37
-DESCRIPTION:Stazione/PL: MANZANO (S03030)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 08:33:30 - 08:38:00\nTreni coinvolti nella chiusura:\n 
-  - REG 17328 (TRIESTE CENTRALE -> UDINE)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
-  oraria regolare
+DTEND:20261222T073900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:33 - 08:39 (primo: REG 17328) (+1 
+ min)
+DESCRIPTION:Stazione/PL: MANZANO (S03030)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:33:30 - 08:39:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 17328 (TRIESTE CENTRALE -> UDINE) (+1m)\n  - RE
+ G 17328 (TRIESTE CENTRALE -> UDINE) (+1m)\nRitardo massimo rilevato: 1 min
+ \nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MANZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17334--20261221-S03030@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T113330Z
+DTEND:20261222T113900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:33 - 12:39 (primo: REG 17334)
+DESCRIPTION:Stazione/PL: MANZANO (S03030)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 12:33:30 - 12:39:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 17334 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  
+ - REG 17334 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevat
+ o: -1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MANZANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17368--20261221-S03030@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T160330Z
-DTEND:20261222T160800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:03 - 17:08 (primo: REG 17368)
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T160500Z
+DTEND:20261222T161030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:05 - 17:10 (primo: REG 17368) (+2 
+ min)
 DESCRIPTION:Stazione/PL: MANZANO (S03030)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:03:30 - 17:08:00\nTreni coinvolt
- i nella chiusura:\n  - REG 17368 (TRIESTE CENTRALE -> CARNIA)\n  - REG 173
- 68 (TRIESTE CENTRALE -> CARNIA)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:05:00 - 17:10:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 17368 (TRIESTE CENTRALE -> CARNIA) (+2m)\n  - R
+ EG 17368 (TRIESTE CENTRALE -> CARNIA) (+2m)\nRitardo massimo rilevato: 2 m
+ in\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MANZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16022--20261221-S03030@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T203330Z
 DTEND:20261222T203800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:33 - 21:38 (primo: REG 16022)
-DESCRIPTION:Stazione/PL: MANZANO (S03030)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:33:30 - 21:38:00\nTreni coinvolt
- i nella chiusura:\n  - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\n  
- - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) ore 21:37
+DESCRIPTION:Stazione/PL: MANZANO (S03030)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 21:33:30 - 21:38:00\nTreni coinvolti nella chiusura:\n 
+  - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MANZANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

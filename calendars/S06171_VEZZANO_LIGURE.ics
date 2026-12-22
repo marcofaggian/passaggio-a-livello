@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:05b36f5943abddefbcf407f2df81749aed2a8c62de675af973576b690f35
- 4b73
+X-CONTENT-HASH:cfde4f8745d09ba7c4ef82b2535a2d699b6e62f0c5207f1f0f8c83957d0e
+ f21b
 BEGIN:VEVENT
 UID:train-19335--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T041445Z
 DTEND:20261222T042015Z
 SUMMARY:[TRANSITO VELOCE] REG 19335 (LA SPEZIA CENTRALE -> PISA CENTRALE) o
@@ -35,8 +35,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19232--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T051530Z
 DTEND:20261222T052000Z
 SUMMARY:[FERMATA] REG 19232 (LA SPEZIA CENTRALE -> PARMA) ore 06:19
@@ -54,34 +54,60 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19343--20261221-S06171@pl-tracker.local-arr
-DTSTAMP:20261222T105145Z
+UID:train-18425--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T060530Z
-DTEND:20261222T061400Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:05 - 07:14 (primo: REG 19343) (+6 
+DTSTART:20261222T053050Z
+DTEND:20261222T053620Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:30 - 06:36 (primo: REG 18425) (+4 
  min)
 DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
-  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:05:30 - 07:14:00\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:30:50 - 06:36:20\nTreni c
+ oinvolti nella chiusura:\n  - REG 18425 (BORGO VAL DI TARO -> FIRENZE SANT
+ A MARIA NOVELLA) (+4m) [Transito]\n  - REG 18425 (BORGO VAL DI TARO -> FIR
+ ENZE SANTA MARIA NOVELLA) (+4m) [Transito]\nRitardo massimo rilevato: 4 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19343--20261221-S06171@pl-tracker.local-arr
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T060530Z
+DTEND:20261222T061527Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 07:05 - 07:15 (primo: REG 19343) (+6 
+ min)
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
+  CONTINUA - 6 TRENI\nChiusura sbarre stimata: 07:05:30 - 07:15:27\nTreni c
  oinvolti nella chiusura:\n  - REG 19343 (LA SPEZIA CENTRALE -> PISA CENTRA
  LE) (+6m) [Arrivo]\n  - REG 19343 (LA SPEZIA CENTRALE -> PISA CENTRALE) (+
  6m) [Arrivo]\n  - REG 19343 (LA SPEZIA CENTRALE -> PISA CENTRALE) (+6m) [P
  artenza]\n  - REG 19343 (LA SPEZIA CENTRALE -> PISA CENTRALE) (+6m) [Parte
- nza]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota norm
- ativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ nza]\n  - REG 19234 (LA SPEZIA CENTRALE -> PARMA) (+6m) [Transito]\n  - RE
+ G 19234 (LA SPEZIA CENTRALE -> PARMA) (+6m) [Transito]\nRitardo massimo ri
+ levato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
+ a continua per 6 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
-X-PL-CONFIDENCE:0.99
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19234--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T061730Z
 DTEND:20261222T062300Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:17 - 07:23 (primo: REG 19234) (+2 
@@ -102,17 +128,132 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-19233--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T073600Z
+DTEND:20261222T075350Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:36 - 08:53 (primo: REG 19233) (+2 
+ min)
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
+  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:36:00 - 08:53:50\nTreni c
+ oinvolti nella chiusura:\n  - REG 19233 (PARMA -> LA SPEZIA CENTRALE) (+2m
+ )\n  - REG 19233 (PARMA -> LA SPEZIA CENTRALE) (+2m)\n  - REG 18355 (FIREN
+ ZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE) (+2m) [Transito]\n  - REG 18
+ 355 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE) (+2m) [Transito]\n
+ Ritardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi 
+ (45s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12321--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T082757Z
+DTEND:20261222T083327Z
+SUMMARY:[TRANSITO VELOCE] REG 12321 (SAVONA -> PISA CENTRALE) ore 09:32
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 09:27:57 - 09:33:27\nTreni coinvolti nel
+ la chiusura:\n  - REG 12321 (SAVONA -> PISA CENTRALE) [Transito]\nRitardo 
+ massimo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (40% tratta LA SPEZIA MIGLIARINA -> SAR
+ ZANA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-19246--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T111530Z
-DTEND:20261222T112000Z
-SUMMARY:[FERMATA] REG 19246 (LA SPEZIA CENTRALE -> PARMA) ore 12:19
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T111500Z
+DTEND:20261222T112130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:15 - 12:21 (primo: REG 19246) (+1 
+ min)
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:15:00 - 12:21:30\nTreni c
+ oinvolti nella chiusura:\n  - REG 19246 (LA SPEZIA CENTRALE -> PARMA) (+1m
+ )\n  - REG 19246 (LA SPEZIA CENTRALE -> PARMA) (+1m)\nRitardo massimo rile
+ vato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19239--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T113630Z
+DTEND:20261222T115006Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:36 - 12:50 (primo: REG 19239) (+1 
+ min)
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
+  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:36:30 - 12:50:06\nTreni c
+ oinvolti nella chiusura:\n  - REG 19239 (PONTREMOLI -> LA SPEZIA CENTRALE)
+ \n  - REG 19342 (PISA CENTRALE -> LA SPEZIA CENTRALE) (+1m) [Transito]\n  
+ - REG 18444 (PISA CENTRALE -> BORGO VAL DI TARO) [Transito]\nRitardo massi
+ mo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18365--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T120430Z
+DTEND:20261222T120900Z
+SUMMARY:[FERMATA] REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTR
+ ALE) ore 13:08 (+3 min)
 DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 12:15:30 - 12:20:00\nTreni coinvolti nella chius
- ura:\n  - REG 19246 (LA SPEZIA CENTRALE -> PARMA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
- a traccia oraria regolare
+ nChiusura sbarre stimata: 13:04:30 - 13:09:00\nTreni coinvolti nella chius
+ ura:\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE) (+
+ 3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 90%\nNota norma
+ tiva/euristica: Previsione con ritardo propagato (+3 min)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18367--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T130130Z
+DTEND:20261222T130600Z
+SUMMARY:[FERMATA] REG 18367 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTR
+ ALE) ore 14:05
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 14:01:30 - 14:06:00\nTreni coinvolti nella chius
+ ura:\n  - REG 18367 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -122,80 +263,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19239--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T113630Z
-DTEND:20261222T115007Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:36 - 12:50 (primo: REG 19239) (+6 
- min)
-DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
-  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:36:30 - 12:50:07\nTreni c
- oinvolti nella chiusura:\n  - REG 19239 (PONTREMOLI -> LA SPEZIA CENTRALE)
- \n  - REG 19239 (PONTREMOLI -> LA SPEZIA CENTRALE)\n  - REG 19342 (PISA CE
- NTRALE -> LA SPEZIA CENTRALE) (+6m) [Transito]\n  - REG 18444 (PISA CENTRA
- LE -> BORGO VAL DI TARO) [Transito]\nRitardo massimo rilevato: 6 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:6
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18365--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T120430Z
-DTEND:20261222T120900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:04 - 13:09 (primo: REG 18365) (+3 
- min)
-DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:04:30 - 13:09:00\nTreni c
- oinvolti nella chiusura:\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA
-  SPEZIA CENTRALE) (+3m)\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA 
- SPEZIA CENTRALE) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità sti
- ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
-LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18367--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T130130Z
-DTEND:20261222T130600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:01 - 14:06 (primo: REG 18367)
-DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:01:30 - 14:06:00\nTreni c
- oinvolti nella chiusura:\n  - REG 18367 (FIRENZE SANTA MARIA NOVELLA -> LA
-  SPEZIA CENTRALE)\n  - REG 18367 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA
-  CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18399--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T144630Z
 DTEND:20261222T145100Z
 SUMMARY:[FERMATA] REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVE
@@ -215,41 +285,18 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18401--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T154630Z
 DTEND:20261222T155500Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:46 - 16:55 (primo: REG 18401)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:46 - 16:55 (primo: REG 18401)
 DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
-  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:46:30 - 16:55:00\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:46:30 - 16:55:00\nTreni c
  oinvolti nella chiusura:\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SAN
- TA MARIA NOVELLA)\n  - REG 19360 (PISA CENTRALE -> LA SPEZIA CENTRALE)\n  
- - REG 19360 (PISA CENTRALE -> LA SPEZIA CENTRALE)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18377--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T160130Z
-DTEND:20261222T160600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:01 - 17:06 (primo: REG 18377)
-DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:01:30 - 17:06:00\nTreni c
- oinvolti nella chiusura:\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA
-  SPEZIA CENTRALE)\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA
-  CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TA MARIA NOVELLA)\n  - REG 19360 (PISA CENTRALE -> LA SPEZIA CENTRALE)\nRi
+ tardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -259,15 +306,80 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19249--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-18377--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:1
-DTSTART:20261222T163630Z
-DTEND:20261222T164100Z
-SUMMARY:[FERMATA] REG 19249 (PARMA -> LA SPEZIA CENTRALE) ore 17:40
+DTSTART:20261222T160130Z
+DTEND:20261222T160600Z
+SUMMARY:[FERMATA] REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTR
+ ALE) ore 17:05
 DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: FERMATA\
- nChiusura sbarre stimata: 17:36:30 - 17:41:00\nTreni coinvolti nella chius
- ura:\n  - REG 19249 (PARMA -> LA SPEZIA CENTRALE)\nRitardo massimo rilevat
+ nChiusura sbarre stimata: 17:01:30 - 17:06:00\nTreni coinvolti nella chius
+ ura:\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19373--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T161645Z
+DTEND:20261222T162215Z
+SUMMARY:[TRANSITO VELOCE] REG 19373 (LA SPEZIA CENTRALE -> PISA CENTRALE) o
+ re 17:21
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 17:16:45 - 17:22:15\nTreni coinvolti nel
+ la chiusura:\n  - REG 19373 (LA SPEZIA CENTRALE -> PISA CENTRALE) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (33% tratta CA` DI BOSCHETTI
+  -> SARZANA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19249--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T163630Z
+DTEND:20261222T164243Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:42 (primo: REG 19249)
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:36:30 - 17:42:43\nTreni c
+ oinvolti nella chiusura:\n  - REG 19249 (PARMA -> LA SPEZIA CENTRALE)\n  -
+  REG 18446 (PISA CENTRALE -> PONTREMOLI) [Transito]\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19251--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T173430Z
+DTEND:20261222T173900Z
+SUMMARY:[FERMATA] REG 19251 (PARMA -> LA SPEZIA CENTRALE) ore 18:38
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 18:34:30 - 18:39:00\nTreni coinvolti nella chius
+ ura:\n  - REG 19251 (PARMA -> LA SPEZIA CENTRALE)\nRitardo massimo rilevat
  o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
  a traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
@@ -279,37 +391,15 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19251--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T173430Z
-DTEND:20261222T173900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:34 - 18:39 (primo: REG 19251)
-DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:34:30 - 18:39:00\nTreni c
- oinvolti nella chiusura:\n  - REG 19251 (PARMA -> LA SPEZIA CENTRALE)\n  -
-  REG 19251 (PARMA -> LA SPEZIA CENTRALE)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
-  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
- a di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18387--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T175658Z
-DTEND:20261222T180228Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T175657Z
+DTEND:20261222T180227Z
 SUMMARY:[TRANSITO VELOCE] REG 18387 (FIRENZE SANTA MARIA NOVELLA -> BORGO V
  AL DI TARO) ore 19:01
 DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 18:56:58 - 19:02:28\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 18:56:57 - 19:02:27\nTreni coinvolti nel
  la chiusura:\n  - REG 18387 (FIRENZE SANTA MARIA NOVELLA -> BORGO VAL DI T
  ARO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%
  \nNota normativa/euristica: Transito stimato senza fermata (65% tratta SAR
@@ -323,48 +413,69 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2295--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-19262--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T195838Z
-DTEND:20261222T200408Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:58 - 21:04 (primo: REG 2295)
+DTSTART:20261222T191530Z
+DTEND:20261222T192000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:15 - 20:20 (primo: REG 19262)
 DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:58:38 - 21:04:08\nTreni c
- oinvolti nella chiusura:\n  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO 
- CENTRALE) [Transito]\n  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENT
- RALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:15:30 - 20:20:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 19262 (LA SPEZIA CENTRALE -> PARMA)\n  -
+  REG 19262 (LA SPEZIA CENTRALE -> PARMA)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
+  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19382--20261221-S06171@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T214141Z
-DTEND:20261222T214711Z
-SUMMARY:[TRANSITO VELOCE] REG 19382 (PISA CENTRALE -> LA SPEZIA CENTRALE) o
- re 22:45
+UID:train-2295--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T195841Z
+DTEND:20261222T200411Z
+SUMMARY:[TRANSITO VELOCE] REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTR
+ ALE) ore 21:02
 DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 22:41:41 - 22:47:11\nTreni coinvolti nel
- la chiusura:\n  - REG 19382 (PISA CENTRALE -> LA SPEZIA CENTRALE) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (53% tratta SARZANA -> LA SP
- EZIA MIGLIARINA\; pedale annuncio fisso Vmax)
+  VELOCE\nChiusura sbarre stimata: 20:58:41 - 21:04:11\nTreni coinvolti nel
+ la chiusura:\n  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRALE) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (41% tratta S.STEFANO 
+ DI MAGRA -> SARZANA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19257--20261221-S06171@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T204130Z
+DTEND:20261222T204600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:41 - 21:46 (primo: REG 19257)
+DESCRIPTION:Stazione/PL: VEZZANO LIGURE (S06171)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:41:30 - 21:46:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 19257 (PARMA -> LA SPEZIA CENTRALE)\n  -
+  REG 19257 (PARMA -> LA SPEZIA CENTRALE)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
+  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VEZZANO LIGURE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

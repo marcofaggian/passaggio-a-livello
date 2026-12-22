@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:f35d6073af925cea948a871c388c0d2c78d5f69e943e3a00dfde9599c6da
- b5aa
+X-CONTENT-HASH:1982c2e3e12d5af26276ccd63b1e25fd09705a9b74d9abf48386adea93c5
+ f9a4
 BEGIN:VEVENT
 UID:train-90316--20261221-S05963@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T060130Z
 DTEND:20261222T060600Z
 SUMMARY:[FERMATA] REG 90316 (PARMA -> SUZZARA) ore 07:05
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90318--20261221-S05963@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T071730Z
 DTEND:20261222T072200Z
 SUMMARY:[FERMATA] REG 90318 (PARMA -> SUZZARA) ore 08:21
@@ -52,30 +52,76 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-90330--20261221-S05963@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T152330Z
-DTEND:20261222T152800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:23 - 16:28 (primo: REG 90330)
+UID:train-90329--20261221-S05963@pl-tracker.local-arr
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T135740Z
+DTEND:20261222T140544Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:57 - 15:05 (primo: REG 90329) (+3 
+ min)
 DESCRIPTION:Stazione/PL: BORETTO (S05963)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:23:30 - 16:28:00\nTreni coinvolt
- i nella chiusura:\n  - REG 90330 (PARMA -> SUZZARA)\n  - REG 90330 (PARMA 
- -> SUZZARA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ UA - 4 TRENI\nChiusura sbarre stimata: 14:57:40 - 15:05:44\nTreni coinvolt
+ i nella chiusura:\n  - REG 90329 (SUZZARA -> PARMA) (+3m) [Arrivo]\n  - RE
+ G 90329 (SUZZARA -> PARMA) (+3m) [Arrivo]\n  - REG 90329 (SUZZARA -> PARMA
+ ) (+3m) [Partenza]\n  - REG 90329 (SUZZARA -> PARMA) (+3m) [Partenza]\nRit
+ ardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORETTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90331--20261221-S05963@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T151231Z
+DTEND:20261222T151944Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:12 - 16:19 (primo: REG 90331) (+5 
+ min)
+DESCRIPTION:Stazione/PL: BORETTO (S05963)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:12:31 - 16:19:44\nTreni coinvolt
+ i nella chiusura:\n  - REG 90331 (SUZZARA -> PARMA) (+5m)\n  - REG 90331 (
+ SUZZARA -> PARMA) (+5m)\nRitardo massimo rilevato: 5 min\nAffidabilità st
+ ima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione BORETTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90330--20261221-S05963@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T152330Z
+DTEND:20261222T152800Z
+SUMMARY:[FERMATA] REG 90330 (PARMA -> SUZZARA) ore 16:27
+DESCRIPTION:Stazione/PL: BORETTO (S05963)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 16:23:30 - 16:28:00\nTreni coinvolti nella chiusura:\n 
+  - REG 90330 (PARMA -> SUZZARA)\nRitardo massimo rilevato: 0 min\nAffidabi
+ lità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria r
+ egolare
+LOCATION:Passaggio a Livello / Stazione BORETTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90332--20261221-S05963@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T163530Z
 DTEND:20261222T164000Z
 SUMMARY:[FERMATA] REG 90332 (PARMA -> SUZZARA) ore 17:39
@@ -93,9 +139,54 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-90335--20261221-S05963@pl-tracker.local-arr
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T171112Z
+DTEND:20261222T171912Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:11 - 18:19 (primo: REG 90335) (+3 
+ min)
+DESCRIPTION:Stazione/PL: BORETTO (S05963)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 18:11:12 - 18:19:12\nTreni coinvolt
+ i nella chiusura:\n  - REG 90335 (SUZZARA -> PARMA) (+3m) [Arrivo]\n  - RE
+ G 90335 (SUZZARA -> PARMA) (+3m) [Arrivo]\n  - REG 90335 (SUZZARA -> PARMA
+ ) (+3m) [Partenza]\n  - REG 90335 (SUZZARA -> PARMA) (+3m) [Partenza]\nRit
+ ardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORETTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90338--20261221-S05963@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T195030Z
+DTEND:20261222T195500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:50 - 20:55 (primo: REG 90338)
+DESCRIPTION:Stazione/PL: BORETTO (S05963)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:50:30 - 20:55:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 90338 (PARMA -> SUZZARA)\n  - REG 90338 (PARMA 
+ -> SUZZARA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORETTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-90340--20261221-S05963@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T203030Z
 DTEND:20261222T203500Z
 SUMMARY:[FERMATA] REG 90340 (PARMA -> GUASTALLA) ore 21:34

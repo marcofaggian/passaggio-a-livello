@@ -9,22 +9,22 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6bfa556f9ec8c69fede2f32914dcd94827bad3450f8f9a19e7e763fbe045
- 6a61
+X-CONTENT-HASH:3a6f400cbd6a5f6c2345450b8346a6084cc40eeac85604513a5ae3f5e816
+ 857d
 BEGIN:VEVENT
 UID:train-24613--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T043213Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T043149Z
 DTEND:20261222T044200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:32 - 05:42 (primo: REG 24613)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:31 - 05:42 (primo: REG 24613)
 DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:32:13 - 05:42:00\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:31:49 - 05:42:00\nTreni 
  coinvolti nella chiusura:\n  - REG 24613 (NOVARA -> MILANO PORTA GARIBALDI
  ) [Transito]\n  - REG 24613 (NOVARA -> MILANO PORTA GARIBALDI)\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (10s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -35,8 +35,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24614--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T053125Z
 DTEND:20261222T053655Z
 SUMMARY:[TRANSITO VELOCE] REG 24614 (MILANO PORTA GARIBALDI -> NOVARA) ore 
@@ -57,8 +57,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24614--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T054230Z
 DTEND:20261222T054700Z
 SUMMARY:[FERMATA] REG 24614 (MILANO PORTA GARIBALDI -> NOVARA) ore 06:46
@@ -76,38 +76,64 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25219--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T061025Z
-DTEND:20261222T061555Z
-SUMMARY:[TRANSITO VELOCE] REG 25219 (COMO S.GIOVANNI -> RHO) ore 07:14
-DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 07:10:25 - 07:15:55\nTreni coinvolti ne
- lla chiusura:\n  - REG 25219 (COMO S.GIOVANNI -> RHO) [Transito]\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (67% tratta RHO FIERA -> RHO\; pedale an
- nuncio fisso Vmax)
+UID:train-24616--20261221-S01042@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T060255Z
+DTEND:20261222T060825Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:02 - 07:08 (primo: REG 24616) (+6 
+ min)
+DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:02:55 - 07:08:25\nTreni 
+ coinvolti nella chiusura:\n  - REG 24616 (MILANO PORTA GARIBALDI -> NOVARA
+ ) (+6m) [Transito]\n  - REG 24616 (MILANO PORTA GARIBALDI -> NOVARA) (+6m)
+  [Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25219--20261221-S01042@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T061025Z
+DTEND:20261222T061930Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:10 - 07:19 (primo: REG 25219) (+2 
+ min)
+DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:10:25 - 07:19:30\nTreni 
+ coinvolti nella chiusura:\n  - REG 25219 (COMO S.GIOVANNI -> RHO) [Transit
+ o]\n  - REG 24616 (MILANO PORTA GARIBALDI -> NOVARA) (+2m)\n  - REG 24616 
+ (MILANO PORTA GARIBALDI -> NOVARA) (+2m)\nRitardo massimo rilevato: 2 min\
+ nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
+  3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25225--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T064036Z
-DTEND:20261222T064606Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T064010Z
+DTEND:20261222T064540Z
 SUMMARY:[TRANSITO VELOCE] REG 25225 (RHO -> COMO S.GIOVANNI) ore 07:44
 DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 07:40:36 - 07:46:06\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 07:40:10 - 07:45:40\nTreni coinvolti ne
  lla chiusura:\n  - REG 25225 (RHO -> COMO S.GIOVANNI) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (31% tratta RHO -> RHO FIERA\; pedale an
+ a: Transito stimato senza fermata (24% tratta RHO -> RHO FIERA\; pedale an
  nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
 STATUS:CONFIRMED
@@ -118,9 +144,55 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-25223--20261221-S01042@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T071125Z
+DTEND:20261222T071655Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:11 - 08:16 (primo: REG 25223) (+1 
+ min)
+DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:11:25 - 08:16:55\nTreni 
+ coinvolti nella chiusura:\n  - REG 25223 (COMO S.GIOVANNI -> RHO) (+1m) [T
+ ransito]\n  - REG 25223 (COMO S.GIOVANNI -> RHO) (+1m) [Transito]\nRitardo
+  massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25237--20261221-S01042@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T094020Z
+DTEND:20261222T094550Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:40 - 10:45 (primo: REG 25237) (+1 
+ min)
+DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:40:20 - 10:45:50\nTreni 
+ coinvolti nella chiusura:\n  - REG 25237 (RHO -> COMO S.GIOVANNI) (+1m) [T
+ ransito]\n  - REG 25237 (RHO -> COMO S.GIOVANNI) (+1m) [Transito]\nRitardo
+  massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-25235--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T101255Z
 DTEND:20261222T101825Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:12 - 11:18 (primo: REG 25235) (+2 
@@ -142,16 +214,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25241--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T104036Z
-DTEND:20261222T104606Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T104010Z
+DTEND:20261222T104540Z
 SUMMARY:[TRANSITO VELOCE] REG 25241 (RHO -> COMO S.GIOVANNI) ore 11:44
 DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 11:40:36 - 11:46:06\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 11:40:10 - 11:45:40\nTreni coinvolti ne
  lla chiusura:\n  - REG 25241 (RHO -> COMO S.GIOVANNI) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (31% tratta RHO -> RHO FIERA\; pedale an
+ a: Transito stimato senza fermata (24% tratta RHO -> RHO FIERA\; pedale an
  nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
 STATUS:CONFIRMED
@@ -163,16 +235,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25257--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T144036Z
-DTEND:20261222T144606Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T144010Z
+DTEND:20261222T144540Z
 SUMMARY:[TRANSITO VELOCE] REG 25257 (RHO -> COMO S.GIOVANNI) ore 15:44
 DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 15:40:36 - 15:46:06\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 15:40:10 - 15:45:40\nTreni coinvolti ne
  lla chiusura:\n  - REG 25257 (RHO -> COMO S.GIOVANNI) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (31% tratta RHO -> RHO FIERA\; pedale an
+ a: Transito stimato senza fermata (24% tratta RHO -> RHO FIERA\; pedale an
  nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
 STATUS:CONFIRMED
@@ -184,59 +256,79 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25255--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T151025Z
-DTEND:20261222T151555Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:10 - 16:15 (primo: REG 25255)
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T151035Z
+DTEND:20261222T151605Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:10 - 16:16 (primo: REG 25255)
 DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:10:25 - 16:15:55\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:10:35 - 16:16:05\nTreni 
  coinvolti nella chiusura:\n  - REG 25255 (COMO S.GIOVANNI -> RHO) [Transit
  o]\n  - REG 25255 (COMO S.GIOVANNI -> RHO) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ evato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
+ a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25261--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T154036Z
-DTEND:20261222T154606Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:40 - 16:46 (primo: REG 25261)
-DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:40:36 - 16:46:06\nTreni 
- coinvolti nella chiusura:\n  - REG 25261 (RHO -> COMO S.GIOVANNI) [Transit
- o]\n  - REG 25261 (RHO -> COMO S.GIOVANNI) [Transito]\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T154010Z
+DTEND:20261222T154540Z
+SUMMARY:[TRANSITO VELOCE] REG 25261 (RHO -> COMO S.GIOVANNI) ore 16:44
+DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 16:40:10 - 16:45:40\nTreni coinvolti ne
+ lla chiusura:\n  - REG 25261 (RHO -> COMO S.GIOVANNI) [Transito]\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (24% tratta RHO -> RHO FIERA\; pedale an
+ nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25259--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T161025Z
 DTEND:20261222T161555Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:10 - 17:15 (primo: REG 25259)
+SUMMARY:[TRANSITO VELOCE] REG 25259 (COMO S.GIOVANNI -> RHO) ore 17:14
+DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 17:10:25 - 17:15:55\nTreni coinvolti ne
+ lla chiusura:\n  - REG 25259 (COMO S.GIOVANNI -> RHO) [Transito]\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (67% tratta RHO FIERA -> RHO\; pedale an
+ nuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25273--20261221-S01042@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T184010Z
+DTEND:20261222T184540Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:40 - 19:45 (primo: REG 25273)
 DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:10:25 - 17:15:55\nTreni 
- coinvolti nella chiusura:\n  - REG 25259 (COMO S.GIOVANNI -> RHO) [Transit
- o]\n  - REG 25259 (COMO S.GIOVANNI -> RHO) [Transito]\nRitardo massimo ril
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:40:10 - 19:45:40\nTreni 
+ coinvolti nella chiusura:\n  - REG 25273 (RHO -> COMO S.GIOVANNI) [Transit
+ o]\n  - REG 25273 (RHO -> COMO S.GIOVANNI) [Transito]\nRitardo massimo ril
  evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
   continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
   soglia minima di sgombero stradale (120s)
@@ -250,16 +342,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25277--20261221-S01042@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T194036Z
-DTEND:20261222T194606Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T194010Z
+DTEND:20261222T194540Z
 SUMMARY:[TRANSITO VELOCE] REG 25277 (RHO -> COMO S.GIOVANNI) ore 20:44
 DESCRIPTION:Stazione/PL: VITTUONE ARLUNO (S01042)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 20:40:36 - 20:46:06\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 20:40:10 - 20:45:40\nTreni coinvolti ne
  lla chiusura:\n  - REG 25277 (RHO -> COMO S.GIOVANNI) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (31% tratta RHO -> RHO FIERA\; pedale an
+ a: Transito stimato senza fermata (24% tratta RHO -> RHO FIERA\; pedale an
  nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VITTUONE ARLUNO
 STATUS:CONFIRMED

@@ -9,21 +9,21 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:cd4b8b6b22cfd2ee93120ecaa47fe2f21ab1e3ef9cd0b4301aea47f46c6b
- 1498
+X-CONTENT-HASH:b42765951cb4a64ba1aa046673a538ff417933b4aa96e91a5cb95d523a7c
+ 8f4a
 BEGIN:VEVENT
 UID:train-4572--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T040344Z
-DTEND:20261222T040914Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T040022Z
+DTEND:20261222T040552Z
 SUMMARY:[TRANSITO VELOCE] REG 4572 (ROMA TERMINI -> FIUMICINO AEROPORTO) or
- e 05:07
+ e 05:04
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 05:03:44 - 05:09:14\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 05:00:22 - 05:05:52\nTreni coinvolti nell
  a chiusura:\n  - REG 4572 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (56% tratta ROMA TERMINI -> FI
+ a/euristica: Transito stimato senza fermata (46% tratta ROMA TERMINI -> FI
  UMICINO AEROPORTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
@@ -35,8 +35,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5134--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T042100Z
 DTEND:20261222T042530Z
 SUMMARY:[FERMATA] REG 5134 (ROMA TIBURTINA -> FIUMICINO AEROPORTO) ore 05:2
@@ -56,32 +56,52 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20571--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T045617Z
-DTEND:20261222T051130Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 05:56 - 06:11 (primo: REG 20571) (+1 
- min)
-DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 05:56:17 - 06:11:30\nTreni co
- involti nella chiusura:\n  - REG 20571 (FIUMICINO AEROPORTO -> ORTE) [Tran
- sito]\n  - REG 4574 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]\n  - 
- REG 20391 (ORTE -> FIUMICINO AEROPORTO) (+1m)\nRitardo massimo rilevato: 1
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 3 treni: intervallo utile tra i passaggi (72s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T045609Z
+DTEND:20261222T050139Z
+SUMMARY:[TRANSITO VELOCE] REG 20571 (FIUMICINO AEROPORTO -> ORTE) ore 06:00
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 05:56:09 - 06:01:39\nTreni coinvolti nell
+ a chiusura:\n  - REG 20571 (FIUMICINO AEROPORTO -> ORTE) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (76% tratta FIUMICINO AEROPORTO -> PA
+ RCO LEONARDO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4574--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T050409Z
+DTEND:20261222T051130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:04 - 06:11 (primo: REG 4574) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:04:09 - 06:11:30\nTreni co
+ involti nella chiusura:\n  - REG 4574 (ROMA TERMINI -> FIUMICINO AEROPORTO
+ ) [Transito]\n  - REG 20391 (ORTE -> FIUMICINO AEROPORTO) (+1m)\nRitardo m
+ assimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20571--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T051600Z
 DTEND:20261222T052030Z
 SUMMARY:[FERMATA] REG 20571 (FIUMICINO AEROPORTO -> ORTE) ore 06:19
@@ -100,17 +120,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20573--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T052617Z
-DTEND:20261222T053147Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T052609Z
+DTEND:20261222T053139Z
 SUMMARY:[TRANSITO VELOCE] REG 20573 (FIUMICINO AEROPORTO -> MONTEROTONDO-ME
  NTANA) ore 06:30
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 06:26:17 - 06:31:47\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 06:26:09 - 06:31:39\nTreni coinvolti nell
  a chiusura:\n  - REG 20573 (FIUMICINO AEROPORTO -> MONTEROTONDO-MENTANA) [
  Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Transito stimato senza fermata (79% tratta FIUMICINO
+  normativa/euristica: Transito stimato senza fermata (76% tratta FIUMICINO
   AEROPORTO -> PARCO LEONARDO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
@@ -122,14 +142,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20577--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T054117Z
-DTEND:20261222T055201Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T054109Z
+DTEND:20261222T055205Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:41 - 06:52 (primo: REG 20577) (+2 
  min)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:41:17 - 06:52:01\nTreni co
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:41:09 - 06:52:05\nTreni co
  involti nella chiusura:\n  - REG 20577 (FIUMICINO AEROPORTO -> POGGIO MIRT
  ETO) [Transito]\n  - REG 20573 (FIUMICINO AEROPORTO -> MONTEROTONDO-MENTAN
  A)\n  - REG 4580 (ROMA TERMINI -> FIUMICINO AEROPORTO) (+2m) [Transito]\n 
@@ -147,8 +167,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20395--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T055830Z
 DTEND:20261222T061030Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:58 - 07:10 (primo: REG 20395) (+8 
@@ -172,13 +192,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20583--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T061245Z
-DTEND:20261222T061823Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T061247Z
+DTEND:20261222T061817Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:12 - 07:18 (primo: REG 20583)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:12:45 - 07:18:23\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:12:47 - 07:18:17\nTreni co
  involti nella chiusura:\n  - REG 20583 (FIUMICINO AEROPORTO -> FARA SABINA
  -MONTELIBRETTI) [Transito]\n  - REG 20583 (FIUMICINO AEROPORTO -> FARA SAB
  INA-MONTELIBRETTI) [Transito]\nRitardo massimo rilevato: -3 min\nAffidabil
@@ -194,33 +214,34 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20397--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-4584--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T062100Z
-DTEND:20261222T062739Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:21 - 07:27 (primo: REG 20397) (+5 
- min)
+DTSTART:20261222T062235Z
+DTEND:20261222T063000Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:22 - 07:30 (primo: REG 4584) (+5 m
+ in)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:21:00 - 07:27:39\nTreni co
- involti nella chiusura:\n  - REG 20397 (ORTE -> FIUMICINO AEROPORTO)\n  - 
- REG 4584 (ROMA TERMINI -> FIUMICINO AEROPORTO) (+5m) [Transito]\n  - REG 4
- 584 (ROMA TERMINI -> FIUMICINO AEROPORTO) (+5m) [Transito]\nRitardo massim
- o rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:22:35 - 07:30:00\nTreni co
+ involti nella chiusura:\n  - REG 4584 (ROMA TERMINI -> FIUMICINO AEROPORTO
+ ) (+5m) [Transito]\n  - REG 4584 (ROMA TERMINI -> FIUMICINO AEROPORTO) (+5
+ m) [Transito]\n  - REG 20397 (ORTE -> FIUMICINO AEROPORTO) (+4m)\n  - REG 
+ 20397 (ORTE -> FIUMICINO AEROPORTO) (+4m)\nRitardo massimo rilevato: 5 min
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20583--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T063300Z
 DTEND:20261222T063800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:33 - 07:38 (primo: REG 20583) (+2 
@@ -243,13 +264,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4586--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T064536Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T064917Z
 DTEND:20261222T065530Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:45 - 07:55 (primo: REG 4586)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:49 - 07:55 (primo: REG 4586)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:45:36 - 07:55:30\nTreni co
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:49:17 - 07:55:30\nTreni co
  involti nella chiusura:\n  - REG 4586 (ROMA TERMINI -> FIUMICINO AEROPORTO
  ) [Transito]\n  - REG 4586 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
  ]\n  - REG 20405 (ORTE -> FIUMICINO AEROPORTO)\nRitardo massimo rilevato: 
@@ -266,17 +287,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4588--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T070017Z
-DTEND:20261222T070547Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T070022Z
+DTEND:20261222T070552Z
 SUMMARY:[TRANSITO VELOCE] REG 4588 (ROMA TERMINI -> FIUMICINO AEROPORTO) or
  e 08:04
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 08:00:17 - 08:05:47\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 08:00:22 - 08:05:52\nTreni coinvolti nell
  a chiusura:\n  - REG 4588 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (45% tratta ROMA TERMINI -> FI
+ a/euristica: Transito stimato senza fermata (46% tratta ROMA TERMINI -> FI
  UMICINO AEROPORTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
@@ -288,14 +309,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4590--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T071944Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T072009Z
 DTEND:20261222T072600Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:19 - 08:26 (primo: REG 4590) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:20 - 08:26 (primo: REG 4590) (+1 m
  in)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:19:44 - 08:26:00\nTreni co
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:20:09 - 08:26:00\nTreni co
  involti nella chiusura:\n  - REG 4590 (ROMA TERMINI -> FIUMICINO AEROPORTO
  ) (+1m) [Transito]\n  - REG 4590 (ROMA TERMINI -> FIUMICINO AEROPORTO) (+1
  m) [Transito]\n  - REG 20411 (ORTE -> FIUMICINO AEROPORTO)\n  - REG 20411 
@@ -312,15 +333,86 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20481--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-20425--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T091230Z
-DTEND:20261222T091800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:12 - 10:18 (primo: REG 20481) (+3 
+DTSTART:20261222T073800Z
+DTEND:20261222T074300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:38 - 08:43 (primo: REG 20425) (+2 
  min)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:12:30 - 10:18:00\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:38:00 - 08:43:00\nTreni co
+ involti nella chiusura:\n  - REG 20425 (FARA SABINA-MONTELIBRETTI -> FIUMI
+ CINO AEROPORTO) (+2m)\n  - REG 20425 (FARA SABINA-MONTELIBRETTI -> FIUMICI
+ NO AEROPORTO) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima:
+  99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20613--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T082847Z
+DTEND:20261222T083425Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:28 - 09:34 (primo: REG 20613)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:28:47 - 09:34:25\nTreni co
+ involti nella chiusura:\n  - REG 20613 (FIUMICINO AEROPORTO -> FARA SABINA
+ -MONTELIBRETTI) [Transito]\n  - REG 20613 (FIUMICINO AEROPORTO -> FARA SAB
+ INA-MONTELIBRETTI) [Transito]\nRitardo massimo rilevato: -3 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20613--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T084930Z
+DTEND:20261222T085430Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:49 - 09:54 (primo: REG 20613) (+4 
+ min)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:49:30 - 09:54:30\nTreni co
+ involti nella chiusura:\n  - REG 20613 (FIUMICINO AEROPORTO -> FARA SABINA
+ -MONTELIBRETTI) (+4m)\n  - REG 20613 (FIUMICINO AEROPORTO -> FARA SABINA-M
+ ONTELIBRETTI) (+4m)\nRitardo massimo rilevato: 4 min\nAffidabilità stima:
+  99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20481--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T091224Z
+DTEND:20261222T091754Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:12 - 10:17 (primo: REG 20481) (+3 
+ min)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:12:24 - 10:17:54\nTreni co
  involti nella chiusura:\n  - REG 20481 (FIUMICINO AEROPORTO -> FARA SABINA
  -MONTELIBRETTI) (+3m) [Transito]\n  - REG 20481 (FIUMICINO AEROPORTO -> FA
  RA SABINA-MONTELIBRETTI) (+3m) [Transito]\nRitardo massimo rilevato: 3 min
@@ -336,69 +428,72 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20481--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-4604--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T093130Z
+DTSTART:20261222T092954Z
 DTEND:20261222T093630Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:31 - 10:36 (primo: REG 20481) (+1 
- min)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:29 - 10:36 (primo: REG 4604) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:31:30 - 10:36:30\nTreni co
- involti nella chiusura:\n  - REG 20481 (FIUMICINO AEROPORTO -> FARA SABINA
- -MONTELIBRETTI) (+1m)\n  - REG 20481 (FIUMICINO AEROPORTO -> FARA SABINA-M
- ONTELIBRETTI) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima:
-  99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:29:54 - 10:36:30\nTreni co
+ involti nella chiusura:\n  - REG 4604 (ROMA TERMINI -> FIUMICINO AEROPORTO
+ ) [Transito]\n  - REG 4604 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
+ ]\n  - REG 20481 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELIBRETTI) (+1m)\
+ n  - REG 20481 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELIBRETTI) (+1m)\nR
+ itardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.99
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4606--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T094536Z
-DTEND:20261222T095424Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:45 - 10:54 (primo: REG 4606)
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T094541Z
+DTEND:20261222T100201Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:45 - 11:02 (primo: REG 4606)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:45:36 - 10:54:24\nTreni co
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:45:41 - 11:02:01\nTreni co
  involti nella chiusura:\n  - REG 4606 (ROMA TERMINI -> FIUMICINO AEROPORTO
  ) [Transito]\n  - REG 4606 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
- ]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ]\n  - REG 20635 (FIUMICINO AEROPORTO -> ORTE) [Transito]\n  - REG 20635 (
+ FIUMICINO AEROPORTO -> ORTE) [Transito]\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
+ 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-1
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20637--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T101223Z
-DTEND:20261222T102552Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:12 - 11:25 (primo: REG 20637) (+1 
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T101224Z
+DTEND:20261222T102622Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:12 - 11:26 (primo: REG 20637) (+1 
  min)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:12:23 - 11:25:52\nTreni co
+ CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:12:24 - 11:26:22\nTreni co
  involti nella chiusura:\n  - REG 20637 (FIUMICINO AEROPORTO -> FARA SABINA
- -MONTELIBRETTI) (+1m) [Transito]\n  - REG 20637 (FIUMICINO AEROPORTO -> FA
- RA SABINA-MONTELIBRETTI) (+1m) [Transito]\n  - REG 4610 (ROMA TERMINI -> F
- IUMICINO AEROPORTO) [Transito]\n  - REG 4605 (FIUMICINO AEROPORTO -> ROMA 
- TERMINI) [Transito]\n  - REG 4605 (FIUMICINO AEROPORTO -> ROMA TERMINI) [T
- ransito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ -MONTELIBRETTI) (+1m) [Transito]\n  - REG 4610 (ROMA TERMINI -> FIUMICINO 
+ AEROPORTO) [Transito]\n  - REG 20635 (FIUMICINO AEROPORTO -> ORTE) (+1m)\n
+   - REG 20635 (FIUMICINO AEROPORTO -> ORTE) (+1m)\n  - REG 4605 (FIUMICINO
+  AEROPORTO -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 1 min\nA
+ ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 5
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -409,75 +504,94 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20455--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T102900Z
-DTEND:20261222T104152Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 11:29 - 11:41 (primo: REG 20455) (+8
-  min)
+DTEND:20261222T104220Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 11:29 - 11:42 (primo: REG 20455) (+8 
+ min)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 10 TRENI\nChiusura sbarre stimata: 11:29:00 - 11:41:52\nTreni c
- oinvolti nella chiusura:\n  - REG 20455 (FARA SABINA-MONTELIBRETTI -> FIUM
- ICINO AEROPORTO) (+8m)\n  - REG 20455 (FARA SABINA-MONTELIBRETTI -> FIUMIC
- INO AEROPORTO) (+8m)\n  - REG 20639 (FIUMICINO AEROPORTO -> POGGIO MIRTETO
- ) (+5m) [Transito]\n  - REG 20639 (FIUMICINO AEROPORTO -> POGGIO MIRTETO) 
- (+5m) [Transito]\n  - REG 4612 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Tran
- sito]\n  - REG 20637 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELIBRETTI) (+
- 1m)\n  - REG 20637 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELIBRETTI) (+1m
- )\n  - REG 20457 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO)\n  - R
- EG 4607 (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito]\n  - REG 4607 (FI
- UMICINO AEROPORTO -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 8
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 10 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ CONTINUA - 7 TRENI\nChiusura sbarre stimata: 11:29:00 - 11:42:20\nTreni co
+ involti nella chiusura:\n  - REG 20455 (FARA SABINA-MONTELIBRETTI -> FIUMI
+ CINO AEROPORTO) (+8m)\n  - REG 20455 (FARA SABINA-MONTELIBRETTI -> FIUMICI
+ NO AEROPORTO) (+8m)\n  - REG 20639 (FIUMICINO AEROPORTO -> POGGIO MIRTETO)
+  (+5m) [Transito]\n  - REG 4612 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Tra
+ nsito]\n  - REG 20637 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELIBRETTI) (
+ +1m)\n  - REG 20457 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO)\n  
+ - REG 4607 (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito]\nRitardo massi
+ mo rilevato: 8 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 7 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
 X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4614--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T104811Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T104622Z
 DTEND:20261222T105830Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 11:48 - 11:58 (primo: REG 4614) (+5 m
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:46 - 11:58 (primo: REG 4614) (+5 m
  in)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 6 TRENI\nChiusura sbarre stimata: 11:48:11 - 11:58:30\nTreni co
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:46:22 - 11:58:30\nTreni co
  involti nella chiusura:\n  - REG 4614 (ROMA TERMINI -> FIUMICINO AEROPORTO
- ) [Transito]\n  - REG 4614 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
- ]\n  - REG 20639 (FIUMICINO AEROPORTO -> POGGIO MIRTETO) (+5m)\n  - REG 20
- 639 (FIUMICINO AEROPORTO -> POGGIO MIRTETO) (+5m)\n  - REG 20459 (FARA SAB
- INA-MONTELIBRETTI -> FIUMICINO AEROPORTO) (+3m)\n  - REG 20459 (FARA SABIN
- A-MONTELIBRETTI -> FIUMICINO AEROPORTO) (+3m)\nRitardo massimo rilevato: 5
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ ) (+1m) [Transito]\n  - REG 4614 (ROMA TERMINI -> FIUMICINO AEROPORTO) (+1
+ m) [Transito]\n  - REG 20639 (FIUMICINO AEROPORTO -> POGGIO MIRTETO) (+5m)
+ \n  - REG 20459 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO) (+3m)\n
+ Ritardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-4576--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T110551Z
+DTEND:20261222T111121Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:05 - 12:11 (primo: REG 4576) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:05:51 - 12:11:21\nTreni co
+ involti nella chiusura:\n  - REG 4576 (ROMA TERMINI -> FIUMICINO AEROPORTO
+ ) (+2m) [Transito]\n  - REG 4576 (ROMA TERMINI -> FIUMICINO AEROPORTO) (+2
+ m) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-4616--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T111844Z
-DTEND:20261222T112414Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T111909Z
+DTEND:20261222T112439Z
 SUMMARY:[TRANSITO VELOCE] REG 4616 (ROMA TERMINI -> FIUMICINO AEROPORTO) or
- e 12:22
+ e 12:23
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 12:18:44 - 12:24:14\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 12:19:09 - 12:24:39\nTreni coinvolti nell
  a chiusura:\n  - REG 4616 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (56% tratta ROMA TERMINI -> FI
+ a/euristica: Transito stimato senza fermata (58% tratta ROMA TERMINI -> FI
  UMICINO AEROPORTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
@@ -489,133 +603,18 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4615--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T113452Z
-DTEND:20261222T114022Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:34 - 12:40 (primo: REG 4615)
-DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:34:52 - 12:40:22\nTreni co
- involti nella chiusura:\n  - REG 4615 (FIUMICINO AEROPORTO -> ROMA TERMINI
- ) [Transito]\n  - REG 4615 (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4620--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T114517Z
-DTEND:20261222T115530Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:45 - 12:55 (primo: REG 4620)
-DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 6 TRENI\nChiusura sbarre stimata: 12:45:17 - 12:55:30\nTreni co
- involti nella chiusura:\n  - REG 4620 (ROMA TERMINI -> FIUMICINO AEROPORTO
- ) [Transito]\n  - REG 4620 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
- ]\n  - REG 4577 (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito]\n  - REG 
- 4577 (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito]\n  - REG 20469 (MONT
- EROTONDO-MENTANA -> FIUMICINO AEROPORTO)\n  - REG 20469 (MONTEROTONDO-MENT
- ANA -> FIUMICINO AEROPORTO)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4702--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T121844Z
-DTEND:20261222T122414Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:18 - 13:24 (primo: REG 4702)
-DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:18:44 - 13:24:14\nTreni co
- involti nella chiusura:\n  - REG 4702 (ROMA TERMINI -> FIUMICINO AEROPORTO
- ) [Transito]\n  - REG 4702 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20771--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T134117Z
-DTEND:20261222T134647Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:41 - 14:46 (primo: REG 20771)
-DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:41:17 - 14:46:47\nTreni co
- involti nella chiusura:\n  - REG 20771 (FIUMICINO AEROPORTO -> FARA SABINA
- -MONTELIBRETTI) [Transito]\n  - REG 20771 (FIUMICINO AEROPORTO -> FARA SAB
- INA-MONTELIBRETTI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20771--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T140100Z
-DTEND:20261222T140530Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:01 - 15:05 (primo: REG 20771)
-DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:01:00 - 15:05:30\nTreni co
- involti nella chiusura:\n  - REG 20771 (FIUMICINO AEROPORTO -> FARA SABINA
- -MONTELIBRETTI)\n  - REG 20771 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELI
- BRETTI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-20679--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
+DTSTAMP:20261222T175330Z
 SEQUENCE:1
-DTSTART:20261222T142617Z
-DTEND:20261222T143147Z
-SUMMARY:[TRANSITO VELOCE] REG 20679 (FIUMICINO AEROPORTO -> POGGIO MIRTETO)
-  ore 15:30
+DTSTART:20261222T113524Z
+DTEND:20261222T114054Z
+SUMMARY:[TRANSITO VELOCE] REG 4615 (FIUMICINO AEROPORTO -> ROMA TERMINI) or
+ e 12:39
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 15:26:17 - 15:31:47\nTreni coinvolti nell
- a chiusura:\n  - REG 20679 (FIUMICINO AEROPORTO -> POGGIO MIRTETO) [Transi
- to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Transito stimato senza fermata (79% tratta FIUMICINO AEROP
- ORTO -> PARCO LEONARDO\; pedale annuncio fisso Vmax)
+ VELOCE\nChiusura sbarre stimata: 12:35:24 - 12:40:54\nTreni coinvolti nell
+ a chiusura:\n  - REG 4615 (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (52% tratta FIUMICINO AEROPORT
+ O -> ROMA TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -625,20 +624,20 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20681--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-4620--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:1
-DTSTART:20261222T144117Z
-DTEND:20261222T145030Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:41 - 15:50 (primo: REG 20681)
+DTSTART:20261222T114522Z
+DTEND:20261222T115554Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:45 - 12:55 (primo: REG 4620)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:41:17 - 15:50:30\nTreni co
- involti nella chiusura:\n  - REG 20681 (FIUMICINO AEROPORTO -> FARA SABINA
- -MONTELIBRETTI) [Transito]\n  - REG 20681 (FIUMICINO AEROPORTO -> FARA SAB
- INA-MONTELIBRETTI) [Transito]\n  - REG 20679 (FIUMICINO AEROPORTO -> POGGI
- O MIRTETO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:45:22 - 12:55:54\nTreni co
+ involti nella chiusura:\n  - REG 4620 (ROMA TERMINI -> FIUMICINO AEROPORTO
+ ) [Transito]\n  - REG 20469 (MONTEROTONDO-MENTANA -> FIUMICINO AEROPORTO)\
+ n  - REG 4577 (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -648,17 +647,113 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20681--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-4702--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:1
-DTSTART:20261222T150100Z
-DTEND:20261222T150530Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:01 - 16:05 (primo: REG 20681)
+DTSTART:20261222T121522Z
+DTEND:20261222T122052Z
+SUMMARY:[TRANSITO VELOCE] REG 4702 (ROMA TERMINI -> FIUMICINO AEROPORTO) or
+ e 13:19
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 13:15:22 - 13:20:52\nTreni coinvolti nell
+ a chiusura:\n  - REG 4702 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (46% tratta ROMA TERMINI -> FI
+ UMICINO AEROPORTO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20771--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T134209Z
+DTEND:20261222T134749Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:42 - 14:47 (primo: REG 20771)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:01:00 - 16:05:30\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:42:09 - 14:47:49\nTreni co
+ involti nella chiusura:\n  - REG 20771 (FIUMICINO AEROPORTO -> FARA SABINA
+ -MONTELIBRETTI) [Transito]\n  - REG 20771 (FIUMICINO AEROPORTO -> FARA SAB
+ INA-MONTELIBRETTI) [Transito]\nRitardo massimo rilevato: -3 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20675--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T135847Z
+DTEND:20261222T140700Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:58 - 15:07 (primo: REG 20675) (+1 
+ min)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 14:58:47 - 15:07:00\nTreni co
+ involti nella chiusura:\n  - REG 20675 (FIUMICINO AEROPORTO -> FARA SABINA
+ -MONTELIBRETTI) [Transito]\n  - REG 20675 (FIUMICINO AEROPORTO -> FARA SAB
+ INA-MONTELIBRETTI) [Transito]\n  - REG 20771 (FIUMICINO AEROPORTO -> FARA 
+ SABINA-MONTELIBRETTI) (+1m)\n  - REG 20771 (FIUMICINO AEROPORTO -> FARA SA
+ BINA-MONTELIBRETTI) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità 
+ stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20675--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T142030Z
+DTEND:20261222T143149Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:20 - 15:31 (primo: REG 20675) (+5 
+ min)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:20:30 - 15:31:49\nTreni co
+ involti nella chiusura:\n  - REG 20675 (FIUMICINO AEROPORTO -> FARA SABINA
+ -MONTELIBRETTI) (+5m)\n  - REG 20675 (FIUMICINO AEROPORTO -> FARA SABINA-M
+ ONTELIBRETTI) (+5m)\n  - REG 20679 (FIUMICINO AEROPORTO -> POGGIO MIRTETO)
+  [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 3 treni: intervallo utile tr
+ a i passaggi (49s) inferiore alla soglia minima di sgombero stradale (120s
+ )
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20681--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T144119Z
+DTEND:20261222T145030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:41 - 15:50 (primo: REG 20681)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:41:19 - 15:50:30\nTreni co
  involti nella chiusura:\n  - REG 20681 (FIUMICINO AEROPORTO -> FARA SABINA
- -MONTELIBRETTI)\n  - REG 20681 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELI
- BRETTI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota n
+ -MONTELIBRETTI) [Transito]\n  - REG 20679 (FIUMICINO AEROPORTO -> POGGIO M
+ IRTETO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
  ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
@@ -666,46 +761,70 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4644--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T151844Z
-DTEND:20261222T152530Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:18 - 16:25 (primo: REG 4644)
+UID:train-20683--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T145703Z
+DTEND:20261222T150530Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:57 - 16:05 (primo: REG 20683)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:18:44 - 16:25:30\nTreni co
- involti nella chiusura:\n  - REG 4644 (ROMA TERMINI -> FIUMICINO AEROPORTO
- ) [Transito]\n  - REG 4644 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
- ]\n  - REG 20493 (ORTE -> FIUMICINO AEROPORTO)\n  - REG 20493 (ORTE -> FIU
- MICINO AEROPORTO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
- 8%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:57:03 - 16:05:30\nTreni co
+ involti nella chiusura:\n  - REG 20683 (FIUMICINO AEROPORTO -> ORTE) [Tran
+ sito]\n  - REG 20683 (FIUMICINO AEROPORTO -> ORTE) [Transito]\n  - REG 206
+ 81 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELIBRETTI)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-20683--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T151900Z
+DTEND:20261222T153030Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 16:19 - 16:30 (primo: REG 20683) (+5 
+ min)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 5 TRENI\nChiusura sbarre stimata: 16:19:00 - 16:30:30\nTreni co
+ involti nella chiusura:\n  - REG 20683 (FIUMICINO AEROPORTO -> ORTE) (+3m)
+ \n  - REG 20683 (FIUMICINO AEROPORTO -> ORTE) (+3m)\n  - REG 4644 (ROMA TE
+ RMINI -> FIUMICINO AEROPORTO) [Transito]\n  - REG 20493 (ORTE -> FIUMICINO
+  AEROPORTO) (+5m)\n  - REG 20493 (ORTE -> FIUMICINO AEROPORTO) (+5m)\nRita
+ rdo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 5 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-4646--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T153344Z
-DTEND:20261222T153914Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T153409Z
+DTEND:20261222T153939Z
 SUMMARY:[TRANSITO VELOCE] REG 4646 (ROMA TERMINI -> FIUMICINO AEROPORTO) or
- e 16:37
+ e 16:38
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 16:33:44 - 16:39:14\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 16:34:09 - 16:39:39\nTreni coinvolti nell
  a chiusura:\n  - REG 4646 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (56% tratta ROMA TERMINI -> FI
+ a/euristica: Transito stimato senza fermata (58% tratta ROMA TERMINI -> FI
  UMICINO AEROPORTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
@@ -717,18 +836,18 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4650--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T160017Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T160409Z
 DTEND:20261222T161030Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:00 - 17:10 (primo: REG 4650)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:04 - 17:10 (primo: REG 4650)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:00:17 - 17:10:30\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:04:09 - 17:10:30\nTreni co
  involti nella chiusura:\n  - REG 4650 (ROMA TERMINI -> FIUMICINO AEROPORTO
  ) [Transito]\n  - REG 20515 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPO
  RTO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
  ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
- saggi (12s) inferiore alla soglia minima di sgombero stradale (120s)
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -739,18 +858,161 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4652--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T161517Z
-DTEND:20261222T162414Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:15 - 17:24 (primo: REG 4652)
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T162022Z
+DTEND:20261222T162939Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:20 - 17:29 (primo: REG 4652) (+5 m
+ in)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:15:17 - 17:24:14\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:20:22 - 17:29:39\nTreni co
  involti nella chiusura:\n  - REG 4652 (ROMA TERMINI -> FIUMICINO AEROPORTO
- ) [Transito]\n  - REG 4652 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ) (+5m) [Transito]\n  - REG 4652 (ROMA TERMINI -> FIUMICINO AEROPORTO) (+5
+ m) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20521--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T163830Z
+DTEND:20261222T164330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:38 - 17:43 (primo: REG 20521) (+3 
+ min)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:38:30 - 17:43:30\nTreni co
+ involti nella chiusura:\n  - REG 20521 (FARA SABINA-MONTELIBRETTI -> FIUMI
+ CINO AEROPORTO) (+3m)\n  - REG 20521 (FARA SABINA-MONTELIBRETTI -> FIUMICI
+ NO AEROPORTO) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima:
+  99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20711--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T165932Z
+DTEND:20261222T170502Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:59 - 18:05 (primo: REG 20711)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:59:32 - 18:05:02\nTreni co
+ involti nella chiusura:\n  - REG 20711 (FIUMICINO AEROPORTO -> ORTE) [Tran
+ sito]\n  - REG 20711 (FIUMICINO AEROPORTO -> ORTE) [Transito]\nRitardo mas
+ simo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20711--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T172130Z
+DTEND:20261222T172630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:21 - 18:26 (primo: REG 20711) (+6 
+ min)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:21:30 - 18:26:30\nTreni co
+ involti nella chiusura:\n  - REG 20711 (FIUMICINO AEROPORTO -> ORTE) (+6m)
+ \n  - REG 20711 (FIUMICINO AEROPORTO -> ORTE) (+6m)\nRitardo massimo rilev
+ ato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4657--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T173552Z
+DTEND:20261222T174817Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:35 - 18:48 (primo: REG 4657) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:35:52 - 18:48:17\nTreni co
+ involti nella chiusura:\n  - REG 4657 (FIUMICINO AEROPORTO -> ROMA TERMINI
+ ) [Transito]\n  - REG 4657 (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito
+ ]\n  - REG 20719 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELIBRETTI) (+3m) 
+ [Transito]\n  - REG 20719 (FIUMICINO AEROPORTO -> FARA SABINA-MONTELIBRETT
+ I) (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20719--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T180400Z
+DTEND:20261222T180830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:04 - 19:08 (primo: REG 20719) (+3 
+ min)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:04:00 - 19:08:30\nTreni co
+ involti nella chiusura:\n  - REG 20719 (FIUMICINO AEROPORTO -> FARA SABINA
+ -MONTELIBRETTI) (+3m)\n  - REG 20719 (FIUMICINO AEROPORTO -> FARA SABINA-M
+ ONTELIBRETTI) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima:
+  90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20727--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T182609Z
+DTEND:20261222T183149Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:26 - 19:31 (primo: REG 20727)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:26:09 - 19:31:49\nTreni co
+ involti nella chiusura:\n  - REG 20727 (FIUMICINO AEROPORTO -> POGGIO MIRT
+ ETO) [Transito]\n  - REG 20727 (FIUMICINO AEROPORTO -> POGGIO MIRTETO) [Tr
+ ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -760,19 +1022,46 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20521--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T163600Z
-DTEND:20261222T164030Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:40 (primo: REG 20521)
+UID:train-20727--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T184600Z
+DTEND:20261222T190552Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 19:46 - 20:05 (primo: REG 20727)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:36:00 - 17:40:30\nTreni co
- involti nella chiusura:\n  - REG 20521 (FARA SABINA-MONTELIBRETTI -> FIUMI
- CINO AEROPORTO)\n  - REG 20521 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AER
- OPORTO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ CONTINUA - 8 TRENI\nChiusura sbarre stimata: 19:46:00 - 20:05:52\nTreni co
+ involti nella chiusura:\n  - REG 20727 (FIUMICINO AEROPORTO -> POGGIO MIRT
+ ETO)\n  - REG 20727 (FIUMICINO AEROPORTO -> POGGIO MIRTETO)\n  - REG 4667 
+ (FIUMICINO AEROPORTO -> ROMA TERMINI) [Transito]\n  - REG 4667 (FIUMICINO 
+ AEROPORTO -> ROMA TERMINI) [Transito]\n  - REG 20731 (FIUMICINO AEROPORTO 
+ -> ORTE) [Transito]\n  - REG 20731 (FIUMICINO AEROPORTO -> ORTE) [Transito
+ ]\n  - REG 4672 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]\n  - REG 
+ 4672 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 8 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20731--20261221-S08399@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T191600Z
+DTEND:20261222T192030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:16 - 20:20 (primo: REG 20731)
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:16:00 - 20:20:30\nTreni co
+ involti nella chiusura:\n  - REG 20731 (FIUMICINO AEROPORTO -> ORTE)\n  - 
+ REG 20731 (FIUMICINO AEROPORTO -> ORTE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -783,30 +1072,29 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20739--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T201108Z
-DTEND:20261222T201647Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:11 - 21:16 (primo: REG 20739)
-DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:11:08 - 21:16:47\nTreni co
- involti nella chiusura:\n  - REG 20739 (FIUMICINO AEROPORTO -> ORTE) [Tran
- sito]\n  - REG 20739 (FIUMICINO AEROPORTO -> ORTE) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T201109Z
+DTEND:20261222T201639Z
+SUMMARY:[TRANSITO VELOCE] REG 20739 (FIUMICINO AEROPORTO -> ORTE) ore 21:15
+DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 21:11:09 - 21:16:39\nTreni coinvolti nell
+ a chiusura:\n  - REG 20739 (FIUMICINO AEROPORTO -> ORTE) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (76% tratta FIUMICINO AEROPORTO -> PA
+ RCO LEONARDO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20547--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T202100Z
 DTEND:20261222T202530Z
 SUMMARY:[FERMATA] REG 20547 (ORTE -> FIUMICINO AEROPORTO) ore 21:24
@@ -825,70 +1113,67 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20739--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T203100Z
-DTEND:20261222T203914Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:31 - 21:39 (primo: REG 20739)
+DTEND:20261222T203939Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:31 - 21:39 (primo: REG 20739)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:31:00 - 21:39:14\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:31:00 - 21:39:39\nTreni co
  involti nella chiusura:\n  - REG 20739 (FIUMICINO AEROPORTO -> ORTE)\n  - 
- REG 20739 (FIUMICINO AEROPORTO -> ORTE)\n  - REG 4684 (ROMA TERMINI -> FIU
- MICINO AEROPORTO) [Transito]\n  - REG 4684 (ROMA TERMINI -> FIUMICINO AERO
- PORTO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
- 8%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ REG 4684 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4688--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T210017Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T210022Z
 DTEND:20261222T211030Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:00 - 22:10 (primo: REG 4688)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:00 - 22:10 (primo: REG 4688)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 4 TRENI\nChiusura sbarre stimata: 22:00:17 - 22:10:30\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:00:22 - 22:10:30\nTreni co
  involti nella chiusura:\n  - REG 4688 (ROMA TERMINI -> FIUMICINO AEROPORTO
- ) [Transito]\n  - REG 4688 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
- ]\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO)\n  - R
- EG 20557 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPORTO)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ ) [Transito]\n  - REG 20557 (FARA SABINA-MONTELIBRETTI -> FIUMICINO AEROPO
+ RTO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (7s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4690--20261221-S08399@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T211844Z
-DTEND:20261222T212414Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:18 - 22:24 (primo: REG 4690)
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T211909Z
+DTEND:20261222T212530Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:19 - 22:25 (primo: REG 4690)
 DESCRIPTION:Stazione/PL: VILLA BONELLI (S08399)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:18:44 - 22:24:14\nTreni co
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 22:19:09 - 22:25:30\nTreni co
  involti nella chiusura:\n  - REG 4690 (ROMA TERMINI -> FIUMICINO AEROPORTO
- ) [Transito]\n  - REG 4690 (ROMA TERMINI -> FIUMICINO AEROPORTO) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ) [Transito]\n  - REG 20559 (POGGIO MIRTETO -> FIUMICINO AEROPORTO)\n  - R
+ EG 20559 (POGGIO MIRTETO -> FIUMICINO AEROPORTO)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
+ inua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLA BONELLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:f489c799629ed97ed526c5c8c079827a4a74d89d4fea525d7ff9215998fb
- 7baa
+X-CONTENT-HASH:c672077d446d71780c670cdcce89ca3a24fde01d0b189998d6a87ca5c397
+ d360
 BEGIN:VEVENT
 UID:train-26352--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T052830Z
 DTEND:20261222T053300Z
 SUMMARY:[FERMATA] REG 26352 (TORINO PORTA NUOVA -> SUSA) ore 06:32
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26902--20261221-S00210@pl-tracker.local-arr
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T060230Z
 DTEND:20261222T061100Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:02 - 07:11 (primo: REG 26902) (+9 
@@ -57,85 +57,110 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-26356--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T072830Z
-DTEND:20261222T073300Z
-SUMMARY:[FERMATA] REG 26356 (TORINO PORTA NUOVA -> SUSA) ore 08:32
-DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 08:28:30 - 08:33:00\nTreni coinvolti nella chiusura:\n 
-  - REG 26356 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
- a oraria regolare
+UID:train-26356--20261221-S00210@pl-tracker.local-arr
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T073230Z
+DTEND:20261222T074030Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:32 - 08:40 (primo: REG 26356) (+7 
+ min)
+DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 08:32:30 - 08:40:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 26356 (TORINO PORTA NUOVA -> SUSA) (+7m) [Arriv
+ o]\n  - REG 26356 (TORINO PORTA NUOVA -> SUSA) (+7m) [Arrivo]\n  - REG 263
+ 56 (TORINO PORTA NUOVA -> SUSA) (+7m) [Partenza]\n  - REG 26356 (TORINO PO
+ RTA NUOVA -> SUSA) (+7m) [Partenza]\nRitardo massimo rilevato: 7 min\nAffi
+ dabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-26985--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-26910--20261221-S00210@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T100205Z
-DTEND:20261222T100735Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:02 - 11:07 (primo: REG 26985)
+DTSTART:20261222T094932Z
+DTEND:20261222T095502Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:49 - 10:55 (primo: REG 26910)
 DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 11:02:05 - 11:07:35\nTreni coinvolt
- i nella chiusura:\n  - REG 26985 (BARDONECCHIA -> TORINO PORTA NUOVA) [Tra
- nsito]\n  - REG 26985 (BARDONECCHIA -> TORINO PORTA NUOVA) [Transito]\nRit
- ardo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota normativa/eu
+ UA - 2 TRENI\nChiusura sbarre stimata: 10:49:32 - 10:55:02\nTreni coinvolt
+ i nella chiusura:\n  - REG 26910 (TORINO PORTA NUOVA -> BARDONECCHIA) [Tra
+ nsito]\n  - REG 26910 (TORINO PORTA NUOVA -> BARDONECCHIA) [Transito]\nRit
+ ardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normativa/eu
  ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
  s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-26985--20261221-S00210@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T100205Z
+DTEND:20261222T100735Z
+SUMMARY:[TRANSITO VELOCE] REG 26985 (BARDONECCHIA -> TORINO PORTA NUOVA) or
+ e 11:06
+DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 11:02:05 - 11:07:35\nTreni coinvolti nella chiu
+ sura:\n  - REG 26985 (BARDONECCHIA -> TORINO PORTA NUOVA) [Transito]\nRita
+ rdo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (33% tratta BUSSOLENO -> AVIGLIANA\
+ ; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione BORGONE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26367--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T101822Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T101825Z
 DTEND:20261222T103500Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 11:18 - 11:35 (primo: REG 26367) (+1 
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 11:18 - 11:35 (primo: REG 26367) (+1 
  min)
 DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
- UA - 8 TRENI\nChiusura sbarre stimata: 11:18:22 - 11:35:00\nTreni coinvolt
+ UA - 6 TRENI\nChiusura sbarre stimata: 11:18:25 - 11:35:00\nTreni coinvolt
  i nella chiusura:\n  - REG 26367 (SUSA -> TORINO PORTA NUOVA) (+1m) [Trans
- ito]\n  - REG 26367 (SUSA -> TORINO PORTA NUOVA) (+1m) [Transito]\n  - REG
-  26367 (SUSA -> TORINO PORTA NUOVA) (+1m)\n  - REG 26367 (SUSA -> TORINO P
- ORTA NUOVA) (+1m)\n  - REG 26362 (TORINO PORTA NUOVA -> SUSA) (+1m) [Arriv
- o]\n  - REG 26362 (TORINO PORTA NUOVA -> SUSA) (+1m) [Arrivo]\n  - REG 263
- 62 (TORINO PORTA NUOVA -> SUSA) (+1m) [Partenza]\n  - REG 26362 (TORINO PO
- RTA NUOVA -> SUSA) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 8 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ ito]\n  - REG 26367 (SUSA -> TORINO PORTA NUOVA) (+1m)\n  - REG 26362 (TOR
+ INO PORTA NUOVA -> SUSA) (+1m) [Arrivo]\n  - REG 26362 (TORINO PORTA NUOVA
+  -> SUSA) (+1m) [Arrivo]\n  - REG 26362 (TORINO PORTA NUOVA -> SUSA) (+1m)
+  [Partenza]\n  - REG 26362 (TORINO PORTA NUOVA -> SUSA) (+1m) [Partenza]\n
+ Ritardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 6 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26912--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T105015Z
-DTEND:20261222T105545Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T105016Z
+DTEND:20261222T105546Z
 SUMMARY:[TRANSITO VELOCE] REG 26912 (TORINO PORTA NUOVA -> BARDONECCHIA) or
  e 11:54
 DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 11:50:15 - 11:55:45\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 11:50:16 - 11:55:46\nTreni coinvolti nella chiu
  sura:\n  - REG 26912 (TORINO PORTA NUOVA -> BARDONECCHIA) [Transito]\nRita
  rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
  stica: Transito stimato senza fermata (35% tratta S.ANTONINO VAIE -> BUSSO
@@ -150,37 +175,36 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26369--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T111807Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T111812Z
 DTEND:20261222T112800Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:18 - 12:28 (primo: REG 26369)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:18 - 12:28 (primo: REG 26369)
 DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 12:18:07 - 12:28:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 12:18:12 - 12:28:00\nTreni coinvolt
  i nella chiusura:\n  - REG 26369 (SUSA -> TORINO PORTA NUOVA) [Transito]\n
-   - REG 26369 (SUSA -> TORINO PORTA NUOVA) [Transito]\n  - REG 26369 (SUSA
-  -> TORINO PORTA NUOVA)\n  - REG 26369 (SUSA -> TORINO PORTA NUOVA)\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+   - REG 26369 (SUSA -> TORINO PORTA NUOVA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26914--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T115015Z
-DTEND:20261222T115545Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T115016Z
+DTEND:20261222T115546Z
 SUMMARY:[TRANSITO VELOCE] REG 26914 (TORINO PORTA NUOVA -> BARDONECCHIA) or
  e 12:54
 DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 12:50:15 - 12:55:45\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 12:50:16 - 12:55:46\nTreni coinvolti nella chiu
  sura:\n  - REG 26914 (TORINO PORTA NUOVA -> BARDONECCHIA) [Transito]\nRita
  rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
  stica: Transito stimato senza fermata (35% tratta S.ANTONINO VAIE -> BUSSO
@@ -195,110 +219,132 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26366--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T122830Z
 DTEND:20261222T123300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:28 - 13:33 (primo: REG 26366)
-DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:28:30 - 13:33:00\nTreni coinvolt
- i nella chiusura:\n  - REG 26366 (TORINO PORTA NUOVA -> SUSA)\n  - REG 263
- 66 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+SUMMARY:[FERMATA] REG 26366 (TORINO PORTA NUOVA -> SUSA) ore 13:32
+DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 13:28:30 - 13:33:00\nTreni coinvolti nella chiusura:\n 
+  - REG 26366 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-26372--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-26372--20261221-S00210@pl-tracker.local-arr
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T152830Z
-DTEND:20261222T153300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:28 - 16:33 (primo: REG 26372)
+DTSTART:20261222T152700Z
+DTEND:20261222T153530Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:27 - 16:35 (primo: REG 26372) (+2 
+ min)
 DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:28:30 - 16:33:00\nTreni coinvolt
- i nella chiusura:\n  - REG 26372 (TORINO PORTA NUOVA -> SUSA)\n  - REG 263
- 72 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+ UA - 4 TRENI\nChiusura sbarre stimata: 16:27:00 - 16:35:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 26372 (TORINO PORTA NUOVA -> SUSA) (+2m) [Arriv
+ o]\n  - REG 26372 (TORINO PORTA NUOVA -> SUSA) (+2m) [Arrivo]\n  - REG 263
+ 72 (TORINO PORTA NUOVA -> SUSA) (+2m) [Partenza]\n  - REG 26372 (TORINO PO
+ RTA NUOVA -> SUSA) (+2m) [Partenza]\nRitardo massimo rilevato: 2 min\nAffi
+ dabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORGONE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-26378--20261221-S00210@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T183030Z
+DTEND:20261222T183500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:30 - 19:35 (primo: REG 26378) (+2 
+ min)
+DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:30:30 - 19:35:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 26378 (TORINO PORTA NUOVA -> SUSA) (+2m)\n  - R
+ EG 26378 (TORINO PORTA NUOVA -> SUSA) (+2m)\nRitardo massimo rilevato: 2 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26930--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T195015Z
-DTEND:20261222T195545Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:50 - 20:55 (primo: REG 26930)
-DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 20:50:15 - 20:55:45\nTreni coinvolt
- i nella chiusura:\n  - REG 26930 (TORINO PORTA NUOVA -> BARDONECCHIA) [Tra
- nsito]\n  - REG 26930 (TORINO PORTA NUOVA -> BARDONECCHIA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T195016Z
+DTEND:20261222T195546Z
+SUMMARY:[TRANSITO VELOCE] REG 26930 (TORINO PORTA NUOVA -> BARDONECCHIA) or
+ e 20:54
+DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 20:50:16 - 20:55:46\nTreni coinvolti nella chiu
+ sura:\n  - REG 26930 (TORINO PORTA NUOVA -> BARDONECCHIA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (35% tratta S.ANTONINO VAIE -> BUSSO
+ LENO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26382--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T202830Z
 DTEND:20261222T203300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:28 - 21:33 (primo: REG 26382)
-DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:28:30 - 21:33:00\nTreni coinvolt
- i nella chiusura:\n  - REG 26382 (TORINO PORTA NUOVA -> SUSA)\n  - REG 263
- 82 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+SUMMARY:[FERMATA] REG 26382 (TORINO PORTA NUOVA -> SUSA) ore 21:32
+DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 21:28:30 - 21:33:00\nTreni coinvolti nella chiusura:\n 
+  - REG 26382 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26932--20261221-S00210@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T205015Z
-DTEND:20261222T205545Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:50 - 21:55 (primo: REG 26932)
-DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:50:15 - 21:55:45\nTreni coinvolt
- i nella chiusura:\n  - REG 26932 (TORINO PORTA NUOVA -> BARDONECCHIA) [Tra
- nsito]\n  - REG 26932 (TORINO PORTA NUOVA -> BARDONECCHIA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T205016Z
+DTEND:20261222T205546Z
+SUMMARY:[TRANSITO VELOCE] REG 26932 (TORINO PORTA NUOVA -> BARDONECCHIA) or
+ e 21:54
+DESCRIPTION:Stazione/PL: BORGONE (S00210)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 21:50:16 - 21:55:46\nTreni coinvolti nella chiu
+ sura:\n  - REG 26932 (TORINO PORTA NUOVA -> BARDONECCHIA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (35% tratta S.ANTONINO VAIE -> BUSSO
+ LENO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BORGONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG

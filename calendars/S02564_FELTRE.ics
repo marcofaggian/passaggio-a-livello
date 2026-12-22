@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ceb2dcd89da9e67178f611f73d25b9898371aefd85584808c32f7b878501
- 37f9
+X-CONTENT-HASH:079f5b509de15832e79cb4e80c9e6b403df61fc3924487b2d127e72ed28b
+ d520
 BEGIN:VEVENT
 UID:train-17284--20261221-S02564@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T073730Z
 DTEND:20261222T074330Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:37 - 08:43 (primo: REG 17284) (+4 
@@ -36,16 +36,76 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17289--20261221-S02564@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T100930Z
 DTEND:20261222T101600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:09 - 11:16 (primo: REG 17289) (+2 
+SUMMARY:[FERMATA] REG 17289 (BELLUNO -> PADOVA) ore 11:15 (+2 min)
+DESCRIPTION:Stazione/PL: FELTRE (S02564)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 11:09:30 - 11:16:00\nTreni coinvolti nella chiusura:\n  
+ - REG 17289 (BELLUNO -> PADOVA) (+2m)\nRitardo massimo rilevato: 2 min\nAf
+ fidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale da cir
+ cuito di binario
+LOCATION:Passaggio a Livello / Stazione FELTRE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17260--20261221-S02564@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T113930Z
+DTEND:20261222T114400Z
+SUMMARY:[FERMATA] REG 17260 (PADOVA -> BELLUNO) ore 12:43 (+5 min)
+DESCRIPTION:Stazione/PL: FELTRE (S02564)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 12:39:30 - 12:44:00\nTreni coinvolti nella chiusura:\n  
+ - REG 17260 (PADOVA -> BELLUNO) (+5m)\nRitardo massimo rilevato: 5 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Previsione con ritardo p
+ ropagato (+5 min)
+LOCATION:Passaggio a Livello / Stazione FELTRE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17292--20261221-S02564@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T133430Z
+DTEND:20261222T133900Z
+SUMMARY:[FERMATA] REG 17292 (PADOVA -> BELLUNO) ore 14:38
+DESCRIPTION:Stazione/PL: FELTRE (S02564)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 14:34:30 - 14:39:00\nTreni coinvolti nella chiusura:\n  
+ - REG 17292 (PADOVA -> BELLUNO)\nRitardo massimo rilevato: 0 min\nAffidabi
+ lità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria r
+ egolare
+LOCATION:Passaggio a Livello / Stazione FELTRE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17317--20261221-S02564@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T170830Z
+DTEND:20261222T171500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:08 - 18:15 (primo: REG 17317) (+1 
  min)
 DESCRIPTION:Stazione/PL: FELTRE (S02564)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 11:09:30 - 11:16:00\nTreni coinvolti
-  nella chiusura:\n  - REG 17289 (BELLUNO -> PADOVA) (+2m)\n  - REG 17289 (
- BELLUNO -> PADOVA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità s
+ A - 2 TRENI\nChiusura sbarre stimata: 18:08:30 - 18:15:00\nTreni coinvolti
+  nella chiusura:\n  - REG 17317 (BELLUNO -> PADOVA) (+1m)\n  - REG 17317 (
+ BELLUNO -> PADOVA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità s
  tima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
  allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
  radale (120s)
@@ -53,59 +113,14 @@ LOCATION:Passaggio a Livello / Stazione FELTRE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17260--20261221-S02564@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T113930Z
-DTEND:20261222T114400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:39 - 12:44 (primo: REG 17260) (+5 
- min)
-DESCRIPTION:Stazione/PL: FELTRE (S02564)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 12:39:30 - 12:44:00\nTreni coinvolti
-  nella chiusura:\n  - REG 17260 (PADOVA -> BELLUNO) (+5m)\n  - REG 17260 (
- PADOVA -> BELLUNO) (+5m)\nRitardo massimo rilevato: 5 min\nAffidabilità s
- tima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
- allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
- radale (120s)
-LOCATION:Passaggio a Livello / Stazione FELTRE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:5
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-17292--20261221-S02564@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T133430Z
-DTEND:20261222T133900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:34 - 14:39 (primo: REG 17292)
-DESCRIPTION:Stazione/PL: FELTRE (S02564)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 14:34:30 - 14:39:00\nTreni coinvolti
-  nella chiusura:\n  - REG 17292 (PADOVA -> BELLUNO)\n  - REG 17292 (PADOVA
-  -> BELLUNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nN
- ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
-LOCATION:Passaggio a Livello / Stazione FELTRE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-16744--20261221-S02564@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T173430Z
 DTEND:20261222T173900Z
 SUMMARY:[FERMATA] REG 16744 (PADOVA -> BELLUNO) ore 18:38
@@ -118,6 +133,28 @@ LOCATION:Passaggio a Livello / Stazione FELTRE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17308--20261221-S02564@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T193430Z
+DTEND:20261222T193900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:34 - 20:39 (primo: REG 17308)
+DESCRIPTION:Stazione/PL: FELTRE (S02564)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 20:34:30 - 20:39:00\nTreni coinvolti
+  nella chiusura:\n  - REG 17308 (PADOVA -> BELLUNO)\n  - REG 17308 (PADOVA
+  -> BELLUNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nN
+ ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
+LOCATION:Passaggio a Livello / Stazione FELTRE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ac394f3df7393c7bee5af0a6b4a59602874adbe09e41dba1dbaadd38d2f7
- a2b6
+X-CONTENT-HASH:b699c7a156284f719b3aaea9e839122a69a592231a05d39fb7c5186186f4
+ bb70
 BEGIN:VEVENT
 UID:train-19270--20261221-S06158@pl-tracker.local-arr
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T033530Z
 DTEND:20261222T034430Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 04:35 - 04:44 (primo: REG 19270) (+1 
@@ -36,8 +36,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19271--20261221-S06158@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T044330Z
 DTEND:20261222T044800Z
 SUMMARY:[FERMATA] REG 19271 (PARMA -> BORGO VAL DI TARO) ore 05:47
@@ -56,28 +56,32 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19232--20261221-S06158@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T062430Z
-DTEND:20261222T062900Z
-SUMMARY:[FERMATA] REG 19232 (LA SPEZIA CENTRALE -> PARMA) ore 07:28
-DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 07:24:30 - 07:29:00\nTreni coinvolti nella chiusura:\n 
-  - REG 19232 (LA SPEZIA CENTRALE -> PARMA)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
- ia oraria regolare
+DTEND:20261222T063430Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:24 - 07:34 (primo: REG 19232) (+3 
+ min)
+DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 07:24:30 - 07:34:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 19232 (LA SPEZIA CENTRALE -> PARMA)\n  - REG 19
+ 233 (PARMA -> LA SPEZIA CENTRALE) (+3m)\n  - REG 19233 (PARMA -> LA SPEZIA
+  CENTRALE) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 90
+ %\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo uti
+ le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
+ 120s)
 LOCATION:Passaggio a Livello / Stazione BERCETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19234--20261221-S06158@pl-tracker.local-arr
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T072230Z
 DTEND:20261222T073130Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:22 - 08:31 (primo: REG 19234) (+2 
@@ -101,16 +105,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19246--20261221-S06158@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T122430Z
-DTEND:20261222T122900Z
-SUMMARY:[FERMATA] REG 19246 (LA SPEZIA CENTRALE -> PARMA) ore 13:28
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T122400Z
+DTEND:20261222T123100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:24 - 13:31 (primo: REG 19246) (+1 
+ min)
+DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 13:24:00 - 13:31:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 19246 (LA SPEZIA CENTRALE -> PARMA) (+1m)\n  - 
+ REG 19246 (LA SPEZIA CENTRALE -> PARMA) (+1m)\nRitardo massimo rilevato: 1
+  min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BERCETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19277--20261221-S06158@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T125830Z
+DTEND:20261222T130300Z
+SUMMARY:[FERMATA] REG 19277 (PARMA -> BORGO VAL DI TARO) ore 14:02
 DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 13:24:30 - 13:29:00\nTreni coinvolti nella chiusura:\n 
-  - REG 19246 (LA SPEZIA CENTRALE -> PARMA)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
- ia oraria regolare
+ ra sbarre stimata: 13:58:30 - 14:03:00\nTreni coinvolti nella chiusura:\n 
+  - REG 19277 (PARMA -> BORGO VAL DI TARO)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
 LOCATION:Passaggio a Livello / Stazione BERCETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -120,31 +147,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19277--20261221-S06158@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T125830Z
-DTEND:20261222T130300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:58 - 14:03 (primo: REG 19277)
-DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:58:30 - 14:03:00\nTreni coinvolt
- i nella chiusura:\n  - REG 19277 (PARMA -> BORGO VAL DI TARO)\n  - REG 192
- 77 (PARMA -> BORGO VAL DI TARO)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BERCETO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-19249--20261221-S06158@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T152630Z
 DTEND:20261222T153100Z
 SUMMARY:[FERMATA] REG 19249 (PARMA -> LA SPEZIA CENTRALE) ore 16:30
@@ -163,15 +168,56 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19251--20261221-S06158@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T162630Z
 DTEND:20261222T163100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:26 - 17:31 (primo: REG 19251)
+SUMMARY:[FERMATA] REG 19251 (PARMA -> LA SPEZIA CENTRALE) ore 17:30
+DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 17:26:30 - 17:31:00\nTreni coinvolti nella chiusura:\n 
+  - REG 19251 (PARMA -> LA SPEZIA CENTRALE)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BERCETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2295--20261221-S06158@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T184030Z
+DTEND:20261222T184500Z
+SUMMARY:[FERMATA] REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRALE) ore
+  19:44
+DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 19:40:30 - 19:45:00\nTreni coinvolti nella chiusura:\n 
+  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRALE)\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BERCETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19257--20261221-S06158@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T192630Z
+DTEND:20261222T193100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:26 - 20:31 (primo: REG 19257)
 DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:26:30 - 17:31:00\nTreni coinvolt
- i nella chiusura:\n  - REG 19251 (PARMA -> LA SPEZIA CENTRALE)\n  - REG 19
- 251 (PARMA -> LA SPEZIA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffida
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:26:30 - 20:31:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 19257 (PARMA -> LA SPEZIA CENTRALE)\n  - REG 19
+ 257 (PARMA -> LA SPEZIA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffida
  bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
  i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
  ombero stradale (120s)
@@ -184,19 +230,19 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2295--20261221-S06158@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-19262--20261221-S06158@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T184030Z
-DTEND:20261222T184500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:40 - 19:45 (primo: REG 2295)
+DTSTART:20261222T202430Z
+DTEND:20261222T202900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:24 - 21:29 (primo: REG 19262)
 DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 19:40:30 - 19:45:00\nTreni coinvolt
- i nella chiusura:\n  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRAL
- E)\n  - REG 2295 (MILANO PORTA GARIBALDI -> LIVORNO CENTRALE)\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 21:24:30 - 21:29:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 19262 (LA SPEZIA CENTRALE -> PARMA)\n  - REG 19
+ 262 (LA SPEZIA CENTRALE -> PARMA)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BERCETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -207,22 +253,23 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3283--20261221-S06158@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T212430Z
-DTEND:20261222T212900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:24 - 22:29 (primo: REG 3283)
+DTEND:20261222T213100Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:24 - 22:31 (primo: REG 3283)
 DESCRIPTION:Stazione/PL: BERCETO (S06158)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 22:24:30 - 22:29:00\nTreni coinvolt
+ UA - 4 TRENI\nChiusura sbarre stimata: 22:24:30 - 22:31:00\nTreni coinvolt
  i nella chiusura:\n  - REG 3283 (GENOVA BRIGNOLE -> PARMA)\n  - REG 3283 (
- GENOVA BRIGNOLE -> PARMA)\nRitardo massimo rilevato: 0 min\nAffidabilità 
- stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
+ GENOVA BRIGNOLE -> PARMA)\n  - REG 19261 (PARMA -> PONTREMOLI)\n  - REG 19
+ 261 (PARMA -> PONTREMOLI)\nRitardo massimo rilevato: 0 min\nAffidabilità 
+ stima: 90%\nNota normativa/euristica: Chiusura continua per 4 treni: inter
  vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
  tradale (120s)
 LOCATION:Passaggio a Livello / Stazione BERCETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

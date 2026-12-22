@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:0b36f0e9a24994301d23013f72c7667df3ac94a8d5bc99080829290d2fc7
- 83e7
+X-CONTENT-HASH:a5caa06f183bab4fab8f6e104e0af8970bb15565e7812735ff6eafeccf4d
+ 2f04
 BEGIN:VEVENT
 UID:train-3211--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T042102Z
 DTEND:20261222T042632Z
 SUMMARY:[TRANSITO VELOCE] REG 3211 (TORINO PORTA NUOVA -> CUNEO) ore 05:25
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2001--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T044430Z
 DTEND:20261222T044900Z
 SUMMARY:[FERMATA] REG 2001 (TORINO PORTA NUOVA -> MILANO PORTA GARIBALDI) o
@@ -54,36 +54,40 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9607--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T045430Z
+UID:train-9607--20261221-S00035@pl-tracker.local-arr
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T045500Z
 DTEND:20261222T050400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:54 - 06:04 (primo: TRENO 9607)
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 05:55 - 06:04 (primo: TRENO 9607) (+3
+  min)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:54:30 - 06:04:00\nTren
+ URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 05:55:00 - 06:04:00\nTren
  i coinvolti nella chiusura:\n  - TRENO 9607 (TORINO PORTA NUOVA -> NAPOLI 
- CENTRALE)\n  - REG 2013 (TORINO PORTA NUOVA -> MILANO CENTRALE)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (30s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+ CENTRALE) (+3m) [Arrivo]\n  - TRENO 9607 (TORINO PORTA NUOVA -> NAPOLI CEN
+ TRALE) (+3m) [Arrivo]\n  - TRENO 9607 (TORINO PORTA NUOVA -> NAPOLI CENTRA
+ LE) (+3m) [Partenza]\n  - TRENO 9607 (TORINO PORTA NUOVA -> NAPOLI CENTRAL
+ E) (+3m) [Partenza]\n  - REG 2013 (TORINO PORTA NUOVA -> MILANO CENTRALE)\
+ nRitardo massimo rilevato: 3 min\nAffidabilità stima: 90%\nNota normativa
+ /euristica: Chiusura continua per 5 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26655--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T053104Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T053105Z
 DTEND:20261222T054232Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:31 - 06:42 (primo: REG 26655)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:31:04 - 06:42:32\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:31:05 - 06:42:32\nTren
  i coinvolti nella chiusura:\n  - REG 26655 (TORINO PORTA NUOVA -> ASTI) [T
  ransito]\n  - REG 26755 (TORINO PORTA NUOVA -> FOSSANO) [Transito]\nRitard
  o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
@@ -99,8 +103,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9611--20261221-S00035@pl-tracker.local-arr
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T055330Z
 DTEND:20261222T060418Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 06:53 - 07:04 (primo: TRENO 9611) (+1
@@ -125,14 +129,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9292--20261221-S00035@pl-tracker.local-arr
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T060745Z
-DTEND:20261222T063624Z
+DTEND:20261222T063625Z
 SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 07:07 - 07:36 (primo: EC 9292) (+9 m
  in)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 11 TRENI\nChiusura sbarre stimata: 07:07:45 - 07:36:24\nTre
+ URA CONTINUA - 11 TRENI\nChiusura sbarre stimata: 07:07:45 - 07:36:25\nTre
  ni coinvolti nella chiusura:\n  - EC 9292 (MILANO CENTRALE -> MODANE) (+6m
  ) [Arrivo]\n  - EC 9292 (MILANO CENTRALE -> MODANE) (+6m) [Arrivo]\n  - EC
   9292 (MILANO CENTRALE -> MODANE) (+6m) [Partenza]\n  - EC 9292 (MILANO CE
@@ -156,137 +160,120 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9391--20261221-S00035@pl-tracker.local-arr
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T064300Z
 DTEND:20261222T065500Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:43 - 07:55 (primo: TRENO 9391) (+1
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:43 - 07:55 (primo: TRENO 9391) (+1
   min)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 07:43:00 - 07:55:00\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:43:00 - 07:55:00\nTren
  i coinvolti nella chiusura:\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI 
  CENTRALE) (+1m) [Arrivo]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CEN
- TRALE) (+1m) [Arrivo]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRA
- LE) (+1m) [Partenza]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRAL
- E) (+1m) [Partenza]\n  - REG 2012 (MILANO CENTRALE -> TORINO PORTA NUOVA)\
- nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa
- /euristica: Chiusura continua per 5 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TRALE) (+1m) [Partenza]\n  - REG 2012 (MILANO CENTRALE -> TORINO PORTA NUO
+ VA)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota norma
+ tiva/euristica: Chiusura continua per 3 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2014--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T065848Z
-DTEND:20261222T071400Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 07:58 - 08:14 (primo: REG 2014) (+3 m
+DTEND:20261222T072500Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 07:58 - 08:25 (primo: REG 2014) (+4 m
  in)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 07:58:48 - 08:14:00\nTren
+ URA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 07:58:48 - 08:25:00\nTren
  i coinvolti nella chiusura:\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA
   NUOVA) [Transito]\n  - IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) (+1
  m) [Transito]\n  - IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) (+1m) [T
  ransito]\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRAL
  E) (+3m) [Arrivo]\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABRI
- A CENTRALE) (+3m) [Arrivo]\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO D
- I CALABRIA CENTRALE) (+3m) [Partenza]\n  - TRENO 9583 (TORINO PORTA NUOVA 
- -> REGGIO DI CALABRIA CENTRALE) (+3m) [Partenza]\nRitardo massimo rilevato
- : 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 7 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ A CENTRALE) (+3m) [Partenza]\n  - TRENO 9715 (TORINO PORTA NUOVA -> VENEZI
+ A S.LUCIA) (+4m)\n  - TRENO 9715 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) (
+ +4m)\n  - REG 2052 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA)\nRitardo
+  massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 8 treni: intervallo utile tra i passaggi (60s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
-X-PL-DELAY-MIN:3
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2052--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T072030Z
-DTEND:20261222T072500Z
-SUMMARY:[FERMATA] REG 2052 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) o
- re 08:24
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: FERMA
- TA\nChiusura sbarre stimata: 08:20:30 - 08:25:00\nTreni coinvolti nella ch
- iusura:\n  - REG 2052 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA)\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euri
- stica: Previsione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9311--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T074430Z
-DTEND:20261222T075949Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 08:44 - 08:59 (primo: TRENO 9311)
+UID:train-9311--20261221-S00035@pl-tracker.local-arr
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T074530Z
+DTEND:20261222T075952Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 08:45 - 08:59 (primo: TRENO 9311) (+3
+  min)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 08:44:30 - 08:59:49\nTren
+ URA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 08:45:30 - 08:59:52\nTren
  i coinvolti nella chiusura:\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI 
- CENTRALE)\n  - TRENO 9600 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n  - REG
-  2014 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n  - REG 2355 (MILANO CENTRA
- LE -> ASTI) [Transito]\n  - REG 2355 (MILANO CENTRALE -> ASTI) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 5 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ CENTRALE) (+3m) [Arrivo]\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CEN
+ TRALE) (+3m) [Arrivo]\n  - TRENO 9600 (MILANO CENTRALE -> TORINO PORTA NUO
+ VA)\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+3m) [Partenz
+ a]\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+3m) [Partenza
+ ]\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n  - REG 2355 (MIL
+ ANO CENTRALE -> ASTI) [Transito]\n  - REG 2355 (MILANO CENTRALE -> ASTI) [
+ Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 8 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9300--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T091730Z
 DTEND:20261222T093132Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:17 - 10:31 (primo: TRENO 9300) (+1
- 4 min)
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 10:17 - 10:31 (primo: TRENO 9300) (+1
+ 5 min)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 10:17:30 - 10:31:32\nTren
+ URA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 10:17:30 - 10:31:32\nTren
  i coinvolti nella chiusura:\n  - TRENO 9300 (PERUGIA -> TORINO PORTA NUOVA
- ) (+14m)\n  - TRENO 9300 (PERUGIA -> TORINO PORTA NUOVA) (+14m)\n  - REG 2
- 123 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\nRitardo massimo ri
- levato: 14 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 3 treni: intervallo utile tra i passaggi (62s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+ ) (+14m)\n  - TRENO 9300 (PERUGIA -> TORINO PORTA NUOVA) (+14m)\n  - REG 3
+ 121 (TORINO PORTA NUOVA -> SAVONA) (+15m) [Transito]\n  - REG 3121 (TORINO
+  PORTA NUOVA -> SAVONA) (+15m) [Transito]\n  - REG 2123 (TORINO PORTA NUOV
+ A -> GENOVA BRIGNOLE) [Transito]\nRitardo massimo rilevato: 15 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 5 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:14
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:15
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-511--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T093644Z
-DTEND:20261222T094114Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T093645Z
+DTEND:20261222T094115Z
 SUMMARY:[TRANSITO VELOCE] IC 511 (TORINO PORTA NUOVA -> SALERNO) ore 10:40
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 10:36:44 - 10:41:14\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 10:36:45 - 10:41:15\nTreni coinvolti 
  nella chiusura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRi
  tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
  ristica: Transito stimato senza fermata (4% tratta TORINO PORTA NUOVA -> T
@@ -301,85 +288,82 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9508--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T094930Z
 DTEND:20261222T100900Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 10:49 - 11:09 (primo: TRENO 9508) (+8
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 10:49 - 11:09 (primo: TRENO 9508) (+8
   min)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 9 TRENI\nChiusura sbarre stimata: 10:49:30 - 11:09:00\nTren
+ URA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 10:49:30 - 11:09:00\nTren
  i coinvolti nella chiusura:\n  - TRENO 9508 (ROMA TERMINI -> TORINO PORTA 
  NUOVA)\n  - TRENO 9712 (TRIESTE CENTRALE -> TORINO PORTA NUOVA) (+8m)\n  -
   TRENO 9712 (TRIESTE CENTRALE -> TORINO PORTA NUOVA) (+8m)\n  - REG 2020 (
  MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) [Transito]\n  - REG 2023 (TO
  RINO PORTA NUOVA -> MILANO CENTRALE) (+3m) [Arrivo]\n  - REG 2023 (TORINO 
- PORTA NUOVA -> MILANO CENTRALE) (+3m) [Arrivo]\n  - REG 2023 (TORINO PORTA
-  NUOVA -> MILANO CENTRALE) (+3m) [Partenza]\n  - REG 2023 (TORINO PORTA NU
- OVA -> MILANO CENTRALE) (+3m) [Partenza]\n  - TRENO 9535 (TORINO PORTA NUO
- VA -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 8 min\nAffidabilità sti
- ma: 78%\nNota normativa/euristica: Chiusura continua per 9 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+ PORTA NUOVA -> MILANO CENTRALE) (+3m) [Partenza]\n  - TRENO 9535 (TORINO P
+ ORTA NUOVA -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 8 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 7 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
 X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2725--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T102400Z
-DTEND:20261222T103229Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:24 - 11:32 (primo: REG 2725) (+2 m
+DTEND:20261222T103230Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:24 - 11:32 (primo: REG 2725) (+2 m
  in)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:24:00 - 11:32:29\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:24:00 - 11:32:30\nTren
  i coinvolti nella chiusura:\n  - REG 2725 (TORINO PORTA NUOVA -> IVREA) (+
  2m)\n  - REG 2725 (TORINO PORTA NUOVA -> IVREA) (+2m)\n  - REG 2125 (TORIN
- O PORTA NUOVA -> GENOVA BRIGNOLE) (+1m) [Transito]\n  - REG 2125 (TORINO P
- ORTA NUOVA -> GENOVA BRIGNOLE) (+1m) [Transito]\nRitardo massimo rilevato:
-  2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ O PORTA NUOVA -> GENOVA BRIGNOLE) (+1m) [Transito]\nRitardo massimo rileva
+ to: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura co
+ ntinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2124--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T103751Z
-DTEND:20261222T104321Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T103753Z
+DTEND:20261222T104323Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:37 - 11:43 (primo: REG 2124)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:37:51 - 11:43:21\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:37:53 - 11:43:23\nTren
  i coinvolti nella chiusura:\n  - REG 2124 (GENOVA BRIGNOLE -> TORINO PORTA
   NUOVA) [Transito]\n  - REG 2124 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ Transito]\nRitardo massimo rilevato: -7 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2020--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T105030Z
 DTEND:20261222T110000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 12:00 (primo: REG 2020)
@@ -400,127 +384,104 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3127--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T112102Z
 DTEND:20261222T113400Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:21 - 12:34 (primo: REG 3127)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:21 - 12:34 (primo: REG 3127)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 12:21:02 - 12:34:00\nTren
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:21:02 - 12:34:00\nTren
  i coinvolti nella chiusura:\n  - REG 3127 (TORINO PORTA NUOVA -> SAVONA) [
- Transito]\n  - REG 3127 (TORINO PORTA NUOVA -> SAVONA) [Transito]\n  - REG
-  2127 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  - REG 2127 (TO
- RINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  - REG 2727 (TORINO PORT
- A NUOVA -> IVREA)\n  - REG 2727 (TORINO PORTA NUOVA -> IVREA)\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9516--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T114530Z
-DTEND:20261222T115404Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:45 - 12:54 (primo: TRENO 9516)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:45:30 - 12:54:04\nTren
- i coinvolti nella chiusura:\n  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA
- )\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\n  - IC 515 (SAVON
- A -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ Transito]\n  - REG 2127 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]
+ \n  - REG 2727 (TORINO PORTA NUOVA -> IVREA)\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9516--20261221-S00035@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T114530Z
+DTEND:20261222T115407Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:45 - 12:54 (primo: TRENO 9516)
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:45:30 - 12:54:07\nTren
+ i coinvolti nella chiusura:\n  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA
+ )\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2027--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T115930Z
 DTEND:20261222T120900Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 12:59 - 13:09 (primo: REG 2027)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:59 - 13:09 (primo: REG 2027)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 12:59:30 - 13:09:00\nTren
+ URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:59:30 - 13:09:00\nTren
  i coinvolti nella chiusura:\n  - REG 2027 (TORINO PORTA NUOVA -> MILANO CE
- NTRALE)\n  - REG 2027 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n  - REG 202
- 4 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - REG 2024 (MILANO
-  CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 8606 (ROMA TERMINI 
- -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 8606 (ROMA TERMINI -> TORINO 
- PORTA NUOVA) [Transito]\n  - TRENO 9543 (TORINO PORTA NUOVA -> SALERNO)\n 
-  - TRENO 9543 (TORINO PORTA NUOVA -> SALERNO)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 8 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ NTRALE)\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n
+   - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 
+ 9543 (TORINO PORTA NUOVA -> SALERNO)\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2128--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T124147Z
-DTEND:20261222T124717Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:41 - 13:47 (primo: REG 2128)
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T124150Z
+DTEND:20261222T125500Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 13:41 - 13:55 (primo: REG 2128) (+3 m
+ in)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:41:47 - 13:47:17\nTren
+ URA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 13:41:50 - 13:55:00\nTren
  i coinvolti nella chiusura:\n  - REG 2128 (GENOVA BRIGNOLE -> TORINO PORTA
-  NUOVA) [Transito]\n  - REG 2128 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+  NUOVA) [Transito]\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) (+
+ 3m) [Arrivo]\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) (+3m) [A
+ rrivo]\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) (+3m) [Partenz
+ a]\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) (+3m) [Partenza]\n
+   - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rile
+ vato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2024--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T125030Z
-DTEND:20261222T125500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:50 - 13:55 (primo: REG 2024)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:50:30 - 13:55:00\nTren
- i coinvolti nella chiusura:\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA
-  NUOVA)\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-9308--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T130430Z
 DTEND:20261222T130900Z
 SUMMARY:[FERMATA] TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) ore 14:08
@@ -539,52 +500,51 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2131--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T132602Z
 DTEND:20261222T133132Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:26 - 14:31 (primo: REG 2131)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:26:02 - 14:31:32\nTren
- i coinvolti nella chiusura:\n  - REG 2131 (TORINO PORTA NUOVA -> GENOVA BR
- IGNOLE) [Transito]\n  - REG 2131 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2131 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) 
+ ore 14:30
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 14:26:02 - 14:31:32\nTreni coinvolti 
+ nella chiusura:\n  - REG 2131 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Tra
+ nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (4% tratta TORINO PORTA 
+ NUOVA -> TORINO LINGOTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2373--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T135305Z
 DTEND:20261222T135835Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:53 - 14:58 (primo: REG 2373)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:53:05 - 14:58:35\nTren
- i coinvolti nella chiusura:\n  - REG 2373 (ASTI -> MILANO CENTRALE) [Trans
- ito]\n  - REG 2373 (ASTI -> MILANO CENTRALE) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2373 (ASTI -> MILANO CENTRALE) ore 14:57
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 14:53:05 - 14:58:35\nTreni coinvolti 
+ nella chiusura:\n  - REG 2373 (ASTI -> MILANO CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (26% tratta ASTI -> ALESSANDRIA\; peda
+ le annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9310--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T140430Z
 DTEND:20261222T141400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:04 - 15:14 (primo: TRENO 9310)
@@ -605,30 +565,29 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3231--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T142102Z
 DTEND:20261222T142632Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:21 - 15:26 (primo: REG 3231)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:21:02 - 15:26:32\nTren
- i coinvolti nella chiusura:\n  - REG 3231 (TORINO PORTA NUOVA -> CUNEO) [T
- ransito]\n  - REG 3231 (TORINO PORTA NUOVA -> CUNEO) [Transito]\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 3231 (TORINO PORTA NUOVA -> CUNEO) ore 15:25
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 15:21:02 - 15:26:32\nTreni coinvolti 
+ nella chiusura:\n  - REG 3231 (TORINO PORTA NUOVA -> CUNEO) [Transito]\nRi
+ tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Transito stimato senza fermata (4% tratta TORINO PORTA NUOVA -> T
+ ORINO LINGOTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9325--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T144430Z
 DTEND:20261222T145000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:44 - 15:50 (primo: TRENO 9325)
@@ -649,8 +608,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9649--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T145430Z
 DTEND:20261222T150400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:54 - 16:04 (primo: TRENO 9649)
@@ -671,19 +630,61 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3133--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T152102Z
 DTEND:20261222T152900Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:21 - 16:29 (primo: REG 3133)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:21 - 16:29 (primo: REG 3133)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:21:02 - 16:29:00\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:21:02 - 16:29:00\nTren
  i coinvolti nella chiusura:\n  - REG 3133 (TORINO PORTA NUOVA -> SAVONA) [
- Transito]\n  - REG 2735 (TORINO PORTA NUOVA -> IVREA)\n  - REG 2735 (TORIN
- O PORTA NUOVA -> IVREA)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+ Transito]\n  - REG 2735 (TORINO PORTA NUOVA -> IVREA)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9296--20261221-S00035@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
+DTSTART:20261222T153415Z
+DTEND:20261222T153900Z
+SUMMARY:[FERMATA] EC 9296 (MILANO CENTRALE -> MODANE) ore 16:38
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 16:34:15 - 16:39:00\nTreni coinvolti nella ch
+ iusura:\n  - EC 9296 (MILANO CENTRALE -> MODANE)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2035--20261221-S00035@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T155930Z
+DTEND:20261222T160900Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:59 - 17:09 (primo: REG 2035)
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:59:30 - 17:09:00\nTren
+ i coinvolti nella chiusura:\n  - REG 2035 (TORINO PORTA NUOVA -> MILANO CE
+ NTRALE)\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n
+   - TRENO 9559 (TORINO PORTA NUOVA -> ROMA TERMINI)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 3 treni: intervallo utile tra i passaggi (11s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -693,239 +694,138 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9296--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T153415Z
-DTEND:20261222T153900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:34 - 16:39 (primo: EC 9296)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:34:15 - 16:39:00\nTren
- i coinvolti nella chiusura:\n  - EC 9296 (MILANO CENTRALE -> MODANE)\n  - 
- EC 9296 (MILANO CENTRALE -> MODANE)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:EC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2035--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
-DTSTART:20261222T155930Z
-DTEND:20261222T160900Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 16:59 - 17:09 (primo: REG 2035)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 16:59:30 - 17:09:00\nTren
- i coinvolti nella chiusura:\n  - REG 2035 (TORINO PORTA NUOVA -> MILANO CE
- NTRALE)\n  - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n  - REG 203
- 2 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - REG 2032 (MILANO
-  CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9559 (TORINO PORTA 
- NUOVA -> ROMA TERMINI)\n  - TRENO 9559 (TORINO PORTA NUOVA -> ROMA TERMINI
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 6 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-9329--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T164430Z
-DTEND:20261222T165539Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 17:44 - 17:55 (primo: TRENO 9329) (+5
+DTEND:20261222T170418Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 17:44 - 18:04 (primo: TRENO 9329) (+7
   min)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 17:44:30 - 17:55:39\nTren
+ URA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 17:44:30 - 18:04:18\nTren
  i coinvolti nella chiusura:\n  - TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA
- )\n  - TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA)\n  - REG 2032 (MILANO CE
- NTRALE -> TORINO PORTA NUOVA)\n  - REG 2032 (MILANO CENTRALE -> TORINO POR
- TA NUOVA)\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUO
- VA) (+5m)\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUO
- VA) (+5m)\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) [Tr
- ansito]\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) [Tran
- sito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota nor
- mativa/euristica: Chiusura continua per 8 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ )\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) (+7m
+ ) [Arrivo]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NU
+ OVA) (+7m) [Arrivo]\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA)\
+ n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) [Transito]\n 
+  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) (+7m) [P
+ artenza]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOV
+ A) (+7m) [Partenza]\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
+ [Transito]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 8 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:5
+X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2034--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T165848Z
-DTEND:20261222T170418Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:58 - 18:04 (primo: REG 2034)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:58:48 - 18:04:18\nTren
- i coinvolti nella chiusura:\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA
-  NUOVA) [Transito]\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-2139--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T172602Z
 DTEND:20261222T173132Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:26 - 18:31 (primo: REG 2139)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:26:02 - 18:31:32\nTren
- i coinvolti nella chiusura:\n  - REG 2139 (TORINO PORTA NUOVA -> GENOVA BR
- IGNOLE) [Transito]\n  - REG 2139 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2139 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) 
+ ore 18:30
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 18:26:02 - 18:31:32\nTreni coinvolti 
+ nella chiusura:\n  - REG 2139 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Tra
+ nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (4% tratta TORINO PORTA 
+ NUOVA -> TORINO LINGOTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2004--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T173430Z
-DTEND:20261222T173900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:34 - 18:39 (primo: REG 2004)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:34:30 - 18:39:00\nTren
- i coinvolti nella chiusura:\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORIN
- O PORTA NUOVA)\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2034--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T175030Z
-DTEND:20261222T175900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:50 - 18:59 (primo: REG 2034)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:50:30 - 18:59:00\nTren
- i coinvolti nella chiusura:\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA
-  NUOVA)\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n  - TRENO 9
- 642 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA)\n  - TRENO 9642 (R
- EGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9567--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T180430Z
 DTEND:20261222T180900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:04 - 19:09 (primo: TRENO 9567)
+SUMMARY:[CHIUSURA CONTINUA - 14 TRENI] 18:34 - 19:09 (primo: REG 2004) (+9 
+ min)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:04:30 - 19:09:00\nTren
- i coinvolti nella chiusura:\n  - TRENO 9567 (TORINO PORTA NUOVA -> ROMA TE
- RMINI)\n  - TRENO 9567 (TORINO PORTA NUOVA -> ROMA TERMINI)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ URA CONTINUA - 14 TRENI\nChiusura sbarre stimata: 18:34:30 - 19:09:00\nTre
+ ni coinvolti nella chiusura:\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORI
+ NO PORTA NUOVA)\n  - REG 3240 (CUNEO -> TORINO PORTA NUOVA) (+9m) [Transit
+ o]\n  - REG 3240 (CUNEO -> TORINO PORTA NUOVA) (+9m) [Transito]\n  - REG 2
+ 138 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) (+4m) [Transito]\n  - REG 2138
+  (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) (+4m) [Transito]\n  - REG 2109 (T
+ ORINO PORTA NUOVA -> ALESSANDRIA) [Transito]\n  - REG 2109 (TORINO PORTA N
+ UOVA -> ALESSANDRIA) [Transito]\n  - REG 2034 (MILANO CENTRALE -> TORINO P
+ ORTA NUOVA)\n  - REG 3107 (TORINO PORTA NUOVA -> SAVONA) [Transito]\n  - R
+ EG 3107 (TORINO PORTA NUOVA -> SAVONA) [Transito]\n  - TRENO 9642 (REGGIO 
+ DI CALABRIA CENTRALE -> TORINO PORTA NUOVA)\n  - REG 2381 (ASTI -> MILANO 
+ CENTRALE) (+5m) [Transito]\n  - REG 2381 (ASTI -> MILANO CENTRALE) (+5m) [
+ Transito]\n  - TRENO 9567 (TORINO PORTA NUOVA -> ROMA TERMINI)\nRitardo ma
+ ssimo rilevato: 9 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 14 treni: intervallo utile tra i passaggi (54s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
+CATEGORIES:CHIUSURA CONTINUA - 14 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2141--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T182602Z
 DTEND:20261222T183132Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:26 - 19:31 (primo: REG 2141)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:26:02 - 19:31:32\nTren
- i coinvolti nella chiusura:\n  - REG 2141 (TORINO PORTA NUOVA -> GENOVA BR
- IGNOLE) [Transito]\n  - REG 2141 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 2141 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) 
+ ore 19:30
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 19:26:02 - 19:31:32\nTreni coinvolti 
+ nella chiusura:\n  - REG 2141 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Tra
+ nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (4% tratta TORINO PORTA 
+ NUOVA -> TORINO LINGOTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9320--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T190430Z
+UID:train-2041--20261221-S00035@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T185930Z
 DTEND:20261222T190900Z
-SUMMARY:[FERMATA] TRENO 9320 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) ore 20
- :08
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: FERMA
- TA\nChiusura sbarre stimata: 20:04:30 - 20:09:00\nTreni coinvolti nella ch
- iusura:\n  - TRENO 9320 (NAPOLI CENTRALE -> TORINO PORTA NUOVA)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Previsione da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:59 - 20:09 (primo: REG 2041)
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
+ URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:59:30 - 20:09:00\nTren
+ i coinvolti nella chiusura:\n  - REG 2041 (TORINO PORTA NUOVA -> MILANO CE
+ NTRALE)\n  - REG 2041 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n  - TRENO 9
+ 320 (NAPOLI CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
+ per 3 treni: intervallo utile tra i passaggi (30s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2043--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T195930Z
 DTEND:20261222T200400Z
 SUMMARY:[FERMATA] REG 2043 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 21:0
@@ -945,82 +845,79 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9808--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T203430Z
 DTEND:20261222T203900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:34 - 21:39 (primo: TRENO 9808)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:34:30 - 21:39:00\nTren
- i coinvolti nella chiusura:\n  - TRENO 9808 (LECCE -> TORINO PORTA NUOVA)\
- n  - TRENO 9808 (LECCE -> TORINO PORTA NUOVA)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 9808 (LECCE -> TORINO PORTA NUOVA) ore 21:38
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 21:34:30 - 21:39:00\nTreni coinvolti nella ch
+ iusura:\n  - TRENO 9808 (LECCE -> TORINO PORTA NUOVA)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9552--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T204530Z
-DTEND:20261222T205614Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:45 - 21:56 (primo: TRENO 9552)
+UID:train-2144--20261221-S00035@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T204150Z
+DTEND:20261222T205615Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:41 - 21:56 (primo: REG 2144)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:45:30 - 21:56:14\nTren
- i coinvolti nella chiusura:\n  - TRENO 9552 (SALERNO -> TORINO PORTA NUOVA
- )\n  - TRENO 9552 (SALERNO -> TORINO PORTA NUOVA)\n  - ICN 799 (TORINO POR
- TA NUOVA -> SALERNO) [Transito]\n  - ICN 799 (TORINO PORTA NUOVA -> SALERN
- O) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 4 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+ URA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:41:50 - 21:56:15\nTren
+ i coinvolti nella chiusura:\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA
+  NUOVA) [Transito]\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [
+ Transito]\n  - TRENO 9552 (SALERNO -> TORINO PORTA NUOVA)\n  - ICN 799 (TO
+ RINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
+ 4 treni: intervallo utile tra i passaggi (105s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2045--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T205930Z
 DTEND:20261222T210418Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:59 - 22:04 (primo: REG 2045)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:59 - 22:04 (primo: REG 2045)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:59:30 - 22:04:18\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:59:30 - 22:04:18\nTren
  i coinvolti nella chiusura:\n  - REG 2045 (TORINO PORTA NUOVA -> MILANO CE
  NTRALE)\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n
-   - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+ Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2146--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T214147Z
-DTEND:20261222T214717Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T214150Z
+DTEND:20261222T214720Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:41 - 22:47 (primo: REG 2146)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:41:47 - 22:47:17\nTren
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:41:50 - 22:47:20\nTren
  i coinvolti nella chiusura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA
   NUOVA) [Transito]\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [
  Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
@@ -1036,30 +933,29 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2042--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T215030Z
 DTEND:20261222T215500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:50 - 22:55 (primo: REG 2042)
-DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:50:30 - 22:55:00\nTren
- i coinvolti nella chiusura:\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA
-  NUOVA)\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo mas
+SUMMARY:[FERMATA] REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 22:5
+ 4
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 22:50:30 - 22:55:00\nTreni coinvolti nella ch
+ iusura:\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2044--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T215848Z
 DTEND:20261222T220418Z
 SUMMARY:[TRANSITO VELOCE] REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
@@ -1080,8 +976,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2044--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T225030Z
 DTEND:20261222T225500Z
 SUMMARY:[FERMATA] REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 23:5
@@ -1101,13 +997,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-796--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261223T061045Z
-DTEND:20261223T061515Z
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261223T061049Z
+DTEND:20261223T061519Z
 SUMMARY:[TRANSITO VELOCE] ICN 796 (SALERNO -> TORINO PORTA NUOVA) ore 07:14
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 07:10:45 - 07:15:15\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 07:10:49 - 07:15:19\nTreni coinvolti 
  nella chiusura:\n  - ICN 796 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Transito stimato senza fermata (74% tratta ALESSANDRIA -> ASTI\;
@@ -1121,24 +1017,45 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
-UID:train-884--20261221-S00035@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-754--20261221-S00035@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261223T134903Z
-DTEND:20261223T135333Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:49 - 14:53 (primo: ICN 884)
+DTSTART:20261223T084702Z
+DTEND:20261223T085132Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:47 - 09:51 (primo: ICN 754)
 DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:49:03 - 14:53:33\nTren
- i coinvolti nella chiusura:\n  - ICN 884 (REGGIO DI CALABRIA CENTRALE -> T
- ORINO PORTA NUOVA) [Transito]\n  - ICN 884 (REGGIO DI CALABRIA CENTRALE ->
-  TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:47:02 - 09:51:32\nTren
+ i coinvolti nella chiusura:\n  - ICN 754 (LECCE -> TORINO PORTA NUOVA) [Tr
+ ansito]\n  - ICN 754 (LECCE -> TORINO PORTA NUOVA) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-884--20261221-S00035@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261223T134906Z
+DTEND:20261223T135336Z
+SUMMARY:[TRANSITO VELOCE] ICN 884 (REGGIO DI CALABRIA CENTRALE -> TORINO PO
+ RTA NUOVA) ore 14:52
+DESCRIPTION:Stazione/PL: TORINO PORTA SUSA (S00035)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 14:49:06 - 14:53:36\nTreni coinvolti 
+ nella chiusura:\n  - ICN 884 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA 
+ NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Transito stimato senza fermata (74% tratta A
+ LESSANDRIA -> ASTI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TORINO PORTA SUSA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN

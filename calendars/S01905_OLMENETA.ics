@@ -9,26 +9,51 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:96b44773f02354471615395e3e500a145896720627c2a5c53eabf3cf9249
- 5644
+X-CONTENT-HASH:60a803f8ed2aa78a5b1cdd257e9cf60100f590b9bdaa86718233d8c56df7
+ 7deb
 BEGIN:VEVENT
-UID:train-10605--20261221-S01905@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
-DTSTART:20261222T170530Z
-DTEND:20261222T171000Z
-SUMMARY:[FERMATA] REG 10605 (MILANO PORTA GARIBALDI -> CREMONA) ore 18:09
-DESCRIPTION:Stazione/PL: OLMENETA (S01905)\nRegime chiusura: FERMATA\nChius
- ura sbarre stimata: 18:05:30 - 18:10:00\nTreni coinvolti nella chiusura:\n
-   - REG 10605 (MILANO PORTA GARIBALDI -> CREMONA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
- a traccia oraria regolare
+UID:train-10601--20261221-S01905@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T110130Z
+DTEND:20261222T110900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:01 - 12:09 (primo: REG 10601)
+DESCRIPTION:Stazione/PL: OLMENETA (S01905)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 12:01:30 - 12:09:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 10601 (MILANO PORTA GARIBALDI -> CREMONA)\n  -
+  REG 10601 (MILANO PORTA GARIBALDI -> CREMONA)\nRitardo massimo rilevato: 
+ -2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione OLMENETA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10605--20261221-S01905@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
+DTSTART:20261222T170730Z
+DTEND:20261222T171400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:07 - 18:14 (primo: REG 10605) (+3 
+ min)
+DESCRIPTION:Stazione/PL: OLMENETA (S01905)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 18:07:30 - 18:14:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 10605 (MILANO PORTA GARIBALDI -> CREMONA) (+3m
+ )\n  - REG 10605 (MILANO PORTA GARIBALDI -> CREMONA) (+3m)\nRitardo massim
+ o rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione OLMENETA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

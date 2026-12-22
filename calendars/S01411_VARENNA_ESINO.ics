@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:f34183ec4294df3715f5e9b072e6ef1a3f8cc7c47f6c579a0d50341679ef
- 700b
+X-CONTENT-HASH:bdeda6a0453c734619e33c4299961d37d74a2de928e9e199a3829ea540ef
+ 9b3b
 BEGIN:VEVENT
 UID:train-2812--20261221-S01411@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T062030Z
 DTEND:20261222T062500Z
 SUMMARY:[FERMATA] REG 2812 (MILANO CENTRALE -> TIRANO) ore 07:24
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2814--20261221-S01411@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
+DTSTAMP:20261222T175330Z
+SEQUENCE:3
 DTSTART:20261222T072600Z
 DTEND:20261222T073130Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:26 - 08:31 (primo: REG 2814) (+6 m
@@ -55,29 +55,32 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2820--20261221-S01411@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:2
-DTSTART:20261222T102030Z
-DTEND:20261222T102500Z
-SUMMARY:[FERMATA] REG 2820 (MILANO CENTRALE -> TIRANO) ore 11:24
-DESCRIPTION:Stazione/PL: VARENNA ESINO (S01411)\nRegime chiusura: FERMATA\n
- Chiusura sbarre stimata: 11:20:30 - 11:25:00\nTreni coinvolti nella chiusu
- ra:\n  - REG 2820 (MILANO CENTRALE -> TIRANO)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
- accia oraria regolare
+UID:train-2820--20261221-S01411@pl-tracker.local-arr
+DTSTAMP:20261222T175330Z
+SEQUENCE:0
+DTSTART:20261222T101800Z
+DTEND:20261222T102600Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:18 - 11:26 (primo: REG 2820)
+DESCRIPTION:Stazione/PL: VARENNA ESINO (S01411)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:18:00 - 11:26:00\nTreni co
+ involti nella chiusura:\n  - REG 2820 (MILANO CENTRALE -> TIRANO) [Arrivo]
+ \n  - REG 2820 (MILANO CENTRALE -> TIRANO) [Arrivo]\n  - REG 2820 (MILANO 
+ CENTRALE -> TIRANO) [Partenza]\n  - REG 2820 (MILANO CENTRALE -> TIRANO) [
+ Partenza]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 99%\nNot
+ a normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VARENNA ESINO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2822--20261221-S01411@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:1
+DTSTAMP:20261222T175330Z
+SEQUENCE:2
 DTSTART:20261222T112030Z
 DTEND:20261222T112500Z
 SUMMARY:[FERMATA] REG 2822 (MILANO CENTRALE -> TIRANO) ore 12:24
@@ -96,44 +99,63 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2832--20261221-S01411@pl-tracker.local
-DTSTAMP:20261222T105145Z
-SEQUENCE:0
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
 DTSTART:20261222T162030Z
 DTEND:20261222T162500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:20 - 17:25 (primo: REG 2832)
-DESCRIPTION:Stazione/PL: VARENNA ESINO (S01411)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:20:30 - 17:25:00\nTreni co
- involti nella chiusura:\n  - REG 2832 (MILANO CENTRALE -> TIRANO)\n  - REG
-  2832 (MILANO CENTRALE -> TIRANO)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+SUMMARY:[FERMATA] REG 2832 (MILANO CENTRALE -> TIRANO) ore 17:24
+DESCRIPTION:Stazione/PL: VARENNA ESINO (S01411)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 17:20:30 - 17:25:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 2832 (MILANO CENTRALE -> TIRANO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VARENNA ESINO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2842--20261221-S01411@pl-tracker.local
-DTSTAMP:20261222T105145Z
+UID:train-2837--20261221-S01411@pl-tracker.local
+DTSTAMP:20261222T175330Z
 SEQUENCE:0
-DTSTART:20261222T212030Z
-DTEND:20261222T212500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:20 - 22:25 (primo: REG 2842)
+DTSTART:20261222T173100Z
+DTEND:20261222T173700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:31 - 18:37 (primo: REG 2837) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: VARENNA ESINO (S01411)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:20:30 - 22:25:00\nTreni co
- involti nella chiusura:\n  - REG 2842 (MILANO CENTRALE -> SONDRIO)\n  - RE
- G 2842 (MILANO CENTRALE -> SONDRIO)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:31:00 - 18:37:00\nTreni co
+ involti nella chiusura:\n  - REG 2837 (TIRANO -> MILANO CENTRALE) (+1m)\n 
+  - REG 2837 (TIRANO -> MILANO CENTRALE) (+1m)\nRitardo massimo rilevato: 1
+  min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VARENNA ESINO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2842--20261221-S01411@pl-tracker.local
+DTSTAMP:20261222T175330Z
+SEQUENCE:1
+DTSTART:20261222T212030Z
+DTEND:20261222T212500Z
+SUMMARY:[FERMATA] REG 2842 (MILANO CENTRALE -> SONDRIO) ore 22:24
+DESCRIPTION:Stazione/PL: VARENNA ESINO (S01411)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 22:20:30 - 22:25:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 2842 (MILANO CENTRALE -> SONDRIO)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione VARENNA ESINO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
