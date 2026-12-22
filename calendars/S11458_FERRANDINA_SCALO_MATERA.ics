@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:f27fbefc399b42f3a968633d5f2d373443743d66731d7bf5fb7b3c6fe0c1
- 821c
+X-CONTENT-HASH:5123a9f248475fc0203f36a6a4fa8106fb1aa747cfd74340c6621c5f12db
+ 315a
 BEGIN:VEVENT
 UID:train-9514--20261221-S11458@pl-tracker.local
-DTSTAMP:20261222T034433Z
-SEQUENCE:1
+DTSTAMP:20261222T105145Z
+SEQUENCE:2
 DTSTART:20261222T055630Z
 DTEND:20261222T060100Z
 SUMMARY:[FERMATA] TRENO 9514 (TARANTO -> TORINO PORTA NUOVA) ore 07:00
@@ -32,45 +32,89 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-701--20261221-S11458@pl-tracker.local
-DTSTAMP:20261222T034433Z
+UID:train-700--20261221-S11458@pl-tracker.local-arr
+DTSTAMP:20261222T105145Z
 SEQUENCE:0
-DTSTART:20261222T105015Z
-DTEND:20261222T105500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 11:55 (primo: IC 701)
+DTSTART:20261222T075215Z
+DTEND:20261222T075700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:52 - 08:57 (primo: IC 700) (+4 min
+ )
 DESCRIPTION:Stazione/PL: FERRANDINA SCALO-MATERA (S11458)\nRegime chiusura:
-  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:50:15 - 11:55:00
- \nTreni coinvolti nella chiusura:\n  - IC 701 (ROMA TERMINI -> TARANTO)\n 
-  - IC 701 (ROMA TERMINI -> TARANTO)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:52:15 - 08:57:00
+ \nTreni coinvolti nella chiusura:\n  - IC 700 (TARANTO -> ROMA TERMINI) (+
+ 4m) [Arrivo]\n  - IC 700 (TARANTO -> ROMA TERMINI) (+4m) [Arrivo]\nRitardo
+  massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FERRANDINA SCALO-MATERA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-700--20261221-S11458@pl-tracker.local-dep
+DTSTAMP:20261222T105145Z
+SEQUENCE:0
+DTSTART:20261222T080045Z
+DTEND:20261222T080530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:00 - 09:05 (primo: IC 700) (+4 min
+ )
+DESCRIPTION:Stazione/PL: FERRANDINA SCALO-MATERA (S11458)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:00:45 - 09:05:30
+ \nTreni coinvolti nella chiusura:\n  - IC 700 (TARANTO -> ROMA TERMINI) (+
+ 4m) [Partenza]\n  - IC 700 (TARANTO -> ROMA TERMINI) (+4m) [Partenza]\nRit
+ ardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FERRANDINA SCALO-MATERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-701--20261221-S11458@pl-tracker.local
+DTSTAMP:20261222T105145Z
+SEQUENCE:1
+DTSTART:20261222T104715Z
+DTEND:20261222T105200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:47 - 11:52 (primo: IC 701)
+DESCRIPTION:Stazione/PL: FERRANDINA SCALO-MATERA (S11458)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:47:15 - 11:52:00
+ \nTreni coinvolti nella chiusura:\n  - IC 701 (ROMA TERMINI -> TARANTO)\n 
+  - IC 701 (ROMA TERMINI -> TARANTO)\nRitardo massimo rilevato: -3 min\nAff
+ idabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FERRANDINA SCALO-MATERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4297--20261221-S11458@pl-tracker.local
-DTSTAMP:20261222T034433Z
-SEQUENCE:0
+DTSTAMP:20261222T105145Z
+SEQUENCE:1
 DTSTART:20261222T183330Z
 DTEND:20261222T183800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:33 - 19:38 (primo: REG 4297)
+SUMMARY:[FERMATA] REG 4297 (NAPOLI CENTRALE -> TARANTO) ore 19:37
 DESCRIPTION:Stazione/PL: FERRANDINA SCALO-MATERA (S11458)\nRegime chiusura:
-  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:33:30 - 19:38:00
- \nTreni coinvolti nella chiusura:\n  - REG 4297 (NAPOLI CENTRALE -> TARANT
- O)\n  - REG 4297 (NAPOLI CENTRALE -> TARANTO)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+  FERMATA\nChiusura sbarre stimata: 19:33:30 - 19:38:00\nTreni coinvolti ne
+ lla chiusura:\n  - REG 4297 (NAPOLI CENTRALE -> TARANTO)\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione FERRANDINA SCALO-MATERA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
