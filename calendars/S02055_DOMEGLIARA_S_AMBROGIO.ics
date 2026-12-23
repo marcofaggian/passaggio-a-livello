@@ -9,60 +9,78 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:3562fe9bff45c9ff6f49df7787cee41bbf43d07720458b042e6a1c464269
- 658d
+X-CONTENT-HASH:9db8a32b90f3878b44c6e7a77a13f0a1292c735b4110cfb350cf61b9a976
+ 20df
 BEGIN:VEVENT
 UID:train-3461--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
-DTSTART:20261223T052900Z
-DTEND:20261223T054200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:29 - 06:42 (primo: REG 3461) (+10 
- min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:29:00 - 06:42:00\n
- Treni coinvolti nella chiusura:\n  - REG 3461 (BOLZANO -> BOLOGNA CENTRALE
- ) (+10m)\n  - REG 3461 (BOLZANO -> BOLOGNA CENTRALE) (+10m)\n  - REG 16616
-  (VERONA PORTA NUOVA -> BOLZANO) (+4m) [Arrivo]\n  - REG 16616 (VERONA POR
- TA NUOVA -> BOLZANO) (+4m) [Arrivo]\nRitardo massimo rilevato: 10 min\nAff
- idabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
+DTSTART:20261223T045926Z
+DTEND:20261223T050456Z
+SUMMARY:[TRANSITO VELOCE] REG 3461 (BOLZANO -> BOLOGNA CENTRALE) ore 06:03
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 05:59:26 - 06:04:56\nTreni coinvo
+ lti nella chiusura:\n  - REG 3461 (BOLZANO -> BOLOGNA CENTRALE) [Transito]
+ \nRitardo massimo rilevato: -10 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (76% tratta ROVERETO -> ALA\
+ ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-10
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3461--20261222-S02055@pl-tracker.local
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
+DTSTART:20261223T052900Z
+DTEND:20261223T054200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:29 - 06:42 (primo: REG 3461) (+10 
+ min)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:29:00 - 06:42:00\n
+ Treni coinvolti nella chiusura:\n  - REG 3461 (BOLZANO -> BOLOGNA CENTRALE
+ ) (+10m)\n  - REG 16616 (VERONA PORTA NUOVA -> BOLZANO) (+4m) [Arrivo]\nRi
+ tardo massimo rilevato: 10 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 90s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16616--20261222-S02055@pl-tracker.local-dep
-DTSTAMP:20261223T172050Z
-SEQUENCE:1
+DTSTAMP:20261223T220445Z
+SEQUENCE:2
 DTSTART:20261223T054530Z
 DTEND:20261223T055000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:45 - 06:50 (primo: REG 16616) (+4 
- min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:45:30 - 06:50:00\n
- Treni coinvolti nella chiusura:\n  - REG 16616 (VERONA PORTA NUOVA -> BOLZ
- ANO) (+4m) [Partenza]\n  - REG 16616 (VERONA PORTA NUOVA -> BOLZANO) (+4m)
-  [Partenza]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 16616 (VERONA PORTA NUOVA -> BOLZANO) ore 06:49 (+4 m
+ in)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 06:45:30 - 06:50:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 16616 (VERONA PORTA NUOVA -> BOLZANO) (+4m) [Partenza
+ ]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normati
+ va/euristica: Rilevamento reale da circuito di binario (impegno itinerario
+  partenza stazione)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16674--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
 DTSTART:20261223T071730Z
 DTEND:20261223T072200Z
 SUMMARY:[FERMATA] REG 16674 (VERONA PORTA NUOVA -> BOLZANO) ore 08:21
@@ -81,8 +99,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8507--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:1
+DTSTAMP:20261223T220445Z
+SEQUENCE:2
 DTSTART:20261223T072549Z
 DTEND:20261223T073119Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8507 (BOLZANO -> ROMA TERMINI) ore 08:30 (+
@@ -103,40 +121,37 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3462--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
 DTSTART:20261223T074100Z
 DTEND:20261223T074600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:41 - 08:46 (primo: REG 3462) (+40 
- min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:41:00 - 08:46:00\n
- Treni coinvolti nella chiusura:\n  - REG 3462 (VERONA PORTA NUOVA -> DOMEG
- LIARA-S.AMBROGIO) (+40m)\n  - REG 3462 (VERONA PORTA NUOVA -> DOMEGLIARA-S
- .AMBROGIO) (+40m)\nRitardo massimo rilevato: 40 min\nAffidabilità stima: 
- 99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
+SUMMARY:[FERMATA] REG 3462 (VERONA PORTA NUOVA -> DOMEGLIARA-S.AMBROGIO) or
+ e 08:44 (+40 min)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 08:41:00 - 08:46:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 3462 (VERONA PORTA NUOVA -> DOMEGLIARA-S.AMBROGIO) (+
+ 40m)\nRitardo massimo rilevato: 40 min\nAffidabilità stima: 99%\nNota nor
+ mativa/euristica: Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:40
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-88--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
-DTSTART:20261223T080306Z
-DTEND:20261223T080736Z
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
+DTSTART:20261223T080324Z
+DTEND:20261223T080754Z
 SUMMARY:[TRANSITO VELOCE] EC 88 (BOLOGNA CENTRALE -> BRENNERO) ore 09:06
 DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 09:03:06 - 09:07:36\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 09:03:24 - 09:07:54\nTreni coinvo
  lti nella chiusura:\n  - EC 88 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (36% tratta VERONA PORTA NUOVA -
+ euristica: Transito stimato senza fermata (37% tratta VERONA PORTA NUOVA -
  > ROVERETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
@@ -148,8 +163,8 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9721--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
 DTSTART:20261223T085146Z
 DTEND:20261223T085716Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9721 (BOLZANO -> MILANO CENTRALE) ore 09:56
@@ -169,41 +184,40 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8502--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
-DTSTART:20261223T093319Z
-DTEND:20261223T093849Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:33 - 10:38 (primo: TRENO 8502) (+1
-  min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:33:19 - 10:38:49\n
- Treni coinvolti nella chiusura:\n  - TRENO 8502 (ROMA TERMINI -> BOLZANO) 
- (+1m) [Transito]\n  - TRENO 8502 (ROMA TERMINI -> BOLZANO) (+1m) [Transito
- ]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
+DTSTART:20261223T093333Z
+DTEND:20261223T093903Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8502 (ROMA TERMINI -> BOLZANO) ore 10:37 (+
+ 1 min)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 10:33:33 - 10:39:03\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 8502 (ROMA TERMINI -> BOLZANO) (+1m) [Trans
+ ito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (37% tratta VERONA PORTA N
+ UOVA -> ROVERETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-86--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
-DTSTART:20261223T101323Z
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
+DTSTART:20261223T101337Z
 DTEND:20261223T102400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:13 - 11:24 (primo: EC 86) (+2 min)
 DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:13:23 - 11:24:00\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:13:37 - 11:24:00\n
  Treni coinvolti nella chiusura:\n  - EC 86 (VERONA PORTA NUOVA -> BRENNERO
  ) (+2m) [Transito]\n  - REG 16684 (VERONA PORTA NUOVA -> BOLZANO) (+2m)\nR
  itardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 96s) inferiore alla soglia minima di sgombero stradale (120s)
+ 82s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -214,16 +228,16 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8506--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
-DTSTART:20261223T112259Z
-DTEND:20261223T112829Z
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
+DTSTART:20261223T112317Z
+DTEND:20261223T112847Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8506 (NAPOLI CENTRALE -> BOLZANO) ore 12:27
 DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 12:22:59 - 12:28:29\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 12:23:17 - 12:28:47\nTreni coinvo
  lti nella chiusura:\n  - TRENO 8506 (NAPOLI CENTRALE -> BOLZANO) [Transito
  ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Transito stimato senza fermata (36% tratta VERONA PORTA NUOV
+ va/euristica: Transito stimato senza fermata (37% tratta VERONA PORTA NUOV
  A -> ROVERETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
@@ -235,30 +249,29 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-84--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:1
-DTSTART:20261223T121434Z
-DTEND:20261223T121904Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:14 - 13:19 (primo: EC 84)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:14:34 - 13:19:04\n
- Treni coinvolti nella chiusura:\n  - EC 84 (VENEZIA S.LUCIA -> BRENNERO) [
- Transito]\n  - EC 84 (VENEZIA S.LUCIA -> BRENNERO) [Transito]\nRitardo mas
- simo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T220445Z
+SEQUENCE:2
+DTSTART:20261223T121448Z
+DTEND:20261223T121918Z
+SUMMARY:[TRANSITO VELOCE] EC 84 (VENEZIA S.LUCIA -> BRENNERO) ore 13:18
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 13:14:48 - 13:19:18\nTreni coinvo
+ lti nella chiusura:\n  - EC 84 (VENEZIA S.LUCIA -> BRENNERO) [Transito]\nR
+ itardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Transito stimato senza fermata (37% tratta VERONA PORTA NUOVA -
+ > ROVERETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3842--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
 DTSTART:20261223T130130Z
 DTEND:20261223T130600Z
 SUMMARY:[FERMATA] REG 3842 (BOLOGNA CENTRALE -> BRENNERO) ore 14:05
@@ -277,8 +290,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8519--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
 DTSTART:20261223T131516Z
 DTEND:20261223T132046Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8519 (BOLZANO -> ROMA TERMINI) ore 14:19
@@ -298,79 +311,75 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8510--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
-DTSTART:20261223T133338Z
-DTEND:20261223T133908Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:33 - 14:39 (primo: TRENO 8510) (+3
-  min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:33:38 - 14:39:08\n
- Treni coinvolti nella chiusura:\n  - TRENO 8510 (ROMA TERMINI -> BOLZANO) 
- (+3m) [Transito]\n  - TRENO 8510 (ROMA TERMINI -> BOLZANO) (+3m) [Transito
- ]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
+DTSTART:20261223T133352Z
+DTEND:20261223T133922Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8510 (ROMA TERMINI -> BOLZANO) ore 14:38 (+
+ 3 min)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 14:33:52 - 14:39:22\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 8510 (ROMA TERMINI -> BOLZANO) (+3m) [Trans
+ ito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (37% tratta VERONA PORTA N
+ UOVA -> ROVERETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3844--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:1
+DTSTAMP:20261223T220445Z
+SEQUENCE:2
 DTSTART:20261223T150430Z
 DTEND:20261223T151200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:04 - 16:12 (primo: REG 3844) (+5 m
- in)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:04:30 - 16:12:00\n
- Treni coinvolti nella chiusura:\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNER
- O) (+5m)\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO) (+5m)\nRitardo massi
- mo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3844 (BOLOGNA CENTRALE -> BRENNERO) ore 16:11 (+5 min
+ )
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 16:04:30 - 16:12:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO) (+5m)\nRitardo ma
+ ssimo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica:
+  Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16708--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
 DTSTART:20261223T151930Z
 DTEND:20261223T152649Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:19 - 16:26 (primo: REG 16708) (+4 
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:19 - 16:26 (primo: REG 16708) (+4 
  min)
 DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:19:30 - 16:26:49\n
+ HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:19:30 - 16:26:49\n
  Treni coinvolti nella chiusura:\n  - REG 16708 (VERONA PORTA NUOVA -> BOLZ
  ANO) (+3m)\n  - REG 16708 (VERONA PORTA NUOVA -> BOLZANO) (+3m)\n  - TRENO
-  8525 (BOLZANO -> NAPOLI CENTRALE) (+4m) [Transito]\n  - TRENO 8525 (BOLZA
- NO -> NAPOLI CENTRALE) (+4m) [Transito]\nRitardo massimo rilevato: 4 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+  8525 (BOLZANO -> NAPOLI CENTRALE) (+4m) [Transito]\nRitardo massimo rilev
+ ato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-85--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
 DTSTART:20261223T153550Z
 DTEND:20261223T154020Z
 SUMMARY:[TRANSITO VELOCE] EC 85 (BRENNERO -> VENEZIA S.LUCIA) ore 16:39
@@ -390,8 +399,8 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16712--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
 DTSTART:20261223T161730Z
 DTEND:20261223T162200Z
 SUMMARY:[FERMATA] REG 16712 (VERONA PORTA NUOVA -> BOLZANO) ore 17:21
@@ -410,8 +419,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3845--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
 DTSTART:20261223T162956Z
 DTEND:20261223T163526Z
 SUMMARY:[TRANSITO VELOCE] REG 3845 (BRENNERO -> BOLOGNA CENTRALE) ore 17:34
@@ -432,88 +441,82 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3845--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
 DTSTART:20261223T165300Z
 DTEND:20261223T170000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:53 - 18:00 (primo: REG 3845) (+3 m
- in)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:53:00 - 18:00:00\n
- Treni coinvolti nella chiusura:\n  - REG 3845 (BRENNERO -> BOLOGNA CENTRAL
- E) (+3m)\n  - REG 3845 (BRENNERO -> BOLOGNA CENTRALE) (+3m)\nRitardo massi
- mo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3845 (BRENNERO -> BOLOGNA CENTRALE) ore 17:59 (+3 min
+ )
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 17:53:00 - 18:00:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 3845 (BRENNERO -> BOLOGNA CENTRALE) (+3m)\nRitardo ma
+ ssimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica:
+  Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3846--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
 DTSTART:20261223T170530Z
 DTEND:20261223T172046Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 18:05 - 18:20 (primo: REG 3846) (+10 
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:05 - 18:20 (primo: REG 3846) (+10 
  min)
 DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 18:05:30 - 18:20:46\n
+ HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 18:05:30 - 18:20:46\n
  Treni coinvolti nella chiusura:\n  - REG 3846 (BOLOGNA CENTRALE -> BRENNER
- O) (+6m)\n  - REG 3846 (BOLOGNA CENTRALE -> BRENNERO) (+6m)\n  - REG 16697
-  (BOLZANO -> VERONA PORTA NUOVA) (+10m) [Transito]\n  - REG 16697 (BOLZANO
-  -> VERONA PORTA NUOVA) (+10m) [Transito]\n  - TRENO 8529 (BOLZANO -> ROMA
-  TERMINI) [Transito]\nRitardo massimo rilevato: 10 min\nAffidabilità stim
- a: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ O) (+6m)\n  - REG 16697 (BOLZANO -> VERONA PORTA NUOVA) (+10m) [Transito]\
+ n  - TRENO 8529 (BOLZANO -> ROMA TERMINI) [Transito]\nRitardo massimo rile
+ vato: 10 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16697--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
 DTSTART:20261223T173730Z
 DTEND:20261223T174200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:37 - 18:42 (primo: REG 16697) (+10
-  min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:37:30 - 18:42:00\n
- Treni coinvolti nella chiusura:\n  - REG 16697 (BOLZANO -> VERONA PORTA NU
- OVA) (+10m)\n  - REG 16697 (BOLZANO -> VERONA PORTA NUOVA) (+10m)\nRitardo
+SUMMARY:[FERMATA] REG 16697 (BOLZANO -> VERONA PORTA NUOVA) ore 18:41 (+10 
+ min)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 18:37:30 - 18:42:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 16697 (BOLZANO -> VERONA PORTA NUOVA) (+10m)\nRitardo
   massimo rilevato: 10 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ ica: Previsione con ritardo propagato (+10 min)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-610--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
-DTSTART:20261223T175150Z
-DTEND:20261223T175620Z
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
+DTSTART:20261223T175208Z
+DTEND:20261223T175638Z
 SUMMARY:[TRANSITO VELOCE] IC 610 (LECCE -> BOLZANO) ore 18:55
 DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 18:51:50 - 18:56:20\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 18:52:08 - 18:56:38\nTreni coinvo
  lti nella chiusura:\n  - IC 610 (LECCE -> BOLZANO) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (36% tratta VERONA PORTA NUOVA -> ROVERETO\
+ Transito stimato senza fermata (37% tratta VERONA PORTA NUOVA -> ROVERETO\
  ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
@@ -525,108 +528,103 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16701--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
 DTSTART:20261223T180333Z
 DTEND:20261223T180903Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:03 - 19:09 (primo: REG 16701) (+4 
- min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:03:33 - 19:09:03\n
- Treni coinvolti nella chiusura:\n  - REG 16701 (BOLZANO -> VERONA PORTA NU
- OVA) (+4m) [Transito]\n  - REG 16701 (BOLZANO -> VERONA PORTA NUOVA) (+4m)
-  [Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 16701 (BOLZANO -> VERONA PORTA NUOVA) ore 19:
+ 07 (+4 min)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 19:03:33 - 19:09:03\nTreni coinvo
+ lti nella chiusura:\n  - REG 16701 (BOLZANO -> VERONA PORTA NUOVA) (+4m) [
+ Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (45% tratta ALA -> AV
+ IO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9751--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
-DTSTART:20261223T181937Z
-DTEND:20261223T182507Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:19 - 19:25 (primo: TRENO 9751) (+3
-  min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:19:37 - 19:25:07\n
- Treni coinvolti nella chiusura:\n  - TRENO 9751 (MILANO CENTRALE -> BOLZAN
- O) (+3m) [Transito]\n  - TRENO 9751 (MILANO CENTRALE -> BOLZANO) (+3m) [Tr
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
+DTSTART:20261223T181958Z
+DTEND:20261223T182528Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9751 (MILANO CENTRALE -> BOLZANO) ore 19:24
+  (+3 min)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 19:19:58 - 19:25:28\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 9751 (MILANO CENTRALE -> BOLZANO) (+3m) [Tr
  ansito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ormativa/euristica: Transito stimato senza fermata (37% tratta VERONA PORT
+ A NUOVA -> ROVERETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16701--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
 DTSTART:20261223T183030Z
 DTEND:20261223T183500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:30 - 19:35 (primo: REG 16701) (+4 
- min)
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:30:30 - 19:35:00\n
- Treni coinvolti nella chiusura:\n  - REG 16701 (BOLZANO -> VERONA PORTA NU
- OVA) (+4m)\n  - REG 16701 (BOLZANO -> VERONA PORTA NUOVA) (+4m)\nRitardo m
- assimo rilevato: 4 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 16701 (BOLZANO -> VERONA PORTA NUOVA) ore 19:34 (+4 m
+ in)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 19:30:30 - 19:35:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 16701 (BOLZANO -> VERONA PORTA NUOVA) (+4m)\nRitardo 
+ massimo rilevato: 4 min\nAffidabilità stima: 90%\nNota normativa/euristic
+ a: Previsione con ritardo propagato (+4 min)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-87--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:0
+DTSTAMP:20261223T220445Z
+SEQUENCE:1
 DTSTART:20261223T185129Z
 DTEND:20261223T185559Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:51 - 19:55 (primo: EC 87) (+74 min
- )
-DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:51:29 - 19:55:59\n
- Treni coinvolti nella chiusura:\n  - EC 87 (BRENNERO -> BOLOGNA CENTRALE) 
- (+74m) [Transito]\n  - EC 87 (BRENNERO -> BOLOGNA CENTRALE) (+74m) [Transi
- to]\nRitardo massimo rilevato: 74 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] EC 87 (BRENNERO -> BOLOGNA CENTRALE) ore 19:54 (+
+ 74 min)
+DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 19:51:29 - 19:55:59\nTreni coinvo
+ lti nella chiusura:\n  - EC 87 (BRENNERO -> BOLOGNA CENTRALE) (+74m) [Tran
+ sito]\nRitardo massimo rilevato: 74 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (55% tratta ROVERETO -> 
+ VERONA PORTA NUOVA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:74
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8524--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
-DTSTART:20261223T192259Z
-DTEND:20261223T192829Z
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
+DTSTART:20261223T192317Z
+DTEND:20261223T192847Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8524 (ROMA TERMINI -> BOLZANO) ore 20:27
 DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 20:22:59 - 20:28:29\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 20:23:17 - 20:28:47\nTreni coinvo
  lti nella chiusura:\n  - TRENO 8524 (ROMA TERMINI -> BOLZANO) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (36% tratta VERONA PORTA NUOVA -
+ euristica: Transito stimato senza fermata (37% tratta VERONA PORTA NUOVA -
  > ROVERETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
@@ -638,31 +636,30 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16690--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:1
+DTSTAMP:20261223T220445Z
+SEQUENCE:2
 DTSTART:20261223T201730Z
-DTEND:20261223T202429Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:17 - 21:24 (primo: REG 16690)
+DTEND:20261223T202447Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:17 - 21:24 (primo: REG 16690)
 DESCRIPTION:Stazione/PL: DOMEGLIARA-S.AMBROGIO (S02055)\nRegime chiusura: C
- HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:17:30 - 21:24:29\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:17:30 - 21:24:47\n
  Treni coinvolti nella chiusura:\n  - REG 16690 (VERONA PORTA NUOVA -> BOLZ
- ANO)\n  - REG 16690 (VERONA PORTA NUOVA -> BOLZANO)\n  - TRENO 8526 (ROMA 
- TERMINI -> BOLZANO) [Transito]\n  - TRENO 8526 (ROMA TERMINI -> BOLZANO) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ANO)\n  - TRENO 8526 (ROMA TERMINI -> BOLZANO) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DOMEGLIARA-S.AMBROGIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3760--20261222-S02055@pl-tracker.local
-DTSTAMP:20261223T172050Z
-SEQUENCE:2
+DTSTAMP:20261223T220445Z
+SEQUENCE:3
 DTSTART:20261223T210630Z
 DTEND:20261223T211100Z
 SUMMARY:[FERMATA] REG 3760 (BOLOGNA CENTRALE -> BOLZANO) ore 22:10
