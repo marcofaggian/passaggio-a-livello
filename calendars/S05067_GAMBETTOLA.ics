@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:c67a2343444c8a5874cda0c0107ba7f6e58861b5a2e9f625b28657f5f4c6
- d261
+X-CONTENT-HASH:577d77ac0b832ae960bced211503111598dfa97718ca2e053c7a49e4983d
+ 9283
 BEGIN:VEVENT
 UID:train-17480--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T045030Z
 DTEND:20261223T045500Z
 SUMMARY:[FERMATA] REG 17480 (RIMINI -> S.PIETRO IN CASALE) ore 05:54
@@ -33,28 +33,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17442--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T053330Z
-DTEND:20261223T053800Z
-SUMMARY:[FERMATA] REG 17442 (RIMINI -> S.PIETRO IN CASALE) ore 06:37
-DESCRIPTION:Stazione/PL: GAMBETTOLA (S05067)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 06:33:30 - 06:38:00\nTreni coinvolti nella chiusura:
- \n  - REG 17442 (RIMINI -> S.PIETRO IN CASALE)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
- raccia oraria regolare
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T053730Z
+DTEND:20261223T054230Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:37 - 06:42 (primo: REG 17442) (+4 
+ min)
+DESCRIPTION:Stazione/PL: GAMBETTOLA (S05067)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 06:37:30 - 06:42:30\nTreni coinv
+ olti nella chiusura:\n  - REG 17442 (RIMINI -> S.PIETRO IN CASALE) (+4m)\n
+   - REG 17442 (RIMINI -> S.PIETRO IN CASALE) (+4m)\nRitardo massimo rileva
+ to: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GAMBETTOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3901--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T064250Z
 DTEND:20261223T064820Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:42 - 07:48 (primo: REG 3901) (+2 m
@@ -76,8 +79,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17437--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T071030Z
 DTEND:20261223T071500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:10 - 08:15 (primo: REG 17437) (+1 
@@ -99,32 +102,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2067--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T095953Z
 DTEND:20261223T101100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:59 - 11:11 (primo: REG 2067) (+10 
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:59 - 11:11 (primo: REG 2067) (+10 
  min)
 DESCRIPTION:Stazione/PL: GAMBETTOLA (S05067)\nRegime chiusura: CHIUSURA CON
- TINUA - 4 TRENI\nChiusura sbarre stimata: 10:59:53 - 11:11:00\nTreni coinv
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 10:59:53 - 11:11:00\nTreni coinv
  olti nella chiusura:\n  - REG 2067 (VOGHERA -> RIMINI) (+1m) [Transito]\n 
-  - REG 2067 (VOGHERA -> RIMINI) (+1m) [Transito]\n  - REG 3912 (RIMINI -> 
- PIACENZA) (+10m)\n  - REG 3912 (RIMINI -> PIACENZA) (+10m)\nRitardo massim
- o rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+  - REG 3912 (RIMINI -> PIACENZA) (+10m)\nRitardo massimo rilevato: 10 min\
+ nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
+  2 treni: intervallo utile tra i passaggi (66s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GAMBETTOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3915--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T114530Z
 DTEND:20261223T115000Z
 SUMMARY:[FERMATA] REG 3915 (PIACENZA -> ANCONA) ore 12:49
@@ -143,8 +145,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3921--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T134112Z
 DTEND:20261223T134642Z
 SUMMARY:[TRANSITO VELOCE] REG 3921 (PIACENZA -> ANCONA) ore 14:45
@@ -164,74 +166,72 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3920--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T135630Z
 DTEND:20261223T140100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:56 - 15:01 (primo: REG 3920)
-DESCRIPTION:Stazione/PL: GAMBETTOLA (S05067)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 14:56:30 - 15:01:00\nTreni coinv
- olti nella chiusura:\n  - REG 3920 (RIMINI -> PIACENZA)\n  - REG 3920 (RIM
- INI -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90
- %\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+SUMMARY:[FERMATA] REG 3920 (RIMINI -> PIACENZA) ore 15:00
+DESCRIPTION:Stazione/PL: GAMBETTOLA (S05067)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 14:56:30 - 15:01:00\nTreni coinvolti nella chiusura:
+ \n  - REG 3920 (RIMINI -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
 LOCATION:Passaggio a Livello / Stazione GAMBETTOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3924--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T155530Z
-DTEND:20261223T160000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:55 - 17:00 (primo: REG 3924)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T160130Z
+DTEND:20261223T160630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:01 - 17:06 (primo: REG 3924) (+6 m
+ in)
 DESCRIPTION:Stazione/PL: GAMBETTOLA (S05067)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 16:55:30 - 17:00:00\nTreni coinv
- olti nella chiusura:\n  - REG 3924 (RIMINI -> MILANO PORTA GARIBALDI)\n  -
-  REG 3924 (RIMINI -> MILANO PORTA GARIBALDI)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua
-  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 17:01:30 - 17:06:30\nTreni coinv
+ olti nella chiusura:\n  - REG 3924 (RIMINI -> MILANO PORTA GARIBALDI) (+6m
+ )\n  - REG 3924 (RIMINI -> MILANO PORTA GARIBALDI) (+6m)\nRitardo massimo 
+ rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GAMBETTOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3931--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T174239Z
 DTEND:20261223T174809Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:42 - 18:48 (primo: REG 3931)
-DESCRIPTION:Stazione/PL: GAMBETTOLA (S05067)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 18:42:39 - 18:48:09\nTreni coinv
- olti nella chiusura:\n  - REG 3931 (PIACENZA -> ANCONA) [Transito]\n  - RE
- G 3931 (PIACENZA -> ANCONA) [Transito]\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 3931 (PIACENZA -> ANCONA) ore 18:46
+DESCRIPTION:Stazione/PL: GAMBETTOLA (S05067)\nRegime chiusura: TRANSITO VEL
+ OCE\nChiusura sbarre stimata: 18:42:39 - 18:48:09\nTreni coinvolti nella c
+ hiusura:\n  - REG 3931 (PIACENZA -> ANCONA) [Transito]\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transit
+ o stimato senza fermata (55% tratta CESENA -> SAVIGNANO SUL RUBICONE\; ped
+ ale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GAMBETTOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3935--20261222-S05067@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T184039Z
 DTEND:20261223T184609Z
 SUMMARY:[TRANSITO VELOCE] REG 3935 (PIACENZA -> ANCONA) ore 19:44

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:2ad40d509951be03f9447f5ffd1f7095e65db4afa1f7cd776f25bdfb62d5
- 0ee3
+X-CONTENT-HASH:7489280ca58e7bd5a9ccc9abfe4dae7e7ad449da58f93ca155d7da7ff8a2
+ 74b0
 BEGIN:VEVENT
 UID:train-19331--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T044830Z
 DTEND:20261223T045300Z
 SUMMARY:[FERMATA] REG 19331 (PISA CENTRALE -> GROSSETO) ore 05:52
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18270--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T055330Z
 DTEND:20261223T055800Z
 SUMMARY:[FERMATA] REG 18270 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 0
@@ -54,56 +54,58 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19405--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T065130Z
-DTEND:20261223T065600Z
-SUMMARY:[FERMATA] REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) ore 07:5
- 5
-DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: FERMATA\nChiusura 
- sbarre stimata: 07:51:30 - 07:56:00\nTreni coinvolti nella chiusura:\n  - 
- REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione VADA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4149--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T072331Z
-DTEND:20261223T072901Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:23 - 08:29 (primo: REG 4149)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T065500Z
+DTEND:20261223T070000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:55 - 08:00 (primo: REG 19405) (+3 
+ min)
 DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 08:23:31 - 08:29:01\nTreni coinvolti n
- ella chiusura:\n  - REG 4149 (PISA CENTRALE -> ORBETELLO-MONTE ARGENTARIO)
-  [Transito]\n  - REG 4149 (PISA CENTRALE -> ORBETELLO-MONTE ARGENTARIO) [T
- ransito]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 07:55:00 - 08:00:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) (+3m)
+ \n  - REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) (+3m)\nRitardo mass
+ imo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VADA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4149--20261222-S06025@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T072333Z
+DTEND:20261223T072903Z
+SUMMARY:[TRANSITO VELOCE] REG 4149 (PISA CENTRALE -> ORBETELLO-MONTE ARGENT
+ ARIO) ore 08:27
+DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: TRANSITO VELOCE\nC
+ hiusura sbarre stimata: 08:23:33 - 08:29:03\nTreni coinvolti nella chiusur
+ a:\n  - REG 4149 (PISA CENTRALE -> ORBETELLO-MONTE ARGENTARIO) [Transito]\
+ nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (47% tratta ROSIGNANO -> CECIN
+ A\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VADA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4124--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T083558Z
-DTEND:20261223T084128Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:35 - 09:41 (primo: REG 4124)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T083607Z
+DTEND:20261223T084137Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:36 - 09:41 (primo: REG 4124)
 DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 09:35:58 - 09:41:28\nTreni coinvolti n
+ - 2 TRENI\nChiusura sbarre stimata: 09:36:07 - 09:41:37\nTreni coinvolti n
  ella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) [Transito]\n 
   - REG 4124 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitardo massimo ri
  levato: -9 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
@@ -119,8 +121,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19473--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T115130Z
 DTEND:20261223T115600Z
 SUMMARY:[FERMATA] REG 19473 (PISA CENTRALE -> PIOMBINO MARITTIMA) ore 12:55
@@ -138,90 +140,91 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18308--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-4027--20261222-S06025@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T140230Z
-DTEND:20261223T140700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:02 - 15:07 (primo: REG 18308)
+DTSTART:20261223T120530Z
+DTEND:20261223T121030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:05 - 13:10 (primo: REG 4027) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 15:02:30 - 15:07:00\nTreni coinvolti n
- ella chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\n 
-  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ - 2 TRENI\nChiusura sbarre stimata: 13:05:30 - 13:10:30\nTreni coinvolti n
+ ella chiusura:\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) (+1
+ m)\n  - REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) (+1m)\nRitardo 
+ massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VADA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18308--20261222-S06025@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T140230Z
+DTEND:20261223T140700Z
+SUMMARY:[FERMATA] REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 1
+ 5:06
+DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: FERMATA\nChiusura 
+ sbarre stimata: 15:02:30 - 15:07:00\nTreni coinvolti nella chiusura:\n  - 
+ REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione VADA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4134--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T162923Z
-DTEND:20261223T163453Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:29 - 17:34 (primo: REG 4134)
-DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 17:29:23 - 17:34:53\nTreni coinvolti n
- ella chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) [Transito]\n 
-  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VADA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4136--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T182723Z
-DTEND:20261223T183253Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:27 - 19:32 (primo: REG 4136)
-DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: CHIUSURA CONTINUA 
- - 2 TRENI\nChiusura sbarre stimata: 19:27:23 - 19:32:53\nTreni coinvolti n
- ella chiusura:\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE) [Transito]\n 
-  - REG 4136 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VADA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-19425--20261222-S06025@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T212830Z
-DTEND:20261223T213400Z
-SUMMARY:[TRANSITO VELOCE] REG 19425 (PISA CENTRALE -> GROSSETO) ore 22:32
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T162934Z
+DTEND:20261223T163504Z
+SUMMARY:[TRANSITO VELOCE] REG 4134 (ROMA TERMINI -> PISA CENTRALE) ore 17:3
+ 3
 DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: TRANSITO VELOCE\nC
- hiusura sbarre stimata: 22:28:30 - 22:34:00\nTreni coinvolti nella chiusur
- a:\n  - REG 19425 (PISA CENTRALE -> GROSSETO) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Trans
- ito stimato senza fermata (47% tratta ROSIGNANO -> CECINA\; pedale annunci
- o fisso Vmax)
+ hiusura sbarre stimata: 17:29:34 - 17:35:04\nTreni coinvolti nella chiusur
+ a:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
+ ansito stimato senza fermata (48% tratta CECINA -> ROSIGNANO\; pedale annu
+ ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VADA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4060--20261222-S06025@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T184130Z
+DTEND:20261223T184600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:41 - 19:46 (primo: REG 4060)
+DESCRIPTION:Stazione/PL: VADA (S06025)\nRegime chiusura: CHIUSURA CONTINUA 
+ - 2 TRENI\nChiusura sbarre stimata: 19:41:30 - 19:46:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA NO
+ VELLA)\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA NOVELLA)\n
+ Ritardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VADA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

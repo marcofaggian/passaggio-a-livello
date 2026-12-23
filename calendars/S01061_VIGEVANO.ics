@@ -9,20 +9,20 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:18b7c171b959252b646494e2d8ad5b2cd63ba63158e3103229a61fb8545a
- 596d
+X-CONTENT-HASH:66ba7f4b5478521dac9d6761f7493ca9eebf9653cfa5b0f1aa092baa1f4f
+ cccf
 BEGIN:VEVENT
-UID:train-10038--20261222-S01061@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-10019--20261222-S01061@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T094030Z
-DTEND:20261223T094800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:40 - 10:48 (primo: REG 10038) (+2 
+DTSTART:20261223T061400Z
+DTEND:20261223T062130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:14 - 07:21 (primo: REG 10019) (+6 
  min)
 DESCRIPTION:Stazione/PL: VIGEVANO (S01061)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 10:40:30 - 10:48:00\nTreni coinvol
- ti nella chiusura:\n  - REG 10038 (MORTARA -> MILANO ROGOREDO) (+2m)\n  - 
- REG 10038 (MORTARA -> MILANO ROGOREDO) (+2m)\nRitardo massimo rilevato: 2 
+ NUA - 2 TRENI\nChiusura sbarre stimata: 07:14:00 - 07:21:30\nTreni coinvol
+ ti nella chiusura:\n  - REG 10019 (MILANO ROGOREDO -> MORTARA) (+6m)\n  - 
+ REG 10019 (MILANO ROGOREDO -> MORTARA) (+6m)\nRitardo massimo rilevato: 6 
  min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
   per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
  inima di sgombero stradale (120s)
@@ -30,36 +30,54 @@ LOCATION:Passaggio a Livello / Stazione VIGEVANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10038--20261222-S01061@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T094030Z
+DTEND:20261223T094800Z
+SUMMARY:[FERMATA] REG 10038 (MORTARA -> MILANO ROGOREDO) ore 10:47 (+2 min)
+DESCRIPTION:Stazione/PL: VIGEVANO (S01061)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 10:40:30 - 10:48:00\nTreni coinvolti nella chiusura:\n
+   - REG 10038 (MORTARA -> MILANO ROGOREDO) (+2m)\nRitardo massimo rilevato
+ : 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento r
+ eale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione VIGEVANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10039--20261222-S01061@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T111030Z
 DTEND:20261223T111500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:10 - 12:15 (primo: REG 10039)
-DESCRIPTION:Stazione/PL: VIGEVANO (S01061)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 12:10:30 - 12:15:00\nTreni coinvol
- ti nella chiusura:\n  - REG 10039 (MILANO ROGOREDO -> MORTARA)\n  - REG 10
- 039 (MILANO ROGOREDO -> MORTARA)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+SUMMARY:[FERMATA] REG 10039 (MILANO ROGOREDO -> MORTARA) ore 12:14
+DESCRIPTION:Stazione/PL: VIGEVANO (S01061)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 12:10:30 - 12:15:00\nTreni coinvolti nella chiusura:\n
+   - REG 10039 (MILANO ROGOREDO -> MORTARA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VIGEVANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10059--20261222-S01061@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T161030Z
 DTEND:20261223T161500Z
 SUMMARY:[FERMATA] REG 10059 (MILANO ROGOREDO -> MORTARA) ore 17:14
@@ -72,6 +90,95 @@ LOCATION:Passaggio a Livello / Stazione VIGEVANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10066--20261222-S01061@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T164400Z
+DTEND:20261223T165030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:44 - 17:50 (primo: REG 10066) (+5 
+ min)
+DESCRIPTION:Stazione/PL: VIGEVANO (S01061)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 17:44:00 - 17:50:30\nTreni coinvol
+ ti nella chiusura:\n  - REG 10066 (MORTARA -> MILANO ROGOREDO) (+5m)\n  - 
+ REG 10066 (MORTARA -> MILANO ROGOREDO) (+5m)\nRitardo massimo rilevato: 5 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VIGEVANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10070--20261222-S01061@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T174030Z
+DTEND:20261223T174500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:40 - 18:45 (primo: REG 10070)
+DESCRIPTION:Stazione/PL: VIGEVANO (S01061)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 18:40:30 - 18:45:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 10070 (MORTARA -> MILANO ROGOREDO)\n  - REG 10
+ 070 (MORTARA -> MILANO ROGOREDO)\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VIGEVANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10069--20261222-S01061@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T184030Z
+DTEND:20261223T184500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:40 - 19:45 (primo: REG 10069)
+DESCRIPTION:Stazione/PL: VIGEVANO (S01061)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 19:40:30 - 19:45:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 10069 (MILANO ROGOREDO -> ALESSANDRIA)\n  - RE
+ G 10069 (MILANO ROGOREDO -> ALESSANDRIA)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
+  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VIGEVANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10071--20261222-S01061@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T191030Z
+DTEND:20261223T191500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:10 - 20:15 (primo: REG 10071)
+DESCRIPTION:Stazione/PL: VIGEVANO (S01061)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 20:10:30 - 20:15:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 10071 (MILANO ROGOREDO -> MORTARA)\n  - REG 10
+ 071 (MILANO ROGOREDO -> MORTARA)\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VIGEVANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

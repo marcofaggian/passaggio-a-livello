@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:3134e1344a8d668a32122b20fd816ea471b345226e19bea5112754637323
- cf15
+X-CONTENT-HASH:6aad37dd12af82ddc0185854a78cef2331b4204ba757c948cde9a2d1b771
+ f7ab
 BEGIN:VEVENT
 UID:train-18881--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T043930Z
 DTEND:20261223T044400Z
 SUMMARY:[FERMATA] REG 18881 (FIRENZE SANTA MARIA NOVELLA -> FAENZA) ore 05:
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18931--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T052630Z
 DTEND:20261223T053100Z
 SUMMARY:[FERMATA] REG 18931 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
@@ -55,13 +55,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18935--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T064117Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T064108Z
 DTEND:20261223T065000Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:41 - 07:50 (primo: REG 18935)
 DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:41:17 - 07:50:00\nTreni 
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:41:08 - 07:50:00\nTreni 
  coinvolti nella chiusura:\n  - REG 18935 (FIRENZE SANTA MARIA NOVELLA -> B
  ORGO S.LORENZO) [Transito]\n  - REG 18935 (FIRENZE SANTA MARIA NOVELLA -> 
  BORGO S.LORENZO) [Transito]\n  - REG 18935 (FIRENZE SANTA MARIA NOVELLA ->
@@ -79,17 +79,38 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18952--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T094130Z
 DTEND:20261223T094600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:41 - 10:46 (primo: REG 18952) (+2 
+SUMMARY:[FERMATA] REG 18952 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NOVELLA
+ ) ore 10:45 (+2 min)
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 10:41:30 - 10:46:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 18952 (BORGO S.LORENZO -> FIRENZE SANTA MARIA NOVELLA) (+2m
+ )\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normati
+ va/euristica: Rilevamento reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18897--20261222-S06604@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T111730Z
+DTEND:20261223T112200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:17 - 12:22 (primo: REG 18897) (+1 
  min)
 DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:41:30 - 10:46:00\nTreni 
- coinvolti nella chiusura:\n  - REG 18952 (BORGO S.LORENZO -> FIRENZE SANTA
-  MARIA NOVELLA) (+2m)\n  - REG 18952 (BORGO S.LORENZO -> FIRENZE SANTA MAR
- IA NOVELLA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 9
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:17:30 - 12:22:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 18897 (FIRENZE SANTA MARIA NOVELLA -> F
+ AENZA) (+1m) [Arrivo]\n  - REG 18897 (FIRENZE SANTA MARIA NOVELLA -> FAENZ
+ A) (+1m) [Arrivo]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
  9%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
  ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
  (120s)
@@ -97,44 +118,47 @@ LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18897--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T112130Z
-DTEND:20261223T112600Z
-SUMMARY:[FERMATA] REG 18897 (FIRENZE SANTA MARIA NOVELLA -> FAENZA) ore 12:
- 25
-DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 12:21:30 - 12:26:00\nTreni coinvolti nella chiu
- sura:\n  - REG 18897 (FIRENZE SANTA MARIA NOVELLA -> FAENZA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
- revisione da traccia oraria regolare
+UID:train-18897--20261222-S06604@pl-tracker.local-dep
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T113700Z
+DTEND:20261223T114130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:37 - 12:41 (primo: REG 18897) (+1 
+ min)
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:37:00 - 12:41:30\nTreni 
+ coinvolti nella chiusura:\n  - REG 18897 (FIRENZE SANTA MARIA NOVELLA -> F
+ AENZA) (+1m) [Partenza]\n  - REG 18897 (FIRENZE SANTA MARIA NOVELLA -> FAE
+ NZA) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stim
+ a: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
 LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18947--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T115617Z
-DTEND:20261223T120147Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T115608Z
+DTEND:20261223T120138Z
 SUMMARY:[TRANSITO VELOCE] REG 18947 (FIRENZE SANTA MARIA NOVELLA -> BORGO S
  .LORENZO) ore 13:00
 DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 12:56:17 - 13:01:47\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 12:56:08 - 13:01:38\nTreni coinvolti ne
  lla chiusura:\n  - REG 18947 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LOREN
  ZO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Transito stimato senza fermata (70% tratta VICC
+ nNota normativa/euristica: Transito stimato senza fermata (68% tratta VICC
  HIO -> BORGO S.LORENZO RIMORELLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
 STATUS:CONFIRMED
@@ -146,8 +170,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18947--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T120630Z
 DTEND:20261223T121100Z
 SUMMARY:[FERMATA] REG 18947 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
@@ -167,59 +191,155 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18899--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T122030Z
 DTEND:20261223T122500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:20 - 13:25 (primo: REG 18899)
-DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:20:30 - 13:25:00\nTreni 
- coinvolti nella chiusura:\n  - REG 18899 (FIRENZE SANTA MARIA NOVELLA -> B
- ORGO S.LORENZO)\n  - REG 18899 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LOR
- ENZO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
- mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18899 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
+ ) ore 13:24
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 13:20:30 - 13:25:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 18899 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
+ istica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18909--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T152030Z
 DTEND:20261223T152500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:20 - 16:25 (primo: REG 18909)
-DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:20:30 - 16:25:00\nTreni 
- coinvolti nella chiusura:\n  - REG 18909 (FIRENZE SANTA MARIA NOVELLA -> B
- ORGO S.LORENZO)\n  - REG 18909 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LOR
- ENZO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
- mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18909 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
+ ) ore 16:24
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 16:20:30 - 16:25:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 18909 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
+ istica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18963--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T155617Z
-DTEND:20261223T160147Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:56 - 17:01 (primo: REG 18963)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T160129Z
+DTEND:20261223T161100Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:01 - 17:11 (primo: REG 18963)
 DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:56:17 - 17:01:47\nTreni 
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:01:29 - 17:11:00\nTreni 
  coinvolti nella chiusura:\n  - REG 18963 (FIRENZE SANTA MARIA NOVELLA -> B
  ORGO S.LORENZO) [Transito]\n  - REG 18963 (FIRENZE SANTA MARIA NOVELLA -> 
+ BORGO S.LORENZO) [Transito]\n  - REG 18963 (FIRENZE SANTA MARIA NOVELLA ->
+  BORGO S.LORENZO)\n  - REG 18963 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.L
+ ORENZO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18912--20261222-S06604@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T162730Z
+DTEND:20261223T163200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:27 - 17:32 (primo: REG 18912) (+1 
+ min)
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:27:30 - 17:32:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 18912 (BORGO S.LORENZO -> FIRENZE SANTA
+  MARIA NOVELLA) (+1m)\n  - REG 18912 (BORGO S.LORENZO -> FIRENZE SANTA MAR
+ IA NOVELLA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
+ 9%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18972--20261222-S06604@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T164030Z
+DTEND:20261223T164500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:40 - 17:45 (primo: REG 18972) (+1 
+ min)
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:40:30 - 17:45:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 18972 (BORGO S.LORENZO -> FIRENZE SANTA
+  MARIA NOVELLA) (+1m)\n  - REG 18972 (BORGO S.LORENZO -> FIRENZE SANTA MAR
+ IA NOVELLA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
+ 9%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18967--20261222-S06604@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T170029Z
+DTEND:20261223T170830Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:00 - 18:08 (primo: REG 18967) (+5 
+ min)
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:00:29 - 18:08:30\nTreni 
+ coinvolti nella chiusura:\n  - REG 18967 (FIRENZE SANTA MARIA NOVELLA -> B
+ ORGO S.LORENZO) (+5m) [Transito]\n  - REG 18967 (FIRENZE SANTA MARIA NOVEL
+ LA -> BORGO S.LORENZO) (+5m) [Transito]\n  - REG 18967 (FIRENZE SANTA MARI
+ A NOVELLA -> BORGO S.LORENZO)\n  - REG 18967 (FIRENZE SANTA MARIA NOVELLA 
+ -> BORGO S.LORENZO)\nRitardo massimo rilevato: 5 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
+LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18975--20261222-S06604@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T185608Z
+DTEND:20261223T190138Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:56 - 20:01 (primo: REG 18975)
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:56:08 - 20:01:38\nTreni 
+ coinvolti nella chiusura:\n  - REG 18975 (FIRENZE SANTA MARIA NOVELLA -> B
+ ORGO S.LORENZO) [Transito]\n  - REG 18975 (FIRENZE SANTA MARIA NOVELLA -> 
  BORGO S.LORENZO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
  à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
  tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
@@ -233,16 +353,16 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18963--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T160630Z
-DTEND:20261223T161100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:06 - 17:11 (primo: REG 18963)
+UID:train-18975--20261222-S06604@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T190630Z
+DTEND:20261223T191100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:06 - 20:11 (primo: REG 18975)
 DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:06:30 - 17:11:00\nTreni 
- coinvolti nella chiusura:\n  - REG 18963 (FIRENZE SANTA MARIA NOVELLA -> B
- ORGO S.LORENZO)\n  - REG 18963 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LOR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:06:30 - 20:11:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 18975 (FIRENZE SANTA MARIA NOVELLA -> B
+ ORGO S.LORENZO)\n  - REG 18975 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LOR
  ENZO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
  mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
  ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
@@ -256,45 +376,43 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18981--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T205235Z
-DTEND:20261223T205805Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:52 - 21:58 (primo: REG 18981)
-DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:52:35 - 21:58:05\nTreni 
- coinvolti nella chiusura:\n  - REG 18981 (FIRENZE SANTA MARIA NOVELLA -> B
- ORGO S.LORENZO) [Transito]\n  - REG 18981 (FIRENZE SANTA MARIA NOVELLA -> 
- BORGO S.LORENZO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T205228Z
+DTEND:20261223T205758Z
+SUMMARY:[TRANSITO VELOCE] REG 18981 (FIRENZE SANTA MARIA NOVELLA -> BORGO S
+ .LORENZO) ore 21:56
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 21:52:28 - 21:57:58\nTreni coinvolti ne
+ lla chiusura:\n  - REG 18981 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LOREN
+ ZO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Transito stimato senza fermata (68% tratta VICC
+ HIO -> BORGO S.LORENZO RIMORELLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18981--20261222-S06604@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T210130Z
 DTEND:20261223T210600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:01 - 22:06 (primo: REG 18981)
-DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:01:30 - 22:06:00\nTreni 
- coinvolti nella chiusura:\n  - REG 18981 (FIRENZE SANTA MARIA NOVELLA -> B
- ORGO S.LORENZO)\n  - REG 18981 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LOR
- ENZO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
- mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18981 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO
+ ) ore 22:05
+DESCRIPTION:Stazione/PL: BORGO S.LORENZO (S06604)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 22:01:30 - 22:06:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 18981 (FIRENZE SANTA MARIA NOVELLA -> BORGO S.LORENZO)\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
+ istica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BORGO S.LORENZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

@@ -9,18 +9,18 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:75e61cdc3f6c2ddff65d7e62f9404873d8137e795ac40640a66867adfec8
- 1b9a
+X-CONTENT-HASH:8d3837c032b4e57708f063ee1078be71774f82bc3787c97fda91029d1d31
+ 5de7
 BEGIN:VEVENT
 UID:train-17072--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T045215Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T045213Z
 DTEND:20261223T050530Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 05:52 - 06:05 (primo: REG 17072) (+2 
  min)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 05:52:15 - 
+ hiusura: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 05:52:13 - 
  06:05:30\nTreni coinvolti nella chiusura:\n  - REG 17072 (ROVIGO -> VENEZI
  A S.LUCIA) (+2m) [Transito]\n  - REG 17072 (ROVIGO -> VENEZIA S.LUCIA) (+2
  m) [Transito]\n  - REG 17072 (ROVIGO -> VENEZIA S.LUCIA) (+2m)\n  - REG 17
@@ -38,34 +38,88 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3961--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T051630Z
-DTEND:20261223T052100Z
-SUMMARY:[FERMATA] REG 3961 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 06:20
+DTEND:20261223T052239Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:16 - 06:22 (primo: REG 3961) (+5 m
+ in)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: FERMATA\nChiusura sbarre stimata: 06:16:30 - 06:21:00\nTreni coin
- volti nella chiusura:\n  - REG 3961 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa
- /euristica: Previsione da traccia oraria regolare
+ hiusura: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 06:16:30 - 
+ 06:22:39\nTreni coinvolti nella chiusura:\n  - REG 3961 (VENEZIA S.LUCIA -
+ > BOLOGNA CENTRALE)\n  - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+
+ 5m) [Transito]\n  - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+5m) [
+ Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3998--20261222-S05701@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T053200Z
+DTEND:20261223T054653Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 06:32 - 06:46 (primo: REG 3998) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: CHIUSURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 06:32:00 - 
+ 06:46:53\nTreni coinvolti nella chiusura:\n  - REG 3998 (BOLOGNA CENTRALE 
+ -> VENEZIA S.LUCIA) (+2m) [Arrivo]\n  - REG 3998 (BOLOGNA CENTRALE -> VENE
+ ZIA S.LUCIA) (+2m) [Arrivo]\n  - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.L
+ UCIA) (+2m) [Partenza]\n  - REG 3998 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)
+  (+2m) [Partenza]\n  - REG 17081 (VENEZIA S.LUCIA -> FERRARA) (+1m) [Trans
+ ito]\n  - REG 17081 (VENEZIA S.LUCIA -> FERRARA) (+1m) [Transito]\nRitardo
+  massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17081--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T054930Z
+DTEND:20261223T055700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:49 - 06:57 (primo: REG 17081) (+1 
+ min)
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:49:30 - 
+ 06:57:00\nTreni coinvolti nella chiusura:\n  - REG 17081 (VENEZIA S.LUCIA 
+ -> FERRARA) (+1m)\n  - REG 17081 (VENEZIA S.LUCIA -> FERRARA) (+1m)\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3960--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T061108Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T061111Z
 DTEND:20261223T062400Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:11 - 07:24 (primo: REG 3960) (+3 m
  in)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:11:08 - 
+ hiusura: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:11:11 - 
  07:24:00\nTreni coinvolti nella chiusura:\n  - REG 3960 (BOLOGNA CENTRALE 
  -> VENEZIA S.LUCIA) (+3m) [Transito]\n  - REG 3960 (BOLOGNA CENTRALE -> VE
  NEZIA S.LUCIA) (+3m) [Transito]\n  - REG 3963 (VENEZIA S.LUCIA -> BOLOGNA 
@@ -83,22 +137,22 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3960--20261222-S05701@pl-tracker.local-arr
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T063130Z
-DTEND:20261223T064623Z
+DTEND:20261223T064627Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:31 - 07:46 (primo: REG 3960) (+2 m
  in)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
  hiusura: CHIUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 07:31:30 - 
- 07:46:23\nTreni coinvolti nella chiusura:\n  - REG 3960 (BOLOGNA CENTRALE 
+ 07:46:27\nTreni coinvolti nella chiusura:\n  - REG 3960 (BOLOGNA CENTRALE 
  -> VENEZIA S.LUCIA) (+2m) [Arrivo]\n  - REG 3960 (BOLOGNA CENTRALE -> VENE
  ZIA S.LUCIA) (+2m) [Arrivo]\n  - REG 3960 (BOLOGNA CENTRALE -> VENEZIA S.L
  UCIA) (+2m) [Partenza]\n  - REG 3960 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)
   (+2m) [Partenza]\n  - REG 17017 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\nR
  itardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Chiusura continua per 5 treni: intervallo utile tra i passaggi (
- 83s) inferiore alla soglia minima di sgombero stradale (120s)
+ 87s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -109,8 +163,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17017--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T064930Z
 DTEND:20261223T065400Z
 SUMMARY:[FERMATA] REG 17017 (VENEZIA S.LUCIA -> ROVIGO) ore 07:53
@@ -129,17 +183,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3962--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T071233Z
-DTEND:20261223T071803Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T071238Z
+DTEND:20261223T071808Z
 SUMMARY:[TRANSITO VELOCE] REG 3962 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) or
  e 08:16
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 08:12:33 - 08:18:03\nTr
+ hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 08:12:38 - 08:18:08\nTr
  eni coinvolti nella chiusura:\n  - REG 3962 (BOLOGNA CENTRALE -> VENEZIA S
  .LUCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Transito stimato senza fermata (63% tratta 
+ 78%\nNota normativa/euristica: Transito stimato senza fermata (64% tratta 
  ROVIGO -> MONSELICE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
@@ -151,8 +205,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3962--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T073230Z
 DTEND:20261223T073700Z
 SUMMARY:[FERMATA] REG 3962 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 08:36
@@ -171,16 +225,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17013--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T074053Z
-DTEND:20261223T074623Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T074057Z
+DTEND:20261223T074627Z
 SUMMARY:[TRANSITO VELOCE] REG 17013 (VENEZIA S.LUCIA -> ROVIGO) ore 08:45
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 08:40:53 - 08:46:23\nTr
+ hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 08:40:57 - 08:46:27\nTr
  eni coinvolti nella chiusura:\n  - REG 17013 (VENEZIA S.LUCIA -> ROVIGO) [
  Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Transito stimato senza fermata (68% tratta PADOVA ->
+  normativa/euristica: Transito stimato senza fermata (69% tratta PADOVA ->
   ABANO TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
@@ -192,8 +246,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17013--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T075030Z
 DTEND:20261223T075500Z
 SUMMARY:[FERMATA] REG 17013 (VENEZIA S.LUCIA -> ROVIGO) ore 08:54
@@ -212,61 +266,80 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3972--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T100925Z
-DTEND:20261223T101455Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:09 - 11:14 (primo: REG 3972)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T100928Z
+DTEND:20261223T101458Z
+SUMMARY:[TRANSITO VELOCE] REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) or
+ e 11:13
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:09:25 - 
- 11:14:55\nTreni coinvolti nella chiusura:\n  - REG 3972 (BOLOGNA CENTRALE 
- -> VENEZIA S.LUCIA) [Transito]\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA 
- S.LUCIA) [Transito]\nRitardo massimo rilevato: -7 min\nAffidabilità stima
- : 78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo
-  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
- le (120s)
+ hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 11:09:28 - 11:14:58\nTr
+ eni coinvolti nella chiusura:\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S
+ .LUCIA) [Transito]\nRitardo massimo rilevato: -7 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Transito stimato senza fermata (64% tratta
+  ROVIGO -> MONSELICE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3972--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T102530Z
 DTEND:20261223T103000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:25 - 11:30 (primo: REG 3972)
+SUMMARY:[FERMATA] REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 11:29
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:25:30 - 
- 11:30:00\nTreni coinvolti nella chiusura:\n  - REG 3972 (BOLOGNA CENTRALE 
- -> VENEZIA S.LUCIA)\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nR
- itardo massimo rilevato: -7 min\nAffidabilità stima: 90%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ hiusura: FERMATA\nChiusura sbarre stimata: 11:25:30 - 11:30:00\nTreni coin
+ volti nella chiusura:\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\
+ nRitardo massimo rilevato: -7 min\nAffidabilità stima: 90%\nNota normativ
+ a/euristica: Previsione con anticipo (-7 min)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-9490--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T111222Z
+DTEND:20261223T111752Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9490 (SALERNO -> VENEZIA S.LUCIA) ore 12:16
+  (+22 min)
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 12:12:22 - 12:17:52\nTr
+ eni coinvolti nella chiusura:\n  - TRENO 9490 (SALERNO -> VENEZIA S.LUCIA)
+  (+22m) [Transito]\nRitardo massimo rilevato: 22 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Transito stimato senza fermata (55% tratta
+  ROVIGO -> PADOVA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:22
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-17087--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T114053Z
-DTEND:20261223T114623Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T114057Z
+DTEND:20261223T114627Z
 SUMMARY:[TRANSITO VELOCE] REG 17087 (VENEZIA S.LUCIA -> ROVIGO) ore 12:45
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 12:40:53 - 12:46:23\nTr
+ hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 12:40:57 - 12:46:27\nTr
  eni coinvolti nella chiusura:\n  - REG 17087 (VENEZIA S.LUCIA -> ROVIGO) [
  Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Transito stimato senza fermata (68% tratta PADOVA ->
+  normativa/euristica: Transito stimato senza fermata (69% tratta PADOVA ->
   ABANO TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
@@ -278,8 +351,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17087--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T114930Z
 DTEND:20261223T115400Z
 SUMMARY:[FERMATA] REG 17087 (VENEZIA S.LUCIA -> ROVIGO) ore 12:53
@@ -298,108 +371,206 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3974--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T121233Z
-DTEND:20261223T121803Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:12 - 13:18 (primo: REG 3974)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T120811Z
+DTEND:20261223T121800Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:08 - 13:18 (primo: REG 3974) (+3 m
+ in)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:12:33 - 
- 13:18:03\nTreni coinvolti nella chiusura:\n  - REG 3974 (BOLOGNA CENTRALE 
- -> VENEZIA S.LUCIA) [Transito]\n  - REG 3975 (VENEZIA S.LUCIA -> BOLOGNA C
- ENTRALE)\n  - REG 3975 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ hiusura: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:08:11 - 
+ 13:18:00\nTreni coinvolti nella chiusura:\n  - REG 3974 (BOLOGNA CENTRALE 
+ -> VENEZIA S.LUCIA) (+3m) [Transito]\n  - REG 3974 (BOLOGNA CENTRALE -> VE
+ NEZIA S.LUCIA) (+3m) [Transito]\n  - REG 3975 (VENEZIA S.LUCIA -> BOLOGNA 
+ CENTRALE)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3974--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T123230Z
-DTEND:20261223T123700Z
-SUMMARY:[FERMATA] REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 13:36
+UID:train-3974--20261222-S05701@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T123400Z
+DTEND:20261223T124430Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:34 - 13:44 (primo: REG 3974) (+7 m
+ in)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: FERMATA\nChiusura sbarre stimata: 13:32:30 - 13:37:00\nTreni coin
- volti nella chiusura:\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa
- /euristica: Previsione da traccia oraria regolare
+ hiusura: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 13:34:00 - 
+ 13:44:30\nTreni coinvolti nella chiusura:\n  - REG 3974 (BOLOGNA CENTRALE 
+ -> VENEZIA S.LUCIA) (+7m) [Arrivo]\n  - REG 3974 (BOLOGNA CENTRALE -> VENE
+ ZIA S.LUCIA) (+7m) [Arrivo]\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.L
+ UCIA) (+7m) [Partenza]\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)
+  (+7m) [Partenza]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 9
+ 9%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3980--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T141958Z
-DTEND:20261223T142528Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:19 - 15:25 (primo: REG 3980)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T142028Z
+DTEND:20261223T142558Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:20 - 15:25 (primo: REG 3980) (+3 m
+ in)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:19:58 - 
- 15:25:28\nTreni coinvolti nella chiusura:\n  - REG 3980 (BOLOGNA CENTRALE 
- -> VENEZIA S.LUCIA) [Transito]\n  - REG 3980 (BOLOGNA CENTRALE -> VENEZIA 
- S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+ hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:20:28 - 
+ 15:25:58\nTreni coinvolti nella chiusura:\n  - REG 3980 (BOLOGNA CENTRALE 
+ -> VENEZIA S.LUCIA) (+3m) [Transito]\n  - REG 3980 (BOLOGNA CENTRALE -> VE
+ NEZIA S.LUCIA) (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3980--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T143330Z
-DTEND:20261223T145400Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 15:33 - 15:54 (primo: REG 3980) (+2 m
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T143230Z
+DTEND:20261223T144627Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:32 - 15:46 (primo: REG 3980) (+2 m
  in)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 9 TRENI\nChiusura sbarre stimata: 15:33:30 - 
- 15:54:00\nTreni coinvolti nella chiusura:\n  - REG 3980 (BOLOGNA CENTRALE 
- -> VENEZIA S.LUCIA)\n  - REG 3980 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\n 
-  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) (+2m) [Transito]\n  - IC 588 
- (ROMA TERMINI -> TRIESTE CENTRALE) (+2m) [Transito]\n  - REG 17093 (VENEZI
- A S.LUCIA -> ROVIGO) [Transito]\n  - REG 17093 (VENEZIA S.LUCIA -> ROVIGO)
-  [Transito]\n  - REG 17084 (ROVIGO -> VENEZIA S.LUCIA) [Transito]\n  - REG
-  17093 (VENEZIA S.LUCIA -> ROVIGO)\n  - REG 17093 (VENEZIA S.LUCIA -> ROVI
- GO)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Chiusura continua per 9 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ hiusura: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:32:30 - 
+ 15:46:27\nTreni coinvolti nella chiusura:\n  - REG 3980 (BOLOGNA CENTRALE 
+ -> VENEZIA S.LUCIA) (+1m)\n  - REG 3980 (BOLOGNA CENTRALE -> VENEZIA S.LUC
+ IA) (+1m)\n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) (+2m) [Transito]\
+ n  - REG 17093 (VENEZIA S.LUCIA -> ROVIGO) [Transito]\nRitardo massimo ril
+ evato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17084--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T150030Z
-DTEND:20261223T150500Z
-SUMMARY:[FERMATA] REG 17084 (ROVIGO -> VENEZIA S.LUCIA) ore 16:04
+UID:train-17093--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T144930Z
+DTEND:20261223T150054Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:49 - 16:00 (primo: REG 17093) (+4 
+ min)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: FERMATA\nChiusura sbarre stimata: 16:00:30 - 16:05:00\nTreni coin
- volti nella chiusura:\n  - REG 17084 (ROVIGO -> VENEZIA S.LUCIA)\nRitardo 
+ hiusura: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:49:30 - 
+ 16:00:54\nTreni coinvolti nella chiusura:\n  - REG 17093 (VENEZIA S.LUCIA 
+ -> ROVIGO)\n  - REG 17084 (ROVIGO -> VENEZIA S.LUCIA) (+4m) [Transito]\n  
+ - REG 17084 (ROVIGO -> VENEZIA S.LUCIA) (+4m) [Transito]\nRitardo massimo 
+ rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17084--20261222-S05701@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T150330Z
+DTEND:20261223T150800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:03 - 16:08 (primo: REG 17084) (+11
+  min)
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:03:30 - 
+ 16:08:00\nTreni coinvolti nella chiusura:\n  - REG 17084 (ROVIGO -> VENEZI
+ A S.LUCIA) (+11m) [Arrivo]\n  - REG 17084 (ROVIGO -> VENEZIA S.LUCIA) (+11
+ m) [Arrivo]\nRitardo massimo rilevato: 11 min\nAffidabilità stima: 99%\nN
+ ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17084--20261222-S05701@pl-tracker.local-dep
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T151230Z
+DTEND:20261223T151800Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:12 - 16:18 (primo: REG 17084) (+11
+  min)
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:12:30 - 
+ 16:18:00\nTreni coinvolti nella chiusura:\n  - REG 17084 (ROVIGO -> VENEZI
+ A S.LUCIA) (+11m) [Partenza]\n  - REG 17084 (ROVIGO -> VENEZIA S.LUCIA) (+
+ 11m) [Partenza]\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitar
+ do massimo rilevato: 11 min\nAffidabilità stima: 90%\nNota normativa/euri
+ stica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16235--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T154057Z
+DTEND:20261223T154627Z
+SUMMARY:[TRANSITO VELOCE] REG 16235 (VENEZIA S.LUCIA -> ROVIGO) ore 16:45
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 16:40:57 - 16:46:27\nTr
+ eni coinvolti nella chiusura:\n  - REG 16235 (VENEZIA S.LUCIA -> ROVIGO) [
+ Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (69% tratta PADOVA ->
+  ABANO TERME\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16235--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T154930Z
+DTEND:20261223T155400Z
+SUMMARY:[FERMATA] REG 16235 (VENEZIA S.LUCIA -> ROVIGO) ore 16:53
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: FERMATA\nChiusura sbarre stimata: 16:49:30 - 16:54:00\nTreni coin
+ volti nella chiusura:\n  - REG 16235 (VENEZIA S.LUCIA -> ROVIGO)\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristic
  a: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
@@ -411,104 +582,83 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3981--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T151330Z
-DTEND:20261223T151800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:13 - 16:18 (primo: REG 3981)
-DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:13:30 - 
- 16:18:00\nTreni coinvolti nella chiusura:\n  - REG 3981 (VENEZIA S.LUCIA -
- > BOLOGNA CENTRALE)\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-16235--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T154053Z
-DTEND:20261223T154623Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:40 - 16:46 (primo: REG 16235)
-DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:40:53 - 
- 16:46:23\nTreni coinvolti nella chiusura:\n  - REG 16235 (VENEZIA S.LUCIA 
- -> ROVIGO) [Transito]\n  - REG 16235 (VENEZIA S.LUCIA -> ROVIGO) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-16235--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T154930Z
-DTEND:20261223T155400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:49 - 16:54 (primo: REG 16235)
-DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:49:30 - 
- 16:54:00\nTreni coinvolti nella chiusura:\n  - REG 16235 (VENEZIA S.LUCIA 
- -> ROVIGO)\n  - REG 16235 (VENEZIA S.LUCIA -> ROVIGO)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-3983--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T161330Z
 DTEND:20261223T161800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:13 - 17:18 (primo: REG 3983)
+SUMMARY:[FERMATA] REG 3983 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 17:17
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:13:30 - 
- 17:18:00\nTreni coinvolti nella chiusura:\n  - REG 3983 (VENEZIA S.LUCIA -
- > BOLOGNA CENTRALE)\n  - REG 3983 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+ hiusura: FERMATA\nChiusura sbarre stimata: 17:13:30 - 17:18:00\nTreni coin
+ volti nella chiusura:\n  - REG 3983 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa
+ /euristica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17015--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-3986--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T194134Z
-DTEND:20261223T194704Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:41 - 20:47 (primo: REG 17015)
+DTSTART:20261223T171922Z
+DTEND:20261223T172452Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:19 - 18:24 (primo: REG 3986) (+4 m
+ in)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:41:34 - 
- 20:47:04\nTreni coinvolti nella chiusura:\n  - REG 17015 (VENEZIA S.LUCIA 
- -> ROVIGO) [Transito]\n  - REG 17015 (VENEZIA S.LUCIA -> ROVIGO) [Transito
+ hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:19:22 - 
+ 18:24:52\nTreni coinvolti nella chiusura:\n  - REG 3986 (BOLOGNA CENTRALE 
+ -> VENEZIA S.LUCIA) (+4m) [Transito]\n  - REG 3986 (BOLOGNA CENTRALE -> VE
+ NEZIA S.LUCIA) (+4m) [Transito]\nRitardo massimo rilevato: 4 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3986--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T173630Z
+DTEND:20261223T174100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:36 - 18:41 (primo: REG 3986) (+4 m
+ in)
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:36:30 - 
+ 18:41:00\nTreni coinvolti nella chiusura:\n  - REG 3986 (BOLOGNA CENTRALE 
+ -> VENEZIA S.LUCIA) (+4m)\n  - REG 3986 (BOLOGNA CENTRALE -> VENEZIA S.LUC
+ IA) (+4m)\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 90%\nNota
+  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17090--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T184741Z
+DTEND:20261223T185311Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:47 - 19:53 (primo: REG 17090)
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:47:41 - 
+ 19:53:11\nTreni coinvolti nella chiusura:\n  - REG 17090 (ROVIGO -> VENEZI
+ A S.LUCIA) [Transito]\n  - REG 17090 (ROVIGO -> VENEZIA S.LUCIA) [Transito
  ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
  va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
  gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
@@ -521,16 +671,16 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17015--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-17090--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T195030Z
-DTEND:20261223T195500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:50 - 20:55 (primo: REG 17015)
+DTSTART:20261223T190130Z
+DTEND:20261223T190600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:01 - 20:06 (primo: REG 17090)
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:50:30 - 
- 20:55:00\nTreni coinvolti nella chiusura:\n  - REG 17015 (VENEZIA S.LUCIA 
- -> ROVIGO)\n  - REG 17015 (VENEZIA S.LUCIA -> ROVIGO)\nRitardo massimo ril
+ hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:01:30 - 
+ 20:06:00\nTreni coinvolti nella chiusura:\n  - REG 17090 (ROVIGO -> VENEZI
+ A S.LUCIA)\n  - REG 17090 (ROVIGO -> VENEZIA S.LUCIA)\nRitardo massimo ril
  evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
   continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
   soglia minima di sgombero stradale (120s)
@@ -540,93 +690,109 @@ TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17015--20261222-S05701@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T194138Z
+DTEND:20261223T195500Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:41 - 20:55 (primo: REG 17015)
+DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
+ hiusura: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:41:38 - 
+ 20:55:00\nTreni coinvolti nella chiusura:\n  - REG 17015 (VENEZIA S.LUCIA 
+ -> ROVIGO) [Transito]\n  - TRENO 9430 (NAPOLI CENTRALE -> GORIZIA CENTRALE
+ ) [Transito]\n  - REG 17015 (VENEZIA S.LUCIA -> ROVIGO)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-592--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T200315Z
 DTEND:20261223T200800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:03 - 21:08 (primo: IC 592)
+SUMMARY:[FERMATA] IC 592 (ROMA TERMINI -> TRIESTE CENTRALE) ore 21:07
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:03:15 - 
- 21:08:00\nTreni coinvolti nella chiusura:\n  - IC 592 (ROMA TERMINI -> TRI
- ESTE CENTRALE)\n  - IC 592 (ROMA TERMINI -> TRIESTE CENTRALE)\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ hiusura: FERMATA\nChiusura sbarre stimata: 21:03:15 - 21:08:00\nTreni coin
+ volti nella chiusura:\n  - IC 592 (ROMA TERMINI -> TRIESTE CENTRALE)\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euri
+ stica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3992--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T211233Z
-DTEND:20261223T211803Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:12 - 22:18 (primo: REG 3992)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T211238Z
+DTEND:20261223T211808Z
+SUMMARY:[TRANSITO VELOCE] REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) or
+ e 22:16
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:12:33 - 
- 22:18:03\nTreni coinvolti nella chiusura:\n  - REG 3992 (BOLOGNA CENTRALE 
- -> VENEZIA S.LUCIA) [Transito]\n  - REG 3992 (BOLOGNA CENTRALE -> VENEZIA 
- S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+ hiusura: TRANSITO VELOCE\nChiusura sbarre stimata: 22:12:38 - 22:18:08\nTr
+ eni coinvolti nella chiusura:\n  - REG 3992 (BOLOGNA CENTRALE -> VENEZIA S
+ .LUCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Transito stimato senza fermata (64% tratta 
+ ROVIGO -> MONSELICE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3992--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T213030Z
 DTEND:20261223T213500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:30 - 22:35 (primo: REG 3992)
+SUMMARY:[FERMATA] REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 22:34
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:30:30 - 
- 22:35:00\nTreni coinvolti nella chiusura:\n  - REG 3992 (BOLOGNA CENTRALE 
- -> VENEZIA S.LUCIA)\n  - REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+ hiusura: FERMATA\nChiusura sbarre stimata: 22:30:30 - 22:35:00\nTreni coin
+ volti nella chiusura:\n  - REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa
+ /euristica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-770--20261222-S05701@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T213715Z
 DTEND:20261223T214200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:37 - 22:42 (primo: IC 770)
+SUMMARY:[FERMATA] IC 770 (TRIESTE CENTRALE -> ROMA TERMINI) ore 22:41
 DESCRIPTION:Stazione/PL: TERME EUGANEE-ABANO-MONTEGROTTO (S05701)\nRegime c
- hiusura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:37:15 - 
- 22:42:00\nTreni coinvolti nella chiusura:\n  - IC 770 (TRIESTE CENTRALE ->
-  ROMA TERMINI)\n  - IC 770 (TRIESTE CENTRALE -> ROMA TERMINI)\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ hiusura: FERMATA\nChiusura sbarre stimata: 22:37:15 - 22:42:00\nTreni coin
+ volti nella chiusura:\n  - IC 770 (TRIESTE CENTRALE -> ROMA TERMINI)\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euri
+ stica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione TERME EUGANEE-ABANO-MONTEGROTTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC

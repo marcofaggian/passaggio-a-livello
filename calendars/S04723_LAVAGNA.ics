@@ -9,42 +9,45 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:8b1dfb42658437c31a528814ce4993920fbb0406b50320143ce1a87f06e2
- 3a01
+X-CONTENT-HASH:bba1daeda7cb1d49cd19d418585471eaefa7b21d9b74a13bc87ac66eac32
+ b298
 BEGIN:VEVENT
 UID:train-12213--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T042930Z
-DTEND:20261223T043400Z
-SUMMARY:[FERMATA] REG 12213 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) ore 05:
- 33
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 05:29:30 - 05:34:00\nTreni coinvolti nella chiusura:\n 
-  - REG 12213 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
- e da traccia oraria regolare
+DTEND:20261223T043600Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 05:29 - 05:36 (primo: REG 12213) (+4 
+ min)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 05:29:30 - 05:36:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 12213 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE)\n
+   - REG 12310 (LA SPEZIA CENTRALE -> VENTIMIGLIA) (+4m)\n  - REG 12310 (LA
+  SPEZIA CENTRALE -> VENTIMIGLIA) (+4m)\nRitardo massimo rilevato: 4 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 3
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LAVAGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12316--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T050158Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T050145Z
 DTEND:20261223T051300Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:01 - 06:13 (primo: REG 12316)
 DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 06:01:58 - 06:13:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 06:01:45 - 06:13:00\nTreni coinvolt
  i nella chiusura:\n  - REG 12316 (LA SPEZIA CENTRALE -> SAVONA) [Transito]
  \n  - REG 12316 (LA SPEZIA CENTRALE -> SAVONA)\nRitardo massimo rilevato: 
  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (61s) inferiore alla sogli
+ ua per 2 treni: intervallo utile tra i passaggi (75s) inferiore alla sogli
  a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LAVAGNA
 STATUS:CONFIRMED
@@ -56,8 +59,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3360--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T052330Z
 DTEND:20261223T052830Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:23 - 06:28 (primo: REG 3360) (+1 m
@@ -78,9 +81,53 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-12320--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T055722Z
+DTEND:20261223T060252Z
+SUMMARY:[TRANSITO VELOCE] REG 12320 (SARZANA -> SAVONA) ore 07:01 (+2 min)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 06:57:22 - 07:02:52\nTreni coinvolti nella chiu
+ sura:\n  - REG 12320 (SARZANA -> SAVONA) (+2m) [Transito]\nRitardo massimo
+  rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (69% tratta SESTRI LEVANTE -> CHIAVARI\; pedale
+  annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12326--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T060930Z
+DTEND:20261223T061430Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:09 - 07:14 (primo: REG 12326) (+2 
+ min)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 07:09:30 - 07:14:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 12326 (SESTRI LEVANTE -> SAVONA) (+2m)\n  - REG
+  12326 (SESTRI LEVANTE -> SAVONA) (+2m)\nRitardo massimo rilevato: 2 min\n
+ Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-12311--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T062530Z
 DTEND:20261223T063000Z
 SUMMARY:[FERMATA] REG 12311 (SAVONA -> SESTRI LEVANTE) ore 07:29
@@ -98,9 +145,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-12214--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T070230Z
+DTEND:20261223T070800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:02 - 08:08 (primo: REG 12214) (+3 
+ min)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:02:30 - 08:08:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 12214 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRIN
+ CIPE) (+3m)\n  - REG 12214 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRINCIPE) 
+ (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota nor
+ mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-12321--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T071330Z
 DTEND:20261223T071900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:13 - 08:19 (primo: REG 12321) (+1 
@@ -122,17 +192,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3258--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T072557Z
-DTEND:20261223T073127Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T072601Z
+DTEND:20261223T073131Z
 SUMMARY:[TRANSITO VELOCE] REG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) 
  ore 08:30 (+8 min)
 DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 08:25:57 - 08:31:27\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 08:26:01 - 08:31:31\nTreni coinvolti nella chiu
  sura:\n  - REG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) (+8m) [Transit
  o]\nRitardo massimo rilevato: 8 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (68% tratta SESTRI LEVANTE -
+ iva/euristica: Transito stimato senza fermata (69% tratta SESTRI LEVANTE -
  > CHIAVARI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LAVAGNA
 STATUS:CONFIRMED
@@ -144,31 +214,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-651--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T074220Z
-DTEND:20261223T074650Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:42 - 08:46 (primo: IC 651) (+1 min
- )
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 08:42:20 - 08:46:50\nTreni coinvolt
- i nella chiusura:\n  - IC 651 (MILANO CENTRALE -> LIVORNO CENTRALE) (+1m) 
- [Transito]\n  - IC 651 (MILANO CENTRALE -> LIVORNO CENTRALE) (+1m) [Transi
- to]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T074226Z
+DTEND:20261223T074656Z
+SUMMARY:[TRANSITO VELOCE] IC 651 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 
+ 08:45 (+1 min)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 08:42:26 - 08:46:56\nTreni coinvolti nella chiu
+ sura:\n  - IC 651 (MILANO CENTRALE -> LIVORNO CENTRALE) (+1m) [Transito]\n
+ Ritardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Transito stimato senza fermata (32% tratta CHIAVARI -> SESTRI L
+ EVANTE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LAVAGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12331--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T082330Z
 DTEND:20261223T082830Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:23 - 09:28 (primo: REG 12331) (+11
@@ -190,17 +259,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12366--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T094025Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T094015Z
 DTEND:20261223T095100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:40 - 10:51 (primo: REG 12366)
 DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 10:40:25 - 10:51:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 10:40:15 - 10:51:00\nTreni coinvolt
  i nella chiusura:\n  - REG 12366 (SESTRI LEVANTE -> SAVONA) [Transito]\n  
  - REG 12366 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nA
  ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (35s) inferiore alla soglia minima
+  treni: intervallo utile tra i passaggi (45s) inferiore alla soglia minima
   di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LAVAGNA
 STATUS:CONFIRMED
@@ -212,8 +281,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3015--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T100630Z
 DTEND:20261223T101100Z
 SUMMARY:[FERMATA] REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE) ore 11:
@@ -232,9 +301,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-12351--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T101630Z
+DTEND:20261223T102200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:16 - 11:22 (primo: REG 12351) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 11:16:30 - 11:22:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 12351 (SAVONA -> SESTRI LEVANTE) (+1m)\n  - REG
+  12351 (SAVONA -> SESTRI LEVANTE) (+1m)\nRitardo massimo rilevato: 1 min\n
+ Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-12359--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T105730Z
 DTEND:20261223T110200Z
 SUMMARY:[FERMATA] REG 12359 (SAVONA -> SESTRI LEVANTE) ore 12:01
@@ -253,369 +345,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12361--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T111830Z
-DTEND:20261223T112939Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:18 - 12:29 (primo: REG 12361)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 12:18:30 - 12:29:39\nTreni coinvolt
- i nella chiusura:\n  - REG 12361 (SAVONA -> SESTRI LEVANTE)\n  - REG 3266 
- (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito]\n  - REG 3266 (LA SPEZI
- A CENTRALE -> GENOVA BRIGNOLE) [Transito]\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
- r 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12367--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T114830Z
-DTEND:20261223T115300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:48 - 12:53 (primo: REG 12367)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 12:48:30 - 12:53:00\nTreni coinvolt
- i nella chiusura:\n  - REG 12367 (SAVONA -> SESTRI LEVANTE)\n  - REG 12367
-  (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: -1 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-1
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-511--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T121052Z
-DTEND:20261223T122000Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:10 - 13:20 (primo: IC 511) (+2 min
- )
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 13:10:52 - 13:20:00\nTreni coinvolt
- i nella chiusura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) (+2m) [Trans
- ito]\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) (+2m) [Transito]\n  - REG
-  12371 (SAVONA -> SESTRI LEVANTE)\n  - REG 12371 (SAVONA -> SESTRI LEVANTE
- )\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 4 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12377--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T125730Z
-DTEND:20261223T130200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:57 - 14:02 (primo: REG 12377)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:57:30 - 14:02:00\nTreni coinvolt
- i nella chiusura:\n  - REG 12377 (SAVONA -> SESTRI LEVANTE)\n  - REG 12377
-  (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-665--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T132852Z
-DTEND:20261223T133322Z
-SUMMARY:[TRANSITO VELOCE] IC 665 (MILANO CENTRALE -> LA SPEZIA CENTRALE) or
- e 14:32
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 14:28:52 - 14:33:22\nTreni coinvolti nella chiu
- sura:\n  - IC 665 (MILANO CENTRALE -> LA SPEZIA CENTRALE) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Transito stimato senza fermata (30% tratta CHIAVARI -> SESTRI LEVAN
- TE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12406--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T134530Z
-DTEND:20261223T135000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:45 - 14:50 (primo: REG 12406)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 14:45:30 - 14:50:00\nTreni coinvolt
- i nella chiusura:\n  - REG 12406 (SESTRI LEVANTE -> SAVONA)\n  - REG 12406
-  (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12416--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T144525Z
-DTEND:20261223T145600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:45 - 15:56 (primo: REG 12416)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 15:45:25 - 15:56:00\nTreni coinvolt
- i nella chiusura:\n  - REG 12416 (SESTRI LEVANTE -> SAVONA) [Transito]\n  
- - REG 12416 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (35s) inferiore alla soglia minima
-  di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12401--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T151530Z
-DTEND:20261223T152000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:15 - 16:20 (primo: REG 12401)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:15:30 - 16:20:00\nTreni coinvolt
- i nella chiusura:\n  - REG 12401 (SAVONA -> SESTRI LEVANTE)\n  - REG 12401
-  (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3274--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T152809Z
-DTEND:20261223T153339Z
-SUMMARY:[TRANSITO VELOCE] REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) 
- ore 16:32
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 16:28:09 - 16:33:39\nTreni coinvolti nella chiu
- sura:\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Transito stimato senza fermata (68% tratta SESTRI LEVANTE -> CHIA
- VARI\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12407--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T155730Z
-DTEND:20261223T160200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:57 - 17:02 (primo: REG 12407)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:57:30 - 17:02:00\nTreni coinvolt
- i nella chiusura:\n  - REG 12407 (SAVONA -> SESTRI LEVANTE)\n  - REG 12407
-  (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3277--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T162954Z
-DTEND:20261223T163524Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:29 - 17:35 (primo: REG 3277)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:29:54 - 17:35:24\nTreni coinvolt
- i nella chiusura:\n  - REG 3277 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [T
- ransito]\n  - REG 3277 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12421--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T171630Z
-DTEND:20261223T172100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:16 - 18:21 (primo: REG 12421)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:16:30 - 18:21:00\nTreni coinvolt
- i nella chiusura:\n  - REG 12421 (SAVONA -> SESTRI LEVANTE)\n  - REG 12421
-  (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-673--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T172652Z
-DTEND:20261223T173122Z
-SUMMARY:[TRANSITO VELOCE] IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 
- 18:30
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 18:26:52 - 18:31:22\nTreni coinvolti nella chiu
- sura:\n  - IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (30% tratta CHIAVARI -> SESTRI LEVANTE
- \; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3283--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T191830Z
-DTEND:20261223T192300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:18 - 20:23 (primo: REG 3283)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 20:18:30 - 20:23:00\nTreni coinvolt
- i nella chiusura:\n  - REG 3283 (GENOVA BRIGNOLE -> PARMA)\n  - REG 3283 (
- GENOVA BRIGNOLE -> PARMA)\nRitardo massimo rilevato: 0 min\nAffidabilità 
- stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-679--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T192652Z
-DTEND:20261223T193122Z
-SUMMARY:[TRANSITO VELOCE] IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 
- 20:30
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 20:26:52 - 20:31:22\nTreni coinvolti nella chiu
- sura:\n  - IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (30% tratta CHIAVARI -> SESTRI LEVANTE
- \; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-518--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T193854Z
-DTEND:20261223T194324Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:38 - 20:43 (primo: IC 518)
-DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 20:38:54 - 20:43:24\nTreni coinvolt
- i nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) [Transito]\n  
- - IC 518 (ROMA TERMINI -> VENTIMIGLIA) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione LAVAGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12451--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T201530Z
-DTEND:20261223T202000Z
-SUMMARY:[FERMATA] REG 12451 (SAVONA -> SESTRI LEVANTE) ore 21:19
+DTEND:20261223T112300Z
+SUMMARY:[FERMATA] REG 12361 (SAVONA -> SESTRI LEVANTE) ore 12:22
 DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 21:15:30 - 21:20:00\nTreni coinvolti nella chiusura:\n 
-  - REG 12451 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
+ ra sbarre stimata: 12:18:30 - 12:23:00\nTreni coinvolti nella chiusura:\n 
+  - REG 12361 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
  Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
  oraria regolare
 LOCATION:Passaggio a Livello / Stazione LAVAGNA
@@ -627,15 +364,248 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12461--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-12367--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T114830Z
+DTEND:20261223T115300Z
+SUMMARY:[FERMATA] REG 12367 (SAVONA -> SESTRI LEVANTE) ore 12:52
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 12:48:30 - 12:53:00\nTreni coinvolti nella chiusura:\n 
+  - REG 12367 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: -1 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con antici
+ po (-1 min)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12371--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T212130Z
-DTEND:20261223T212600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:21 - 22:26 (primo: REG 12461)
+DTSTART:20261223T124330Z
+DTEND:20261223T124830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:43 - 13:48 (primo: REG 12371) (+28
+  min)
 DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 22:21:30 - 22:26:00\nTreni coinvolt
- i nella chiusura:\n  - REG 12461 (SAVONA -> SESTRI LEVANTE)\n  - REG 12461
+ UA - 2 TRENI\nChiusura sbarre stimata: 13:43:30 - 13:48:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 12371 (SAVONA -> SESTRI LEVANTE) (+28m)\n  - RE
+ G 12371 (SAVONA -> SESTRI LEVANTE) (+28m)\nRitardo massimo rilevato: 28 mi
+ n\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:28
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12377--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T125730Z
+DTEND:20261223T130200Z
+SUMMARY:[FERMATA] REG 12377 (SAVONA -> SESTRI LEVANTE) ore 14:01
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 13:57:30 - 14:02:00\nTreni coinvolti nella chiusura:\n 
+  - REG 12377 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12406--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T134630Z
+DTEND:20261223T135100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:46 - 14:51 (primo: REG 12406) (+1 
+ min)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 14:46:30 - 14:51:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 12406 (SESTRI LEVANTE -> SAVONA) (+1m)\n  - REG
+  12406 (SESTRI LEVANTE -> SAVONA) (+1m)\nRitardo massimo rilevato: 1 min\n
+ Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12416--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T144515Z
+DTEND:20261223T145600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:45 - 15:56 (primo: REG 12416)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 15:45:15 - 15:56:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 12416 (SESTRI LEVANTE -> SAVONA) [Transito]\n  
+ - REG 12416 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (45s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12401--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T151530Z
+DTEND:20261223T152000Z
+SUMMARY:[FERMATA] REG 12401 (SAVONA -> SESTRI LEVANTE) ore 16:19
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 16:15:30 - 16:20:00\nTreni coinvolti nella chiusura:\n 
+  - REG 12401 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3274--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T152817Z
+DTEND:20261223T153347Z
+SUMMARY:[TRANSITO VELOCE] REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) 
+ ore 16:32
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 16:28:17 - 16:33:47\nTreni coinvolti nella chiu
+ sura:\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito]\nRi
+ tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Transito stimato senza fermata (69% tratta SESTRI LEVANTE -> CHIA
+ VARI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12407--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T155730Z
+DTEND:20261223T160200Z
+SUMMARY:[FERMATA] REG 12407 (SAVONA -> SESTRI LEVANTE) ore 17:01
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 16:57:30 - 17:02:00\nTreni coinvolti nella chiusura:\n 
+  - REG 12407 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12417--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T170030Z
+DTEND:20261223T170530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:00 - 18:05 (primo: REG 12417) (+7 
+ min)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:00:30 - 18:05:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 12417 (SAVONA -> SESTRI LEVANTE) (+7m)\n  - REG
+  12417 (SAVONA -> SESTRI LEVANTE) (+7m)\nRitardo massimo rilevato: 7 min\n
+ Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12421--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T171630Z
+DTEND:20261223T172100Z
+SUMMARY:[FERMATA] REG 12421 (SAVONA -> SESTRI LEVANTE) ore 18:20
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 18:16:30 - 18:21:00\nTreni coinvolti nella chiusura:\n 
+  - REG 12421 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3283--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T191830Z
+DTEND:20261223T192300Z
+SUMMARY:[FERMATA] REG 3283 (GENOVA BRIGNOLE -> PARMA) ore 20:22
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 20:18:30 - 20:23:00\nTreni coinvolti nella chiusura:\n 
+  - REG 3283 (GENOVA BRIGNOLE -> PARMA)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12451--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T201530Z
+DTEND:20261223T202000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:15 - 21:20 (primo: REG 12451)
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 21:15:30 - 21:20:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 12451 (SAVONA -> SESTRI LEVANTE)\n  - REG 12451
   (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffidabilit
  à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
  tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
@@ -649,9 +619,29 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-887--20261222-S04723@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-12461--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:1
+DTSTART:20261223T212130Z
+DTEND:20261223T212600Z
+SUMMARY:[FERMATA] REG 12461 (SAVONA -> SESTRI LEVANTE) ore 22:25
+DESCRIPTION:Stazione/PL: LAVAGNA (S04723)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 22:21:30 - 22:26:00\nTreni coinvolti nella chiusura:\n 
+  - REG 12461 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
+LOCATION:Passaggio a Livello / Stazione LAVAGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-887--20261222-S04723@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T223115Z
 DTEND:20261223T223600Z
 SUMMARY:[FERMATA] IC 887 (MILANO CENTRALE -> LA SPEZIA CENTRALE) ore 23:35

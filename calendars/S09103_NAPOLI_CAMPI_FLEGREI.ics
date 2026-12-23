@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:e4d9095804b7cc4063328ca2d62db661194ba4d1457cbab77f5bd9282bcd
- 077d
+X-CONTENT-HASH:e387ade44d3562efca1587039e0a93db1fb02a3804fe67955eb0f24987a2
+ 41eb
 BEGIN:VEVENT
 UID:train-21300--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T055430Z
 DTEND:20261223T055900Z
 SUMMARY:[FERMATA] MET 21300 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 06:58
@@ -33,28 +33,53 @@ X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5964--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T073930Z
-DTEND:20261223T074400Z
-SUMMARY:[FERMATA] REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 08:43
-DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: FE
- RMATA\nChiusura sbarre stimata: 08:39:30 - 08:44:00\nTreni coinvolti nella
-  chiusura:\n  - REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
- visione da traccia oraria regolare
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T073830Z
+DTEND:20261223T074300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:38 - 08:43 (primo: REG 5964)
+DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:38:30 - 08:43:00\nT
+ reni coinvolti nella chiusura:\n  - REG 5964 (SALERNO -> NAPOLI CAMPI FLEG
+ REI)\n  - REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo rile
+ vato: -1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NAPOLI CAMPI FLEGREI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-21308--20261222-S09103@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T080930Z
+DTEND:20261223T081400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:09 - 09:14 (primo: MET 21308) (+12
+  min)
+DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: CH
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:09:30 - 09:14:00\nT
+ reni coinvolti nella chiusura:\n  - MET 21308 (SALERNO -> NAPOLI CAMPI FLE
+ GREI) (+12m)\n  - MET 21308 (SALERNO -> NAPOLI CAMPI FLEGREI) (+12m)\nRita
+ rdo massimo rilevato: 12 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NAPOLI CAMPI FLEGREI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:MET
+END:VEVENT
+BEGIN:VEVENT
 UID:train-21310--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T084130Z
 DTEND:20261223T084600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:41 - 09:46 (primo: MET 21310) (+14
@@ -76,8 +101,8 @@ X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21320--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T112730Z
 DTEND:20261223T113200Z
 SUMMARY:[FERMATA] MET 21320 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 12:31
@@ -96,53 +121,51 @@ X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21322--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T115830Z
 DTEND:20261223T120300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:58 - 13:03 (primo: MET 21322) (+1 
- min)
-DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:58:30 - 13:03:00\nT
- reni coinvolti nella chiusura:\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLE
- GREI) (+1m)\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI) (+1m)\nRitard
- o massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 13:02 (+1
+  min)
+DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 12:58:30 - 13:03:00\nTreni coinvolti nella
+  chiusura:\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI) (+1m)\nRitardo
+  massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristi
+ ca: Previsione con ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione NAPOLI CAMPI FLEGREI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21324--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T122730Z
-DTEND:20261223T123200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:27 - 13:32 (primo: MET 21324)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T122430Z
+DTEND:20261223T122900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:24 - 13:29 (primo: MET 21324)
 DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:27:30 - 13:32:00\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:24:30 - 13:29:00\nT
  reni coinvolti nella chiusura:\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLE
  GREI)\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ levato: -3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NAPOLI CAMPI FLEGREI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21326--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T125830Z
 DTEND:20261223T130300Z
 SUMMARY:[FERMATA] MET 21326 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 14:02
@@ -161,88 +184,83 @@ X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21328--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T132730Z
 DTEND:20261223T133200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:27 - 14:32 (primo: MET 21328)
-DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:27:30 - 14:32:00\nT
- reni coinvolti nella chiusura:\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLE
- GREI)\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 14:31
+DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 14:27:30 - 14:32:00\nTreni coinvolti nella
+  chiusura:\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NAPOLI CAMPI FLEGREI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21340--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T172730Z
-DTEND:20261223T173200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:27 - 18:32 (primo: MET 21340)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T173430Z
+DTEND:20261223T173900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:34 - 18:39 (primo: MET 21340) (+7 
+ min)
 DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:27:30 - 18:32:00\nT
+ IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:34:30 - 18:39:00\nT
  reni coinvolti nella chiusura:\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLE
- GREI)\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ GREI) (+7m)\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLEGREI) (+7m)\nRitard
+ o massimo rilevato: 7 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NAPOLI CAMPI FLEGREI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21342--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T175730Z
 DTEND:20261223T180200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:57 - 19:02 (primo: MET 21342)
-DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:57:30 - 19:02:00\nT
- reni coinvolti nella chiusura:\n  - MET 21342 (SALERNO -> NAPOLI CAMPI FLE
- GREI)\n  - MET 21342 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] MET 21342 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 19:01
+DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 18:57:30 - 19:02:00\nTreni coinvolti nella
+  chiusura:\n  - MET 21342 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NAPOLI CAMPI FLEGREI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21354--20261222-S09103@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T215730Z
 DTEND:20261223T220200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:57 - 23:02 (primo: MET 21354)
-DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: CH
- IUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:57:30 - 23:02:00\nT
- reni coinvolti nella chiusura:\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLE
- GREI)\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 23:01
+DESCRIPTION:Stazione/PL: NAPOLI CAMPI FLEGREI (S09103)\nRegime chiusura: FE
+ RMATA\nChiusura sbarre stimata: 22:57:30 - 23:02:00\nTreni coinvolti nella
+  chiusura:\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NAPOLI CAMPI FLEGREI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:MET

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:0e60277f543050543b57bde25800f04ca21360226f79e7f69324dfb382e4
- 6c03
+X-CONTENT-HASH:ecdf7b3fa4a1331ff300864be649a050e362ae4a7cbd8867fc4fd5c9ccde
+ 6c0f
 BEGIN:VEVENT
 UID:train-5550--20261222-S11771@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T040915Z
 DTEND:20261223T041445Z
 SUMMARY:[TRANSITO VELOCE] REG 5550 (REGGIO DI CALABRIA CENTRALE -> PAOLA) o
@@ -35,30 +35,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5474--20261222-S11771@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T071845Z
-DTEND:20261223T072415Z
-SUMMARY:[TRANSITO VELOCE] REG 5474 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA 
- TERME CENTRALE) ore 08:23
-DESCRIPTION:Stazione/PL: FAVAZZINA (S11771)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 08:18:45 - 08:24:15\nTreni coinvolti nella ch
- iusura:\n  - REG 5474 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME CENTRA
- LE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Transito stimato senza fermata (50% tratta SCIL
- LA -> BAGNARA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T071545Z
+DTEND:20261223T072115Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:15 - 08:21 (primo: REG 5474)
+DESCRIPTION:Stazione/PL: FAVAZZINA (S11771)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 08:15:45 - 08:21:15\nTreni coinvo
+ lti nella chiusura:\n  - REG 5474 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA 
+ TERME CENTRALE) [Transito]\n  - REG 5474 (REGGIO DI CALABRIA CENTRALE -> L
+ AMEZIA TERME CENTRALE) [Transito]\nRitardo massimo rilevato: -2 min\nAffid
+ abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FAVAZZINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5598--20261222-S11771@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T100645Z
 DTEND:20261223T101215Z
 SUMMARY:[TRANSITO VELOCE] REG 5598 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA 
@@ -79,40 +80,85 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5478--20261222-S11771@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T120630Z
 DTEND:20261223T121100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:06 - 13:11 (primo: REG 5478)
-DESCRIPTION:Stazione/PL: FAVAZZINA (S11771)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 13:06:30 - 13:11:00\nTreni coinvo
- lti nella chiusura:\n  - REG 5478 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA 
- TERME CENTRALE)\n  - REG 5478 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERM
- E CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 5478 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME CE
+ NTRALE) ore 13:10
+DESCRIPTION:Stazione/PL: FAVAZZINA (S11771)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 13:06:30 - 13:11:00\nTreni coinvolti nella chiusura:\
+ n  - REG 5478 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME CENTRALE)\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
+ istica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione FAVAZZINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5582--20261222-S11771@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-5570--20261222-S11771@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
+DTSTART:20261223T152300Z
+DTEND:20261223T152830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:23 - 16:28 (primo: REG 5570)
+DESCRIPTION:Stazione/PL: FAVAZZINA (S11771)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 16:23:00 - 16:28:30\nTreni coinvo
+ lti nella chiusura:\n  - REG 5570 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA 
+ TERME CENTRALE) [Transito]\n  - REG 5570 (REGGIO DI CALABRIA CENTRALE -> L
+ AMEZIA TERME CENTRALE) [Transito]\nRitardo massimo rilevato: -1 min\nAffid
+ abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FAVAZZINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5582--20261222-S11771@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T162045Z
 DTEND:20261223T162615Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:20 - 17:26 (primo: REG 5582)
+SUMMARY:[TRANSITO VELOCE] REG 5582 (REGGIO DI CALABRIA CENTRALE -> PAOLA) o
+ re 17:25
+DESCRIPTION:Stazione/PL: FAVAZZINA (S11771)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 17:20:45 - 17:26:15\nTreni coinvolti nella ch
+ iusura:\n  - REG 5582 (REGGIO DI CALABRIA CENTRALE -> PAOLA) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (50% tratta SCILLA -> BAGNARA\; p
+ edale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione FAVAZZINA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5658--20261222-S11771@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T182545Z
+DTEND:20261223T183115Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:25 - 19:31 (primo: REG 5658)
 DESCRIPTION:Stazione/PL: FAVAZZINA (S11771)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 17:20:45 - 17:26:15\nTreni coinvo
- lti nella chiusura:\n  - REG 5582 (REGGIO DI CALABRIA CENTRALE -> PAOLA) [
- Transito]\n  - REG 5582 (REGGIO DI CALABRIA CENTRALE -> PAOLA) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ INUA - 2 TRENI\nChiusura sbarre stimata: 19:25:45 - 19:31:15\nTreni coinvo
+ lti nella chiusura:\n  - REG 5658 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA 
+ TERME CENTRALE) [Transito]\n  - REG 5658 (REGGIO DI CALABRIA CENTRALE -> L
+ AMEZIA TERME CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FAVAZZINA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -123,8 +169,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-794--20261222-S11771@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T211200Z
 DTEND:20261223T211630Z
 SUMMARY:[TRANSITO VELOCE] IC 794 (REGGIO DI CALABRIA CENTRALE -> TORINO POR

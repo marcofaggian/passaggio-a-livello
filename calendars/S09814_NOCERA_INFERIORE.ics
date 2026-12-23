@@ -9,34 +9,54 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:3aa3472da2d468ba4f307095c2731b6b5c80f9b672f26aecf2b13a52bbae
- 5954
+X-CONTENT-HASH:35651b9401386471362858a52cba3d8a2af40130ac260cf119c47036bb1a
+ 00be
 BEGIN:VEVENT
-UID:train-5968--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T041530Z
-DTEND:20261223T042316Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:15 - 05:23 (primo: REG 5968)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:15:30 - 05:23:16\nTreni
-  coinvolti nella chiusura:\n  - REG 5968 (SALERNO -> NAPOLI CENTRALE)\n  -
-  MET 21300 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+UID:train-21300--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T040053Z
+DTEND:20261223T040623Z
+SUMMARY:[TRANSITO VELOCE] MET 21300 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 0
+ 5:05
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 05:00:53 - 05:06:23\nTreni coinvolti n
+ ella chiusura:\n  - MET 21300 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (38% tratta SALERNO -> DUOMO V
+ IA VERNIERI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:MET
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5968--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T041530Z
+DTEND:20261223T042000Z
+SUMMARY:[FERMATA] REG 5968 (SALERNO -> NAPOLI CENTRALE) ore 05:19
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: FERMAT
+ A\nChiusura sbarre stimata: 05:15:30 - 05:20:00\nTreni coinvolti nella chi
+ usura:\n  - REG 5968 (SALERNO -> NAPOLI CENTRALE)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21300--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T042530Z
 DTEND:20261223T043000Z
 SUMMARY:[FERMATA] MET 21300 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 05:29
@@ -55,258 +75,183 @@ X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5969--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T045122Z
-DTEND:20261223T045652Z
-SUMMARY:[TRANSITO VELOCE] REG 5969 (NAPOLI CENTRALE -> SAPRI) ore 05:55
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 05:51:22 - 05:56:52\nTreni coinvolti n
- ella chiusura:\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (72% tratta PORTICI-ERCOLANO -> TORRE 
- DEL GRECO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T045412Z
+DTEND:20261223T045942Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:54 - 05:59 (primo: REG 5969) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:54:12 - 05:59:42\nTreni
+  coinvolti nella chiusura:\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) (+2m) 
+ [Transito]\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) (+2m) [Transito]\nRita
+ rdo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5969--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T051930Z
-DTEND:20261223T052400Z
-SUMMARY:[FERMATA] REG 5969 (NAPOLI CENTRALE -> SAPRI) ore 06:23
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 06:19:30 - 06:24:00\nTreni coinvolti nella chi
- usura:\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
- traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-5964--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T060046Z
-DTEND:20261223T060616Z
-SUMMARY:[TRANSITO VELOCE] REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 07
- :05
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 07:00:46 - 07:06:16\nTreni coinvolti n
- ella chiusura:\n  - REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (84% tratta CAVA DEI TIRRENI ->
-  NOCERA SUPERIORE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-5964--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T060830Z
-DTEND:20261223T061300Z
-SUMMARY:[FERMATA] REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 07:12
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 07:08:30 - 07:13:00\nTreni coinvolti nella chi
- usura:\n  - REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21310--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T065251Z
-DTEND:20261223T070530Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:52 - 08:05 (primo: MET 21310) (+14
-  min)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T053000Z
+DTEND:20261223T053630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:30 - 06:36 (primo: REG 5969) (+12 
+ min)
 DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:52:51 - 08:05:30\nTreni
-  coinvolti nella chiusura:\n  - MET 21310 (SALERNO -> NAPOLI CAMPI FLEGREI
- ) (+14m) [Transito]\n  - MET 21310 (SALERNO -> NAPOLI CAMPI FLEGREI) (+14m
- ) [Transito]\n  - MET 21310 (SALERNO -> NAPOLI CAMPI FLEGREI) (+2m)\n  - M
- ET 21310 (SALERNO -> NAPOLI CAMPI FLEGREI) (+2m)\nRitardo massimo rilevato
- : 14 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:30:00 - 06:36:30\nTreni
+  coinvolti nella chiusura:\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) (+12m)
+ \n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) (+12m)\nRitardo massimo rilevato
+ : 12 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
  lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5964--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T054407Z
+DTEND:20261223T054937Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:44 - 06:49 (primo: REG 5964)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:44:07 - 06:49:37\nTreni
+  coinvolti nella chiusura:\n  - REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI)
+  [Transito]\n  - REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\nRi
+ tardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21308--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T060906Z
+DTEND:20261223T061700Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:09 - 07:17 (primo: MET 21308) (+12
+  min)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:09:06 - 07:17:00\nTreni
+  coinvolti nella chiusura:\n  - MET 21308 (SALERNO -> NAPOLI CAMPI FLEGREI
+ ) (+12m) [Transito]\n  - MET 21308 (SALERNO -> NAPOLI CAMPI FLEGREI) (+12m
+ ) [Transito]\n  - REG 5964 (SALERNO -> NAPOLI CAMPI FLEGREI) (+3m)\n  - RE
+ G 5964 (SALERNO -> NAPOLI CAMPI FLEGREI) (+3m)\nRitardo massimo rilevato: 
+ 12 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:MET
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21308--20261222-S09814@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T062630Z
+DTEND:20261223T063600Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:26 - 07:36 (primo: MET 21308) (+2 
+ min)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:26:30 - 07:36:00\nTreni
+  coinvolti nella chiusura:\n  - MET 21308 (SALERNO -> NAPOLI CAMPI FLEGREI
+ ) (+2m) [Arrivo]\n  - MET 21308 (SALERNO -> NAPOLI CAMPI FLEGREI) (+2m) [A
+ rrivo]\n  - MET 21308 (SALERNO -> NAPOLI CAMPI FLEGREI) (+2m) [Partenza]\n
+   - MET 21308 (SALERNO -> NAPOLI CAMPI FLEGREI) (+2m) [Partenza]\nRitardo 
+ massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristic
+ a: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:MET
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21310--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T063952Z
+DTEND:20261223T064522Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:39 - 07:45 (primo: MET 21310) (+14
+  min)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:39:52 - 07:45:22\nTreni
+  coinvolti nella chiusura:\n  - MET 21310 (SALERNO -> NAPOLI CAMPI FLEGREI
+ ) (+14m) [Transito]\n  - MET 21310 (SALERNO -> NAPOLI CAMPI FLEGREI) (+14m
+ ) [Transito]\nRitardo massimo rilevato: 14 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:14
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21320--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T095046Z
-DTEND:20261223T095616Z
-SUMMARY:[TRANSITO VELOCE] MET 21320 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 1
- 0:55
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 10:50:46 - 10:56:16\nTreni coinvolti n
- ella chiusura:\n  - MET 21320 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (84% tratta CAVA DEI TIRRENI -
- > NOCERA SUPERIORE\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:MET
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21320--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T095830Z
-DTEND:20261223T100300Z
-SUMMARY:[FERMATA] MET 21320 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 11:02
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 10:58:30 - 11:03:00\nTreni coinvolti nella chi
- usura:\n  - MET 21320 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
- ione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:MET
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21322--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T102146Z
-DTEND:20261223T102716Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:21 - 11:27 (primo: MET 21322) (+1 
+UID:train-21310--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T065900Z
+DTEND:20261223T070530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:59 - 08:05 (primo: MET 21310) (+2 
  min)
 DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:21:46 - 11:27:16\nTreni
-  coinvolti nella chiusura:\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI
- ) (+1m) [Transito]\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI) (+1m) 
- [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:MET
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21322--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T102930Z
-DTEND:20261223T103400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:29 - 11:34 (primo: MET 21322) (+1 
- min)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:29:30 - 11:34:00\nTreni
-  coinvolti nella chiusura:\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI
- ) (+1m)\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI) (+1m)\nRitardo ma
- ssimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:59:00 - 08:05:30\nTreni
+  coinvolti nella chiusura:\n  - MET 21310 (SALERNO -> NAPOLI CAMPI FLEGREI
+ ) (+2m)\n  - MET 21310 (SALERNO -> NAPOLI CAMPI FLEGREI) (+2m)\nRitardo ma
+ ssimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica:
   Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
  iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21324--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T105046Z
-DTEND:20261223T105616Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:50 - 11:56 (primo: MET 21324)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:50:46 - 11:56:16\nTreni
-  coinvolti nella chiusura:\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI
- ) [Transito]\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:MET
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21324--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T105830Z
-DTEND:20261223T110300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:58 - 12:03 (primo: MET 21324)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:58:30 - 12:03:00\nTreni
-  coinvolti nella chiusura:\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI
- )\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:MET
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21326--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T112046Z
-DTEND:20261223T112616Z
-SUMMARY:[TRANSITO VELOCE] MET 21326 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 1
- 2:25
+UID:train-21320--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T093353Z
+DTEND:20261223T093923Z
+SUMMARY:[TRANSITO VELOCE] MET 21320 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 1
+ 0:38
 DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 12:20:46 - 12:26:16\nTreni coinvolti n
- ella chiusura:\n  - MET 21326 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]
+ TO VELOCE\nChiusura sbarre stimata: 10:33:53 - 10:39:23\nTreni coinvolti n
+ ella chiusura:\n  - MET 21320 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (84% tratta CAVA DEI TIRRENI -
- > NOCERA SUPERIORE\; pedale annuncio fisso Vmax)
+ a/euristica: Transito stimato senza fermata (38% tratta SALERNO -> DUOMO V
+ IA VERNIERI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -316,15 +261,108 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21326--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-21320--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T095830Z
+DTEND:20261223T101023Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:58 - 11:10 (primo: MET 21320) (+1 
+ min)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:58:30 - 11:10:23\nTreni
+  coinvolti nella chiusura:\n  - MET 21320 (SALERNO -> NAPOLI CAMPI FLEGREI
+ )\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI) (+1m) [Transito]\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (113s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:MET
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21322--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:1
+DTSTART:20261223T102930Z
+DTEND:20261223T104109Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:29 - 11:41 (primo: MET 21322) (+3 
+ min)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:29:30 - 11:41:09\nTreni
+  coinvolti nella chiusura:\n  - MET 21322 (SALERNO -> NAPOLI CAMPI FLEGREI
+ ) (+1m)\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI) (+3m) [Transito]\
+ n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI) (+3m) [Transito]\nRitardo
+  massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:MET
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21324--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T105830Z
+DTEND:20261223T110923Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:58 - 12:09 (primo: MET 21324) (+2 
+ min)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:58:30 - 12:09:23\nTreni
+  coinvolti nella chiusura:\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI
+ ) (+2m)\n  - MET 21324 (SALERNO -> NAPOLI CAMPI FLEGREI) (+2m)\n  - MET 21
+ 326 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\nRitardo massimo rilevato
+ : 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
+ inua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:MET
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21326--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T112830Z
-DTEND:20261223T113300Z
-SUMMARY:[FERMATA] MET 21326 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 12:32
+DTEND:20261223T113923Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:28 - 12:39 (primo: MET 21326)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:28:30 - 12:39:23\nTreni
+  coinvolti nella chiusura:\n  - MET 21326 (SALERNO -> NAPOLI CAMPI FLEGREI
+ )\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (53s) infer
+ iore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:MET
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21328--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T115830Z
+DTEND:20261223T120300Z
+SUMMARY:[FERMATA] MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 13:02
 DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 12:28:30 - 12:33:00\nTreni coinvolti nella chi
- usura:\n  - MET 21326 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo r
+ A\nChiusura sbarre stimata: 12:58:30 - 13:03:00\nTreni coinvolti nella chi
+ usura:\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo r
  ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
  ione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
@@ -336,61 +374,17 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21328--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T115046Z
-DTEND:20261223T115616Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:50 - 12:56 (primo: MET 21328)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:50:46 - 12:56:16\nTreni
-  coinvolti nella chiusura:\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI
- ) [Transito]\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:MET
-END:VEVENT
-BEGIN:VEVENT
-UID:train-21328--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T115830Z
-DTEND:20261223T120300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:58 - 13:03 (primo: MET 21328)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:58:30 - 13:03:00\nTreni
-  coinvolti nella chiusura:\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI
- )\n  - MET 21328 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:MET
-END:VEVENT
-BEGIN:VEVENT
 UID:train-5967--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T151822Z
-DTEND:20261223T152352Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T151824Z
+DTEND:20261223T152354Z
 SUMMARY:[TRANSITO VELOCE] REG 5967 (NAPOLI CENTRALE -> EBOLI) ore 16:22
 DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 16:18:22 - 16:23:52\nTreni coinvolti n
+ TO VELOCE\nChiusura sbarre stimata: 16:18:24 - 16:23:54\nTreni coinvolti n
  ella chiusura:\n  - REG 5967 (NAPOLI CENTRALE -> EBOLI) [Transito]\nRitard
  o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (72% tratta PORTICI-ERCOLANO -> TORRE 
+ ica: Transito stimato senza fermata (73% tratta PORTICI-ERCOLANO -> TORRE 
  DEL GRECO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
@@ -401,88 +395,157 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21184--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-21340--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T154830Z
-DTEND:20261223T160300Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 16:48 - 17:03 (primo: REG 21184)
+DTSTART:20261223T153711Z
+DTEND:20261223T154241Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:37 - 16:42 (primo: MET 21340) (+7 
+ min)
 DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 16:48:30 - 17:03:00\nTreni
-  coinvolti nella chiusura:\n  - REG 21184 (SALERNO -> NOCERA INFERIORE)\n 
-  - REG 21184 (SALERNO -> NOCERA INFERIORE)\n  - MET 21340 (SALERNO -> NAPO
- LI CAMPI FLEGREI) [Transito]\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLEGR
- EI) [Transito]\n  - REG 5967 (NAPOLI CENTRALE -> EBOLI)\n  - MET 21340 (SA
- LERNO -> NAPOLI CAMPI FLEGREI)\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLE
- GREI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
- mativa/euristica: Chiusura continua per 7 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:37:11 - 16:42:41\nTreni
+  coinvolti nella chiusura:\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLEGREI
+ ) (+7m) [Transito]\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLEGREI) (+7m) 
+ [Transito]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5092--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-21184--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:1
-DTSTART:20261223T161236Z
-DTEND:20261223T161806Z
-SUMMARY:[TRANSITO VELOCE] REG 5092 (SALERNO -> NOCERA INFERIORE) ore 17:16
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 17:12:36 - 17:18:06\nTreni coinvolti n
- ella chiusura:\n  - REG 5092 (SALERNO -> NOCERA INFERIORE) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (84% tratta CAVA DEI TIRRENI -> NOC
- ERA SUPERIORE\; pedale annuncio fisso Vmax)
+DTSTART:20261223T154830Z
+DTEND:20261223T155923Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:48 - 16:59 (primo: REG 21184)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:48:30 - 16:59:23\nTreni
+  coinvolti nella chiusura:\n  - REG 21184 (SALERNO -> NOCERA INFERIORE)\n 
+  - REG 5967 (NAPOLI CENTRALE -> EBOLI)\n  - REG 5092 (SALERNO -> NOCERA IN
+ FERIORE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21342--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T162046Z
-DTEND:20261223T163300Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:20 - 17:33 (primo: MET 21342)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T160353Z
+DTEND:20261223T161430Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:03 - 17:14 (primo: MET 21342) (+11
+  min)
 DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 17:20:46 - 17:33:00\nTreni
+ RA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 17:03:53 - 17:14:30\nTreni
   coinvolti nella chiusura:\n  - MET 21342 (SALERNO -> NAPOLI CAMPI FLEGREI
- ) [Transito]\n  - MET 21342 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\n
-   - REG 5092 (SALERNO -> NOCERA INFERIORE)\n  - MET 21342 (SALERNO -> NAPO
- LI CAMPI FLEGREI)\n  - MET 21342 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 5 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ ) [Transito]\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLEGREI) (+11m) [Arri
+ vo]\n  - MET 21340 (SALERNO -> NAPOLI CAMPI FLEGREI) (+11m) [Arrivo]\n  - 
+ MET 21340 (SALERNO -> NAPOLI CAMPI FLEGREI) (+11m) [Partenza]\n  - MET 213
+ 40 (SALERNO -> NAPOLI CAMPI FLEGREI) (+11m) [Partenza]\nRitardo massimo ri
+ levato: 11 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 5 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:11
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
+UID:train-5092--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T162330Z
+DTEND:20261223T163300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:23 - 17:33 (primo: REG 5092)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:23:30 - 17:33:00\nTreni
+  coinvolti nella chiusura:\n  - REG 5092 (SALERNO -> NOCERA INFERIORE)\n  
+ - MET 21342 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (30s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5091--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T163630Z
+DTEND:20261223T164100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:41 (primo: REG 5091) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:36:30 - 17:41:00\nTreni
+  coinvolti nella chiusura:\n  - REG 5091 (NOCERA INFERIORE -> SALERNO) (+6
+ m)\n  - REG 5091 (NOCERA INFERIORE -> SALERNO) (+6m)\nRitardo massimo rile
+ vato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5093--20261222-S09814@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T173030Z
+DTEND:20261223T173500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:30 - 18:35 (primo: REG 5093)
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:30:30 - 18:35:00\nTreni
+  coinvolti nella chiusura:\n  - REG 5093 (NOCERA INFERIORE -> SALERNO)\n  
+ - REG 5093 (NOCERA INFERIORE -> SALERNO)\nRitardo massimo rilevato: 0 min\
+ nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
+  2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-5098--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T194236Z
-DTEND:20261223T194806Z
-SUMMARY:[TRANSITO VELOCE] REG 5098 (SALERNO -> NOCERA INFERIORE) ore 20:46
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T192353Z
+DTEND:20261223T192923Z
+SUMMARY:[TRANSITO VELOCE] REG 5098 (SALERNO -> NOCERA INFERIORE) ore 20:28
 DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 20:42:36 - 20:48:06\nTreni coinvolti n
+ TO VELOCE\nChiusura sbarre stimata: 20:23:53 - 20:29:23\nTreni coinvolti n
  ella chiusura:\n  - REG 5098 (SALERNO -> NOCERA INFERIORE) [Transito]\nRit
  ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (84% tratta CAVA DEI TIRRENI -> NOC
- ERA SUPERIORE\; pedale annuncio fisso Vmax)
+ istica: Transito stimato senza fermata (38% tratta SALERNO -> DUOMO VIA VE
+ RNIERI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -493,8 +556,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5098--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T195330Z
 DTEND:20261223T195800Z
 SUMMARY:[FERMATA] REG 5098 (SALERNO -> NOCERA INFERIORE) ore 20:57
@@ -513,88 +576,83 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21354--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T202046Z
-DTEND:20261223T202616Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:20 - 21:26 (primo: MET 21354)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:20:46 - 21:26:16\nTreni
-  coinvolti nella chiusura:\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI
- ) [Transito]\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T200353Z
+DTEND:20261223T200923Z
+SUMMARY:[TRANSITO VELOCE] MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 2
+ 1:08
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 21:03:53 - 21:09:23\nTreni coinvolti n
+ ella chiusura:\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (38% tratta SALERNO -> DUOMO V
+ IA VERNIERI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21354--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T202830Z
 DTEND:20261223T203300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:28 - 21:33 (primo: MET 21354)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:28:30 - 21:33:00\nTreni
-  coinvolti nella chiusura:\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI
- )\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI) ore 21:32
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: FERMAT
+ A\nChiusura sbarre stimata: 21:28:30 - 21:33:00\nTreni coinvolti nella chi
+ usura:\n  - MET 21354 (SALERNO -> NAPOLI CAMPI FLEGREI)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:MET
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5959--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T211538Z
-DTEND:20261223T212108Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:15 - 22:21 (primo: REG 5959)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:15:38 - 22:21:08\nTreni
-  coinvolti nella chiusura:\n  - REG 5959 (NAPOLI CENTRALE -> SALERNO) [Tra
- nsito]\n  - REG 5959 (NAPOLI CENTRALE -> SALERNO) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T211540Z
+DTEND:20261223T212110Z
+SUMMARY:[TRANSITO VELOCE] REG 5959 (NAPOLI CENTRALE -> SALERNO) ore 22:19
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 22:15:40 - 22:21:10\nTreni coinvolti n
+ ella chiusura:\n  - REG 5959 (NAPOLI CENTRALE -> SALERNO) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (73% tratta PORTICI-ERCOLANO -> TORR
+ E DEL GRECO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5959--20261222-S09814@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T214430Z
 DTEND:20261223T214900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:44 - 22:49 (primo: REG 5959)
-DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:44:30 - 22:49:00\nTreni
-  coinvolti nella chiusura:\n  - REG 5959 (NAPOLI CENTRALE -> SALERNO)\n  -
-  REG 5959 (NAPOLI CENTRALE -> SALERNO)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 5959 (NAPOLI CENTRALE -> SALERNO) ore 22:48
+DESCRIPTION:Stazione/PL: NOCERA INFERIORE (S09814)\nRegime chiusura: FERMAT
+ A\nChiusura sbarre stimata: 22:44:30 - 22:49:00\nTreni coinvolti nella chi
+ usura:\n  - REG 5959 (NAPOLI CENTRALE -> SALERNO)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione d
+ a traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione NOCERA INFERIORE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

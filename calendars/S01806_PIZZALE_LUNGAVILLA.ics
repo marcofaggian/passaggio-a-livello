@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a7e5be819f99a8424893f37cfa5bbf72c7cb0809e94467175b38573ab8a6
- dad3
+X-CONTENT-HASH:1348dd8b2897f7e6b10785b2f63d0d8caa5c6944db34283b27883ee84876
+ ac4d
 BEGIN:VEVENT
 UID:train-3013--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T060639Z
 DTEND:20261223T061209Z
 SUMMARY:[TRANSITO VELOCE] REG 3013 (MILANO CENTRALE -> GENOVA BRIGNOLE) ore
@@ -35,8 +35,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2312--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T062300Z
 DTEND:20261223T062930Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:23 - 07:29 (primo: REG 2312) (+9 m
@@ -58,40 +58,86 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-653--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T070902Z
-DTEND:20261223T071332Z
-SUMMARY:[TRANSITO VELOCE] IC 653 (VENTIMIGLIA -> MILANO CENTRALE) ore 08:12
+DTEND:20261223T071439Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:09 - 08:14 (primo: IC 653)
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
+ SURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:09:02 - 08:14:39\nTre
+ ni coinvolti nella chiusura:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) 
+ [Transito]\n  - REG 2355 (MILANO CENTRALE -> ASTI) [Transito]\n  - REG 235
+ 5 (MILANO CENTRALE -> ASTI) [Transito]\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3018--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T071758Z
+DTEND:20261223T072328Z
+SUMMARY:[TRANSITO VELOCE] REG 3018 (GENOVA BRIGNOLE -> MILANO GRECO PIRELLI
+ ) ore 08:22
 DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 08:09:02 - 08:13:32\nTreni coinvolti
-  nella chiusura:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (33% tratta VOGHERA -> PAVIA\; p
- edale annuncio fisso Vmax)
+ SITO VELOCE\nChiusura sbarre stimata: 08:17:58 - 08:23:28\nTreni coinvolti
+  nella chiusura:\n  - REG 3018 (GENOVA BRIGNOLE -> MILANO GRECO PIRELLI) [
+ Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (33% tratta VOGHERA -
+ > PAVIA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3015--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T073021Z
+DTEND:20261223T073551Z
+SUMMARY:[TRANSITO VELOCE] REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE)
+  ore 08:34
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
+ SITO VELOCE\nChiusura sbarre stimata: 08:30:21 - 08:35:51\nTreni coinvolti
+  nella chiusura:\n  - REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (60% tratta PAVIA -> V
+ OGHERA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3019--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T075848Z
-DTEND:20261223T081027Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:58 - 09:10 (primo: REG 3019) (+9 m
+DTEND:20261223T080418Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:58 - 09:04 (primo: REG 3019) (+9 m
  in)
 DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:58:48 - 09:10:27\nTre
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:58:48 - 09:04:18\nTre
  ni coinvolti nella chiusura:\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE
- ) (+9m) [Transito]\n  - REG 3017 (MILANO CENTRALE -> SAVONA) [Transito]\nR
- itardo massimo rilevato: 9 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 38s) inferiore alla soglia minima di sgombero stradale (120s)
+ ) (+9m) [Transito]\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+9m) [T
+ ransito]\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -101,30 +147,52 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-637--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-2361--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T104006Z
-DTEND:20261223T104436Z
-SUMMARY:[TRANSITO VELOCE] IC 637 (MILANO CENTRALE -> VENTIMIGLIA) ore 11:43
+DTSTART:20261223T084317Z
+DTEND:20261223T084847Z
+SUMMARY:[TRANSITO VELOCE] REG 2361 (ASTI -> MILANO CENTRALE) ore 09:47
 DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 11:40:06 - 11:44:36\nTreni coinvolti
-  nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (60% tratta PAVIA -> VOGHERA\; p
- edale annuncio fisso Vmax)
+ SITO VELOCE\nChiusura sbarre stimata: 09:43:17 - 09:48:47\nTreni coinvolti
+  nella chiusura:\n  - REG 2361 (ASTI -> MILANO CENTRALE) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (33% tratta VOGHERA -> PAVIA\; pedale
+  annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-637--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T104630Z
+DTEND:20261223T105100Z
+SUMMARY:[TRANSITO VELOCE] IC 637 (MILANO CENTRALE -> VENTIMIGLIA) ore 11:50
+  (+7 min)
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
+ SITO VELOCE\nChiusura sbarre stimata: 11:46:30 - 11:51:00\nTreni coinvolti
+  nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) (+7m) [Trans
+ ito]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (60% tratta PAVIA -> VOGHE
+ RA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3026--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T111758Z
 DTEND:20261223T112328Z
 SUMMARY:[TRANSITO VELOCE] REG 3026 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO 
@@ -144,31 +212,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3025--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T120457Z
-DTEND:20261223T121027Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:04 - 13:10 (primo: REG 3025)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:04:57 - 13:10:27\nTre
- ni coinvolti nella chiusura:\n  - REG 3025 (MILANO CENTRALE -> GENOVA BRIG
- NOLE) [Transito]\n  - REG 3025 (MILANO CENTRALE -> GENOVA BRIGNOLE) [Trans
- ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-3029--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T140457Z
 DTEND:20261223T141027Z
 SUMMARY:[TRANSITO VELOCE] REG 3029 (MILANO CENTRALE -> ALBENGA) ore 15:09
@@ -188,8 +234,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2332--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T141630Z
 DTEND:20261223T142100Z
 SUMMARY:[FERMATA] REG 2332 (NOVI LIGURE -> MILANO GRECO PIRELLI) ore 15:20
@@ -207,30 +253,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-641--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-2373--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T144006Z
-DTEND:20261223T144436Z
-SUMMARY:[TRANSITO VELOCE] IC 641 (MILANO CENTRALE -> VENTIMIGLIA) ore 15:43
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 15:40:06 - 15:44:36\nTreni coinvolti
-  nella chiusura:\n  - IC 641 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (60% tratta PAVIA -> VOGHERA\; p
- edale annuncio fisso Vmax)
+DTSTART:20261223T145005Z
+DTEND:20261223T145535Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:50 - 15:55 (primo: REG 2373) (+10 
+ min)
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:50:05 - 15:55:35\nTre
+ ni coinvolti nella chiusura:\n  - REG 2373 (ASTI -> MILANO CENTRALE) (+10m
+ ) [Transito]\n  - REG 2373 (ASTI -> MILANO CENTRALE) (+10m) [Transito]\nRi
+ tardo massimo rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2371--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T150457Z
 DTEND:20261223T151027Z
 SUMMARY:[TRANSITO VELOCE] REG 2371 (MILANO CENTRALE -> ASTI) ore 16:09
@@ -250,141 +298,120 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3031--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T153021Z
 DTEND:20261223T153551Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:30 - 16:35 (primo: REG 3031)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:30:21 - 16:35:51\nTre
- ni coinvolti nella chiusura:\n  - REG 3031 (MILANO GRECO PIRELLI -> GENOVA
-  PIAZZA PRINCIPE) [Transito]\n  - REG 3031 (MILANO GRECO PIRELLI -> GENOVA
-  PIAZZA PRINCIPE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 3031 (MILANO GRECO PIRELLI -> GENOVA PIAZZA P
+ RINCIPE) ore 16:34
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
+ SITO VELOCE\nChiusura sbarre stimata: 16:30:21 - 16:35:51\nTreni coinvolti
+  nella chiusura:\n  - REG 3031 (MILANO GRECO PIRELLI -> GENOVA PIAZZA PRIN
+ CIPE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
+ %\nNota normativa/euristica: Transito stimato senza fermata (60% tratta PA
+ VIA -> VOGHERA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-673--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T154006Z
-DTEND:20261223T154436Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:40 - 16:44 (primo: IC 673)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:40:06 - 16:44:36\nTre
- ni coinvolti nella chiusura:\n  - IC 673 (MILANO CENTRALE -> LIVORNO CENTR
- ALE) [Transito]\n  - IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3033--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T160457Z
-DTEND:20261223T161027Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:04 - 17:10 (primo: REG 3033)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:04:57 - 17:10:27\nTre
- ni coinvolti nella chiusura:\n  - REG 3033 (MILANO CENTRALE -> GENOVA BRIG
- NOLE) [Transito]\n  - REG 3033 (MILANO CENTRALE -> GENOVA BRIGNOLE) [Trans
- ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2333--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T163330Z
 DTEND:20261223T163800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:33 - 17:38 (primo: REG 2333)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:33:30 - 17:38:00\nTre
- ni coinvolti nella chiusura:\n  - REG 2333 (MILANO GRECO PIRELLI -> NOVI L
- IGURE)\n  - REG 2333 (MILANO GRECO PIRELLI -> NOVI LIGURE)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2333 (MILANO GRECO PIRELLI -> NOVI LIGURE) ore 17:37
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: FERM
+ ATA\nChiusura sbarre stimata: 17:33:30 - 17:38:00\nTreni coinvolti nella c
+ hiusura:\n  - REG 2333 (MILANO GRECO PIRELLI -> NOVI LIGURE)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3038--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T171758Z
-DTEND:20261223T172328Z
-SUMMARY:[TRANSITO VELOCE] REG 3038 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO 
- PIRELLI) ore 18:22
+UID:train-675--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T165006Z
+DTEND:20261223T165436Z
+SUMMARY:[TRANSITO VELOCE] IC 675 (MILANO CENTRALE -> VENTIMIGLIA) ore 17:53
+  (+12 min)
 DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 18:17:58 - 18:23:28\nTreni coinvolti
-  nella chiusura:\n  - REG 3038 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO PIR
- ELLI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Transito stimato senza fermata (33% tratta VO
- GHERA -> PAVIA\; pedale annuncio fisso Vmax)
+ SITO VELOCE\nChiusura sbarre stimata: 17:50:06 - 17:54:36\nTreni coinvolti
+  nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA) (+12m) [Tran
+ sito]\nRitardo massimo rilevato: 12 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (60% tratta PAVIA -> VOG
+ HERA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:12
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3038--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T171758Z
+DTEND:20261223T172553Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:17 - 18:25 (primo: REG 3038) (+11 
+ min)
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
+ SURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 18:17:58 - 18:25:53\nTre
+ ni coinvolti nella chiusura:\n  - REG 3038 (GENOVA PIAZZA PRINCIPE -> MILA
+ NO GRECO PIRELLI) [Transito]\n  - IC 635 (VENTIMIGLIA -> MILANO CENTRALE) 
+ (+11m) [Transito]\n  - IC 635 (VENTIMIGLIA -> MILANO CENTRALE) (+11m) [Tra
+ nsito]\nRitardo massimo rilevato: 11 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-679--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T174006Z
-DTEND:20261223T174436Z
-SUMMARY:[TRANSITO VELOCE] IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 
- 18:43
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 18:40:06 - 18:44:36\nTreni coinvolti
-  nella chiusura:\n  - IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) [Transi
- to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Transito stimato senza fermata (60% tratta PAVIA -> VOGHER
- A\; pedale annuncio fisso Vmax)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T175206Z
+DTEND:20261223T175636Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:52 - 18:56 (primo: IC 679) (+12 mi
+ n)
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:52:06 - 18:56:36\nTre
+ ni coinvolti nella chiusura:\n  - IC 679 (MILANO CENTRALE -> LIVORNO CENTR
+ ALE) (+12m) [Transito]\n  - IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE) (
+ +12m) [Transito]\nRitardo massimo rilevato: 12 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:12
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2381--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T184317Z
 DTEND:20261223T184847Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:43 - 19:48 (primo: REG 2381)
@@ -405,8 +432,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3042--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T191758Z
 DTEND:20261223T192328Z
 SUMMARY:[TRANSITO VELOCE] REG 3042 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO 
@@ -426,32 +453,53 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-689--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-3039--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T194006Z
-DTEND:20261223T194847Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:40 - 20:48 (primo: IC 689)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:40:06 - 20:48:47\nTre
- ni coinvolti nella chiusura:\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA) 
- [Transito]\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRALE) [Transito]\n
-   - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRALE) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+DTSTART:20261223T193021Z
+DTEND:20261223T193551Z
+SUMMARY:[TRANSITO VELOCE] REG 3039 (MILANO GRECO PIRELLI -> GENOVA BRIGNOLE
+ ) ore 20:34
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
+ SITO VELOCE\nChiusura sbarre stimata: 20:30:21 - 20:35:51\nTreni coinvolti
+  nella chiusura:\n  - REG 3039 (MILANO GRECO PIRELLI -> GENOVA BRIGNOLE) [
+ Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (60% tratta PAVIA -> 
+ VOGHERA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-689--20261222-S01806@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T194006Z
+DTEND:20261223T194847Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:40 - 20:48 (primo: IC 689)
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:40:06 - 20:48:47\nTre
+ ni coinvolti nella chiusura:\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA) 
+ [Transito]\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRALE) [Transito]\n
+ Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3081--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T200457Z
 DTEND:20261223T201027Z
 SUMMARY:[TRANSITO VELOCE] REG 3081 (MILANO CENTRALE -> ALASSIO) ore 21:09
@@ -471,66 +519,64 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2341--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T203330Z
 DTEND:20261223T203800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:33 - 21:38 (primo: REG 2341)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:33:30 - 21:38:00\nTre
- ni coinvolti nella chiusura:\n  - REG 2341 (MILANO GRECO PIRELLI -> TORTON
- A)\n  - REG 2341 (MILANO GRECO PIRELLI -> TORTONA)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2341 (MILANO GRECO PIRELLI -> TORTONA) ore 21:37
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: FERM
+ ATA\nChiusura sbarre stimata: 21:33:30 - 21:38:00\nTreni coinvolti nella c
+ hiusura:\n  - REG 2341 (MILANO GRECO PIRELLI -> TORTONA)\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2383--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T210457Z
-DTEND:20261223T211332Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:04 - 22:13 (primo: REG 2383)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:04:57 - 22:13:32\nTre
- ni coinvolti nella chiusura:\n  - REG 2383 (MILANO CENTRALE -> ALESSANDRIA
- ) [Transito]\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+DTEND:20261223T211027Z
+SUMMARY:[TRANSITO VELOCE] REG 2383 (MILANO CENTRALE -> ALESSANDRIA) ore 22:
+ 09
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
+ SITO VELOCE\nChiusura sbarre stimata: 22:04:57 - 22:10:27\nTreni coinvolti
+  nella chiusura:\n  - REG 2383 (MILANO CENTRALE -> ALESSANDRIA) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (60% tratta PAVIA -> VOGHERA\;
+  pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3045--20261222-S01806@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T214021Z
 DTEND:20261223T214551Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:40 - 22:45 (primo: REG 3045)
-DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:40:21 - 22:45:51\nTre
- ni coinvolti nella chiusura:\n  - REG 3045 (MILANO CENTRALE -> GENOVA BRIG
- NOLE) [Transito]\n  - REG 3045 (MILANO CENTRALE -> GENOVA BRIGNOLE) [Trans
+SUMMARY:[TRANSITO VELOCE] REG 3045 (MILANO CENTRALE -> GENOVA BRIGNOLE) ore
+  22:44
+DESCRIPTION:Stazione/PL: PIZZALE-LUNGAVILLA (S01806)\nRegime chiusura: TRAN
+ SITO VELOCE\nChiusura sbarre stimata: 22:40:21 - 22:45:51\nTreni coinvolti
+  nella chiusura:\n  - REG 3045 (MILANO CENTRALE -> GENOVA BRIGNOLE) [Trans
  ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ativa/euristica: Transito stimato senza fermata (60% tratta PAVIA -> VOGHE
+ RA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PIZZALE-LUNGAVILLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG

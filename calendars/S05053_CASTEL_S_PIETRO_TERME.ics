@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:832a35ab568f6d41ad750535e57bcfb5a0366ff5281eeaaca20d3e3cdd46
- fb68
+X-CONTENT-HASH:5e76de8151e845f7716b759528e0ec34b4505dbb0f2121825d7668b1c032
+ 4d6d
 BEGIN:VEVENT
 UID:train-17432--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T040030Z
 DTEND:20261223T040500Z
 SUMMARY:[FERMATA] REG 17432 (FAENZA -> BOLOGNA CENTRALE) ore 05:04
@@ -32,9 +32,34 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-2070--20261222-S05053@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T045730Z
+DTEND:20261223T050530Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 05:57 - 06:05 (primo: REG 2070) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 05:57:30 - 06:05:30\n
+ Treni coinvolti nella chiusura:\n  - REG 2070 (RAVENNA -> GENOVA BRIGNOLE)
+  (+1m) [Arrivo]\n  - REG 2070 (RAVENNA -> GENOVA BRIGNOLE) (+1m) [Arrivo]\
+ n  - REG 2070 (RAVENNA -> GENOVA BRIGNOLE) (+1m) [Partenza]\n  - REG 2070 
+ (RAVENNA -> GENOVA BRIGNOLE) (+1m) [Partenza]\nRitardo massimo rilevato: 1
+  min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continu
+ a per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-17480--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T053930Z
 DTEND:20261223T055000Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:39 - 06:50 (primo: REG 17480) (+3 
@@ -56,90 +81,47 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17437--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-3902--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T061031Z
-DTEND:20261223T063400Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 07:10 - 07:34 (primo: REG 17437) (+5 
- min)
+DTSTART:20261223T060630Z
+DTEND:20261223T062804Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 07:06 - 07:28 (primo: REG 3902) (+5 m
+ in)
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 07:10:31 - 07:34:00\n
- Treni coinvolti nella chiusura:\n  - REG 17437 (BOLOGNA CENTRALE -> RIMINI
- ) [Transito]\n  - REG 17437 (BOLOGNA CENTRALE -> RIMINI) [Transito]\n  - R
- EG 17437 (BOLOGNA CENTRALE -> RIMINI) (+2m)\n  - REG 17437 (BOLOGNA CENTRA
- LE -> RIMINI) (+2m)\n  - REG 2462 (RIMINI -> MILANO CENTRALE) (+5m) [Trans
- ito]\n  - REG 2462 (RIMINI -> MILANO CENTRALE) (+5m) [Transito]\n  - REG 1
- 7442 (RIMINI -> S.PIETRO IN CASALE)\nRitardo massimo rilevato: 5 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 7 tr
- eni: intervallo utile tra i passaggi (5s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ HIUSURA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 07:06:30 - 07:28:04\n
+ Treni coinvolti nella chiusura:\n  - REG 3902 (ANCONA -> PIACENZA) (+3m)\n
+   - REG 3902 (ANCONA -> PIACENZA) (+3m)\n  - REG 17437 (BOLOGNA CENTRALE -
+ > RIMINI) [Transito]\n  - REG 17437 (BOLOGNA CENTRALE -> RIMINI) [Transito
+ ]\n  - REG 17437 (BOLOGNA CENTRALE -> RIMINI) (+2m)\n  - REG 17437 (BOLOGN
+ A CENTRALE -> RIMINI) (+2m)\n  - REG 2462 (RIMINI -> MILANO CENTRALE) (+5m
+ ) [Transito]\n  - REG 2462 (RIMINI -> MILANO CENTRALE) (+5m) [Transito]\nR
+ itardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 8 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3907--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-17442--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T074800Z
-DTEND:20261223T075430Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:48 - 08:54 (primo: REG 3907) (+8 m
- in)
+DTSTART:20261223T063200Z
+DTEND:20261223T063900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:32 - 07:39 (primo: REG 17442) (+4 
+ min)
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:48:00 - 08:54:30\n
- Treni coinvolti nella chiusura:\n  - REG 3907 (PIACENZA -> ANCONA) (+8m)\n
-   - REG 3907 (PIACENZA -> ANCONA) (+8m)\nRitardo massimo rilevato: 8 min\n
- Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:8
-X-PL-CONFIDENCE:0.99
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3906--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T080430Z
-DTEND:20261223T080900Z
-SUMMARY:[FERMATA] REG 3906 (ANCONA -> PIACENZA) ore 09:08
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
- ERMATA\nChiusura sbarre stimata: 09:04:30 - 09:09:00\nTreni coinvolti nell
- a chiusura:\n  - REG 3906 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
- raccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2067--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T084400Z
-DTEND:20261223T085100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:44 - 09:51 (primo: REG 2067) (+4 m
- in)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:44:00 - 09:51:00\n
- Treni coinvolti nella chiusura:\n  - REG 2067 (VOGHERA -> RIMINI) (+4m)\n 
-  - REG 2067 (VOGHERA -> RIMINI) (+4m)\nRitardo massimo rilevato: 4 min\nAf
- fidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:32:00 - 07:39:00\n
+ Treni coinvolti nella chiusura:\n  - REG 17442 (RIMINI -> S.PIETRO IN CASA
+ LE) (+4m)\n  - REG 17442 (RIMINI -> S.PIETRO IN CASALE) (+4m)\nRitardo mas
+ simo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -149,18 +131,63 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3908--20261222-S05053@pl-tracker.local-arr
-DTSTAMP:20261223T100632Z
+UID:train-17483--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T090230Z
-DTEND:20261223T091030Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:02 - 10:10 (primo: REG 3908) (+1 m
+DTSTART:20261223T070435Z
+DTEND:20261223T071730Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:04 - 08:17 (primo: REG 17483) (+9 
+ min)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:04:35 - 08:17:30\n
+ Treni coinvolti nella chiusura:\n  - REG 17483 (BOLOGNA CENTRALE -> IMOLA)
+  (+6m) [Transito]\n  - REG 17483 (BOLOGNA CENTRALE -> IMOLA) (+6m) [Transi
+ to]\n  - REG 17483 (BOLOGNA CENTRALE -> IMOLA) (+9m)\n  - REG 17483 (BOLOG
+ NA CENTRALE -> IMOLA) (+9m)\nRitardo massimo rilevato: 9 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3907--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T074800Z
+DTEND:20261223T075430Z
+SUMMARY:[FERMATA] REG 3907 (PIACENZA -> ANCONA) ore 08:53 (+8 min)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 08:48:00 - 08:54:30\nTreni coinvolti nell
+ a chiusura:\n  - REG 3907 (PIACENZA -> ANCONA) (+8m)\nRitardo massimo rile
+ vato: 8 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamen
+ to reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3906--20261222-S05053@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T080230Z
+DTEND:20261223T081030Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:02 - 09:10 (primo: REG 3906) (+1 m
  in)
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:02:30 - 10:10:30\n
- Treni coinvolti nella chiusura:\n  - REG 3908 (ANCONA -> PIACENZA) (+1m) [
- Arrivo]\n  - REG 3908 (ANCONA -> PIACENZA) (+1m) [Arrivo]\n  - REG 3908 (A
- NCONA -> PIACENZA) (+1m) [Partenza]\n  - REG 3908 (ANCONA -> PIACENZA) (+1
+ HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 09:02:30 - 09:10:30\n
+ Treni coinvolti nella chiusura:\n  - REG 3906 (ANCONA -> PIACENZA) (+1m) [
+ Arrivo]\n  - REG 3906 (ANCONA -> PIACENZA) (+1m) [Arrivo]\n  - REG 3906 (A
+ NCONA -> PIACENZA) (+1m) [Partenza]\n  - REG 3906 (ANCONA -> PIACENZA) (+1
  m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\n
  Nota normativa/euristica: Chiusura continua per 4 treni: intervallo utile 
  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
@@ -174,17 +201,60 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17537--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-2067--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:1
-DTSTART:20261223T092901Z
-DTEND:20261223T093431Z
+DTSTART:20261223T084400Z
+DTEND:20261223T085100Z
+SUMMARY:[FERMATA] REG 2067 (VOGHERA -> RIMINI) ore 09:50 (+4 min)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 09:44:00 - 09:51:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 2067 (VOGHERA -> RIMINI) (+4m)\nRitardo massimo rilev
+ ato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevament
+ o reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3908--20261222-S05053@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T090230Z
+DTEND:20261223T091030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:02 - 10:10 (primo: REG 3908) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:02:30 - 10:10:30\n
+ Treni coinvolti nella chiusura:\n  - REG 3908 (ANCONA -> PIACENZA) (+1m) [
+ Arrivo]\n  - REG 3908 (ANCONA -> PIACENZA) (+1m) [Partenza]\nRitardo massi
+ mo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17537--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T092905Z
+DTEND:20261223T093435Z
 SUMMARY:[TRANSITO VELOCE] REG 17537 (FERRARA -> IMOLA) ore 10:33
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 10:29:01 - 10:34:31\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 10:29:05 - 10:34:35\nTreni coinvo
  lti nella chiusura:\n  - REG 17537 (FERRARA -> IMOLA) [Transito]\nRitardo 
  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (57% tratta OZZANO DELL'EMILIA -> VARIGN
+ a: Transito stimato senza fermata (58% tratta OZZANO DELL'EMILIA -> VARIGN
  ANA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
@@ -196,8 +266,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17537--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T093730Z
 DTEND:20261223T094200Z
 SUMMARY:[FERMATA] REG 17537 (FERRARA -> IMOLA) ore 10:41
@@ -216,78 +286,73 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17544--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T104007Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T103826Z
 DTEND:20261223T104600Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:40 - 11:46 (primo: REG 17544) (+3 
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:38 - 11:46 (primo: REG 17544) (+3 
  min)
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:40:07 - 11:46:00\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:38:26 - 11:46:00\n
  Treni coinvolti nella chiusura:\n  - REG 17544 (RAVENNA -> BOLOGNA CENTRAL
- E) (+3m) [Transito]\n  - REG 17544 (RAVENNA -> BOLOGNA CENTRALE) (+3m) [Tr
- ansito]\n  - REG 3915 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 3 mi
- n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
- er 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+ E) (+3m) [Transito]\n  - REG 3915 (PIACENZA -> ANCONA)\nRitardo massimo ri
+ levato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
+ a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3912--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T111330Z
 DTEND:20261223T111800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:13 - 12:18 (primo: REG 3912) (+10 
- min)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:13:30 - 12:18:00\n
- Treni coinvolti nella chiusura:\n  - REG 3912 (RIMINI -> PIACENZA) (+10m)\
- n  - REG 3912 (RIMINI -> PIACENZA) (+10m)\nRitardo massimo rilevato: 10 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3912 (RIMINI -> PIACENZA) ore 12:17 (+10 min)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 12:13:30 - 12:18:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 3912 (RIMINI -> PIACENZA) (+10m)\nRitardo massimo ril
+ evato: 10 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
+ one con ritardo propagato (+10 min)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17497--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T120101Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T120105Z
 DTEND:20261223T121400Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 13:01 - 13:14 (primo: REG 17497)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:01 - 13:14 (primo: REG 17497)
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 13:01:01 - 13:14:00\n
+ HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:01:05 - 13:14:00\n
  Treni coinvolti nella chiusura:\n  - REG 17497 (FERRARA -> IMOLA) [Transit
- o]\n  - REG 17497 (FERRARA -> IMOLA) [Transito]\n  - REG 3914 (ANCONA -> P
- IACENZA)\n  - REG 17497 (FERRARA -> IMOLA)\n  - REG 17497 (FERRARA -> IMOL
- A)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 5 treni: intervallo utile tra i passa
- ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ o]\n  - REG 3914 (ANCONA -> PIACENZA)\n  - REG 17497 (FERRARA -> IMOLA)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (
+ 30s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3921--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T124130Z
 DTEND:20261223T124600Z
 SUMMARY:[FERMATA] REG 3921 (PIACENZA -> ANCONA) ore 13:45
@@ -306,101 +371,54 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3916--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T130330Z
 DTEND:20261223T130800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:03 - 14:08 (primo: REG 3916)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:03:30 - 14:08:00\n
- Treni coinvolti nella chiusura:\n  - REG 3916 (ANCONA -> PIACENZA)\n  - RE
- G 3916 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] REG 3916 (ANCONA -> PIACENZA) ore 14:07
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 14:03:30 - 14:08:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 3916 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3918--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T140430Z
 DTEND:20261223T140900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:04 - 15:09 (primo: REG 3918)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:04:30 - 15:09:00\n
- Treni coinvolti nella chiusura:\n  - REG 3918 (ANCONA -> PIACENZA)\n  - RE
- G 3918 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] REG 3918 (ANCONA -> PIACENZA) ore 15:08
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 15:04:30 - 15:09:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 3918 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3920--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T150330Z
 DTEND:20261223T150800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:03 - 16:08 (primo: REG 3920)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:03:30 - 16:08:00\n
- Treni coinvolti nella chiusura:\n  - REG 3920 (RIMINI -> PIACENZA)\n  - RE
- G 3920 (RIMINI -> PIACENZA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-17559--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T151430Z
-DTEND:20261223T152000Z
-SUMMARY:[TRANSITO VELOCE] REG 17559 (BOLOGNA CENTRALE -> RIMINI) ore 16:18
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 16:14:30 - 16:20:00\nTreni coinvo
- lti nella chiusura:\n  - REG 17559 (BOLOGNA CENTRALE -> RIMINI) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (69% tratta BOLOGNA CENTRALE -
- > IMOLA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3929--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T154130Z
-DTEND:20261223T154600Z
-SUMMARY:[FERMATA] REG 3929 (PIACENZA -> ANCONA) ore 16:45
+SUMMARY:[FERMATA] REG 3920 (RIMINI -> PIACENZA) ore 16:07
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
- ERMATA\nChiusura sbarre stimata: 16:41:30 - 16:46:00\nTreni coinvolti nell
- a chiusura:\n  - REG 3929 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 
+ ERMATA\nChiusura sbarre stimata: 16:03:30 - 16:08:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 3920 (RIMINI -> PIACENZA)\nRitardo massimo rilevato: 
  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
  raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
@@ -412,18 +430,94 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-1725--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-17506--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T161011Z
-DTEND:20261223T161541Z
-SUMMARY:[TRANSITO VELOCE] REG 1725 (BOLOGNA CENTRALE -> ANCONA) ore 17:14
+DTSTART:20261223T151100Z
+DTEND:20261223T152203Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:11 - 16:22 (primo: REG 17506) (+2 
+ min)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:11:00 - 16:22:03\n
+ Treni coinvolti nella chiusura:\n  - REG 17506 (IMOLA -> BOLOGNA CENTRALE)
+  (+2m)\n  - REG 17506 (IMOLA -> BOLOGNA CENTRALE) (+2m)\n  - REG 17559 (BO
+ LOGNA CENTRALE -> RIMINI) [Transito]\n  - REG 17559 (BOLOGNA CENTRALE -> R
+ IMINI) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17517--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T153017Z
+DTEND:20261223T154600Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 16:30 - 16:46 (primo: REG 17517) (+1 
+ min)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 7 TRENI\nChiusura sbarre stimata: 16:30:17 - 16:46:00\n
+ Treni coinvolti nella chiusura:\n  - REG 17517 (BOLOGNA CENTRALE -> IMOLA)
+  [Transito]\n  - REG 17517 (BOLOGNA CENTRALE -> IMOLA) [Transito]\n  - REG
+  17517 (BOLOGNA CENTRALE -> IMOLA) (+1m) [Arrivo]\n  - REG 17517 (BOLOGNA 
+ CENTRALE -> IMOLA) (+1m) [Arrivo]\n  - REG 17517 (BOLOGNA CENTRALE -> IMOL
+ A) (+1m) [Partenza]\n  - REG 17517 (BOLOGNA CENTRALE -> IMOLA) (+1m) [Part
+ enza]\n  - REG 3929 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 1 min\
+ nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
+  7 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-1725--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T161013Z
+DTEND:20261223T162143Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:10 - 17:21 (primo: REG 1725) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:10:13 - 17:21:43\n
+ Treni coinvolti nella chiusura:\n  - REG 1725 (BOLOGNA CENTRALE -> ANCONA)
+  [Transito]\n  - REG 17561 (BOLOGNA CENTRALE -> RIMINI) (+3m) [Transito]\n
+   - REG 17561 (BOLOGNA CENTRALE -> RIMINI) (+3m) [Transito]\nRitardo massi
+ mo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3931--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T163114Z
+DTEND:20261223T163644Z
+SUMMARY:[TRANSITO VELOCE] REG 3931 (PIACENZA -> ANCONA) ore 17:35
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 17:10:11 - 17:15:41\nTreni coinvo
- lti nella chiusura:\n  - REG 1725 (BOLOGNA CENTRALE -> ANCONA) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (69% tratta BOLOGNA CENTRALE ->
-  IMOLA\; pedale annuncio fisso Vmax)
+ RANSITO VELOCE\nChiusura sbarre stimata: 17:31:14 - 17:36:44\nTreni coinvo
+ lti nella chiusura:\n  - REG 3931 (PIACENZA -> ANCONA) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (70% tratta BOLOGNA CENTRALE -> OZZANO 
+ DELL'EMILIA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -434,62 +528,108 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3931--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T163112Z
-DTEND:20261223T163642Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:31 - 17:36 (primo: REG 3931)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:31:12 - 17:36:42\n
- Treni coinvolti nella chiusura:\n  - REG 3931 (PIACENZA -> ANCONA) [Transi
- to]\n  - REG 3931 (PIACENZA -> ANCONA) [Transito]\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3931--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T164330Z
 DTEND:20261223T164800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:43 - 17:48 (primo: REG 3931)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:43:30 - 17:48:00\n
- Treni coinvolti nella chiusura:\n  - REG 3931 (PIACENZA -> ANCONA)\n  - RE
- G 3931 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] REG 3931 (PIACENZA -> ANCONA) ore 17:47
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 17:43:30 - 17:48:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 3931 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3924--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T165930Z
-DTEND:20261223T170400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:59 - 18:04 (primo: REG 3924)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T165830Z
+DTEND:20261223T170530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:58 - 18:05 (primo: REG 3924) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:59:30 - 18:04:00\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:58:30 - 18:05:30\n
  Treni coinvolti nella chiusura:\n  - REG 3924 (RIMINI -> MILANO PORTA GARI
- BALDI)\n  - REG 3924 (RIMINI -> MILANO PORTA GARIBALDI)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+ BALDI) (+1m)\n  - REG 3924 (RIMINI -> MILANO PORTA GARIBALDI) (+1m)\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17523--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T173005Z
+DTEND:20261223T173535Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:30 - 18:35 (primo: REG 17523) (+1 
+ min)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:30:05 - 18:35:35\n
+ Treni coinvolti nella chiusura:\n  - REG 17523 (BOLOGNA CENTRALE -> IMOLA)
+  (+1m) [Transito]\n  - REG 17523 (BOLOGNA CENTRALE -> IMOLA) (+1m) [Transi
+ to]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17523--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T173830Z
+DTEND:20261223T174600Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:38 - 18:46 (primo: REG 17523) (+1 
+ min)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 18:38:30 - 18:46:00\n
+ Treni coinvolti nella chiusura:\n  - REG 17523 (BOLOGNA CENTRALE -> IMOLA)
+  (+1m)\n  - REG 17523 (BOLOGNA CENTRALE -> IMOLA) (+1m)\n  - REG 3935 (PIA
+ CENZA -> ANCONA)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90
+ %\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo uti
+ le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
+ 120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4005--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T190130Z
+DTEND:20261223T190600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:01 - 20:06 (primo: REG 4005)
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:01:30 - 20:06:00\n
+ Treni coinvolti nella chiusura:\n  - REG 4005 (BOLOGNA CENTRALE -> RAVENNA
+ )\n  - REG 4005 (BOLOGNA CENTRALE -> RAVENNA)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -499,17 +639,38 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3935--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-17531--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:1
-DTSTART:20261223T174130Z
-DTEND:20261223T174600Z
-SUMMARY:[FERMATA] REG 3935 (PIACENZA -> ANCONA) ore 18:45
+DTSTART:20261223T192905Z
+DTEND:20261223T193435Z
+SUMMARY:[TRANSITO VELOCE] REG 17531 (BOLOGNA CENTRALE -> IMOLA) ore 20:33
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 20:29:05 - 20:34:35\nTreni coinvo
+ lti nella chiusura:\n  - REG 17531 (BOLOGNA CENTRALE -> IMOLA) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (58% tratta OZZANO DELL'EMILIA 
+ -> VARIGNANA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17531--20261222-S05053@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T193730Z
+DTEND:20261223T194200Z
+SUMMARY:[FERMATA] REG 17531 (BOLOGNA CENTRALE -> IMOLA) ore 20:41
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
- ERMATA\nChiusura sbarre stimata: 18:41:30 - 18:46:00\nTreni coinvolti nell
- a chiusura:\n  - REG 3935 (PIACENZA -> ANCONA)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
- raccia oraria regolare
+ ERMATA\nChiusura sbarre stimata: 20:37:30 - 20:42:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 17531 (BOLOGNA CENTRALE -> IMOLA)\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
+ one da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -519,58 +680,14 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17531--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T192901Z
-DTEND:20261223T193431Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:29 - 20:34 (primo: REG 17531)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:29:01 - 20:34:31\n
- Treni coinvolti nella chiusura:\n  - REG 17531 (BOLOGNA CENTRALE -> IMOLA)
-  [Transito]\n  - REG 17531 (BOLOGNA CENTRALE -> IMOLA) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-17531--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T193730Z
-DTEND:20261223T194200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:37 - 20:42 (primo: REG 17531)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:37:30 - 20:42:00\n
- Treni coinvolti nella chiusura:\n  - REG 17531 (BOLOGNA CENTRALE -> IMOLA)
- \n  - REG 17531 (BOLOGNA CENTRALE -> IMOLA)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-2477--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T201633Z
-DTEND:20261223T202203Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T201635Z
+DTEND:20261223T202205Z
 SUMMARY:[TRANSITO VELOCE] REG 2477 (MILANO CENTRALE -> RIMINI) ore 21:20
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 21:16:33 - 21:22:03\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 21:16:35 - 21:22:05\nTreni coinvo
  lti nella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
  euristica: Transito stimato senza fermata (69% tratta BOLOGNA CENTRALE -> 
@@ -585,16 +702,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17535--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T202901Z
-DTEND:20261223T203431Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T202905Z
+DTEND:20261223T203435Z
 SUMMARY:[TRANSITO VELOCE] REG 17535 (BOLOGNA CENTRALE -> IMOLA) ore 21:33
 DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 21:29:01 - 21:34:31\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 21:29:05 - 21:34:35\nTreni coinvo
  lti nella chiusura:\n  - REG 17535 (BOLOGNA CENTRALE -> IMOLA) [Transito]\
  nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (57% tratta OZZANO DELL'EMILIA 
+ /euristica: Transito stimato senza fermata (58% tratta OZZANO DELL'EMILIA 
  -> VARIGNANA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
@@ -606,8 +723,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17535--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T203730Z
 DTEND:20261223T204200Z
 SUMMARY:[FERMATA] REG 17535 (BOLOGNA CENTRALE -> IMOLA) ore 21:41
@@ -626,44 +743,41 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17569--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T211835Z
-DTEND:20261223T212405Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:18 - 22:24 (primo: REG 17569)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:18:35 - 22:24:05\n
- Treni coinvolti nella chiusura:\n  - REG 17569 (BOLOGNA CENTRALE -> RAVENN
- A) [Transito]\n  - REG 17569 (BOLOGNA CENTRALE -> RAVENNA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T211840Z
+DTEND:20261223T212410Z
+SUMMARY:[TRANSITO VELOCE] REG 17569 (BOLOGNA CENTRALE -> RAVENNA) ore 22:22
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 22:18:40 - 22:24:10\nTreni coinvo
+ lti nella chiusura:\n  - REG 17569 (BOLOGNA CENTRALE -> RAVENNA) [Transito
+ ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Transito stimato senza fermata (58% tratta OZZANO DELL'EMILI
+ A -> VARIGNANA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17569--20261222-S05053@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T212730Z
 DTEND:20261223T213200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:27 - 22:32 (primo: REG 17569)
-DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:27:30 - 22:32:00\n
- Treni coinvolti nella chiusura:\n  - REG 17569 (BOLOGNA CENTRALE -> RAVENN
- A)\n  - REG 17569 (BOLOGNA CENTRALE -> RAVENNA)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 17569 (BOLOGNA CENTRALE -> RAVENNA) ore 22:31
+DESCRIPTION:Stazione/PL: CASTEL S.PIETRO TERME (S05053)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 22:27:30 - 22:32:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 17569 (BOLOGNA CENTRALE -> RAVENNA)\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASTEL S.PIETRO TERME
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:0d93d021c54a6671c09984b59fdb01a0e107fd489d4f7eeea1a25437ca54
- 1b9b
+X-CONTENT-HASH:1a854e581e314c3d282df679da83bc89e1b558004884b7f9154f251b389a
+ 5fc9
 BEGIN:VEVENT
 UID:train-20005--20261222-S08703@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T051630Z
 DTEND:20261223T052100Z
 SUMMARY:[FERMATA] REG 20005 (ROMA TERMINI -> ALBANO LAZIALE) ore 06:20
@@ -33,24 +33,67 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20027--20261222-S08703@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T150130Z
 DTEND:20261223T150600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:01 - 16:06 (primo: REG 20027)
+SUMMARY:[FERMATA] REG 20027 (ROMA TERMINI -> ALBANO LAZIALE) ore 16:05
+DESCRIPTION:Stazione/PL: CASTEL GANDOLFO (S08703)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 16:01:30 - 16:06:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 20027 (ROMA TERMINI -> ALBANO LAZIALE)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CASTEL GANDOLFO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20031--20261222-S08703@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T160330Z
+DTEND:20261223T160830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:03 - 17:08 (primo: REG 20031) (+2 
+ min)
 DESCRIPTION:Stazione/PL: CASTEL GANDOLFO (S08703)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:01:30 - 16:06:00\nTreni 
- coinvolti nella chiusura:\n  - REG 20027 (ROMA TERMINI -> ALBANO LAZIALE)\
- n  - REG 20027 (ROMA TERMINI -> ALBANO LAZIALE)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:03:30 - 17:08:30\nTreni 
+ coinvolti nella chiusura:\n  - REG 20031 (ROMA TERMINI -> ALBANO LAZIALE) 
+ (+2m)\n  - REG 20031 (ROMA TERMINI -> ALBANO LAZIALE) (+2m)\nRitardo massi
+ mo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CASTEL GANDOLFO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20026--20261222-S08703@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T164630Z
+DTEND:20261223T165130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:46 - 17:51 (primo: REG 20026)
+DESCRIPTION:Stazione/PL: CASTEL GANDOLFO (S08703)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:46:30 - 17:51:30\nTreni 
+ coinvolti nella chiusura:\n  - REG 20026 (ALBANO LAZIALE -> ROMA TERMINI)\
+ n  - REG 20026 (ALBANO LAZIALE -> ROMA TERMINI)\nRitardo massimo rilevato:
+  -1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CASTEL GANDOLFO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

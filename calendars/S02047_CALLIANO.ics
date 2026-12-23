@@ -9,12 +9,34 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:5f53b3f846bac8ee58f33367605b2c818768e4332f7d0e9b040e7e7aed86
- 7da5
+X-CONTENT-HASH:70c9f74266d41e73c72a04b1cb7cc6257e7ff9b3ff84437084c9c0a8d64b
+ c6a2
+BEGIN:VEVENT
+UID:train-3461--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T044639Z
+DTEND:20261223T045209Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:46 - 05:52 (primo: REG 3461)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 05:46:39 - 05:52:09\nTreni coinvol
+ ti nella chiusura:\n  - REG 3461 (BOLZANO -> BOLOGNA CENTRALE) [Transito]\
+ n  - REG 3461 (BOLZANO -> BOLOGNA CENTRALE) [Transito]\nRitardo massimo ri
+ levato: -10 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-10
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
 BEGIN:VEVENT
 UID:train-16616--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T063630Z
 DTEND:20261223T064130Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:36 - 07:41 (primo: REG 16616) (+4 
@@ -35,9 +57,31 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-8507--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T065623Z
+DTEND:20261223T070153Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8507 (BOLZANO -> ROMA TERMINI) ore 08:00 (+
+ 15 min)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 07:56:23 - 08:01:53\nTreni coinvolti nella chi
+ usura:\n  - TRENO 8507 (BOLZANO -> ROMA TERMINI) (+15m) [Transito]\nRitard
+ o massimo rilevato: 15 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (72% tratta TRENTO -> ROVERETO\; peda
+ le annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:15
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-16674--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T080730Z
 DTEND:20261223T081200Z
 SUMMARY:[FERMATA] REG 16674 (VERONA PORTA NUOVA -> BOLZANO) ore 09:11
@@ -56,106 +100,130 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3462--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T081713Z
-DTEND:20261223T082243Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:17 - 09:22 (primo: REG 3462) (+40 
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T081734Z
+DTEND:20261223T082956Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:17 - 09:29 (primo: REG 3462) (+40 
  min)
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 09:17:13 - 09:22:43\nTreni coinvol
+ NUA - 3 TRENI\nChiusura sbarre stimata: 09:17:34 - 09:29:56\nTreni coinvol
  ti nella chiusura:\n  - REG 3462 (VERONA PORTA NUOVA -> DOMEGLIARA-S.AMBRO
  GIO) (+40m) [Transito]\n  - REG 3462 (VERONA PORTA NUOVA -> DOMEGLIARA-S.A
- MBROGIO) (+40m) [Transito]\nRitardo massimo rilevato: 40 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ MBROGIO) (+40m) [Transito]\n  - TRENO 9721 (BOLZANO -> MILANO CENTRALE) [T
+ ransito]\nRitardo massimo rilevato: 40 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra 
+ i passaggi (81s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:40
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-88--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T084128Z
-DTEND:20261223T084558Z
-SUMMARY:[TRANSITO VELOCE] EC 88 (BOLOGNA CENTRALE -> BRENNERO) ore 09:44
-DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 09:41:28 - 09:45:58\nTreni coinvolti nella chi
- usura:\n  - EC 88 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (25% tratta ROVERETO -> TRENTO\; pedale annun
- cio fisso Vmax)
+UID:train-2693--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T083918Z
+DTEND:20261223T084622Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:39 - 09:46 (primo: REG 2693) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 3 TRENI\nChiusura sbarre stimata: 09:39:18 - 09:46:22\nTreni coinvol
+ ti nella chiusura:\n  - REG 2693 (MILANO PORTA GARIBALDI -> BOLZANO) (+1m)
+  [Transito]\n  - REG 2693 (MILANO PORTA GARIBALDI -> BOLZANO) (+1m) [Trans
+ ito]\n  - EC 88 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo massimo
+  rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:EC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-86--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T104328Z
-DTEND:20261223T104758Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:43 - 11:47 (primo: EC 86) (+2 min)
+UID:train-8502--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T100526Z
+DTEND:20261223T101056Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:05 - 11:10 (primo: TRENO 8502) (+1
+  min)
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 11:43:28 - 11:47:58\nTreni coinvol
- ti nella chiusura:\n  - EC 86 (VERONA PORTA NUOVA -> BRENNERO) (+2m) [Tran
- sito]\n  - EC 86 (VERONA PORTA NUOVA -> BRENNERO) (+2m) [Transito]\nRitard
- o massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ NUA - 2 TRENI\nChiusura sbarre stimata: 11:05:26 - 11:10:56\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 8502 (ROMA TERMINI -> BOLZANO) (+1m) [Transi
+ to]\n  - TRENO 8502 (ROMA TERMINI -> BOLZANO) (+1m) [Transito]\nRitardo ma
+ ssimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-86--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T104352Z
+DTEND:20261223T104822Z
+SUMMARY:[TRANSITO VELOCE] EC 86 (VERONA PORTA NUOVA -> BRENNERO) ore 11:47 
+ (+2 min)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 11:43:52 - 11:48:22\nTreni coinvolti nella chi
+ usura:\n  - EC 86 (VERONA PORTA NUOVA -> BRENNERO) (+2m) [Transito]\nRitar
+ do massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (27% tratta ROVERETO -> TRENTO\; peda
+ le annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16684--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T110930Z
 DTEND:20261223T111400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:09 - 12:14 (primo: REG 16684) (+2 
- min)
-DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 12:09:30 - 12:14:00\nTreni coinvol
- ti nella chiusura:\n  - REG 16684 (VERONA PORTA NUOVA -> BOLZANO) (+2m)\n 
-  - REG 16684 (VERONA PORTA NUOVA -> BOLZANO) (+2m)\nRitardo massimo rileva
- to: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 16684 (VERONA PORTA NUOVA -> BOLZANO) ore 12:13 (+2 m
+ in)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 12:09:30 - 12:14:00\nTreni coinvolti nella chiusura:\n
+   - REG 16684 (VERONA PORTA NUOVA -> BOLZANO) (+2m)\nRitardo massimo rilev
+ ato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  con ritardo propagato (+2 min)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8506--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T120013Z
-DTEND:20261223T120543Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T120034Z
+DTEND:20261223T120604Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8506 (NAPOLI CENTRALE -> BOLZANO) ore 13:04
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 13:00:13 - 13:05:43\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 13:00:34 - 13:06:04\nTreni coinvolti nella chi
  usura:\n  - TRENO 8506 (NAPOLI CENTRALE -> BOLZANO) [Transito]\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (25% tratta ROVERETO -> TRENTO\; pedale an
+  Transito stimato senza fermata (27% tratta ROVERETO -> TRENTO\; pedale an
  nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
@@ -167,38 +235,39 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-84--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T124128Z
-DTEND:20261223T124558Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:41 - 13:45 (primo: EC 84)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T124646Z
+DTEND:20261223T125223Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:46 - 13:52 (primo: EC 84)
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 13:41:28 - 13:45:58\nTreni coinvol
+ NUA - 3 TRENI\nChiusura sbarre stimata: 13:46:46 - 13:52:23\nTreni coinvol
  ti nella chiusura:\n  - EC 84 (VENEZIA S.LUCIA -> BRENNERO) [Transito]\n  
- - EC 84 (VENEZIA S.LUCIA -> BRENNERO) [Transito]\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ - EC 84 (VENEZIA S.LUCIA -> BRENNERO) [Transito]\n  - TRENO 8519 (BOLZANO 
+ -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3842--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T133713Z
-DTEND:20261223T134243Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T133734Z
+DTEND:20261223T134304Z
 SUMMARY:[TRANSITO VELOCE] REG 3842 (BOLOGNA CENTRALE -> BRENNERO) ore 14:41
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 14:37:13 - 14:42:43\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 14:37:34 - 14:43:04\nTreni coinvolti nella chi
  usura:\n  - REG 3842 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo ma
  ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Transito stimato senza fermata (25% tratta ROVERETO -> TRENTO\; pedale an
+  Transito stimato senza fermata (27% tratta ROVERETO -> TRENTO\; pedale an
  nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
@@ -210,34 +279,80 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8510--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T140013Z
-DTEND:20261223T140543Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8510 (ROMA TERMINI -> BOLZANO) ore 15:04
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T140509Z
+DTEND:20261223T141039Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:05 - 15:10 (primo: TRENO 8510) (+3
+  min)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 15:05:09 - 15:10:39\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 8510 (ROMA TERMINI -> BOLZANO) (+3m) [Transi
+ to]\n  - TRENO 8510 (ROMA TERMINI -> BOLZANO) (+3m) [Transito]\nRitardo ma
+ ssimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8525--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T145226Z
+DTEND:20261223T145756Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:52 - 15:57 (primo: TRENO 8525) (+4
+  min)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 15:52:26 - 15:57:56\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 8525 (BOLZANO -> NAPOLI CENTRALE) (+4m) [Tra
+ nsito]\n  - TRENO 8525 (BOLZANO -> NAPOLI CENTRALE) (+4m) [Transito]\nRita
+ rdo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-85--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T150921Z
+DTEND:20261223T151351Z
+SUMMARY:[TRANSITO VELOCE] EC 85 (BRENNERO -> VENEZIA S.LUCIA) ore 16:12
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 15:00:13 - 15:05:43\nTreni coinvolti nella chi
- usura:\n  - TRENO 8510 (ROMA TERMINI -> BOLZANO) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (25% tratta ROVERETO -> TRENTO\; pedale annun
- cio fisso Vmax)
+ E\nChiusura sbarre stimata: 16:09:21 - 16:13:51\nTreni coinvolti nella chi
+ usura:\n  - EC 85 (BRENNERO -> VENEZIA S.LUCIA) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
+ nsito stimato senza fermata (72% tratta TRENTO -> ROVERETO\; pedale annunc
+ io fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3844--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T153713Z
-DTEND:20261223T154243Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:37 - 16:42 (primo: REG 3844)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T153901Z
+DTEND:20261223T154431Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:39 - 16:44 (primo: REG 3844)
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 16:37:13 - 16:42:43\nTreni coinvol
+ NUA - 2 TRENI\nChiusura sbarre stimata: 16:39:01 - 16:44:31\nTreni coinvol
  ti nella chiusura:\n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO) [Transito]
  \n  - REG 3844 (BOLOGNA CENTRALE -> BRENNERO) [Transito]\nRitardo massimo 
  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
@@ -252,9 +367,58 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-16708--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T161030Z
+DTEND:20261223T162231Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:10 - 17:22 (primo: REG 16708) (+3 
+ min)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 4 TRENI\nChiusura sbarre stimata: 17:10:30 - 17:22:31\nTreni coinvol
+ ti nella chiusura:\n  - REG 16708 (VERONA PORTA NUOVA -> BOLZANO) (+3m)\n 
+  - REG 16708 (VERONA PORTA NUOVA -> BOLZANO) (+3m)\n  - REG 3845 (BRENNERO
+  -> BOLOGNA CENTRALE) (+3m) [Transito]\n  - REG 3845 (BRENNERO -> BOLOGNA 
+ CENTRALE) (+3m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16697--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T164030Z
+DTEND:20261223T165223Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:40 - 17:52 (primo: REG 16697) (+2 
+ min)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 3 TRENI\nChiusura sbarre stimata: 17:40:30 - 17:52:23\nTreni coinvol
+ ti nella chiusura:\n  - REG 16697 (BOLZANO -> VERONA PORTA NUOVA) (+2m)\n 
+  - REG 16697 (BOLZANO -> VERONA PORTA NUOVA) (+2m)\n  - TRENO 8529 (BOLZAN
+ O -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabili
+ tà stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: i
+ ntervallo utile tra i passaggi (83s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-16712--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T170730Z
 DTEND:20261223T171200Z
 SUMMARY:[FERMATA] REG 16712 (VERONA PORTA NUOVA -> BOLZANO) ore 18:11
@@ -272,17 +436,65 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-16701--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T174230Z
+DTEND:20261223T174904Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:42 - 18:49 (primo: REG 16701) (+6 
+ min)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 4 TRENI\nChiusura sbarre stimata: 18:42:30 - 18:49:04\nTreni coinvol
+ ti nella chiusura:\n  - REG 16701 (BOLZANO -> VERONA PORTA NUOVA) (+4m)\n 
+  - REG 16701 (BOLZANO -> VERONA PORTA NUOVA) (+4m)\n  - REG 3846 (BOLOGNA 
+ CENTRALE -> BRENNERO) (+6m) [Transito]\n  - REG 3846 (BOLOGNA CENTRALE -> 
+ BRENNERO) (+6m) [Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-87--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T182321Z
+DTEND:20261223T182751Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:23 - 19:27 (primo: EC 87) (+74 min
+ )
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 19:23:21 - 19:27:51\nTreni coinvol
+ ti nella chiusura:\n  - EC 87 (BRENNERO -> BOLOGNA CENTRALE) (+74m) [Trans
+ ito]\n  - EC 87 (BRENNERO -> BOLOGNA CENTRALE) (+74m) [Transito]\nRitardo 
+ massimo rilevato: 74 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:74
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-610--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T183128Z
-DTEND:20261223T183558Z
-SUMMARY:[TRANSITO VELOCE] IC 610 (LECCE -> BOLZANO) ore 19:34
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T183152Z
+DTEND:20261223T183622Z
+SUMMARY:[TRANSITO VELOCE] IC 610 (LECCE -> BOLZANO) ore 19:35
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 19:31:28 - 19:35:58\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 19:31:52 - 19:36:22\nTreni coinvolti nella chi
  usura:\n  - IC 610 (LECCE -> BOLZANO) [Transito]\nRitardo massimo rilevato
  : 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito stim
- ato senza fermata (25% tratta ROVERETO -> TRENTO\; pedale annuncio fisso V
+ ato senza fermata (27% tratta ROVERETO -> TRENTO\; pedale annuncio fisso V
  max)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
@@ -293,17 +505,40 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-9751--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T190334Z
+DTEND:20261223T190904Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:03 - 20:09 (primo: TRENO 9751) (+3
+  min)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 20:03:34 - 20:09:04\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 9751 (MILANO CENTRALE -> BOLZANO) (+3m) [Tra
+ nsito]\n  - TRENO 9751 (MILANO CENTRALE -> BOLZANO) (+3m) [Transito]\nRita
+ rdo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-8524--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T200013Z
-DTEND:20261223T200543Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T200034Z
+DTEND:20261223T200604Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8524 (ROMA TERMINI -> BOLZANO) ore 21:04
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 21:00:13 - 21:05:43\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 21:00:34 - 21:06:04\nTreni coinvolti nella chi
  usura:\n  - TRENO 8524 (ROMA TERMINI -> BOLZANO) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (25% tratta ROVERETO -> TRENTO\; pedale annun
+ ansito stimato senza fermata (27% tratta ROVERETO -> TRENTO\; pedale annun
  cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
@@ -315,39 +550,60 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8526--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T210013Z
-DTEND:20261223T211200Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:00 - 22:12 (primo: TRENO 8526)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T205634Z
+DTEND:20261223T210204Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:56 - 22:02 (primo: TRENO 8526)
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 22:00:13 - 22:12:00\nTreni coinvol
+ NUA - 2 TRENI\nChiusura sbarre stimata: 21:56:34 - 22:02:04\nTreni coinvol
  ti nella chiusura:\n  - TRENO 8526 (ROMA TERMINI -> BOLZANO) [Transito]\n 
-  - REG 16690 (VERONA PORTA NUOVA -> BOLZANO)\n  - REG 16690 (VERONA PORTA 
- NUOVA -> BOLZANO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
- 8%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+  - TRENO 8526 (ROMA TERMINI -> BOLZANO) [Transito]\nRitardo massimo rileva
+ to: -4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-16690--20261222-S02047@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T210730Z
+DTEND:20261223T211200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:07 - 22:12 (primo: REG 16690)
+DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 22:07:30 - 22:12:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 16690 (VERONA PORTA NUOVA -> BOLZANO)\n  - REG
+  16690 (VERONA PORTA NUOVA -> BOLZANO)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CALLIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3760--20261222-S02047@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T214413Z
-DTEND:20261223T214943Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T214434Z
+DTEND:20261223T215004Z
 SUMMARY:[TRANSITO VELOCE] REG 3760 (BOLOGNA CENTRALE -> BOLZANO) ore 22:48
 DESCRIPTION:Stazione/PL: CALLIANO (S02047)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 22:44:13 - 22:49:43\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 22:44:34 - 22:50:04\nTreni coinvolti nella chi
  usura:\n  - REG 3760 (BOLOGNA CENTRALE -> BOLZANO) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (25% tratta ROVERETO -> TRENTO\; pedale ann
+ Transito stimato senza fermata (27% tratta ROVERETO -> TRENTO\; pedale ann
  uncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CALLIANO
 STATUS:CONFIRMED

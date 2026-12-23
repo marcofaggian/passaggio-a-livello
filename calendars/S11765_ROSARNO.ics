@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:24e80c121f7595b8ea276226a9539f4e5a0d3ca281377d7bb8ae4a8b0f67
- 4628
+X-CONTENT-HASH:4916c87b2b6afc8bdc8d4de76f496284f9a155e9df7e13f6c84f11e8db3d
+ dd4d
 BEGIN:VEVENT
 UID:train-5550--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T043430Z
 DTEND:20261223T043900Z
 SUMMARY:[FERMATA] REG 5550 (REGGIO DI CALABRIA CENTRALE -> PAOLA) ore 05:38
@@ -33,219 +33,268 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-550--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T052851Z
-DTEND:20261223T053800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:28 - 06:38 (primo: IC 550)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T052842Z
+DTEND:20261223T053700Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:28 - 06:37 (primo: IC 550) (+5 min
+ )
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 06:28:51 - 06:38:00\nTreni coinvolt
+ UA - 3 TRENI\nChiusura sbarre stimata: 06:28:42 - 06:37:00\nTreni coinvolt
  i nella chiusura:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI
  ) [Transito]\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA S.LUC
- IA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (8s) inferiore alla soglia minima di sgombero stradale (120s)
+ IA) (+5m) [Arrivo]\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA
+  S.LUCIA) (+5m) [Arrivo]\nRitardo massimo rilevato: 5 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-550--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T054315Z
+UID:train-8418--20261222-S11765@pl-tracker.local-dep
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T054030Z
 DTEND:20261223T054800Z
-SUMMARY:[FERMATA] IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
- 06:47
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:40 - 06:48 (primo: TRENO 8418) (+5
+  min)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 3 TRENI\nChiusura sbarre stimata: 06:40:30 - 06:48:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA 
+ S.LUCIA) (+5m) [Partenza]\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> 
+ VENEZIA S.LUCIA) (+5m) [Partenza]\n  - IC 550 (REGGIO DI CALABRIA CENTRALE
+  -> ROMA TERMINI)\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 9
+ 0%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9584--20261222-S11765@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T060100Z
+DTEND:20261223T060530Z
+SUMMARY:[FERMATA] TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA N
+ UOVA) ore 07:04 (+1 min)
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 06:43:15 - 06:48:00\nTreni coinvolti nella chiusura:\n 
-  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
- ione da traccia oraria regolare
+ ra sbarre stimata: 07:01:00 - 07:05:30\nTreni coinvolti nella chiusura:\n 
+  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) (+1m) [A
+ rrivo]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota no
+ rmativa/euristica: Rilevamento reale da circuito di binario (impegno itine
+ rario ingresso stazione)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9584--20261222-S11765@pl-tracker.local-arr
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T060100Z
-DTEND:20261223T060530Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:01 - 07:05 (primo: TRENO 9584) (+1
-  min)
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 07:01:00 - 07:05:30\nTreni coinvolt
- i nella chiusura:\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO P
- ORTA NUOVA) (+1m) [Arrivo]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE ->
-  TORINO PORTA NUOVA) (+1m) [Arrivo]\nRitardo massimo rilevato: 1 min\nAffi
- dabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSARNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9584--20261222-S11765@pl-tracker.local-dep
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T060730Z
 DTEND:20261223T061200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:07 - 07:12 (primo: TRENO 9584) (+1
-  min)
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 07:07:30 - 07:12:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO P
- ORTA NUOVA) (+1m) [Partenza]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE 
- -> TORINO PORTA NUOVA) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\n
- Affidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA N
+ UOVA) ore 07:11 (+1 min)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 07:07:30 - 07:12:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) (+1m) [P
+ artenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota 
+ normativa/euristica: Rilevamento reale da circuito di binario (impegno iti
+ nerario partenza stazione)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T071831Z
-DTEND:20261223T072301Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:18 - 08:23 (primo: IC 552) (+1 min
- )
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 08:18:31 - 08:23:01\nTreni coinvolt
- i nella chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI
- ) (+1m) [Transito]\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMIN
- I) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T071824Z
+DTEND:20261223T072254Z
+SUMMARY:[TRANSITO VELOCE] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 08:21 (+1 min)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 08:18:24 - 08:22:54\nTreni coinvolti nella chiu
+ sura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) (+1m) [Tra
+ nsito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Transito stimato senza fermata (76% tratta VILLA S.GIOV
+ ANNI -> GIOIA TAURO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261222-S11765@pl-tracker.local-arr
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T073115Z
 DTEND:20261223T074030Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:31 - 08:40 (primo: IC 552) (+1 min
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:31 - 08:40 (primo: IC 552) (+1 min
  )
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 08:31:15 - 08:40:30\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:31:15 - 08:40:30\nTreni coinvolt
  i nella chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI
  ) (+1m) [Arrivo]\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)
-  (+1m) [Arrivo]\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) 
- (+1m) [Partenza]\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)
   (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
- 9%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
+ 9%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
  ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
  (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5474--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T074530Z
-DTEND:20261223T075000Z
-SUMMARY:[FERMATA] REG 5474 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME CE
- NTRALE) ore 08:49
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 08:45:30 - 08:50:00\nTreni coinvolti nella chiusura:\n 
-  - REG 5474 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME CENTRALE)\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euris
- tica: Previsione da traccia oraria regolare
+UID:train-5474--20261222-S11765@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T074730Z
+DTEND:20261223T075530Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:47 - 08:55 (primo: REG 5474) (+4 m
+ in)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 08:47:30 - 08:55:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 5474 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TE
+ RME CENTRALE) (+4m) [Arrivo]\n  - REG 5474 (REGGIO DI CALABRIA CENTRALE ->
+  LAMEZIA TERME CENTRALE) (+4m) [Arrivo]\n  - REG 5474 (REGGIO DI CALABRIA 
+ CENTRALE -> LAMEZIA TERME CENTRALE) (+4m) [Partenza]\n  - REG 5474 (REGGIO
+  DI CALABRIA CENTRALE -> LAMEZIA TERME CENTRALE) (+4m) [Partenza]\nRitardo
+  massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristi
+ ca: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9642--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T081646Z
-DTEND:20261223T082216Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:16 - 09:22 (primo: TRENO 9642)
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 09:16:46 - 09:22:16\nTreni coinvolt
- i nella chiusura:\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO P
- ORTA NUOVA) [Transito]\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TOR
- INO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: -2 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T081639Z
+DTEND:20261223T082209Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO
+  PORTA NUOVA) ore 09:20
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 09:16:39 - 09:22:09\nTreni coinvolti nella chiu
+ sura:\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) 
+ [Transito]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (76% tratta VILLA S
+ .GIOVANNI -> GIOIA TAURO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9642--20261222-S11765@pl-tracker.local-arr
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T083030Z
 DTEND:20261223T083900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:30 - 09:39 (primo: TRENO 9642) (+3
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:30 - 09:39 (primo: TRENO 9642) (+3
   min)
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 09:30:30 - 09:39:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:30:30 - 09:39:00\nTreni coinvolt
  i nella chiusura:\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO P
  ORTA NUOVA) (+3m) [Arrivo]\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE ->
-  TORINO PORTA NUOVA) (+3m) [Arrivo]\n  - TRENO 9642 (REGGIO DI CALABRIA CE
- NTRALE -> TORINO PORTA NUOVA) (+3m) [Partenza]\n  - TRENO 9642 (REGGIO DI 
- CALABRIA CENTRALE -> TORINO PORTA NUOVA) (+3m) [Partenza]\nRitardo massimo
-  rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiu
- sura continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+  TORINO PORTA NUOVA) (+3m) [Partenza]\nRitardo massimo rilevato: 3 min\nAf
+ fidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-9588--20261222-S11765@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T095530Z
+DTEND:20261223T100000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:55 - 11:00 (primo: TRENO 9588) (+3
+ 1 min)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 10:55:30 - 11:00:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO P
+ ORTA NUOVA) (+31m) [Arrivo]\n  - TRENO 9588 (REGGIO DI CALABRIA CENTRALE -
+ > TORINO PORTA NUOVA) (+31m) [Arrivo]\nRitardo massimo rilevato: 31 min\nA
+ ffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:31
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9588--20261222-S11765@pl-tracker.local-dep
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T100230Z
+DTEND:20261223T100700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:02 - 11:07 (primo: TRENO 9588) (+3
+ 1 min)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 11:02:30 - 11:07:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO P
+ ORTA NUOVA) (+31m) [Partenza]\n  - TRENO 9588 (REGGIO DI CALABRIA CENTRALE
+  -> TORINO PORTA NUOVA) (+31m) [Partenza]\nRitardo massimo rilevato: 31 mi
+ n\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:31
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-5598--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T103530Z
 DTEND:20261223T104000Z
 SUMMARY:[FERMATA] REG 5598 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME CE
@@ -265,8 +314,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8333--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T112030Z
 DTEND:20261223T112500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:20 - 12:25 (primo: TRENO 8333)
@@ -287,39 +336,38 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5478--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T123230Z
 DTEND:20261223T123700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:32 - 13:37 (primo: REG 5478)
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 13:32:30 - 13:37:00\nTreni coinvolt
- i nella chiusura:\n  - REG 5478 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TE
- RME CENTRALE)\n  - REG 5478 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME 
- CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 5478 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME CE
+ NTRALE) ore 13:36
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 13:32:30 - 13:37:00\nTreni coinvolti nella chiusura:\n 
+  - REG 5478 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME CENTRALE)\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euris
+ tica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8863--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T124005Z
-DTEND:20261223T124535Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T123949Z
+DTEND:20261223T124519Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CE
  NTRALE) ore 13:44
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 13:40:05 - 13:45:35\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 13:39:49 - 13:45:19\nTreni coinvolti nella chiu
  sura:\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Trans
  ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Transito stimato senza fermata (69% tratta LAMEZIA TERME 
+ ativa/euristica: Transito stimato senza fermata (67% tratta LAMEZIA TERME 
  CENTRALE -> VIBO VALENTIA-PIZZO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
@@ -331,8 +379,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8863--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T130430Z
 DTEND:20261223T130900Z
 SUMMARY:[FERMATA] TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
@@ -352,61 +400,60 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-560--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T142851Z
-DTEND:20261223T143321Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:28 - 15:33 (primo: IC 560)
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 15:28:51 - 15:33:21\nTreni coinvolt
- i nella chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI
- ) [Transito]\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Tr
- ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T142842Z
+DTEND:20261223T143312Z
+SUMMARY:[TRANSITO VELOCE] IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 15:32
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 15:28:42 - 15:33:12\nTreni coinvolti nella chiu
+ sura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (76% tratta VILLA S.GIOVANNI -
+ > GIOIA TAURO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-560--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T144315Z
 DTEND:20261223T144800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:43 - 15:48 (primo: IC 560)
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 15:43:15 - 15:48:00\nTreni coinvolt
- i nella chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI
- )\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
+ 15:47
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 15:43:15 - 15:48:00\nTreni coinvolti nella chiusura:\n 
+  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-551--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T145209Z
-DTEND:20261223T145639Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T145154Z
+DTEND:20261223T145624Z
 SUMMARY:[TRANSITO VELOCE] IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
  LE) ore 15:55
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 15:52:09 - 15:56:39\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 15:51:54 - 15:56:24\nTreni coinvolti nella chiu
  sura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (69% tratta LAMEZIA TERME CENT
+ a/euristica: Transito stimato senza fermata (67% tratta LAMEZIA TERME CENT
  RALE -> VIBO VALENTIA-PIZZO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
@@ -418,62 +465,83 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-551--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T151615Z
 DTEND:20261223T152700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:16 - 16:27 (primo: IC 551)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:16 - 16:27 (primo: IC 551)
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 16:16:15 - 16:27:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:16:15 - 16:27:00\nTreni coinvolt
  i nella chiusura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
- )\n  - TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\n  - TRENO
-  8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
- ontinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSARNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-5582--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T165430Z
-DTEND:20261223T165900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:54 - 17:59 (primo: REG 5582)
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:54:30 - 17:59:00\nTreni coinvolt
- i nella chiusura:\n  - REG 5582 (REGGIO DI CALABRIA CENTRALE -> PAOLA)\n  
- - REG 5582 (REGGIO DI CALABRIA CENTRALE -> PAOLA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+ )\n  - TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (90s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5570--20261222-S11765@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T155100Z
+DTEND:20261223T155800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:51 - 16:58 (primo: REG 5570) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:51:00 - 16:58:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 5570 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TE
+ RME CENTRALE) (+3m)\n  - REG 5570 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA 
+ TERME CENTRALE) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stim
+ a: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5582--20261222-S11765@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T165430Z
+DTEND:20261223T165900Z
+SUMMARY:[FERMATA] REG 5582 (REGGIO DI CALABRIA CENTRALE -> PAOLA) ore 17:58
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 17:54:30 - 17:59:00\nTreni coinvolti nella chiusura:\n 
+  - REG 5582 (REGGIO DI CALABRIA CENTRALE -> PAOLA)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9583--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T172830Z
-DTEND:20261223T173300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:28 - 18:33 (primo: TRENO 9583) (+1
- 5 min)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T172430Z
+DTEND:20261223T172900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:24 - 18:29 (primo: TRENO 9583) (+1
+ 1 min)
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:28:30 - 18:33:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:24:30 - 18:29:00\nTreni coinvolt
  i nella chiusura:\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABRI
- A CENTRALE) (+15m)\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABR
- IA CENTRALE) (+15m)\nRitardo massimo rilevato: 15 min\nAffidabilità stima
+ A CENTRALE) (+11m)\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABR
+ IA CENTRALE) (+11m)\nRitardo massimo rilevato: 11 min\nAffidabilità stima
  : 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo
   utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
  le (120s)
@@ -481,19 +549,19 @@ LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:15
+X-PL-DELAY-MIN:11
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T175505Z
-DTEND:20261223T180020Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:55 - 19:00 (primo: IC 1962)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T175444Z
+DTEND:20261223T180004Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:54 - 19:00 (primo: IC 1962)
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:55:05 - 19:00:20\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:54:44 - 19:00:04\nTreni coinvolt
  i nella chiusura:\n  - IC 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Tran
  sito]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
@@ -509,8 +577,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T181615Z
 DTEND:20261223T182600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:16 - 19:26 (primo: IC 1962)
@@ -530,18 +598,40 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-5658--20261222-S11765@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T185230Z
+DTEND:20261223T185700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:52 - 19:57 (primo: REG 5658)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:52:30 - 19:57:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 5658 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TE
+ RME CENTRALE)\n  - REG 5658 (REGGIO DI CALABRIA CENTRALE -> LAMEZIA TERME 
+ CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota
+  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-9587--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T192305Z
-DTEND:20261223T192835Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T192249Z
+DTEND:20261223T192819Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALAB
  RIA CENTRALE) ore 20:27
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 20:23:05 - 20:28:35\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 20:22:49 - 20:28:19\nTreni coinvolti nella chiu
  sura:\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) 
  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Transito stimato senza fermata (69% tratta LAMEZIA 
+ a normativa/euristica: Transito stimato senza fermata (67% tratta LAMEZIA 
  TERME CENTRALE -> VIBO VALENTIA-PIZZO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
@@ -552,81 +642,122 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9587--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T194930Z
-DTEND:20261223T195816Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:49 - 20:58 (primo: TRENO 9587) (+7
-  min)
+UID:train-9535--20261222-S11765@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T194329Z
+DTEND:20261223T195400Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:43 - 20:54 (primo: TRENO 9535)
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 20:49:30 - 20:58:16\nTreni coinvolt
- i nella chiusura:\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRI
- A CENTRALE)\n  - TRENO 9535 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENT
- RALE) (+7m) [Transito]\n  - TRENO 9535 (TORINO PORTA NUOVA -> REGGIO DI CA
- LABRIA CENTRALE) (+7m) [Transito]\nRitardo massimo rilevato: 7 min\nAffida
- bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+ UA - 3 TRENI\nChiusura sbarre stimata: 20:43:29 - 20:54:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9535 (TORINO PORTA NUOVA -> REGGIO DI CALABRI
+ A CENTRALE) [Transito]\n  - TRENO 9535 (TORINO PORTA NUOVA -> REGGIO DI CA
+ LABRIA CENTRALE) [Transito]\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO 
+ DI CALABRIA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervall
+ o utile tra i passaggi (30s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:7
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9535--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T201730Z
-DTEND:20261223T202420Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:17 - 21:24 (primo: TRENO 9535) (+7
-  min)
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T200830Z
+DTEND:20261223T201300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:08 - 21:13 (primo: TRENO 9535)
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 21:17:30 - 21:24:20\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 21:08:30 - 21:13:00\nTreni coinvolt
  i nella chiusura:\n  - TRENO 9535 (TORINO PORTA NUOVA -> REGGIO DI CALABRI
- A CENTRALE) (+7m)\n  - TRENO 9535 (TORINO PORTA NUOVA -> REGGIO DI CALABRI
- A CENTRALE) (+7m)\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
- ) [Transito]\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Tr
- ansito]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione ROSARNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:7
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-555--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T204515Z
-DTEND:20261223T205000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:45 - 21:50 (primo: IC 555)
-DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 21:45:15 - 21:50:00\nTreni coinvolt
- i nella chiusura:\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
- )\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ A CENTRALE)\n  - TRENO 9535 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENT
+ RALE)\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 90%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-555--20261222-S11765@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T201834Z
+DTEND:20261223T202304Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:18 - 21:23 (primo: IC 555)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 21:18:34 - 21:23:04\nTreni coinvolt
+ i nella chiusura:\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
+ ) [Transito]\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Tr
+ ansito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-555--20261222-S11765@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T204415Z
+DTEND:20261223T204900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:44 - 21:49 (primo: IC 555)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 21:44:15 - 21:49:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
+ )\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massi
+ mo rilevato: -1 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-9639--20261222-S11765@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T213130Z
+DTEND:20261223T213600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:31 - 22:36 (primo: TRENO 9639) (+4
+  min)
+DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 22:31:30 - 22:36:00\nTreni coinvolt
+ i nella chiusura:\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA C
+ ENTRALE) (+4m)\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA CENT
+ RALE) (+4m)\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 90%\nNo
+ ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROSARNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-794--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T214115Z
 DTEND:20261223T214600Z
 SUMMARY:[FERMATA] IC 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA
@@ -646,52 +777,55 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-579--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T220250Z
-DTEND:20261223T220720Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:02 - 23:07 (primo: IC 579)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T220834Z
+DTEND:20261223T221304Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:08 - 23:13 (primo: IC 579) (+6 min
+ )
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 23:02:50 - 23:07:20\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 23:08:34 - 23:13:04\nTreni coinvolt
  i nella chiusura:\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
- ) [Transito]\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Tr
- ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ) (+6m) [Transito]\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRAL
+ E) (+6m) [Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-579--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T222615Z
-DTEND:20261223T223100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:26 - 23:31 (primo: IC 579)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T223215Z
+DTEND:20261223T223700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:32 - 23:37 (primo: IC 579) (+6 min
+ )
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 23:26:15 - 23:31:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 23:32:15 - 23:37:00\nTreni coinvolt
  i nella chiusura:\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE
- )\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ ) (+6m)\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (+6m)\nR
+ itardo massimo rilevato: 6 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9573--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261224T065030Z
 DTEND:20261224T065500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:50 - 07:55 (primo: TRENO 9573)
@@ -712,17 +846,17 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1963--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261224T083350Z
-DTEND:20261224T083820Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261224T083334Z
+DTEND:20261224T083804Z
 SUMMARY:[TRANSITO VELOCE] IC 1963 (MILANO CENTRALE -> CATANIA CENTRALE) ore
   09:37
 DESCRIPTION:Stazione/PL: ROSARNO (S11765)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 09:33:50 - 09:38:20\nTreni coinvolti nella chiu
+ \nChiusura sbarre stimata: 09:33:34 - 09:38:04\nTreni coinvolti nella chiu
  sura:\n  - IC 1963 (MILANO CENTRALE -> CATANIA CENTRALE) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (69% tratta LAMEZIA TERME CENTRALE ->
+ tica: Transito stimato senza fermata (67% tratta LAMEZIA TERME CENTRALE ->
   VIBO VALENTIA-PIZZO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione ROSARNO
 STATUS:CONFIRMED
@@ -734,8 +868,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1963--20261222-S11765@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261224T085715Z
 DTEND:20261224T090200Z
 SUMMARY:[FERMATA] IC 1963 (MILANO CENTRALE -> CATANIA CENTRALE) ore 10:01

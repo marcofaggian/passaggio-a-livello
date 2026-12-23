@@ -9,21 +9,21 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:7f4a4d88f372c6a2ea59491774e59b8df33f5e51e5a69358570591de5958
- 34d2
+X-CONTENT-HASH:a77ef83893fce6e7a12c6122dccf460306d11ef335fffb21d260006e7fa4
+ 5161
 BEGIN:VEVENT
 UID:train-2010--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T050003Z
-DTEND:20261223T050533Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T050014Z
+DTEND:20261223T050544Z
 SUMMARY:[TRANSITO VELOCE] REG 2010 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
  ore 06:04
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 06:00:03 - 06:05:33\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 06:00:14 - 06:05:44\nTreni coinvolti nella chi
  usura:\n  - REG 2010 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Transito stimato senza fermata (74% tratta NOVARA -> VERCELLI\; 
+ uristica: Transito stimato senza fermata (75% tratta NOVARA -> VERCELLI\; 
  pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
@@ -35,8 +35,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2010--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T053630Z
 DTEND:20261223T054100Z
 SUMMARY:[FERMATA] REG 2010 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 06:4
@@ -55,36 +55,81 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9391--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T065017Z
-DTEND:20261223T065547Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRALE
- ) ore 07:54
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 07:50:17 - 07:55:47\nTreni coinvolti nella chi
- usura:\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (17% tratta TORINO PORTA SUSA -
- > RHO FIERA\; pedale annuncio fisso Vmax)
+UID:train-2015--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T061700Z
+DTEND:20261223T062330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:17 - 07:23 (primo: REG 2015) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 07:17:00 - 07:23:30\nTreni coinvol
+ ti nella chiusura:\n  - REG 2015 (TORINO PORTA NUOVA -> MILANO CENTRALE) (
+ +3m)\n  - REG 2015 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+3m)\nRitardo 
+ massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9391--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T065348Z
+DTEND:20261223T070028Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:53 - 08:00 (primo: TRENO 9391)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 07:53:48 - 08:00:28\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRALE)
+  [Transito]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Trans
+ ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2017--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T071430Z
-DTEND:20261223T072020Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:14 - 08:20 (primo: REG 2017)
+UID:train-2014--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T070437Z
+DTEND:20261223T071007Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:04 - 08:10 (primo: REG 2014)
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 08:14:30 - 08:20:20\nTreni coinvol
+ NUA - 2 TRENI\nChiusura sbarre stimata: 08:04:37 - 08:10:07\nTreni coinvol
+ ti nella chiusura:\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) [
+ Transito]\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]
+ \nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2017--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T071430Z
+DTEND:20261223T072154Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:14 - 08:21 (primo: REG 2017)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 08:14:30 - 08:21:54\nTreni coinvol
  ti nella chiusura:\n  - REG 2017 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n
    - TRENO 9715 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
@@ -99,18 +144,43 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-2014--20261222-S00232@pl-tracker.local-arr
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T073630Z
+DTEND:20261223T074530Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:36 - 08:45 (primo: REG 2014) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 4 TRENI\nChiusura sbarre stimata: 08:36:30 - 08:45:30\nTreni coinvol
+ ti nella chiusura:\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) (
+ +3m) [Arrivo]\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+3m) 
+ [Arrivo]\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+3m) [Part
+ enza]\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+3m) [Partenz
+ a]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normat
+ iva/euristica: Chiusura continua per 4 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-2016--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T080003Z
-DTEND:20261223T080533Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T080014Z
+DTEND:20261223T080544Z
 SUMMARY:[TRANSITO VELOCE] REG 2016 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
  ore 09:04
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 09:00:03 - 09:05:33\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 09:00:14 - 09:05:44\nTreni coinvolti nella chi
  usura:\n  - REG 2016 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Transito stimato senza fermata (74% tratta NOVARA -> VERCELLI\; 
+ uristica: Transito stimato senza fermata (75% tratta NOVARA -> VERCELLI\; 
  pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
@@ -122,8 +192,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2016--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T083630Z
 DTEND:20261223T084100Z
 SUMMARY:[FERMATA] REG 2016 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 09:4
@@ -143,79 +213,74 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2018--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T090106Z
-DTEND:20261223T090636Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:01 - 10:06 (primo: REG 2018) (+10 
- min)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 10:01:06 - 10:06:36\nTreni coinvol
- ti nella chiusura:\n  - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (
- +10m) [Transito]\n  - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+1
- 0m) [Transito]\nRitardo massimo rilevato: 10 min\nAffidabilità stima: 78%
- \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T090114Z
+DTEND:20261223T090644Z
+SUMMARY:[TRANSITO VELOCE] REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
+ ore 10:05 (+10 min)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 10:01:14 - 10:06:44\nTreni coinvolti nella chi
+ usura:\n  - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+10m) [Trans
+ ito]\nRitardo massimo rilevato: 10 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (75% tratta NOVARA -> VER
+ CELLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2018--20261222-S00232@pl-tracker.local-arr
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T093130Z
 DTEND:20261223T093600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:31 - 10:36 (primo: REG 2018) (+1 m
- in)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 10:31:30 - 10:36:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (
- +1m) [Arrivo]\n  - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+1m) 
- [Arrivo]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 10:3
+ 5 (+1 min)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 10:31:30 - 10:36:00\nTreni coinvolti nella chiusura:\n
+   - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+1m) [Arrivo]\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Rilevamento reale da circuito di binario (impegno itinerario ingress
+ o stazione)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2018--20261222-S00232@pl-tracker.local-dep
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T093930Z
 DTEND:20261223T094400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:39 - 10:44 (primo: REG 2018) (+1 m
- in)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 10:39:30 - 10:44:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (
- +1m) [Partenza]\n  - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+1m
- ) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nN
- ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
+SUMMARY:[FERMATA] REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 10:4
+ 3 (+1 min)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 10:39:30 - 10:44:00\nTreni coinvolti nella chiusura:\n
+   - REG 2018 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+1m) [Partenza]\nRit
+ ardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Rilevamento reale da circuito di binario (impegno itinerario parte
+ nza stazione)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2023--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
 DTSTART:20261223T101430Z
 DTEND:20261223T101900Z
 SUMMARY:[FERMATA] REG 2023 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 11:1
@@ -234,40 +299,66 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2727--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-2022--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T114430Z
-DTEND:20261223T114900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:44 - 12:49 (primo: REG 2727)
+DTSTART:20261223T110814Z
+DTEND:20261223T111344Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:08 - 12:13 (primo: REG 2022) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 12:44:30 - 12:49:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2727 (TORINO PORTA NUOVA -> IVREA)\n  - REG 27
- 27 (TORINO PORTA NUOVA -> IVREA)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+ NUA - 2 TRENI\nChiusura sbarre stimata: 12:08:14 - 12:13:44\nTreni coinvol
+ ti nella chiusura:\n  - REG 2022 (MILANO CENTRALE -> TORINO PORTA NUOVA) (
+ +1m) [Transito]\n  - REG 2022 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+1m
+ ) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2022--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T113830Z
+DTEND:20261223T114900Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:38 - 12:49 (primo: REG 2022) (+3 m
+ in)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 3 TRENI\nChiusura sbarre stimata: 12:38:30 - 12:49:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2022 (MILANO CENTRALE -> TORINO PORTA NUOVA) (
+ +3m)\n  - REG 2022 (MILANO CENTRALE -> TORINO PORTA NUOVA) (+3m)\n  - REG 
+ 2727 (TORINO PORTA NUOVA -> IVREA)\nRitardo massimo rilevato: 3 min\nAffid
+ abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 3 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9321--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T125017Z
-DTEND:20261223T125547Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T125030Z
+DTEND:20261223T125600Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) o
  re 13:54
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 13:50:17 - 13:55:47\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 13:50:30 - 13:56:00\nTreni coinvolti nella chi
  usura:\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\nRi
  tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Transito stimato senza fermata (17% tratta TORINO PORTA SUSA -> R
+ ristica: Transito stimato senza fermata (18% tratta TORINO PORTA SUSA -> R
  HO FIERA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
@@ -279,39 +370,39 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9323--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T135017Z
-DTEND:20261223T135547Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:50 - 14:55 (primo: TRENO 9323)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 14:50:17 - 14:55:47\nTreni coinvol
- ti nella chiusura:\n  - TRENO 9323 (TORINO PORTA NUOVA -> ROMA TERMINI) [T
- ransito]\n  - TRENO 9323 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T134914Z
+DTEND:20261223T135444Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9323 (TORINO PORTA NUOVA -> ROMA TERMINI) o
+ re 14:53
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 14:49:14 - 14:54:44\nTreni coinvolti nella chi
+ usura:\n  - TRENO 9323 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\nRi
+ tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Transito stimato senza fermata (14% tratta TORINO PORTA SUSA -> R
+ HO FIERA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9325--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T145017Z
-DTEND:20261223T145547Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T145030Z
+DTEND:20261223T145600Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9325 (TORINO PORTA NUOVA -> NAPOLI CENTRALE
  ) ore 15:54
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 15:50:17 - 15:55:47\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 15:50:30 - 15:56:00\nTreni coinvolti nella chi
  usura:\n  - TRENO 9325 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [Transito]\
  nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (17% tratta TORINO PORTA SUSA -
+ /euristica: Transito stimato senza fermata (18% tratta TORINO PORTA SUSA -
  > RHO FIERA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
@@ -323,173 +414,151 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2033--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T151430Z
 DTEND:20261223T151900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:14 - 16:19 (primo: REG 2033)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 16:14:30 - 16:19:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2033 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n
+SUMMARY:[FERMATA] REG 2033 (TORINO PORTA NUOVA -> MILANO CENTRALE) ore 16:1
+ 8
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 16:14:30 - 16:19:00\nTreni coinvolti nella chiusura:\n
    - REG 2033 (TORINO PORTA NUOVA -> MILANO CENTRALE)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2032--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T160003Z
-DTEND:20261223T160533Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:00 - 17:05 (primo: REG 2032)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 17:00:03 - 17:05:33\nTreni coinvol
- ti nella chiusura:\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) [
- Transito]\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
- i (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T160014Z
+DTEND:20261223T160544Z
+SUMMARY:[TRANSITO VELOCE] REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
+ ore 17:04
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 17:00:14 - 17:05:44\nTreni coinvolti nella chi
+ usura:\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (75% tratta NOVARA -> VERCELLI\; 
+ pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2035--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T161430Z
-DTEND:20261223T162139Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:14 - 17:21 (primo: REG 2035)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 17:14:30 - 17:21:39\nTreni coinvol
- ti nella chiusura:\n  - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n
-   - TRENO 9753 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\n  - TRE
- NO 9753 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CHIVASSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2032--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
+UID:train-9753--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
 SEQUENCE:0
-DTSTART:20261223T163630Z
-DTEND:20261223T164100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:41 (primo: REG 2032)
+DTSTART:20261223T161624Z
+DTEND:20261223T162230Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:16 - 17:22 (primo: TRENO 9753) (+2
+  min)
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 17:36:30 - 17:41:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n
-   - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CHIVASSO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-9329--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T164908Z
-DTEND:20261223T165649Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:49 - 17:56 (primo: TRENO 9329)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 3 TRENI\nChiusura sbarre stimata: 17:49:08 - 17:56:49\nTreni coinvol
- ti nella chiusura:\n  - TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA) [Transi
- to]\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) [Transito
- ]\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA NUOVA) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ NUA - 3 TRENI\nChiusura sbarre stimata: 17:16:24 - 17:22:30\nTreni coinvol
+ ti nella chiusura:\n  - TRENO 9753 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA)
+  [Transito]\n  - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+2m)\n 
+  - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+2m)\nRitardo massimo
+  rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2034--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261223T170003Z
-DTEND:20261223T170604Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:00 - 18:06 (primo: REG 2034)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 18:00:03 - 18:06:04\nTreni coinvol
- ti nella chiusura:\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [
- Transito]\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
- i (0s) inferiore alla soglia minima di sgombero stradale (120s)
+UID:train-2032--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261223T163630Z
+DTEND:20261223T164100Z
+SUMMARY:[FERMATA] REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 17:4
+ 0
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 17:36:30 - 17:41:00\nTreni coinvolti nella chiusura:\n
+   - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2004--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T165129Z
+DTEND:20261223T170544Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:51 - 18:05 (primo: REG 2004) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 4 TRENI\nChiusura sbarre stimata: 17:51:29 - 18:05:44\nTreni coinvol
+ ti nella chiusura:\n  - REG 2004 (MILANO PORTA GARIBALDI -> TORINO PORTA N
+ UOVA) [Transito]\n  - TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA) (+6m) [Tr
+ ansito]\n  - TRENO 9329 (TORINO PORTA NUOVA -> PERUGIA) (+6m) [Transito]\n
+   - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRitardo m
+ assimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2034--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T173630Z
 DTEND:20261223T174100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:36 - 18:41 (primo: REG 2034)
-DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 18:36:30 - 18:41:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n
+SUMMARY:[FERMATA] REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 18:4
+ 0
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 18:36:30 - 18:41:00\nTreni coinvolti nella chiusura:\n
    - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9759--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T174609Z
-DTEND:20261223T175139Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T174624Z
+DTEND:20261223T175154Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9759 (TORINO PORTA NUOVA -> TRIESTE CENTRAL
  E) ore 18:50
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 18:46:09 - 18:51:39\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 18:46:24 - 18:51:54\nTreni coinvolti nella chi
  usura:\n  - TRENO 9759 (TORINO PORTA NUOVA -> TRIESTE CENTRALE) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (17% tratta TORINO PORTA SUSA 
+ a/euristica: Transito stimato senza fermata (18% tratta TORINO PORTA SUSA 
  -> RHO FIERA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
@@ -500,17 +569,61 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-2039--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T181430Z
+DTEND:20261223T181900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:14 - 19:19 (primo: REG 2039)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 19:14:30 - 19:19:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2039 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n
+   - REG 2039 (TORINO PORTA NUOVA -> MILANO CENTRALE)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2041--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T191430Z
+DTEND:20261223T191900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:14 - 20:19 (primo: REG 2041)
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
+ NUA - 2 TRENI\nChiusura sbarre stimata: 20:14:30 - 20:19:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2041 (TORINO PORTA NUOVA -> MILANO CENTRALE)\n
+   - REG 2041 (TORINO PORTA NUOVA -> MILANO CENTRALE)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-797--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T194950Z
-DTEND:20261223T195420Z
-SUMMARY:[TRANSITO VELOCE] IC 797 (TORINO PORTA NUOVA -> SALERNO) ore 20:53
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T195030Z
+DTEND:20261223T195500Z
+SUMMARY:[TRANSITO VELOCE] IC 797 (TORINO PORTA NUOVA -> SALERNO) ore 20:54
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
- E\nChiusura sbarre stimata: 20:49:50 - 20:54:20\nTreni coinvolti nella chi
+ E\nChiusura sbarre stimata: 20:50:30 - 20:55:00\nTreni coinvolti nella chi
  usura:\n  - IC 797 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (33% tratta TORINO PORTA SUSA -> VERCELLI\;
+ Transito stimato senza fermata (35% tratta TORINO PORTA SUSA -> VERCELLI\;
   pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CHIVASSO
 STATUS:CONFIRMED
@@ -522,8 +635,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2043--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
 DTSTART:20261223T201430Z
 DTEND:20261223T201900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:14 - 21:19 (primo: REG 2043)
@@ -543,16 +656,16 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2044--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T220003Z
-DTEND:20261223T220533Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:00 - 23:05 (primo: REG 2044)
+UID:train-2042--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T210014Z
+DTEND:20261223T210619Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:00 - 22:06 (primo: REG 2042)
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 23:00:03 - 23:05:33\nTreni coinvol
- ti nella chiusura:\n  - REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) [
- Transito]\n  - REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]
+ NUA - 2 TRENI\nChiusura sbarre stimata: 22:00:14 - 22:06:19\nTreni coinvol
+ ti nella chiusura:\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) [
+ Transito]\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
  a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
  i (0s) inferiore alla soglia minima di sgombero stradale (120s)
@@ -565,16 +678,16 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2044--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:1
-DTSTART:20261223T223630Z
-DTEND:20261223T224100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:36 - 23:41 (primo: REG 2044)
+UID:train-2042--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:0
+DTSTART:20261223T213630Z
+DTEND:20261223T214100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:36 - 22:41 (primo: REG 2042)
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 23:36:30 - 23:41:00\nTreni coinvol
- ti nella chiusura:\n  - REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n
-   - REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rile
+ NUA - 2 TRENI\nChiusura sbarre stimata: 22:36:30 - 22:41:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA)\n
+   - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rile
  vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
  soglia minima di sgombero stradale (120s)
@@ -587,14 +700,57 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-2044--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T220045Z
+DTEND:20261223T220615Z
+SUMMARY:[TRANSITO VELOCE] REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
+ ore 23:05
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: TRANSITO VELOC
+ E\nChiusura sbarre stimata: 23:00:45 - 23:06:15\nTreni coinvolti nella chi
+ usura:\n  - REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (79% tratta NOVARA -> VERCELLI\; 
+ pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2044--20261222-S00232@pl-tracker.local
+DTSTAMP:20261223T172050Z
+SEQUENCE:2
+DTSTART:20261223T223630Z
+DTEND:20261223T224100Z
+SUMMARY:[FERMATA] REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) ore 23:4
+ 0
+DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: FERMATA\nChius
+ ura sbarre stimata: 23:36:30 - 23:41:00\nTreni coinvolti nella chiusura:\n
+   - REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CHIVASSO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-798--20261222-S00232@pl-tracker.local
-DTSTAMP:20261223T100632Z
-SEQUENCE:0
-DTSTART:20261224T070732Z
-DTEND:20261224T071236Z
+DTSTAMP:20261223T172050Z
+SEQUENCE:1
+DTSTART:20261224T070744Z
+DTEND:20261224T071214Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:07 - 08:12 (primo: IC 798)
 DESCRIPTION:Stazione/PL: CHIVASSO (S00232)\nRegime chiusura: CHIUSURA CONTI
- NUA - 2 TRENI\nChiusura sbarre stimata: 08:07:32 - 08:12:36\nTreni coinvol
+ NUA - 2 TRENI\nChiusura sbarre stimata: 08:07:44 - 08:12:14\nTreni coinvol
  ti nella chiusura:\n  - IC 798 (SALERNO -> TORINO PORTA NUOVA) [Transito]\
  n  - IC 798 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo ri
  levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
