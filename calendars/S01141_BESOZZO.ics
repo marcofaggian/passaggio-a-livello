@@ -9,26 +9,52 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:e14a6dce6ce7b43a68195e736112c62f602c1a5eee0e6ea6975f1e02a1cc
- cb07
+X-CONTENT-HASH:9f4b29f7edc25a026e06939230a856abbd24b73c4a8d44e68281997f7b88
+ 230d
 BEGIN:VEVENT
-UID:train-25302--20261221-S01141@pl-tracker.local
-DTSTAMP:20261222T225042Z
-SEQUENCE:3
-DTSTART:20261222T080230Z
-DTEND:20261222T080700Z
-SUMMARY:[FERMATA] REG 25302 (MILANO PORTA GARIBALDI -> LUINO) ore 09:06
-DESCRIPTION:Stazione/PL: BESOZZO (S01141)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 09:02:30 - 09:07:00\nTreni coinvolti nella chiusura:\n 
-  - REG 25302 (MILANO PORTA GARIBALDI -> LUINO)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
- raccia oraria regolare
+UID:train-25302--20261222-S01141@pl-tracker.local-arr
+DTSTAMP:20261223T100632Z
+SEQUENCE:0
+DTSTART:20261223T080330Z
+DTEND:20261223T080800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:03 - 09:08 (primo: REG 25302) (+8 
+ min)
+DESCRIPTION:Stazione/PL: BESOZZO (S01141)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:03:30 - 09:08:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 25302 (MILANO PORTA GARIBALDI -> LUINO) (+8m) [
+ Arrivo]\n  - REG 25302 (MILANO PORTA GARIBALDI -> LUINO) (+8m) [Arrivo]\nR
+ itardo massimo rilevato: 8 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BESOZZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25302--20261222-S01141@pl-tracker.local-dep
+DTSTAMP:20261223T100632Z
+SEQUENCE:0
+DTSTART:20261223T081500Z
+DTEND:20261223T081930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:15 - 09:19 (primo: REG 25302) (+8 
+ min)
+DESCRIPTION:Stazione/PL: BESOZZO (S01141)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:15:00 - 09:19:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 25302 (MILANO PORTA GARIBALDI -> LUINO) (+8m) [
+ Partenza]\n  - REG 25302 (MILANO PORTA GARIBALDI -> LUINO) (+8m) [Partenza
+ ]\nRitardo massimo rilevato: 8 min\nAffidabilità stima: 99%\nNota normati
+ va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BESOZZO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR
