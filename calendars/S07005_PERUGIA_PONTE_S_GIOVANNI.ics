@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:edd3f065f727c1c3aeedb8abec10abc92c796b232565721286c5524aa891
- 7388
+X-CONTENT-HASH:afb572c3bc0d6a6d9ccb473edfb7681f3403512f664d6b355171c2942695
+ e43d
 BEGIN:VEVENT
 UID:train-7501--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T062230Z
 DTEND:20261224T062700Z
 SUMMARY:[FERMATA] REG 7501 (TERONTOLA CORTONA -> FOLIGNO) ore 07:26
@@ -32,9 +32,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-4712--20261223-S07005@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T065032Z
+DTEND:20261224T065602Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:50 - 07:56 (primo: REG 4712)
+DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:50:32 - 07:56:0
+ 2\nTreni coinvolti nella chiusura:\n  - REG 4712 (ROMA TERMINI -> PERUGIA)
+  [Transito]\n  - REG 4712 (ROMA TERMINI -> PERUGIA) [Transito]\nRitardo ma
+ ssimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-4720--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T071000Z
 DTEND:20261224T071600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:10 - 08:16 (primo: REG 4720) (+1 m
@@ -56,15 +78,15 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23960--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
-DTSTART:20261224T073021Z
-DTEND:20261224T073551Z
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
+DTSTART:20261224T073016Z
+DTEND:20261224T073546Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:30 - 08:35 (primo: REG 23960) (+2 
  min)
 DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:30:21 - 08:35:5
- 1\nTreni coinvolti nella chiusura:\n  - REG 23960 (ROMA TIBURTINA -> RIETI
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:30:16 - 08:35:4
+ 6\nTreni coinvolti nella chiusura:\n  - REG 23960 (ROMA TIBURTINA -> RIETI
  ) (+2m) [Transito]\n  - REG 23960 (ROMA TIBURTINA -> RIETI) (+2m) [Transit
  o]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normat
  iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
@@ -79,16 +101,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4724--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
-DTSTART:20261224T080821Z
-DTEND:20261224T081351Z
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
+DTSTART:20261224T080814Z
+DTEND:20261224T081344Z
 SUMMARY:[TRANSITO VELOCE] REG 4724 (ROMA TERMINI -> PERUGIA) ore 09:12
 DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : TRANSITO VELOCE\nChiusura sbarre stimata: 09:08:21 - 09:13:51\nTreni coi
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 09:08:14 - 09:13:44\nTreni coi
  nvolti nella chiusura:\n  - REG 4724 (ROMA TERMINI -> PERUGIA) [Transito]\
  nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (66% tratta NARNI AMELIA -> TER
+ /euristica: Transito stimato senza fermata (65% tratta NARNI AMELIA -> TER
  NI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
 STATUS:CONFIRMED
@@ -99,31 +121,60 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4073--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
+UID:train-4712--20261223-S07005@pl-tracker.local-arr
+DTSTAMP:20261224T164650Z
 SEQUENCE:0
-DTSTART:20261224T092300Z
-DTEND:20261224T092730Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:23 - 10:27 (primo: REG 4073)
+DTSTART:20261224T082030Z
+DTEND:20261224T083030Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:20 - 09:30 (primo: REG 4712) (+8 m
+ in)
 DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:23:00 - 10:27:3
- 0\nTreni coinvolti nella chiusura:\n  - REG 4073 (FIRENZE SANTA MARIA NOVE
- LLA -> FOLIGNO)\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\nRi
- tardo massimo rilevato: -3 min\nAffidabilità stima: 99%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+ : CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 09:20:30 - 09:30:3
+ 0\nTreni coinvolti nella chiusura:\n  - REG 4712 (ROMA TERMINI -> PERUGIA)
+  (+8m) [Arrivo]\n  - REG 4712 (ROMA TERMINI -> PERUGIA) (+8m) [Arrivo]\n  
+ - REG 4712 (ROMA TERMINI -> PERUGIA) (+8m) [Partenza]\n  - REG 4712 (ROMA 
+ TERMINI -> PERUGIA) (+8m) [Partenza]\nRitardo massimo rilevato: 8 min\nAff
+ idabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-3
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4073--20261223-S07005@pl-tracker.local-arr
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T092300Z
+DTEND:20261224T093130Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:23 - 10:31 (primo: REG 4073) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
+ : CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:23:00 - 10:31:3
+ 0\nTreni coinvolti nella chiusura:\n  - REG 4073 (FIRENZE SANTA MARIA NOVE
+ LLA -> FOLIGNO) (+1m) [Arrivo]\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA 
+ -> FOLIGNO) (+1m) [Arrivo]\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA -> F
+ OLIGNO) (+1m) [Partenza]\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOL
+ IGNO) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità sti
+ ma: 99%\nNota normativa/euristica: Chiusura continua per 4 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
+LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4724--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T094230Z
 DTEND:20261224T094700Z
 SUMMARY:[FERMATA] REG 4724 (ROMA TERMINI -> PERUGIA) ore 10:46
@@ -141,17 +192,87 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-4731--20261223-S07005@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T125130Z
+DTEND:20261224T125830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:51 - 13:58 (primo: REG 4731) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:51:30 - 13:58:3
+ 0\nTreni coinvolti nella chiusura:\n  - REG 4731 (PERUGIA -> ROMA TERMINI)
+  (+1m)\n  - REG 4731 (PERUGIA -> ROMA TERMINI) (+1m)\nRitardo massimo rile
+ vato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4080--20261223-S07005@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T141300Z
+DTEND:20261224T141830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:13 - 15:18 (primo: REG 4080) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:13:00 - 15:18:3
+ 0\nTreni coinvolti nella chiusura:\n  - REG 4080 (FOLIGNO -> FIRENZE SANTA
+  MARIA NOVELLA) (+2m) [Transito]\n  - REG 4080 (FOLIGNO -> FIRENZE SANTA M
+ ARIA NOVELLA) (+2m) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4080--20261223-S07005@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T142130Z
+DTEND:20261224T142800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:21 - 15:28 (primo: REG 4080) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:21:30 - 15:28:0
+ 0\nTreni coinvolti nella chiusura:\n  - REG 4080 (FOLIGNO -> FIRENZE SANTA
+  MARIA NOVELLA) (+2m)\n  - REG 4080 (FOLIGNO -> FIRENZE SANTA MARIA NOVELL
+ A) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-7518--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
-DTSTART:20261224T145324Z
-DTEND:20261224T145854Z
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
+DTSTART:20261224T145330Z
+DTEND:20261224T145900Z
 SUMMARY:[TRANSITO VELOCE] REG 7518 (FOLIGNO -> TERONTOLA CORTONA) ore 15:57
 DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : TRANSITO VELOCE\nChiusura sbarre stimata: 15:53:24 - 15:58:54\nTreni coi
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 15:53:30 - 15:59:00\nTreni coi
  nvolti nella chiusura:\n  - REG 7518 (FOLIGNO -> TERONTOLA CORTONA) [Trans
  ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Transito stimato senza fermata (73% tratta ASSISI -> BAST
+ ativa/euristica: Transito stimato senza fermata (75% tratta ASSISI -> BAST
  IA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
 STATUS:CONFIRMED
@@ -163,8 +284,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-7518--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T150430Z
 DTEND:20261224T150900Z
 SUMMARY:[FERMATA] REG 7518 (FOLIGNO -> TERONTOLA CORTONA) ore 16:08
@@ -182,39 +303,17 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8852--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
-DTSTART:20261224T164508Z
-DTEND:20261224T165038Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:45 - 17:50 (primo: TRENO 8852)
-DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:45:08 - 17:50:3
- 8\nTreni coinvolti nella chiusura:\n  - TRENO 8852 (ROMA TERMINI -> RAVENN
- A) [Transito]\n  - TRENO 8852 (ROMA TERMINI -> RAVENNA) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-4514--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
-DTSTART:20261224T165721Z
-DTEND:20261224T170251Z
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
+DTSTART:20261224T165714Z
+DTEND:20261224T170244Z
 SUMMARY:[TRANSITO VELOCE] REG 4514 (ROMA TERMINI -> FOLIGNO) ore 18:01
 DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : TRANSITO VELOCE\nChiusura sbarre stimata: 17:57:21 - 18:02:51\nTreni coi
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 17:57:14 - 18:02:44\nTreni coi
  nvolti nella chiusura:\n  - REG 4514 (ROMA TERMINI -> FOLIGNO) [Transito]\
  nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (66% tratta NARNI AMELIA -> TER
+ /euristica: Transito stimato senza fermata (65% tratta NARNI AMELIA -> TER
  NI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
 STATUS:CONFIRMED
@@ -226,40 +325,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4081--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T173530Z
 DTEND:20261224T174000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:35 - 18:40 (primo: REG 4081)
+SUMMARY:[FERMATA] REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) ore 18:
+ 39
 DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:35:30 - 18:40:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVE
- LLA -> FOLIGNO)\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+ : FERMATA\nChiusura sbarre stimata: 18:35:30 - 18:40:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
+ istica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4262--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
+UID:train-4158--20261223-S07005@pl-tracker.local
+DTSTAMP:20261224T164650Z
 SEQUENCE:0
-DTSTART:20261224T202721Z
-DTEND:20261224T203251Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:27 - 21:32 (primo: REG 4262)
+DTSTART:20261224T182814Z
+DTEND:20261224T183344Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:28 - 19:33 (primo: REG 4158)
 DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:27:21 - 21:32:5
- 1\nTreni coinvolti nella chiusura:\n  - REG 4262 (ROMA TIBURTINA -> TERNI)
-  [Transito]\n  - REG 4262 (ROMA TIBURTINA -> TERNI) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:28:14 - 19:33:4
+ 4\nTreni coinvolti nella chiusura:\n  - REG 4158 (ROMA TERMINI -> ANCONA) 
+ [Transito]\n  - REG 4158 (ROMA TERMINI -> ANCONA) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -269,15 +367,36 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4160--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
-DTSTART:20261224T211701Z
-DTEND:20261224T212231Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:17 - 22:22 (primo: REG 4160)
+UID:train-4262--20261223-S07005@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
+DTSTART:20261224T202714Z
+DTEND:20261224T203244Z
+SUMMARY:[TRANSITO VELOCE] REG 4262 (ROMA TIBURTINA -> TERNI) ore 21:31
 DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:17:01 - 22:22:3
- 1\nTreni coinvolti nella chiusura:\n  - REG 4160 (ROMA TERMINI -> ANCONA) 
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 21:27:14 - 21:32:44\nTreni coi
+ nvolti nella chiusura:\n  - REG 4262 (ROMA TIBURTINA -> TERNI) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (65% tratta NARNI AMELIA -> TER
+ NI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PERUGIA PONTE S.GIOVANNI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4160--20261223-S07005@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
+DTSTART:20261224T211653Z
+DTEND:20261224T212223Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:16 - 22:22 (primo: REG 4160)
+DESCRIPTION:Stazione/PL: PERUGIA PONTE S.GIOVANNI (S07005)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:16:53 - 22:22:2
+ 3\nTreni coinvolti nella chiusura:\n  - REG 4160 (ROMA TERMINI -> ANCONA) 
  [Transito]\n  - REG 4160 (ROMA TERMINI -> ANCONA) [Transito]\nRitardo mass
  imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
  hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
@@ -292,8 +411,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-599--20261223-S07005@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T222315Z
 DTEND:20261224T222800Z
 SUMMARY:[FERMATA] IC 599 (MILANO CENTRALE -> TERNI) ore 23:27

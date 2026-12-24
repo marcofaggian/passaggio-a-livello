@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:d916007f276b9b51fa29a37868a6c35536e2348edfca93cc5a56cef6392e
- a7d3
+X-CONTENT-HASH:82f203ebae4a8fe219a54e6015fe0eb8e10fda41a2b5c7e9ca901ed936f1
+ 691b
 BEGIN:VEVENT
 UID:train-20788--20261223-S08515@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
 DTSTART:20261224T074530Z
 DTEND:20261224T075230Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:45 - 08:52 (primo: REG 20788)
@@ -35,8 +35,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20792--20261223-S08515@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T082500Z
 DTEND:20261224T083200Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:25 - 09:32 (primo: REG 20792) (+6 
@@ -58,8 +58,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20794--20261223-S08515@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T113030Z
 DTEND:20261224T113500Z
 SUMMARY:[FERMATA] REG 20794 (ROMA TIBURTINA -> AVEZZANO) ore 12:34
@@ -77,60 +77,131 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20798--20261223-S08515@pl-tracker.local
-DTSTAMP:20261224T092751Z
+UID:train-21249--20261223-S08515@pl-tracker.local
+DTSTAMP:20261224T164650Z
 SEQUENCE:0
-DTSTART:20261224T154030Z
-DTEND:20261224T154500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:40 - 16:45 (primo: REG 20798)
+DTSTART:20261224T151430Z
+DTEND:20261224T152200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:14 - 16:22 (primo: REG 21249) (+2 
+ min)
 DESCRIPTION:Stazione/PL: ROVIANO (S08515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 16:40:30 - 16:45:00\nTreni coinvolt
- i nella chiusura:\n  - REG 20798 (ROMA TIBURTINA -> AVEZZANO)\n  - REG 207
- 98 (ROMA TIBURTINA -> AVEZZANO)\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 16:14:30 - 16:22:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 21249 (AVEZZANO -> ROMA TIBURTINA) (+2m)\n  - R
+ EG 21249 (AVEZZANO -> ROMA TIBURTINA) (+2m)\nRitardo massimo rilevato: 2 m
+ in\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20798--20261223-S08515@pl-tracker.local-arr
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T153230Z
+DTEND:20261224T153723Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:32 - 16:37 (primo: REG 20798) (+5 
+ min)
+DESCRIPTION:Stazione/PL: ROVIANO (S08515)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 16:32:30 - 16:37:23\nTreni coinvolt
+ i nella chiusura:\n  - REG 20798 (ROMA TIBURTINA -> AVEZZANO) [Arrivo]\n  
+ - REG 20798 (ROMA TIBURTINA -> AVEZZANO) [Arrivo]\n  - REG 20777 (AVEZZANO
+  -> ROMA TIBURTINA) (+5m) [Transito]\n  - REG 20777 (AVEZZANO -> ROMA TIBU
+ RTINA) (+5m) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità st
+ ima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
+LOCATION:Passaggio a Livello / Stazione ROVIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20777--20261223-S08515@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T154330Z
+DTEND:20261224T155030Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:43 - 16:50 (primo: REG 20777) (+1 
+ min)
+DESCRIPTION:Stazione/PL: ROVIANO (S08515)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 16:43:30 - 16:50:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 20777 (AVEZZANO -> ROMA TIBURTINA) (+1m)\n  - R
+ EG 20777 (AVEZZANO -> ROMA TIBURTINA) (+1m)\n  - REG 20798 (ROMA TIBURTINA
+  -> AVEZZANO) [Partenza]\n  - REG 20798 (ROMA TIBURTINA -> AVEZZANO) [Part
+ enza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota nor
+ mativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione ROVIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4166--20261223-S08515@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
-DTSTART:20261224T163604Z
-DTEND:20261224T164134Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:41 (primo: REG 4166)
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
+DTSTART:20261224T163641Z
+DTEND:20261224T164211Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:42 (primo: REG 4166) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: ROVIANO (S08515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:36:04 - 17:41:34\nTreni coinvolt
- i nella chiusura:\n  - REG 4166 (ROMA TERMINI -> PESCARA) [Transito]\n  - 
- REG 4166 (ROMA TERMINI -> PESCARA) [Transito]\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 17:36:41 - 17:42:11\nTreni coinvolt
+ i nella chiusura:\n  - REG 4166 (ROMA TERMINI -> PESCARA) (+1m) [Transito]
+ \n  - REG 4166 (ROMA TERMINI -> PESCARA) (+1m) [Transito]\nRitardo massimo
+  rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ROVIANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21250--20261223-S08515@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
 DTSTART:20261224T171830Z
 DTEND:20261224T172300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:18 - 18:23 (primo: REG 21250)
+SUMMARY:[FERMATA] REG 21250 (ROMA TIBURTINA -> AVEZZANO) ore 18:22
+DESCRIPTION:Stazione/PL: ROVIANO (S08515)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 18:18:30 - 18:23:00\nTreni coinvolti nella chiusura:\n 
+  - REG 21250 (ROMA TIBURTINA -> AVEZZANO)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
+LOCATION:Passaggio a Livello / Stazione ROVIANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21252--20261223-S08515@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T192630Z
+DTEND:20261224T193100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:26 - 20:31 (primo: REG 21252)
 DESCRIPTION:Stazione/PL: ROVIANO (S08515)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:18:30 - 18:23:00\nTreni coinvolt
- i nella chiusura:\n  - REG 21250 (ROMA TIBURTINA -> AVEZZANO)\n  - REG 212
- 50 (ROMA TIBURTINA -> AVEZZANO)\nRitardo massimo rilevato: 0 min\nAffidabi
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:26:30 - 20:31:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 21252 (ROMA TIBURTINA -> AVEZZANO)\n  - REG 212
+ 52 (ROMA TIBURTINA -> AVEZZANO)\nRitardo massimo rilevato: 0 min\nAffidabi
  lità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni:
   intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
  bero stradale (120s)

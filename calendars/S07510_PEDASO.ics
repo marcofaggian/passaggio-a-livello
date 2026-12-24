@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:cbccd6671e1ff2d63d4b2d8b8204e13f94535883f2957b36178c312fb5af
- c78c
+X-CONTENT-HASH:9b710de6d498b0150cf468ad229604afc96a39b7cffeb8d29e1c25afb58d
+ f0a5
 BEGIN:VEVENT
 UID:train-4205--20261223-S07510@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T050030Z
 DTEND:20261224T050500Z
 SUMMARY:[FERMATA] REG 4205 (ANCONA -> PESCARA) ore 06:04
@@ -33,39 +33,58 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19714--20261223-S07510@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
 DTSTART:20261224T085058Z
 DTEND:20261224T085628Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:50 - 09:56 (primo: REG 19714) (+1 
- min)
-DESCRIPTION:Stazione/PL: PEDASO (S07510)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 09:50:58 - 09:56:28\nTreni coinvolti
-  nella chiusura:\n  - REG 19714 (ASCOLI PICENO -> ANCONA) (+1m) [Transito]
- \n  - REG 19714 (ASCOLI PICENO -> ANCONA) (+1m) [Transito]\nRitardo massim
- o rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] REG 19714 (ASCOLI PICENO -> ANCONA) ore 09:55 (+1
+  min)
+DESCRIPTION:Stazione/PL: PEDASO (S07510)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 09:50:58 - 09:56:28\nTreni coinvolti nella chius
+ ura:\n  - REG 19714 (ASCOLI PICENO -> ANCONA) (+1m) [Transito]\nRitardo ma
+ ssimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (69% tratta S.BENEDETTO DEL TRONTO -> GROT
+ TAMMARE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PEDASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19714--20261223-S07510@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
 DTSTART:20261224T090030Z
 DTEND:20261224T090700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:00 - 10:07 (primo: REG 19714) (+1 
+SUMMARY:[FERMATA] REG 19714 (ASCOLI PICENO -> ANCONA) ore 10:06 (+1 min)
+DESCRIPTION:Stazione/PL: PEDASO (S07510)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 10:00:30 - 10:07:00\nTreni coinvolti nella chiusura:\n  
+ - REG 19714 (ASCOLI PICENO -> ANCONA) (+1m)\nRitardo massimo rilevato: 1 m
+ in\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale 
+ da circuito di binario
+LOCATION:Passaggio a Livello / Stazione PEDASO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19713--20261223-S07510@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
+DTSTART:20261224T103400Z
+DTEND:20261224T104130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:34 - 11:41 (primo: REG 19713) (+1 
  min)
 DESCRIPTION:Stazione/PL: PEDASO (S07510)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 10:00:30 - 10:07:00\nTreni coinvolti
-  nella chiusura:\n  - REG 19714 (ASCOLI PICENO -> ANCONA) (+1m)\n  - REG 1
- 9714 (ASCOLI PICENO -> ANCONA) (+1m)\nRitardo massimo rilevato: 1 min\nAff
+ A - 2 TRENI\nChiusura sbarre stimata: 11:34:00 - 11:41:30\nTreni coinvolti
+  nella chiusura:\n  - REG 19713 (ANCONA -> ASCOLI PICENO) (+1m)\n  - REG 1
+ 9713 (ANCONA -> ASCOLI PICENO) (+1m)\nRitardo massimo rilevato: 1 min\nAff
  idabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 t
  reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
   sgombero stradale (120s)
@@ -78,31 +97,9 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19713--20261223-S07510@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
-DTSTART:20261224T103530Z
-DTEND:20261224T104000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:35 - 11:40 (primo: REG 19713)
-DESCRIPTION:Stazione/PL: PEDASO (S07510)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 11:35:30 - 11:40:00\nTreni coinvolti
-  nella chiusura:\n  - REG 19713 (ANCONA -> ASCOLI PICENO)\n  - REG 19713 (
- ANCONA -> ASCOLI PICENO)\nRitardo massimo rilevato: 0 min\nAffidabilità s
- tima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
- allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
- radale (120s)
-LOCATION:Passaggio a Livello / Stazione PEDASO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-19737--20261223-S07510@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T153430Z
 DTEND:20261224T153900Z
 SUMMARY:[FERMATA] REG 19737 (ANCONA -> ASCOLI PICENO) ore 16:38
@@ -120,9 +117,55 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-4223--20261223-S07510@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T164100Z
+DTEND:20261224T164730Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:41 - 17:47 (primo: REG 4223) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: PEDASO (S07510)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 17:41:00 - 17:47:30\nTreni coinvolti
+  nella chiusura:\n  - REG 4223 (ANCONA -> PESCARA) (+6m)\n  - REG 4223 (AN
+ CONA -> PESCARA) (+6m)\nRitardo massimo rilevato: 6 min\nAffidabilità sti
+ ma: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
+LOCATION:Passaggio a Livello / Stazione PEDASO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4279--20261223-S07510@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T173630Z
+DTEND:20261224T174100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:36 - 18:41 (primo: REG 4279) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: PEDASO (S07510)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 18:36:30 - 18:41:00\nTreni coinvolti
+  nella chiusura:\n  - REG 4279 (ANCONA -> PESCARA) (+2m)\n  - REG 4279 (AN
+ CONA -> PESCARA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità sti
+ ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
+LOCATION:Passaggio a Livello / Stazione PEDASO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-19763--20261223-S07510@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T203030Z
 DTEND:20261224T203500Z
 SUMMARY:[FERMATA] REG 19763 (ANCONA -> ASCOLI PICENO) ore 21:34
@@ -135,6 +178,28 @@ LOCATION:Passaggio a Livello / Stazione PEDASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19775--20261223-S07510@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T213930Z
+DTEND:20261224T214400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:39 - 22:44 (primo: REG 19775)
+DESCRIPTION:Stazione/PL: PEDASO (S07510)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 22:39:30 - 22:44:00\nTreni coinvolti
+  nella chiusura:\n  - REG 19775 (ANCONA -> S.BENEDETTO DEL TRONTO)\n  - RE
+ G 19775 (ANCONA -> S.BENEDETTO DEL TRONTO)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PEDASO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

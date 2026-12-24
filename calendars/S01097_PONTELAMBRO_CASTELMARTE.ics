@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:13216ff8cbf1e083ffa3fb4f090e6b2ac55c39b6b05fd4fcc5e712cff4ca
- b5e7
+X-CONTENT-HASH:0e163c684fa71aa5894b503d12869555ddb7a32413150efc6f3b397f6f39
+ 01ac
 BEGIN:VEVENT
 UID:train-4611--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T061630Z
 DTEND:20261224T062100Z
 SUMMARY:[FERMATA] REG 4611 (MILANO CADORNA -> ASSO) ore 07:20
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4615--20261223-S01097@pl-tracker.local-arr
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
 DTSTART:20261224T072032Z
 DTEND:20261224T072502Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:20 - 08:25 (primo: REG 4615) (+11 
@@ -56,8 +56,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4615--20261223-S01097@pl-tracker.local-dep
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
 DTSTART:20261224T072825Z
 DTEND:20261224T073255Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:28 - 08:32 (primo: REG 4615) (+11 
@@ -78,75 +78,167 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-631--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
+UID:train-632--20261223-S01097@pl-tracker.local-arr
+DTSTAMP:20261224T164650Z
 SEQUENCE:0
-DTSTART:20261224T101430Z
-DTEND:20261224T101900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:14 - 11:19 (primo: REG 631)
+DTSTART:20261224T083228Z
+DTEND:20261224T083658Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:32 - 09:36 (primo: REG 632) (+2 mi
+ n)
 DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
- a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:14:30 - 11:19:
- 00\nTreni coinvolti nella chiusura:\n  - REG 631 (MILANO CADORNA -> ASSO)\
- n  - REG 631 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: -1 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:32:28 - 09:36:
+ 58\nTreni coinvolti nella chiusura:\n  - REG 632 (ASSO -> MILANO CADORNA) 
+ (+2m) [Arrivo]\n  - REG 632 (ASSO -> MILANO CADORNA) (+2m) [Arrivo]\nRitar
+ do massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-632--20261223-S01097@pl-tracker.local-dep
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T084043Z
+DTEND:20261224T084513Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:40 - 09:45 (primo: REG 632) (+2 mi
+ n)
+DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:40:43 - 09:45:
+ 13\nTreni coinvolti nella chiusura:\n  - REG 632 (ASSO -> MILANO CADORNA) 
+ (+2m) [Partenza]\n  - REG 632 (ASSO -> MILANO CADORNA) (+2m) [Partenza]\nR
+ itardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-631--20261223-S01097@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
+DTSTART:20261224T101430Z
+DTEND:20261224T101900Z
+SUMMARY:[FERMATA] REG 631 (MILANO CADORNA -> ASSO) ore 11:18
+DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
+ a: FERMATA\nChiusura sbarre stimata: 11:14:30 - 11:19:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 631 (MILANO CADORNA -> ASSO)\nRitardo massimo ril
+ evato: -1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
+ one con anticipo (-1 min)
+LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-635--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
+UID:train-635--20261223-S01097@pl-tracker.local-arr
+DTSTAMP:20261224T164650Z
 SEQUENCE:0
-DTSTART:20261224T111530Z
-DTEND:20261224T112000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:15 - 12:20 (primo: REG 635)
+DTSTART:20261224T111339Z
+DTEND:20261224T111809Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:13 - 12:18 (primo: REG 635) (+7 mi
+ n)
 DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
- a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:15:30 - 12:20:
- 00\nTreni coinvolti nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO)\
- n  - REG 635 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:13:39 - 12:18:
+ 09\nTreni coinvolti nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO) 
+ (+7m) [Arrivo]\n  - REG 635 (MILANO CADORNA -> ASSO) (+7m) [Arrivo]\nRitar
+ do massimo rilevato: 7 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-652--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
+UID:train-635--20261223-S01097@pl-tracker.local-dep
+DTSTAMP:20261224T164650Z
 SEQUENCE:0
-DTSTART:20261224T133730Z
-DTEND:20261224T134200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:37 - 14:42 (primo: REG 652)
+DTSTART:20261224T112216Z
+DTEND:20261224T112646Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:22 - 12:26 (primo: REG 635) (+7 mi
+ n)
 DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
- a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:37:30 - 14:42:
- 00\nTreni coinvolti nella chiusura:\n  - REG 652 (ASSO -> MILANO CADORNA)\
- n  - REG 652 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:22:16 - 12:26:
+ 46\nTreni coinvolti nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO) 
+ (+7m) [Partenza]\n  - REG 635 (MILANO CADORNA -> ASSO) (+7m) [Partenza]\nR
+ itardo massimo rilevato: 7 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-652--20261223-S01097@pl-tracker.local-arr
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T133953Z
+DTEND:20261224T134423Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:39 - 14:44 (primo: REG 652) (+10 m
+ in)
+DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:39:53 - 14:44:
+ 23\nTreni coinvolti nella chiusura:\n  - REG 652 (ASSO -> MILANO CADORNA) 
+ (+10m) [Arrivo]\n  - REG 652 (ASSO -> MILANO CADORNA) (+10m) [Arrivo]\nRit
+ ardo massimo rilevato: 10 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-652--20261223-S01097@pl-tracker.local-dep
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T134818Z
+DTEND:20261224T135248Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:48 - 14:52 (primo: REG 652) (+10 m
+ in)
+DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:48:18 - 14:52:
+ 48\nTreni coinvolti nella chiusura:\n  - REG 652 (ASSO -> MILANO CADORNA) 
+ (+10m) [Partenza]\n  - REG 652 (ASSO -> MILANO CADORNA) (+10m) [Partenza]\
+ nRitardo massimo rilevato: 10 min\nAffidabilità stima: 99%\nNota normativ
+ a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-656--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T143730Z
 DTEND:20261224T144200Z
 SUMMARY:[FERMATA] REG 656 (ASSO -> MILANO CADORNA) ore 15:41
@@ -165,8 +257,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-651--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T151530Z
 DTEND:20261224T152000Z
 SUMMARY:[FERMATA] REG 651 (MILANO CADORNA -> ASSO) ore 16:19
@@ -184,9 +276,55 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-668--20261223-S01097@pl-tracker.local-arr
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T163634Z
+DTEND:20261224T164104Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:36 - 17:41 (primo: REG 668) (+6 mi
+ n)
+DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:36:34 - 17:41:
+ 04\nTreni coinvolti nella chiusura:\n  - REG 668 (ASSO -> MILANO CADORNA) 
+ (+6m) [Arrivo]\n  - REG 668 (ASSO -> MILANO CADORNA) (+6m) [Arrivo]\nRitar
+ do massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-668--20261223-S01097@pl-tracker.local-dep
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T164439Z
+DTEND:20261224T164909Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:44 - 17:49 (primo: REG 668) (+6 mi
+ n)
+DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:44:39 - 17:49:
+ 09\nTreni coinvolti nella chiusura:\n  - REG 668 (ASSO -> MILANO CADORNA) 
+ (+6m) [Partenza]\n  - REG 668 (ASSO -> MILANO CADORNA) (+6m) [Partenza]\nR
+ itardo massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-678--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T183730Z
 DTEND:20261224T184200Z
 SUMMARY:[FERMATA] REG 678 (ASSO -> MILANO CADORNA) ore 19:41
@@ -204,9 +342,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-1673--20261223-S01097@pl-tracker.local
+DTSTAMP:20261224T164650Z
+SEQUENCE:0
+DTSTART:20261224T184630Z
+DTEND:20261224T185100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:46 - 19:51 (primo: REG 1673)
+DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
+ a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:46:30 - 19:51:
+ 00\nTreni coinvolti nella chiusura:\n  - REG 1673 (MILANO CADORNA -> ASSO)
+ \n  - REG 1673 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-680--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T193730Z
 DTEND:20261224T194200Z
 SUMMARY:[FERMATA] REG 680 (ASSO -> MILANO CADORNA) ore 20:41
@@ -225,44 +385,40 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-681--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:1
+DTSTAMP:20261224T164650Z
+SEQUENCE:2
 DTSTART:20261224T201530Z
 DTEND:20261224T202000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:15 - 21:20 (primo: REG 681)
+SUMMARY:[FERMATA] REG 681 (MILANO CADORNA -> ASSO) ore 21:19
 DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
- a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:15:30 - 21:20:
- 00\nTreni coinvolti nella chiusura:\n  - REG 681 (MILANO CADORNA -> ASSO)\
- n  - REG 681 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ a: FERMATA\nChiusura sbarre stimata: 21:15:30 - 21:20:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 681 (MILANO CADORNA -> ASSO)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-685--20261223-S01097@pl-tracker.local
-DTSTAMP:20261224T092751Z
-SEQUENCE:0
+DTSTAMP:20261224T164650Z
+SEQUENCE:1
 DTSTART:20261224T211530Z
 DTEND:20261224T212000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:15 - 22:20 (primo: REG 685)
+SUMMARY:[FERMATA] REG 685 (MILANO CADORNA -> ASSO) ore 22:19
 DESCRIPTION:Stazione/PL: PONTELAMBRO - CASTELMARTE (S01097)\nRegime chiusur
- a: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:15:30 - 22:20:
- 00\nTreni coinvolti nella chiusura:\n  - REG 685 (MILANO CADORNA -> ASSO)\
- n  - REG 685 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ a: FERMATA\nChiusura sbarre stimata: 22:15:30 - 22:20:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 685 (MILANO CADORNA -> ASSO)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PONTELAMBRO - CASTELMARTE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
