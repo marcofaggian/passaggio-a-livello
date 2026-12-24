@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:85e5b54020dd88257fdfb3a258ddaae220fbbe8e9e61d087686712173cd4
- 7967
+X-CONTENT-HASH:c1c63dbefd9e95872cfefb97b0976d68303953bc78af23029dffc40407aa
+ 531e
 BEGIN:VEVENT
 UID:train-5840--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T040530Z
 DTEND:20261224T041000Z
 SUMMARY:[FERMATA] REG 5840 (NAPOLI CENTRALE -> ROMA TIBURTINA) ore 05:09
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21144--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T052730Z
 DTEND:20261224T053200Z
 SUMMARY:[FERMATA] REG 21144 (CASERTA -> NAPOLI CENTRALE) ore 06:31
@@ -53,156 +53,189 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21146--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T060030Z
-DTEND:20261224T060854Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:00 - 07:08 (primo: REG 21146) (+3 
- min)
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:00:30 - 07:08:54\nTr
- eni coinvolti nella chiusura:\n  - REG 21146 (CASERTA -> NAPOLI CENTRALE) 
- (+3m)\n  - REG 21146 (CASERTA -> NAPOLI CENTRALE) (+3m)\n  - REG 21420 (NA
- POLI CENTRALE -> VILLA LITERNO) [Transito]\nRitardo massimo rilevato: 3 mi
- n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
- er 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+DTEND:20261224T060700Z
+SUMMARY:[FERMATA] REG 21146 (CASERTA -> NAPOLI CENTRALE) ore 07:06 (+3 min)
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 07:00:30 - 07:07:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 21146 (CASERTA -> NAPOLI CENTRALE) (+3m)\nRitardo massi
+ mo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ri
+ levamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21420--20261223-S09300@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:0
+DTSTART:20261224T061715Z
+DTEND:20261224T062245Z
+SUMMARY:[TRANSITO VELOCE] REG 21420 (NAPOLI CENTRALE -> VILLA LITERNO) ore 
+ 07:21
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 07:17:15 - 07:22:45\nTreni coinvolt
+ i nella chiusura:\n  - REG 21420 (NAPOLI CENTRALE -> VILLA LITERNO) [Trans
+ ito]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (64% tratta ALBANOVA -> V
+ ILLA LITERNO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21066--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:0
-DTSTART:20261224T073044Z
-DTEND:20261224T074219Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:30 - 08:42 (primo: REG 21066)
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:30:44 - 08:42:19\nTr
- eni coinvolti nella chiusura:\n  - REG 21066 (NAPOLI CENTRALE -> ROMA TERM
- INI) [Transito]\n  - REG 21066 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito
- ]\nRitardo massimo rilevato: -9 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
- ggi (35s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261224T215241Z
+SEQUENCE:1
+DTSTART:20261224T074237Z
+DTEND:20261224T074807Z
+SUMMARY:[TRANSITO VELOCE] REG 21066 (NAPOLI CENTRALE -> ROMA TERMINI) ore 0
+ 8:46
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 08:42:37 - 08:48:07\nTreni coinvolt
+ i nella chiusura:\n  - REG 21066 (NAPOLI CENTRALE -> ROMA TERMINI) [Transi
+ to]\nRitardo massimo rilevato: -9 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (64% tratta ALBANOVA -> VI
+ LLA LITERNO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-9
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21049--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
-DTSTART:20261224T075636Z
-DTEND:20261224T080632Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:56 - 09:06 (primo: REG 21049)
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:56:36 - 09:06:32\nTr
- eni coinvolti nella chiusura:\n  - REG 21049 (ROMA TIBURTINA -> NAPOLI CEN
- TRALE) [Transito]\n  - REG 21049 (ROMA TIBURTINA -> NAPOLI CENTRALE) [Tran
- sito]\n  - TRENO 8348 (BARI CENTRALE -> ROMA TERMINI) [Transito]\nRitardo 
- massimo rilevato: -15 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
+DTSTART:20261224T075649Z
+DTEND:20261224T080219Z
+SUMMARY:[TRANSITO VELOCE] REG 21049 (ROMA TIBURTINA -> NAPOLI CENTRALE) ore
+  09:01
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 08:56:49 - 09:02:19\nTreni coinvolt
+ i nella chiusura:\n  - REG 21049 (ROMA TIBURTINA -> NAPOLI CENTRALE) [Tran
+ sito]\nRitardo massimo rilevato: -16 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Transito stimato senza fermata (80% tratta FORMIA-GAET
+ A -> VILLA LITERNO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:-15
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-16
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21410--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
 DTSTART:20261224T091800Z
 DTEND:20261224T092430Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:18 - 10:24 (primo: REG 21410) (+2 
- min)
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:18:00 - 10:24:30\nTr
- eni coinvolti nella chiusura:\n  - REG 21410 (CASERTA -> NAPOLI CENTRALE) 
- (+2m)\n  - REG 21410 (CASERTA -> NAPOLI CENTRALE) (+2m)\nRitardo massimo r
- ilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 21410 (CASERTA -> NAPOLI CENTRALE) ore 10:23 (+2 min)
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 10:18:00 - 10:24:30\nTreni coinvolti nella 
+ chiusura:\n  - REG 21410 (CASERTA -> NAPOLI CENTRALE) (+2m)\nRitardo massi
+ mo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ri
+ levamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-590--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
-DTSTART:20261224T094623Z
-DTEND:20261224T095305Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:46 - 10:53 (primo: IC 590)
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:46:23 - 10:53:05\nTr
- eni coinvolti nella chiusura:\n  - IC 590 (SALERNO -> MILANO CENTRALE) [Tr
- ansito]\n  - TRENO 8302 (LECCE -> ROMA TERMINI) [Transito]\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
+DTSTART:20261224T094728Z
+DTEND:20261224T095158Z
+SUMMARY:[TRANSITO VELOCE] IC 590 (SALERNO -> MILANO CENTRALE) ore 10:50
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 10:47:28 - 10:51:58\nTreni coinvolt
+ i nella chiusura:\n  - IC 590 (SALERNO -> MILANO CENTRALE) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (24% tratta AVERSA -> FORMIA-GAETA\
+ ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21152--20261223-S09300@pl-tracker.local-arr
-DTSTAMP:20261224T164650Z
-SEQUENCE:0
+DTSTAMP:20261224T215241Z
+SEQUENCE:1
 DTSTART:20261224T100030Z
 DTEND:20261224T100830Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:00 - 11:08 (primo: REG 21152) (+1 
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:00 - 11:08 (primo: REG 21152) (+1 
  min)
 DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:00:30 - 11:08:30\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:00:30 - 11:08:30\nTr
  eni coinvolti nella chiusura:\n  - REG 21152 (CASERTA -> NAPOLI CENTRALE) 
- (+1m) [Arrivo]\n  - REG 21152 (CASERTA -> NAPOLI CENTRALE) (+1m) [Arrivo]\
- n  - REG 21152 (CASERTA -> NAPOLI CENTRALE) (+1m) [Partenza]\n  - REG 2115
- 2 (CASERTA -> NAPOLI CENTRALE) (+1m) [Partenza]\nRitardo massimo rilevato:
-  1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura conti
- nua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ (+1m) [Arrivo]\n  - REG 21152 (CASERTA -> NAPOLI CENTRALE) (+1m) [Partenza
+ ]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normati
+ va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
+ gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-550--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
-DTSTART:20261224T104611Z
-DTEND:20261224T105041Z
-SUMMARY:[TRANSITO VELOCE] IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
- NI) ore 11:49
+UID:train-21072--20261223-S09300@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:0
+DTSTART:20261224T103841Z
+DTEND:20261224T104411Z
+SUMMARY:[TRANSITO VELOCE] REG 21072 (NAPOLI CENTRALE -> ROMA TERMINI) ore 1
+ 1:42
 DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 11:46:11 - 11:50:41\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 11:38:41 - 11:44:11\nTreni coinvolt
+ i nella chiusura:\n  - REG 21072 (NAPOLI CENTRALE -> ROMA TERMINI) [Transi
+ to]\nRitardo massimo rilevato: -5 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (49% tratta S.MARCELLINO F
+ RIGNANO -> ALBANOVA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-550--20261223-S09300@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
+DTSTART:20261224T104713Z
+DTEND:20261224T105143Z
+SUMMARY:[TRANSITO VELOCE] IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 11:50
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 11:47:13 - 11:51:43\nTreni coinvolt
  i nella chiusura:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI
  ) [Transito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Transito stimato senza fermata (21% tratta AVERS
+ Nota normativa/euristica: Transito stimato senza fermata (24% tratta AVERS
  A -> FORMIA-GAETA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
@@ -214,40 +247,39 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-700--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
-DTSTART:20261224T115551Z
-DTEND:20261224T120021Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:55 - 13:00 (primo: IC 700) (+1 min
- )
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:55:51 - 13:00:21\nTr
- eni coinvolti nella chiusura:\n  - IC 700 (TARANTO -> ROMA TERMINI) (+1m) 
- [Transito]\n  - IC 700 (TARANTO -> ROMA TERMINI) (+1m) [Transito]\nRitardo
-  massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
+DTSTART:20261224T115647Z
+DTEND:20261224T120117Z
+SUMMARY:[TRANSITO VELOCE] IC 700 (TARANTO -> ROMA TERMINI) ore 13:00 (+1 mi
+ n)
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 12:56:47 - 13:01:17\nTreni coinvolt
+ i nella chiusura:\n  - IC 700 (TARANTO -> ROMA TERMINI) (+1m) [Transito]\n
+ Ritardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Transito stimato senza fermata (24% tratta AVERSA -> FORMIA-GAE
+ TA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
-DTSTART:20261224T124201Z
-DTEND:20261224T124631Z
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
+DTSTART:20261224T124310Z
+DTEND:20261224T124740Z
 SUMMARY:[TRANSITO VELOCE] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
- NI) ore 13:45
+ NI) ore 13:46
 DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 13:42:01 - 13:46:31\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 13:43:10 - 13:47:40\nTreni coinvolt
  i nella chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI
  ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Transito stimato senza fermata (21% tratta AVERSA
+ ota normativa/euristica: Transito stimato senza fermata (24% tratta AVERSA
   -> FORMIA-GAETA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
@@ -259,64 +291,39 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-596--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
-DTSTART:20261224T125653Z
-DTEND:20261224T130123Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:56 - 14:01 (primo: IC 596) (+3 min
- )
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:56:53 - 14:01:23\nTr
- eni coinvolti nella chiusura:\n  - IC 596 (NAPOLI CENTRALE -> MILANO CENTR
- ALE) (+3m) [Transito]\n  - IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE) (+3
- m) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
+DTSTART:20261224T125758Z
+DTEND:20261224T130228Z
+SUMMARY:[TRANSITO VELOCE] IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE) ore 1
+ 4:01 (+3 min)
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 13:57:58 - 14:02:28\nTreni coinvolt
+ i nella chiusura:\n  - IC 596 (NAPOLI CENTRALE -> MILANO CENTRALE) (+3m) [
+ Transito]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (24% tratta AVERSA ->
+  FORMIA-GAETA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8314--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
-DTSTART:20261224T144230Z
-DTEND:20261224T145354Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:42 - 15:53 (primo: TRENO 8314) (+1
- 1 min)
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:42:30 - 15:53:54\nTr
- eni coinvolti nella chiusura:\n  - TRENO 8314 (LECCE -> ROMA TERMINI) [Tra
- nsito]\n  - REG 21090 (NAPOLI CENTRALE -> ROMA TERMINI) (+11m) [Transito]\
- nRitardo massimo rilevato: 11 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
- i (24s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:11
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-21197--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
-DTSTART:20261224T145948Z
-DTEND:20261224T150518Z
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
+DTSTART:20261224T150005Z
+DTEND:20261224T150535Z
 SUMMARY:[TRANSITO VELOCE] REG 21197 (NAPOLI CENTRALE -> BENEVENTO) ore 16:0
  4
 DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 15:59:48 - 16:05:18\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 16:00:05 - 16:05:35\nTreni coinvolt
  i nella chiusura:\n  - REG 21197 (NAPOLI CENTRALE -> BENEVENTO) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (63% tratta AVERSA -> MARCIANI
+ a/euristica: Transito stimato senza fermata (67% tratta AVERSA -> MARCIANI
  SE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
@@ -328,8 +335,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21162--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
 DTSTART:20261224T151900Z
 DTEND:20261224T152630Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:19 - 16:26 (primo: REG 21162) (+4 
@@ -351,8 +358,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21155--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
 DTSTART:20261224T153830Z
 DTEND:20261224T154300Z
 SUMMARY:[FERMATA] REG 21155 (NAPOLI CENTRALE -> CASERTA) ore 16:42
@@ -371,14 +378,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21164--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T154730Z
-DTEND:20261224T155341Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:47 - 16:53 (primo: REG 21164) (+2 
+DTEND:20261224T155443Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:47 - 16:54 (primo: REG 21164) (+2 
  min)
 DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:47:30 - 16:53:41\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:47:30 - 16:54:43\nTr
  eni coinvolti nella chiusura:\n  - REG 21164 (CASERTA -> NAPOLI CENTRALE)\
  n  - IC 734 (PALERMO CENTRALE -> ROMA TERMINI) (+2m) [Transito]\nRitardo m
  assimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica
@@ -393,14 +400,36 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-21434--20261223-S09300@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:0
+DTSTART:20261224T160910Z
+DTEND:20261224T161440Z
+SUMMARY:[TRANSITO VELOCE] REG 21434 (NAPOLI CENTRALE -> VILLA LITERNO) ore 
+ 17:13
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 17:09:10 - 17:14:40\nTreni coinvolt
+ i nella chiusura:\n  - REG 21434 (NAPOLI CENTRALE -> VILLA LITERNO) [Trans
+ ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (49% tratta S.MARCELLINO F
+ RIGNANO -> ALBANOVA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-9560--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
-DTSTART:20261224T164207Z
-DTEND:20261224T164737Z
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
+DTSTART:20261224T164206Z
+DTEND:20261224T164736Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9560 (LECCE -> MILANO CENTRALE) ore 17:46
 DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 17:42:07 - 17:47:37\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 17:42:06 - 17:47:36\nTreni coinvolt
  i nella chiusura:\n  - TRENO 9560 (LECCE -> MILANO CENTRALE) [Transito]\nR
  itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
  uristica: Transito stimato senza fermata (10% tratta CASERTA -> ROMA TERMI
@@ -414,72 +443,108 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21196--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
+UID:train-21438--20261223-S09300@pl-tracker.local
+DTSTAMP:20261224T215241Z
 SEQUENCE:0
-DTSTART:20261224T181130Z
-DTEND:20261224T182800Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 19:11 - 19:28 (primo: REG 21196) (+7 
- min)
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 19:11:30 - 19:28:00\nTr
- eni coinvolti nella chiusura:\n  - REG 21196 (BENEVENTO -> NAPOLI CENTRALE
- ) (+7m)\n  - REG 21196 (BENEVENTO -> NAPOLI CENTRALE) (+7m)\n  - REG 21438
-  (NAPOLI CENTRALE -> VILLA LITERNO) [Transito]\n  - REG 21199 (NAPOLI CENT
- RALE -> BENEVENTO)\n  - REG 21199 (NAPOLI CENTRALE -> BENEVENTO)\nRitardo 
- massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 5 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+DTSTART:20261224T180255Z
+DTEND:20261224T180825Z
+SUMMARY:[TRANSITO VELOCE] REG 21438 (NAPOLI CENTRALE -> VILLA LITERNO) ore 
+ 19:07
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 19:02:55 - 19:08:25\nTreni coinvolt
+ i nella chiusura:\n  - REG 21438 (NAPOLI CENTRALE -> VILLA LITERNO) [Trans
+ ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Transito stimato senza fermata (36% tratta AVERSA -> S.MA
+ RCELLINO FRIGNANO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:7
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-560--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
+UID:train-21196--20261223-S09300@pl-tracker.local
+DTSTAMP:20261224T215241Z
 SEQUENCE:1
-DTSTART:20261224T194611Z
-DTEND:20261224T195041Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:46 - 20:50 (primo: IC 560)
-DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:46:11 - 20:50:41\nTr
- eni coinvolti nella chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> 
- ROMA TERMINI) [Transito]\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA 
- TERMINI) [Transito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima
- : 78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo
-  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
- le (120s)
+DTSTART:20261224T181130Z
+DTEND:20261224T181600Z
+SUMMARY:[FERMATA] REG 21196 (BENEVENTO -> NAPOLI CENTRALE) ore 19:15 (+7 mi
+ n)
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 19:11:30 - 19:16:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 21196 (BENEVENTO -> NAPOLI CENTRALE) (+7m)\nRitardo mas
+ simo rilevato: 7 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Previsione con ritardo propagato (+7 min)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21199--20261223-S09300@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:0
+DTSTART:20261224T182330Z
+DTEND:20261224T182800Z
+SUMMARY:[FERMATA] REG 21199 (NAPOLI CENTRALE -> BENEVENTO) ore 19:27
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 19:23:30 - 19:28:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 21199 (NAPOLI CENTRALE -> BENEVENTO)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-560--20261223-S09300@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
+DTSTART:20261224T194713Z
+DTEND:20261224T195143Z
+SUMMARY:[TRANSITO VELOCE] IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 20:50
+DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 20:47:13 - 20:51:43\nTreni coinvolt
+ i nella chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI
+ ) [Transito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Transito stimato senza fermata (24% tratta AVERS
+ A -> FORMIA-GAETA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21171--20261223-S09300@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T205530Z
-DTEND:20261224T210443Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:55 - 22:04 (primo: REG 21171)
+DTEND:20261224T210554Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:55 - 22:05 (primo: REG 21171)
 DESCRIPTION:Stazione/PL: GRICIGNANO-TEVEROLA (S09300)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:55:30 - 22:04:43\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:55:30 - 22:05:54\nTr
  eni coinvolti nella chiusura:\n  - REG 21171 (NAPOLI CENTRALE -> CASERTA)\
- n  - ICN 796 (SALERNO -> TORINO PORTA NUOVA) [Transito]\n  - ICN 796 (SALE
- RNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ n  - ICN 796 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (84s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GRICIGNANO-TEVEROLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG

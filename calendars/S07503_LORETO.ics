@@ -9,20 +9,20 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:40d942c323fa98a204c340d709e915113bcfa3e62bd16b37695f4db49139
- 1d1a
+X-CONTENT-HASH:e8eec46e878d319ed566a4c0a56f758369f154f84334fea9b562afd2da62
+ fd05
 BEGIN:VEVENT
 UID:train-4205--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
-DTSTART:20261224T041747Z
-DTEND:20261224T042317Z
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
+DTSTART:20261224T041749Z
+DTEND:20261224T042319Z
 SUMMARY:[TRANSITO VELOCE] REG 4205 (ANCONA -> PESCARA) ore 05:22
 DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 05:17:47 - 05:23:17\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 05:17:49 - 05:23:19\nTreni coinvolti nella chius
  ura:\n  - REG 4205 (ANCONA -> PESCARA) [Transito]\nRitardo massimo rilevat
  o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito sti
- mato senza fermata (70% tratta ANCONA -> OSIMO CASTELFIDARDO\; pedale annu
+ mato senza fermata (71% tratta ANCONA -> OSIMO CASTELFIDARDO\; pedale annu
  ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4205--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T042730Z
 DTEND:20261224T043200Z
 SUMMARY:[FERMATA] REG 4205 (ANCONA -> PESCARA) ore 05:31
@@ -53,41 +53,62 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-23839--20261223-S07503@pl-tracker.local-arr
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
-DTSTART:20261224T071530Z
-DTEND:20261224T072430Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 08:15 - 08:24 (primo: REG 23839) (+2 
- min)
-DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: CHIUSURA CONTINU
- A - 6 TRENI\nChiusura sbarre stimata: 08:15:30 - 08:24:30\nTreni coinvolti
-  nella chiusura:\n  - REG 23839 (ANCONA -> MACERATA) (+1m) [Arrivo]\n  - R
- EG 23839 (ANCONA -> MACERATA) (+1m) [Arrivo]\n  - IC 604 (PESCARA -> MILAN
- O CENTRALE) (+2m) [Arrivo]\n  - IC 604 (PESCARA -> MILANO CENTRALE) (+2m) 
- [Partenza]\n  - REG 23839 (ANCONA -> MACERATA) (+1m) [Partenza]\n  - REG 2
- 3839 (ANCONA -> MACERATA) (+1m) [Partenza]\nRitardo massimo rilevato: 2 mi
- n\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua p
- er 6 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+UID:train-9802--20261223-S07503@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:0
+DTSTART:20261224T045338Z
+DTEND:20261224T045908Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9802 (PESCARA -> MILANO CENTRALE) ore 05:57
+  (+1 min)
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 05:53:38 - 05:59:08\nTreni coinvolti nella chius
+ ura:\n  - TRENO 9802 (PESCARA -> MILANO CENTRALE) (+1m) [Transito]\nRitard
+ o massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (41% tratta CIVITANOVA MARCHE-MONTEGRA
+ NARO -> ANCONA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23839--20261223-S07503@pl-tracker.local-arr
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
+DTSTART:20261224T071530Z
+DTEND:20261224T072430Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:15 - 08:24 (primo: REG 23839) (+2 
+ min)
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: CHIUSURA CONTINU
+ A - 4 TRENI\nChiusura sbarre stimata: 08:15:30 - 08:24:30\nTreni coinvolti
+  nella chiusura:\n  - REG 23839 (ANCONA -> MACERATA) (+1m) [Arrivo]\n  - I
+ C 604 (PESCARA -> MILANO CENTRALE) (+2m) [Arrivo]\n  - IC 604 (PESCARA -> 
+ MILANO CENTRALE) (+2m) [Partenza]\n  - REG 23839 (ANCONA -> MACERATA) (+1m
+ ) [Partenza]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nN
+ ota normativa/euristica: Chiusura continua per 4 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
+LOCATION:Passaggio a Livello / Stazione LORETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19714--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
-DTSTART:20261224T092150Z
-DTEND:20261224T092720Z
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
+DTSTART:20261224T092149Z
+DTEND:20261224T092719Z
 SUMMARY:[TRANSITO VELOCE] REG 19714 (ASCOLI PICENO -> ANCONA) ore 10:26 (+1
   min)
 DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 10:21:50 - 10:27:20\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 10:21:49 - 10:27:19\nTreni coinvolti nella chius
  ura:\n  - REG 19714 (ASCOLI PICENO -> ANCONA) (+1m) [Transito]\nRitardo ma
  ssimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
   Transito stimato senza fermata (52% tratta CIVITANOVA MARCHE-MONTEGRANARO
@@ -102,8 +123,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19714--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
 DTSTART:20261224T093430Z
 DTEND:20261224T093900Z
 SUMMARY:[FERMATA] REG 19714 (ASCOLI PICENO -> ANCONA) ore 10:38 (+1 min)
@@ -121,32 +142,50 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19713--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
-DTSTART:20261224T100030Z
-DTEND:20261224T100800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:00 - 11:08 (primo: REG 19713) (+1 
- min)
-DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 11:00:30 - 11:08:00\nTreni coinvolti
-  nella chiusura:\n  - REG 19713 (ANCONA -> ASCOLI PICENO) (+1m)\n  - REG 1
- 9713 (ANCONA -> ASCOLI PICENO) (+1m)\nRitardo massimo rilevato: 1 min\nAff
- idabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+UID:train-603--20261223-S07503@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:0
+DTSTART:20261224T094442Z
+DTEND:20261224T094912Z
+SUMMARY:[TRANSITO VELOCE] IC 603 (MILANO CENTRALE -> LECCE) ore 10:48
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 10:44:42 - 10:49:12\nTreni coinvolti nella chius
+ ura:\n  - IC 603 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo massimo ri
+ levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transit
+ o stimato senza fermata (53% tratta ANCONA -> CIVITANOVA MARCHE-MONTEGRANA
+ RO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19713--20261223-S07503@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
+DTSTART:20261224T100030Z
+DTEND:20261224T100800Z
+SUMMARY:[FERMATA] REG 19713 (ANCONA -> ASCOLI PICENO) ore 11:07 (+1 min)
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 11:00:30 - 11:08:00\nTreni coinvolti nella chiusura:\n  
+ - REG 19713 (ANCONA -> ASCOLI PICENO) (+1m)\nRitardo massimo rilevato: 1 m
+ in\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale 
+ da circuito di binario
+LOCATION:Passaggio a Livello / Stazione LORETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23849--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T111730Z
 DTEND:20261224T112200Z
 SUMMARY:[FERMATA] REG 23849 (ANCONA -> FABRIANO) ore 12:21
@@ -165,33 +204,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-605--20261223-S07503@pl-tracker.local-arr
-DTSTAMP:20261224T164650Z
-SEQUENCE:0
+DTSTAMP:20261224T215241Z
+SEQUENCE:1
 DTSTART:20261224T115245Z
 DTEND:20261224T120130Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:52 - 13:01 (primo: IC 605) (+20 mi
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:52 - 13:01 (primo: IC 605) (+20 mi
  n)
 DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 12:52:45 - 13:01:30\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 12:52:45 - 13:01:30\nTreni coinvolti
   nella chiusura:\n  - IC 605 (MILANO CENTRALE -> LECCE) (+20m) [Arrivo]\n 
-  - IC 605 (MILANO CENTRALE -> LECCE) (+20m) [Arrivo]\n  - IC 605 (MILANO C
- ENTRALE -> LECCE) (+20m) [Partenza]\n  - IC 605 (MILANO CENTRALE -> LECCE)
-  (+20m) [Partenza]\nRitardo massimo rilevato: 20 min\nAffidabilità stima:
-  99%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+  - IC 605 (MILANO CENTRALE -> LECCE) (+20m) [Partenza]\nRitardo massimo ri
+ levato: 20 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:20
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19731--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
 DTSTART:20261224T142630Z
 DTEND:20261224T143100Z
 SUMMARY:[FERMATA] REG 19731 (ANCONA -> ASCOLI PICENO) ore 15:30
@@ -210,8 +247,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19737--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T150130Z
 DTEND:20261224T150600Z
 SUMMARY:[FERMATA] REG 19737 (ANCONA -> ASCOLI PICENO) ore 16:05
@@ -230,8 +267,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-612--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T151415Z
 DTEND:20261224T151900Z
 SUMMARY:[FERMATA] IC 612 (LECCE -> MILANO CENTRALE) ore 16:18 (+1 min)
@@ -249,54 +286,29 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-609--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:0
-DTSTART:20261224T154030Z
-DTEND:20261224T154500Z
-SUMMARY:[TRANSITO VELOCE] IC 609 (MILANO CENTRALE -> LECCE) ore 16:44 (+3 m
- in)
-DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 16:40:30 - 16:45:00\nTreni coinvolti nella chius
- ura:\n  - IC 609 (MILANO CENTRALE -> LECCE) (+3m) [Transito]\nRitardo mass
- imo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
- ransito stimato senza fermata (53% tratta ANCONA -> CIVITANOVA MARCHE-MONT
- EGRANARO\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione LORETO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
 UID:train-4223--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:0
+DTSTAMP:20261224T215241Z
+SEQUENCE:1
 DTSTART:20261224T160230Z
 DTEND:20261224T161000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:02 - 17:10 (primo: REG 4223) (+4 m
- in)
-DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:02:30 - 17:10:00\nTreni coinvolti
-  nella chiusura:\n  - REG 4223 (ANCONA -> PESCARA) (+4m)\n  - REG 4223 (AN
- CONA -> PESCARA) (+4m)\nRitardo massimo rilevato: 4 min\nAffidabilità sti
- ma: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+SUMMARY:[FERMATA] REG 4223 (ANCONA -> PESCARA) ore 17:09 (+4 min)
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 17:02:30 - 17:10:00\nTreni coinvolti nella chiusura:\n  
+ - REG 4223 (ANCONA -> PESCARA) (+4m)\nRitardo massimo rilevato: 4 min\nAff
+ idabilità stima: 99%\nNota normativa/euristica: Rilevamento reale da circ
+ uito di binario
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23865--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T161630Z
 DTEND:20261224T162100Z
 SUMMARY:[FERMATA] REG 23865 (ANCONA -> FABRIANO) ore 17:20
@@ -315,58 +327,53 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4279--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:0
+DTSTAMP:20261224T215241Z
+SEQUENCE:1
 DTSTART:20261224T170330Z
 DTEND:20261224T170800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:03 - 18:08 (primo: REG 4279) (+2 m
- in)
-DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 18:03:30 - 18:08:00\nTreni coinvolti
-  nella chiusura:\n  - REG 4279 (ANCONA -> PESCARA) (+2m)\n  - REG 4279 (AN
- CONA -> PESCARA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità sti
- ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
+SUMMARY:[FERMATA] REG 4279 (ANCONA -> PESCARA) ore 18:07 (+2 min)
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 18:03:30 - 18:08:00\nTreni coinvolti nella chiusura:\n  
+ - REG 4279 (ANCONA -> PESCARA) (+2m)\nRitardo massimo rilevato: 2 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Previsione con ritardo pr
+ opagato (+2 min)
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23867--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:0
+DTSTAMP:20261224T215241Z
+SEQUENCE:1
 DTSTART:20261224T171630Z
 DTEND:20261224T172100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:16 - 18:21 (primo: REG 23867)
-DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 18:16:30 - 18:21:00\nTreni coinvolti
-  nella chiusura:\n  - REG 23867 (ANCONA -> MACERATA)\n  - REG 23867 (ANCON
- A -> MACERATA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\
- nNota normativa/euristica: Chiusura continua per 2 treni: intervallo utile
-  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
- 0s)
+SUMMARY:[FERMATA] REG 23867 (ANCONA -> MACERATA) ore 18:20
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 18:16:30 - 18:21:00\nTreni coinvolti nella chiusura:\n  
+ - REG 23867 (ANCONA -> MACERATA)\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria 
+ regolare
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9811--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:1
-DTSTART:20261224T193934Z
-DTEND:20261224T194504Z
+DTSTAMP:20261224T215241Z
+SEQUENCE:2
+DTSTART:20261224T193928Z
+DTEND:20261224T194458Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9811 (MILANO CENTRALE -> PESCARA) ore 20:43
 DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 20:39:34 - 20:45:04\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 20:39:28 - 20:44:58\nTreni coinvolti nella chius
  ura:\n  - TRENO 9811 (MILANO CENTRALE -> PESCARA) [Transito]\nRitardo mass
  imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
  ransito stimato senza fermata (53% tratta ANCONA -> CIVITANOVA MARCHE-MONT
@@ -381,8 +388,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19763--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T195630Z
 DTEND:20261224T200100Z
 SUMMARY:[FERMATA] REG 19763 (ANCONA -> ASCOLI PICENO) ore 21:00
@@ -401,16 +408,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23881--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
-DTSTART:20261224T201129Z
-DTEND:20261224T201659Z
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
+DTSTART:20261224T201131Z
+DTEND:20261224T201701Z
 SUMMARY:[TRANSITO VELOCE] REG 23881 (ANCONA -> MACERATA) ore 21:15
 DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 21:11:29 - 21:16:59\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 21:11:31 - 21:17:01\nTreni coinvolti nella chius
  ura:\n  - REG 23881 (ANCONA -> MACERATA) [Transito]\nRitardo massimo rilev
  ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito s
- timato senza fermata (70% tratta ANCONA -> OSIMO CASTELFIDARDO\; pedale an
+ timato senza fermata (71% tratta ANCONA -> OSIMO CASTELFIDARDO\; pedale an
  nuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
@@ -422,8 +429,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23881--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:2
+DTSTAMP:20261224T215241Z
+SEQUENCE:3
 DTSTART:20261224T202130Z
 DTEND:20261224T202600Z
 SUMMARY:[FERMATA] REG 23881 (ANCONA -> MACERATA) ore 21:25
@@ -442,22 +449,42 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19775--20261223-S07503@pl-tracker.local
-DTSTAMP:20261224T164650Z
-SEQUENCE:0
-DTSTART:20261224T210630Z
-DTEND:20261224T211100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:06 - 22:11 (primo: REG 19775)
-DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 22:06:30 - 22:11:00\nTreni coinvolti
-  nella chiusura:\n  - REG 19775 (ANCONA -> S.BENEDETTO DEL TRONTO)\n  - RE
- G 19775 (ANCONA -> S.BENEDETTO DEL TRONTO)\nRitardo massimo rilevato: 0 mi
- n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
- ima di sgombero stradale (120s)
+DTSTAMP:20261224T215241Z
+SEQUENCE:1
+DTSTART:20261224T205707Z
+DTEND:20261224T210237Z
+SUMMARY:[TRANSITO VELOCE] REG 19775 (ANCONA -> S.BENEDETTO DEL TRONTO) ore 
+ 22:01
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 21:57:07 - 22:02:37\nTreni coinvolti nella chius
+ ura:\n  - REG 19775 (ANCONA -> S.BENEDETTO DEL TRONTO) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (62% tratta VARANO -> OSIMO CASTELFIDAR
+ DO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LORETO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19775--20261223-S07503@pl-tracker.local
+DTSTAMP:20261224T215241Z
+SEQUENCE:1
+DTSTART:20261224T210630Z
+DTEND:20261224T211100Z
+SUMMARY:[FERMATA] REG 19775 (ANCONA -> S.BENEDETTO DEL TRONTO) ore 22:10
+DESCRIPTION:Stazione/PL: LORETO (S07503)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 22:06:30 - 22:11:00\nTreni coinvolti nella chiusura:\n  
+ - REG 19775 (ANCONA -> S.BENEDETTO DEL TRONTO)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione LORETO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
