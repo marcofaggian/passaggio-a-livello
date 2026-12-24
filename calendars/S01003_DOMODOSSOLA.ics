@@ -9,92 +9,242 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:2e224c53db4ff82a6b13f048049c7ec755d9a12ec5cbf78b99d08d1b94dd
- 3a68
+X-CONTENT-HASH:b215ca070919522b8c459eee7e8094e6cb10cbb9b7ea5b31f7583db81213
+ 61ee
 BEGIN:VEVENT
 UID:train-41--20261223-S01003@pl-tracker.local
-DTSTAMP:20261224T024101Z
-SEQUENCE:0
+DTSTAMP:20261224T092751Z
+SEQUENCE:1
 DTSTART:20261224T071315Z
 DTEND:20261224T071800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:13 - 08:18 (primo: EC 41)
-DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:13:15 - 08:18:00\nTreni coin
- volti nella chiusura:\n  - EC 41 (DOMODOSSOLA -> VENEZIA S.LUCIA)\n  - EC 
- 41 (DOMODOSSOLA -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+SUMMARY:[FERMATA] EC 41 (DOMODOSSOLA -> VENEZIA S.LUCIA) ore 08:17
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 08:13:15 - 08:18:00\nTreni coinvolti nella chiusura
+ :\n  - EC 41 (DOMODOSSOLA -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-60--20261223-S01003@pl-tracker.local
-DTSTAMP:20261224T024101Z
+UID:train-60--20261223-S01003@pl-tracker.local-arr
+DTSTAMP:20261224T092751Z
 SEQUENCE:0
-DTSTART:20261224T073915Z
-DTEND:20261224T074400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:39 - 08:44 (primo: EC 60)
+DTSTART:20261224T073715Z
+DTEND:20261224T074200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:37 - 08:42 (primo: EC 60)
 DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:39:15 - 08:44:00\nTreni coin
- volti nella chiusura:\n  - EC 60 (MILANO CENTRALE -> DOMODOSSOLA)\n  - EC 
- 60 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:37:15 - 08:42:00\nTreni coin
+ volti nella chiusura:\n  - EC 60 (MILANO CENTRALE -> DOMODOSSOLA) [Arrivo]
+ \n  - EC 60 (MILANO CENTRALE -> DOMODOSSOLA) [Arrivo]\nRitardo massimo ril
+ evato: -2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
+ a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-60--20261223-S01003@pl-tracker.local-dep
+DTSTAMP:20261224T092751Z
+SEQUENCE:0
+DTSTART:20261224T074715Z
+DTEND:20261224T075800Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:47 - 08:58 (primo: EC 60) (+1 min)
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 4 TRENI\nChiusura sbarre stimata: 08:47:15 - 08:58:00\nTreni coin
+ volti nella chiusura:\n  - EC 60 (MILANO CENTRALE -> DOMODOSSOLA) [Partenz
+ a]\n  - EC 60 (MILANO CENTRALE -> DOMODOSSOLA) [Partenza]\n  - REG 2419 (D
+ OMODOSSOLA -> MILANO CENTRALE) (+1m)\n  - REG 2419 (DOMODOSSOLA -> MILANO 
+ CENTRALE) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%
+ \nNota normativa/euristica: Chiusura continua per 4 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
+LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-61--20261223-S01003@pl-tracker.local-arr
+DTSTAMP:20261224T092751Z
+SEQUENCE:0
+DTSTART:20261224T080915Z
+DTEND:20261224T081400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:09 - 09:14 (primo: EC 61) (+8 min)
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 09:09:15 - 09:14:00\nTreni coin
+ volti nella chiusura:\n  - EC 61 (DOMODOSSOLA -> MILANO CENTRALE) (+8m) [A
+ rrivo]\n  - EC 61 (DOMODOSSOLA -> MILANO CENTRALE) (+8m) [Arrivo]\nRitardo
+  massimo rilevato: 8 min\nAffidabilità stima: 99%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-61--20261223-S01003@pl-tracker.local-dep
+DTSTAMP:20261224T092751Z
+SEQUENCE:0
+DTSTART:20261224T082045Z
+DTEND:20261224T082530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:20 - 09:25 (primo: EC 61) (+8 min)
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 09:20:45 - 09:25:30\nTreni coin
+ volti nella chiusura:\n  - EC 61 (DOMODOSSOLA -> MILANO CENTRALE) (+8m) [P
+ artenza]\n  - EC 61 (DOMODOSSOLA -> MILANO CENTRALE) (+8m) [Partenza]\nRit
+ ardo massimo rilevato: 8 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
+ ) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2432--20261223-S01003@pl-tracker.local
-DTSTAMP:20261224T024101Z
-SEQUENCE:0
-DTSTART:20261224T170030Z
-DTEND:20261224T170500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:00 - 18:05 (primo: REG 2432)
-DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 18:00:30 - 18:05:00\nTreni coin
- volti nella chiusura:\n  - REG 2432 (MILANO CENTRALE -> DOMODOSSOLA)\n  - 
- REG 2432 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+DTSTAMP:20261224T092751Z
+SEQUENCE:1
+DTSTART:20261224T163553Z
+DTEND:20261224T164123Z
+SUMMARY:[TRANSITO VELOCE] REG 2432 (MILANO CENTRALE -> DOMODOSSOLA) ore 17:
+ 40
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 17:35:53 - 17:41:23\nTreni coinvolti nella 
+ chiusura:\n  - REG 2432 (MILANO CENTRALE -> DOMODOSSOLA) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (59% tratta STRESA -> VERBANIA-PALLAN
+ ZA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2432--20261223-S01003@pl-tracker.local
+DTSTAMP:20261224T092751Z
+SEQUENCE:1
+DTSTART:20261224T170030Z
+DTEND:20261224T170500Z
+SUMMARY:[FERMATA] REG 2432 (MILANO CENTRALE -> DOMODOSSOLA) ore 18:04
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 18:00:30 - 18:05:00\nTreni coinvolti nella chiusura
+ :\n  - REG 2432 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2440--20261223-S01003@pl-tracker.local
-DTSTAMP:20261224T024101Z
+UID:train-44--20261223-S01003@pl-tracker.local
+DTSTAMP:20261224T092751Z
 SEQUENCE:0
-DTSTART:20261224T210030Z
-DTEND:20261224T210500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:00 - 22:05 (primo: REG 2440)
+DTSTART:20261224T173915Z
+DTEND:20261224T174400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:39 - 18:44 (primo: EC 44)
 DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 22:00:30 - 22:05:00\nTreni coin
- volti nella chiusura:\n  - REG 2440 (MILANO CENTRALE -> DOMODOSSOLA)\n  - 
- REG 2440 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 18:39:15 - 18:44:00\nTreni coin
+ volti nella chiusura:\n  - EC 44 (MILANO CENTRALE -> DOMODOSSOLA)\n  - EC 
+ 44 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-46--20261223-S01003@pl-tracker.local
+DTSTAMP:20261224T092751Z
+SEQUENCE:0
+DTSTART:20261224T193915Z
+DTEND:20261224T194400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:39 - 20:44 (primo: EC 46)
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 20:39:15 - 20:44:00\nTreni coin
+ volti nella chiusura:\n  - EC 46 (VENEZIA S.LUCIA -> DOMODOSSOLA)\n  - EC 
+ 46 (VENEZIA S.LUCIA -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2440--20261223-S01003@pl-tracker.local
+DTSTAMP:20261224T092751Z
+SEQUENCE:1
+DTSTART:20261224T203553Z
+DTEND:20261224T204123Z
+SUMMARY:[TRANSITO VELOCE] REG 2440 (MILANO CENTRALE -> DOMODOSSOLA) ore 21:
+ 40
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 21:35:53 - 21:41:23\nTreni coinvolti nella 
+ chiusura:\n  - REG 2440 (MILANO CENTRALE -> DOMODOSSOLA) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (59% tratta STRESA -> VERBANIA-PALLAN
+ ZA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2440--20261223-S01003@pl-tracker.local
+DTSTAMP:20261224T092751Z
+SEQUENCE:1
+DTSTART:20261224T210030Z
+DTEND:20261224T210500Z
+SUMMARY:[FERMATA] REG 2440 (MILANO CENTRALE -> DOMODOSSOLA) ore 22:04
+DESCRIPTION:Stazione/PL: DOMODOSSOLA (S01003)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 22:00:30 - 22:05:00\nTreni coinvolti nella chiusura
+ :\n  - REG 2440 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione DOMODOSSOLA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
