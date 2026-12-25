@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:cf59c061d25f7f4bbf599fc308b461058b757285393f2e57cf407068f9ae
- 3e80
+X-CONTENT-HASH:daefd9f6585959a73fd2b1acc5bfc8c3643fbe50f8edddbf1e26742b49ac
+ be4c
 BEGIN:VEVENT
 UID:train-12323--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T045630Z
 DTEND:20261225T050100Z
 SUMMARY:[FERMATA] REG 12323 (SAVONA -> LA SPEZIA CENTRALE) ore 06:00
@@ -33,8 +33,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-653--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T051015Z
 DTEND:20261225T051500Z
 SUMMARY:[FERMATA] IC 653 (VENTIMIGLIA -> MILANO CENTRALE) ore 06:14
@@ -52,78 +52,75 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12306--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T052054Z
-DTEND:20261225T052814Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:20 - 06:28 (primo: REG 12306)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 06:20:54 - 06:28:14\nTreni coinvolti
-  nella chiusura:\n  - REG 12306 (GENOVA BRIGNOLE -> SAVONA) [Transito]\n  
- - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\n  - REG 3019 (VENT
- IMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: -1 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+UID:train-3019--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:0
+DTSTART:20261225T052240Z
+DTEND:20261225T052810Z
+SUMMARY:[TRANSITO VELOCE] REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) ore 06:
+ 26
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 06:22:40 - 06:28:10\nTreni coinvolti nella chius
+ ura:\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo ma
+ ssimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (55% tratta FINALE LIGURE MARINA -> SPOTO
+ RNO NOLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:-1
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3019--20261224-S04801@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T053300Z
 DTEND:20261225T053730Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:33 - 06:37 (primo: REG 3019) (+1 m
+SUMMARY:[FERMATA] REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) ore 06:36 (+1 m
  in)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 06:33:00 - 06:37:30\nTreni coinvolti
-  nella chiusura:\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Arr
- ivo]\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Arrivo]\nRitard
- o massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 06:33:00 - 06:37:30\nTreni coinvolti nella chiusura:\n  
+ - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Arrivo]\nRitardo massim
+ o rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ril
+ evamento reale da circuito di binario (impegno itinerario ingresso stazion
+ e)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3019--20261224-S04801@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T054200Z
 DTEND:20261225T054630Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:42 - 06:46 (primo: REG 3019) (+1 m
+SUMMARY:[FERMATA] REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) ore 06:45 (+1 m
  in)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 06:42:00 - 06:46:30\nTreni coinvolti
-  nella chiusura:\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Par
- tenza]\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Partenza]\nRi
- tardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 06:42:00 - 06:46:30\nTreni coinvolti nella chiusura:\n  
+ - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m) [Partenza]\nRitardo mass
+ imo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: R
+ ilevamento reale da circuito di binario (impegno itinerario partenza stazi
+ one)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12329--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T055130Z
 DTEND:20261225T055600Z
 SUMMARY:[FERMATA] REG 12329 (SAVONA -> GENOVA BRIGNOLE) ore 06:55
@@ -142,16 +139,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12306--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T060318Z
-DTEND:20261225T060848Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T060320Z
+DTEND:20261225T060850Z
 SUMMARY:[TRANSITO VELOCE] REG 12306 (GENOVA BRIGNOLE -> SAVONA) ore 07:07
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 07:03:18 - 07:08:48\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 07:03:20 - 07:08:50\nTreni coinvolti nella chius
  ura:\n  - REG 12306 (GENOVA BRIGNOLE -> SAVONA) [Transito]\nRitardo massim
  o rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (52% tratta VARAZZE -> CELLE\; pedale annunci
+ ansito stimato senza fermata (53% tratta VARAZZE -> CELLE\; pedale annunci
  o fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
@@ -162,132 +159,102 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12116--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T061134Z
+UID:train-12306--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T061630Z
 DTEND:20261225T062100Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:11 - 07:21 (primo: REG 12116)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 07:11:34 - 07:21:00\nTreni coinvolti
-  nella chiusura:\n  - REG 12116 (GENOVA BRIGNOLE -> ACQUI TERME) [Transito
- ]\n  - REG 12306 (GENOVA BRIGNOLE -> SAVONA)\n  - REG 12306 (GENOVA BRIGNO
- LE -> SAVONA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 3 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+SUMMARY:[FERMATA] REG 12306 (GENOVA BRIGNOLE -> SAVONA) ore 07:20
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 07:16:30 - 07:21:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12306 (GENOVA BRIGNOLE -> SAVONA)\nRitardo massimo rilevato: -1 min\
+ nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale da 
+ circuito di binario
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12022--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T065655Z
-DTEND:20261225T070225Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:56 - 08:02 (primo: REG 12022)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 07:56:55 - 08:02:25\nTreni coinvolti
-  nella chiusura:\n  - REG 12022 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA) [Tran
- sito]\n  - REG 12022 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA) [Transito]\nRita
- rdo massimo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SAVONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-5
-X-PL-CONFIDENCE:0.78
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261224-S04801@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T070445Z
 DTEND:20261225T070930Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:04 - 08:09 (primo: IC 505) (+12 mi
- n)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 08:04:45 - 08:09:30\nTreni coinvolti
-  nella chiusura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) (+12m) [Arrivo]
- \n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) (+12m) [Arrivo]\nRitardo massim
- o rilevato: 12 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 08:08 (+12 min)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 08:04:45 - 08:09:30\nTreni coinvolti nella chiusura:\n  
+ - IC 505 (VENTIMIGLIA -> ROMA TERMINI) (+12m) [Arrivo]\nRitardo massimo ri
+ levato: 12 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rileva
+ mento reale da circuito di binario (impegno itinerario ingresso stazione)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:12
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261224-S04801@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T071245Z
 DTEND:20261225T071730Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:12 - 08:17 (primo: IC 505) (+12 mi
- n)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 08:12:45 - 08:17:30\nTreni coinvolti
-  nella chiusura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) (+12m) [Partenz
- a]\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) (+12m) [Partenza]\nRitardo ma
- ssimo rilevato: 12 min\nAffidabilità stima: 99%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 08:16 (+12 min)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 08:12:45 - 08:17:30\nTreni coinvolti nella chiusura:\n  
+ - IC 505 (VENTIMIGLIA -> ROMA TERMINI) (+12m) [Partenza]\nRitardo massimo 
+ rilevato: 12 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rile
+ vamento reale da circuito di binario (impegno itinerario partenza stazione
+ )
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:12
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12343--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T073730Z
 DTEND:20261225T074630Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:37 - 08:46 (primo: REG 12343) (+1 
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:37 - 08:46 (primo: REG 12343) (+1 
  min)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 08:37:30 - 08:46:30\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 08:37:30 - 08:46:30\nTreni coinvolti
   nella chiusura:\n  - REG 12343 (SAVONA -> GENOVA BRIGNOLE) (+1m)\n  - IC 
- 503 (TORINO PORTA NUOVA -> SAVONA)\n  - IC 503 (TORINO PORTA NUOVA -> SAVO
- NA)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota norma
- tiva/euristica: Chiusura continua per 3 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ 503 (TORINO PORTA NUOVA -> SAVONA)\nRitardo massimo rilevato: 1 min\nAffid
+ abilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12322--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T074849Z
-DTEND:20261225T075419Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T074851Z
+DTEND:20261225T075421Z
 SUMMARY:[TRANSITO VELOCE] REG 12322 (LA SPEZIA CENTRALE -> SAVONA) ore 08:5
  3
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 08:48:49 - 08:54:19\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 08:48:51 - 08:54:21\nTreni coinvolti nella chius
  ura:\n  - REG 12322 (LA SPEZIA CENTRALE -> SAVONA) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (52% tratta VARAZZE -> CELLE\; pedale annun
+ Transito stimato senza fermata (53% tratta VARAZZE -> CELLE\; pedale annun
  cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
@@ -299,8 +266,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12322--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T080630Z
 DTEND:20261225T081100Z
 SUMMARY:[FERMATA] REG 12322 (LA SPEZIA CENTRALE -> SAVONA) ore 09:10
@@ -319,33 +286,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-633--20261224-S04801@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T082145Z
 DTEND:20261225T083230Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:21 - 09:32 (primo: IC 633) (+1 min
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:21 - 09:32 (primo: IC 633) (+1 min
  )
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 09:21:45 - 09:32:30\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 09:21:45 - 09:32:30\nTreni coinvolti
   nella chiusura:\n  - IC 633 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Arriv
- o]\n  - IC 633 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Arrivo]\n  - IC 633
-  (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Partenza]\n  - IC 633 (MILANO CEN
- TRALE -> VENTIMIGLIA) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nA
- ffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+ o]\n  - IC 633 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Partenza]\nRitardo 
+ massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (75s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12363--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T090630Z
 DTEND:20261225T091100Z
 SUMMARY:[FERMATA] REG 12363 (SAVONA -> SESTRI LEVANTE) ore 10:10
@@ -363,57 +328,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12032--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T092725Z
+UID:train-631--20261224-S04801@pl-tracker.local-arr
+DTSTAMP:20261225T213830Z
+SEQUENCE:0
+DTSTART:20261225T092915Z
 DTEND:20261225T093730Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 10:27 - 10:37 (primo: REG 12032) (+4 
- min)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:29 - 10:37 (primo: IC 631) (+4 min
+ )
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 6 TRENI\nChiusura sbarre stimata: 10:27:25 - 10:37:30\nTreni coinvolti
-  nella chiusura:\n  - REG 12032 (GENOVA PIAZZA PRINCIPE -> ARQUATA SCRIVIA
- ) [Transito]\n  - REG 12032 (GENOVA PIAZZA PRINCIPE -> ARQUATA SCRIVIA) [T
- ransito]\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) (+4m) [Arrivo]\n  - 
- IC 631 (VENTIMIGLIA -> MILANO CENTRALE) (+4m) [Arrivo]\n  - IC 631 (VENTIM
- IGLIA -> MILANO CENTRALE) (+4m) [Partenza]\n  - IC 631 (VENTIMIGLIA -> MIL
- ANO CENTRALE) (+4m) [Partenza]\nRitardo massimo rilevato: 4 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+ A - 2 TRENI\nChiusura sbarre stimata: 10:29:15 - 10:37:30\nTreni coinvolti
+  nella chiusura:\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) (+4m) [Arriv
+ o]\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) (+4m) [Partenza]\nRitardo 
+ massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12352--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T094227Z
-DTEND:20261225T094757Z
-SUMMARY:[TRANSITO VELOCE] REG 12352 (SESTRI LEVANTE -> SAVONA) ore 10:46
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 10:42:27 - 10:47:57\nTreni coinvolti nella chius
- ura:\n  - REG 12352 (SESTRI LEVANTE -> SAVONA) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (48% tratta GENOVA PIAZZA PRINCIPE -> GENOVA SA
- MPIERDARENA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SAVONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-515--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T095615Z
 DTEND:20261225T100100Z
 SUMMARY:[FERMATA] IC 515 (SAVONA -> TORINO PORTA NUOVA) ore 11:00
@@ -432,79 +372,73 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12373--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T101030Z
 DTEND:20261225T101500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:10 - 11:15 (primo: REG 12373) (+4 
- min)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 11:10:30 - 11:15:00\nTreni coinvolti
-  nella chiusura:\n  - REG 12373 (SAVONA -> SESTRI LEVANTE) (+4m)\n  - REG 
- 12373 (SAVONA -> SESTRI LEVANTE) (+4m)\nRitardo massimo rilevato: 4 min\nA
- ffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12373 (SAVONA -> SESTRI LEVANTE) ore 11:13 (+4 min)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 11:10:30 - 11:15:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12373 (SAVONA -> SESTRI LEVANTE) (+4m)\nRitardo massimo rilevato: 4 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale
+  da circuito di binario
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12124--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T101834Z
-DTEND:20261225T102545Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:18 - 11:25 (primo: REG 12124) (+1 
- min)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 11:18:34 - 11:25:45\nTreni coinvolti
-  nella chiusura:\n  - REG 12124 (GENOVA BRIGNOLE -> ACQUI TERME) [Transito
- ]\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Transito]\n  - IC 65
- 9 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Transito]\nRitardo massimo rilev
- ato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SAVONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-659--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
-DTSTART:20261225T103515Z
-DTEND:20261225T104604Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:35 - 11:46 (primo: IC 659) (+11 mi
- n)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 11:35:15 - 11:46:04\nTreni coinvolti
-  nella chiusura:\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+11m)\n  - 
- IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+11m)\n  - REG 3368 (GENOVA BRIGN
- OLE -> VENTIMIGLIA) [Transito]\nRitardo massimo rilevato: 11 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
+DTSTART:20261225T102106Z
+DTEND:20261225T102536Z
+SUMMARY:[TRANSITO VELOCE] IC 659 (MILANO CENTRALE -> VENTIMIGLIA) ore 11:24
+  (+1 min)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 11:21:06 - 11:25:36\nTreni coinvolti nella chius
+ ura:\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Transito]\nRitard
+ o massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (80% tratta GENOVA PIAZZA PRINCIPE -> 
+ VARAZZE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:11
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12352--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T103351Z
+DTEND:20261225T104300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:33 - 11:43 (primo: REG 12352) (+11
+  min)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 11:33:51 - 11:43:00\nTreni coinvolti
+  nella chiusura:\n  - REG 12352 (SESTRI LEVANTE -> SAVONA) [Transito]\n  -
+  IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+11m)\nRitardo massimo rilevato:
+  11 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SAVONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:11
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12352--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T105130Z
 DTEND:20261225T105600Z
 SUMMARY:[FERMATA] REG 12352 (SESTRI LEVANTE -> SAVONA) ore 11:55
@@ -523,18 +457,18 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3368--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T112130Z
-DTEND:20261225T113314Z
+DTEND:20261225T113306Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:21 - 12:33 (primo: REG 3368)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 12:21:30 - 12:33:14\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 12:21:30 - 12:33:06\nTreni coinvolti
   nella chiusura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\n  - REG 3
  071 (ALBENGA -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 m
  in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (104s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+ per 2 treni: intervallo utile tra i passaggi (96s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -545,8 +479,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3071--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T114230Z
 DTEND:20261225T114700Z
 SUMMARY:[FERMATA] REG 3071 (ALBENGA -> MILANO CENTRALE) ore 12:46
@@ -565,33 +499,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-637--20261224-S04801@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T122215Z
 DTEND:20261225T123230Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:22 - 13:32 (primo: IC 637) (+1 min
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:22 - 13:32 (primo: IC 637) (+1 min
  )
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 13:22:15 - 13:32:30\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 13:22:15 - 13:32:30\nTreni coinvolti
   nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Arriv
- o]\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Arrivo]\n  - IC 637
-  (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Partenza]\n  - IC 637 (MILANO CEN
- TRALE -> VENTIMIGLIA) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nA
- ffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+ o]\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) (+1m) [Partenza]\nRitardo 
+ massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (45s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12403--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T130130Z
 DTEND:20261225T130600Z
 SUMMARY:[FERMATA] REG 12403 (SAVONA -> SESTRI LEVANTE) ore 14:05
@@ -610,18 +542,18 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12413--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T140630Z
-DTEND:20261225T141814Z
+DTEND:20261225T141806Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:06 - 15:18 (primo: REG 12413)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 15:06:30 - 15:18:14\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 15:06:30 - 15:18:06\nTreni coinvolti
   nella chiusura:\n  - REG 12413 (SAVONA -> SESTRI LEVANTE)\n  - REG 3371 (
  VENTIMIGLIA -> GENOVA BRIGNOLE) [Transito]\nRitardo massimo rilevato: 0 mi
  n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
- er 2 treni: intervallo utile tra i passaggi (104s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+ er 2 treni: intervallo utile tra i passaggi (96s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -632,13 +564,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12052--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T142534Z
-DTEND:20261225T143104Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T142541Z
+DTEND:20261225T143111Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:25 - 15:31 (primo: REG 12052)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 15:25:34 - 15:31:04\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 15:25:41 - 15:31:11\nTreni coinvolti
   nella chiusura:\n  - REG 12052 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA) [Tran
  sito]\n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rile
  vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
@@ -653,31 +585,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3376--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T144153Z
-DTEND:20261225T144723Z
-SUMMARY:[TRANSITO VELOCE] REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 15:
- 46 (+5 min)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 15:41:53 - 15:47:23\nTreni coinvolti nella chius
- ura:\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+5m) [Transito]\nRita
- rdo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Transito stimato senza fermata (48% tratta GENOVA PIAZZA PRINCIPE -
- > GENOVA SAMPIERDARENA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SAVONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:5
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-12423--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T150130Z
 DTEND:20261225T150600Z
 SUMMARY:[FERMATA] REG 12423 (SAVONA -> SESTRI LEVANTE) ore 16:05
@@ -696,130 +606,100 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3376--20261224-S04801@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T151830Z
 DTEND:20261225T152300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:18 - 16:23 (primo: REG 3376) (+1 m
+SUMMARY:[FERMATA] REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 16:22 (+1 m
  in)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 16:18:30 - 16:23:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+1m) [Arr
- ivo]\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+1m) [Arrivo]\nRitard
- o massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/eurist
- ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 16:18:30 - 16:23:00\nTreni coinvolti nella chiusura:\n  
+ - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+1m) [Arrivo]\nRitardo massim
+ o rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ril
+ evamento reale da circuito di binario (impegno itinerario ingresso stazion
+ e)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3376--20261224-S04801@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T152530Z
 DTEND:20261225T153500Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 16:25 - 16:35 (primo: REG 3376) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:25 - 16:35 (primo: REG 3376) (+1 m
  in)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 5 TRENI\nChiusura sbarre stimata: 16:25:30 - 16:35:00\nTreni coinvolti
+ A - 3 TRENI\nChiusura sbarre stimata: 16:25:30 - 16:35:00\nTreni coinvolti
   nella chiusura:\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+1m) [Par
- tenza]\n  - REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+1m) [Partenza]\n  
- - REG 3029 (MILANO CENTRALE -> ALBENGA) [Transito]\n  - IC 635 (VENTIMIGLI
- A -> MILANO CENTRALE) (+1m)\n  - IC 635 (VENTIMIGLIA -> MILANO CENTRALE) (
- +1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ tenza]\n  - REG 3029 (MILANO CENTRALE -> ALBENGA) [Transito]\n  - IC 635 (
+ VENTIMIGLIA -> MILANO CENTRALE) (+1m)\nRitardo massimo rilevato: 1 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12412--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T154534Z
-DTEND:20261225T155104Z
-SUMMARY:[TRANSITO VELOCE] REG 12412 (SESTRI LEVANTE -> SAVONA) ore 16:49
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 16:45:34 - 16:51:04\nTreni coinvolti nella chius
- ura:\n  - REG 12412 (SESTRI LEVANTE -> SAVONA) [Transito]\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (48% tratta GENOVA PIAZZA PRINCIPE -> GENOVA SA
- MPIERDARENA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SAVONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-12433--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T160830Z
 DTEND:20261225T161300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:08 - 17:13 (primo: REG 12433) (+2 
- min)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:08:30 - 17:13:00\nTreni coinvolti
-  nella chiusura:\n  - REG 12433 (SAVONA -> SESTRI LEVANTE) (+2m)\n  - REG 
- 12433 (SAVONA -> SESTRI LEVANTE) (+2m)\nRitardo massimo rilevato: 2 min\nA
- ffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 12433 (SAVONA -> SESTRI LEVANTE) ore 17:12 (+2 min)
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 17:08:30 - 17:13:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12433 (SAVONA -> SESTRI LEVANTE) (+2m)\nRitardo massimo rilevato: 2 
+ min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento reale
+  da circuito di binario
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3375--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
-DTSTART:20261225T161632Z
-DTEND:20261225T163530Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 17:16 - 17:35 (primo: REG 3375) (+2 
- min)
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
+DTSTART:20261225T161627Z
+DTEND:20261225T163721Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 17:16 - 17:37 (primo: REG 3375) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 10 TRENI\nChiusura sbarre stimata: 17:16:32 - 17:35:30\nTreni coinvolt
- i nella chiusura:\n  - REG 3375 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m) [Tr
- ansito]\n  - REG 3375 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m) [Transito]\n 
-  - REG 3029 (MILANO CENTRALE -> ALBENGA)\n  - IC 641 (MILANO CENTRALE -> V
- ENTIMIGLIA)\n  - REG 3375 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+2m) [Arrivo]\
- n  - REG 3375 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+2m) [Arrivo]\n  - REG 120
- 60 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA) (+1m) [Transito]\n  - REG 12060 (G
- ENOVA BRIGNOLE -> ARQUATA SCRIVIA) (+1m) [Transito]\n  - REG 3375 (VENTIMI
- GLIA -> GENOVA BRIGNOLE) (+2m) [Partenza]\n  - REG 3375 (VENTIMIGLIA -> GE
- NOVA BRIGNOLE) (+2m) [Partenza]\nRitardo massimo rilevato: 2 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 10 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+ A - 6 TRENI\nChiusura sbarre stimata: 17:16:27 - 17:37:21\nTreni coinvolti
+  nella chiusura:\n  - REG 3375 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m) [Tra
+ nsito]\n  - REG 3029 (MILANO CENTRALE -> ALBENGA)\n  - IC 641 (MILANO CENT
+ RALE -> VENTIMIGLIA)\n  - REG 3375 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+2m) 
+ [Arrivo]\n  - REG 3375 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+2m) [Partenza]\n
+   - REG 12412 (SESTRI LEVANTE -> SAVONA) [Transito]\nRitardo massimo rilev
+ ato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12412--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T164930Z
 DTEND:20261225T165400Z
 SUMMARY:[FERMATA] REG 12412 (SESTRI LEVANTE -> SAVONA) ore 17:53
@@ -837,78 +717,73 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12064--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
+UID:train-3133--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
 SEQUENCE:0
-DTSTART:20261225T172534Z
+DTSTART:20261225T173300Z
 DTEND:20261225T173730Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:25 - 18:37 (primo: REG 12064)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 18:25:34 - 18:37:30\nTreni coinvolti
-  nella chiusura:\n  - REG 12064 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA) [Tran
- sito]\n  - REG 12064 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA) [Transito]\n  - 
- REG 3133 (TORINO PORTA NUOVA -> SAVONA)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
- 3 treni: intervallo utile tra i passaggi (115s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3133 (TORINO PORTA NUOVA -> SAVONA) ore 18:36
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 18:33:00 - 18:37:30\nTreni coinvolti nella chiusura:\n  
+ - REG 3133 (TORINO PORTA NUOVA -> SAVONA)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12453--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T180630Z
-DTEND:20261225T181814Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:06 - 19:18 (primo: REG 12453)
+DTEND:20261225T181806Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:06 - 19:18 (primo: REG 12453)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 19:06:30 - 19:18:14\nTreni coinvolti
-  nella chiusura:\n  - REG 12453 (SAVONA -> SESTRI LEVANTE)\n  - REG 12453 
- (SAVONA -> SESTRI LEVANTE)\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) 
- [Transito]\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+ A - 2 TRENI\nChiusura sbarre stimata: 19:06:30 - 19:18:06\nTreni coinvolti
+  nella chiusura:\n  - REG 12453 (SAVONA -> SESTRI LEVANTE)\n  - REG 3379 (
+ VENTIMIGLIA -> GENOVA BRIGNOLE) [Transito]\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (96s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3073--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T182030Z
 DTEND:20261225T183100Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:20 - 19:31 (primo: REG 3073)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:20 - 19:31 (primo: REG 3073)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 4 TRENI\nChiusura sbarre stimata: 19:20:30 - 19:31:00\nTreni coinvolti
+ A - 3 TRENI\nChiusura sbarre stimata: 19:20:30 - 19:31:00\nTreni coinvolti
   nella chiusura:\n  - REG 3073 (MILANO CENTRALE -> SAVONA)\n  - IC 675 (MI
  LANO CENTRALE -> VENTIMIGLIA)\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOL
- E)\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+ E)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normat
+ iva/euristica: Chiusura continua per 3 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12463--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T185930Z
 DTEND:20261225T190400Z
 SUMMARY:[FERMATA] REG 12463 (SAVONA -> SESTRI LEVANTE) ore 20:03
@@ -926,43 +801,19 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12448--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T192801Z
-DTEND:20261225T193414Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 20:28 - 20:34 (primo: REG 12448)
+UID:train-3047--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:0
+DTSTART:20261225T192836Z
+DTEND:20261225T193406Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:28 - 20:34 (primo: REG 3047)
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 5 TRENI\nChiusura sbarre stimata: 20:28:01 - 20:34:14\nTreni coinvolti
-  nella chiusura:\n  - REG 12448 (SESTRI LEVANTE -> SAVONA) [Transito]\n  -
-  REG 12448 (SESTRI LEVANTE -> SAVONA) [Transito]\n  - REG 3047 (ALBENGA ->
-  MILANO CENTRALE) [Transito]\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE)\
- n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SAVONA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12142--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T194034Z
-DTEND:20261225T194604Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:40 - 20:46 (primo: REG 12142)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 20:40:34 - 20:46:04\nTreni coinvolti
-  nella chiusura:\n  - REG 12142 (GENOVA BRIGNOLE -> ACQUI TERME) [Transito
- ]\n  - REG 3047 (ALBENGA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
-  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+ A - 2 TRENI\nChiusura sbarre stimata: 20:28:36 - 20:34:06\nTreni coinvolti
+  nella chiusura:\n  - REG 3047 (ALBENGA -> MILANO CENTRALE) [Transito]\n  
+ - IC 639 (VENTIMIGLIA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -972,39 +823,37 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12448--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T202630Z
-DTEND:20261225T203100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:26 - 21:31 (primo: REG 12448)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:26:30 - 21:31:00\nTreni coinvolti
-  nella chiusura:\n  - REG 12448 (SESTRI LEVANTE -> SAVONA)\n  - REG 12448 
- (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+UID:train-3047--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:0
+DTSTART:20261225T194130Z
+DTEND:20261225T194600Z
+SUMMARY:[FERMATA] REG 3047 (ALBENGA -> MILANO CENTRALE) ore 20:45
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 20:41:30 - 20:46:00\nTreni coinvolti nella chiusura:\n  
+ - REG 3047 (ALBENGA -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12452--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T203649Z
-DTEND:20261225T204219Z
-SUMMARY:[TRANSITO VELOCE] REG 12452 (SESTRI LEVANTE -> SAVONA) ore 21:41
+UID:train-12448--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
+DTSTART:20261225T201151Z
+DTEND:20261225T201721Z
+SUMMARY:[TRANSITO VELOCE] REG 12448 (SESTRI LEVANTE -> SAVONA) ore 21:16
 DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 21:36:49 - 21:42:19\nTreni coinvolti nella chius
- ura:\n  - REG 12452 (SESTRI LEVANTE -> SAVONA) [Transito]\nRitardo massimo
+ nChiusura sbarre stimata: 21:11:51 - 21:17:21\nTreni coinvolti nella chius
+ ura:\n  - REG 12448 (SESTRI LEVANTE -> SAVONA) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (52% tratta VARAZZE -> CELLE\; pedale annuncio 
+ sito stimato senza fermata (53% tratta VARAZZE -> CELLE\; pedale annuncio 
  fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
@@ -1015,31 +864,70 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12460--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
+UID:train-12448--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
 SEQUENCE:2
-DTSTART:20261225T204534Z
-DTEND:20261225T205600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:45 - 21:56 (primo: REG 12460)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:45:34 - 21:56:00\nTreni coinvolti
-  nella chiusura:\n  - REG 12460 (GENOVA BRIGNOLE -> SAVONA) [Transito]\n  
- - REG 12452 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (25s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+DTSTART:20261225T202630Z
+DTEND:20261225T203100Z
+SUMMARY:[FERMATA] REG 12448 (SESTRI LEVANTE -> SAVONA) ore 21:30
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 21:26:30 - 21:31:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12448 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12452--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
+DTSTART:20261225T203651Z
+DTEND:20261225T204221Z
+SUMMARY:[TRANSITO VELOCE] REG 12452 (SESTRI LEVANTE -> SAVONA) ore 21:41
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 21:36:51 - 21:42:21\nTreni coinvolti nella chius
+ ura:\n  - REG 12452 (SESTRI LEVANTE -> SAVONA) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (53% tratta VARAZZE -> CELLE\; pedale annuncio 
+ fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SAVONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-518--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
+UID:train-12452--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
 SEQUENCE:2
+DTSTART:20261225T205130Z
+DTEND:20261225T205600Z
+SUMMARY:[FERMATA] REG 12452 (SESTRI LEVANTE -> SAVONA) ore 21:55
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 21:51:30 - 21:56:00\nTreni coinvolti nella chiusura:\n  
+ - REG 12452 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia o
+ raria regolare
+LOCATION:Passaggio a Livello / Stazione SAVONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-518--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T210615Z
 DTEND:20261225T211100Z
 SUMMARY:[FERMATA] IC 518 (ROMA TERMINI -> VENTIMIGLIA) ore 22:10
@@ -1057,32 +945,50 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3081--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T212250Z
+UID:train-689--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:0
+DTSTART:20261225T212515Z
 DTEND:20261225T213000Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:22 - 22:30 (primo: REG 3081)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 3 TRENI\nChiusura sbarre stimata: 22:22:50 - 22:30:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3081 (MILANO CENTRALE -> ALASSIO) [Transito]\n  
- - REG 3081 (MILANO CENTRALE -> ALASSIO) [Transito]\n  - IC 689 (MILANO CEN
- TRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+SUMMARY:[FERMATA] IC 689 (MILANO CENTRALE -> VENTIMIGLIA) ore 22:29
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 22:25:15 - 22:30:00\nTreni coinvolti nella chiusura:\n  
+ - IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12460--20261224-S04801@pl-tracker.local
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T213651Z
+DTEND:20261225T214221Z
+SUMMARY:[TRANSITO VELOCE] REG 12460 (GENOVA BRIGNOLE -> SAVONA) ore 22:41
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 22:36:51 - 22:42:21\nTreni coinvolti nella chius
+ ura:\n  - REG 12460 (GENOVA BRIGNOLE -> SAVONA) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
+ nsito stimato senza fermata (53% tratta VARAZZE -> CELLE\; pedale annuncio
+  fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SAVONA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12460--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T215430Z
 DTEND:20261225T215900Z
 SUMMARY:[FERMATA] REG 12460 (GENOVA BRIGNOLE -> SAVONA) ore 22:58
@@ -1101,22 +1007,20 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3081--20261224-S04801@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T221230Z
 DTEND:20261225T221700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:12 - 23:17 (primo: REG 3081)
-DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 23:12:30 - 23:17:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3081 (MILANO CENTRALE -> ALASSIO)\n  - REG 3081 
- (MILANO CENTRALE -> ALASSIO)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+SUMMARY:[FERMATA] REG 3081 (MILANO CENTRALE -> ALASSIO) ore 23:16
+DESCRIPTION:Stazione/PL: SAVONA (S04801)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 23:12:30 - 23:17:00\nTreni coinvolti nella chiusura:\n  
+ - REG 3081 (MILANO CENTRALE -> ALASSIO)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
 LOCATION:Passaggio a Livello / Stazione SAVONA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

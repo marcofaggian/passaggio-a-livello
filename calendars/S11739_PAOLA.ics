@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a898e4915ee272720335ad4e06e25d327195cab2c77dd6181747cd5da5e2
- 4478
+X-CONTENT-HASH:fcdc954407db0d1d614d5095ad0ca571a90f57585130e3008acd420a038b
+ 22ef
 BEGIN:VEVENT
 UID:train-9635--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T055530Z
 DTEND:20261225T060000Z
 SUMMARY:[FERMATA] TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) ore 06:58 (+1 mi
@@ -34,54 +34,33 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-550--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T062921Z
-DTEND:20261225T063351Z
-SUMMARY:[TRANSITO VELOCE] IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
- NI) ore 07:32
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 07:29:21 - 07:33:51\nTreni coinvolti nella chiusu
- ra:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (60% tratta LAMEZIA TERME CENTRA
- LE -> AMANTEA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T062931Z
+DTEND:20261225T064030Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:29 - 07:40 (primo: IC 550) (+1 min
+ )
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
+  - 3 TRENI\nChiusura sbarre stimata: 07:29:31 - 07:40:30\nTreni coinvolti 
+ nella chiusura:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) 
+ [Transito]\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA S.LUCIA
+ ) (+1m) [Arrivo]\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA S
+ .LUCIA) (+1m) [Arrivo]\nRitardo massimo rilevato: 1 min\nAffidabilità sti
+ ma: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8418--20261224-S11739@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
-DTSTART:20261225T063600Z
-DTEND:20261225T064030Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:36 - 07:40 (primo: TRENO 8418) (+1
-  min)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 07:36:00 - 07:40:30\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZIA S.
- LUCIA) (+1m) [Arrivo]\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENE
- ZIA S.LUCIA) (+1m) [Arrivo]\nRitardo massimo rilevato: 1 min\nAffidabilit
- à stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PAOLA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.99
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-8418--20261224-S11739@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T064300Z
 DTEND:20261225T064730Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:43 - 07:47 (primo: TRENO 8418) (+1
@@ -104,8 +83,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-550--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T065515Z
 DTEND:20261225T070000Z
 SUMMARY:[FERMATA] IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
@@ -125,17 +104,17 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5540--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T073400Z
-DTEND:20261225T073930Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T073409Z
+DTEND:20261225T073939Z
 SUMMARY:[TRANSITO VELOCE] REG 5540 (REGGIO DI CALABRIA CENTRALE -> PAOLA) o
  re 08:38
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 08:34:00 - 08:39:30\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 08:34:09 - 08:39:39\nTreni coinvolti nella chiusu
  ra:\n  - REG 5540 (REGGIO DI CALABRIA CENTRALE -> PAOLA) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (60% tratta LAMEZIA TERME CENTRALE ->
+ tica: Transito stimato senza fermata (61% tratta LAMEZIA TERME CENTRALE ->
   AMANTEA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
@@ -147,8 +126,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5540--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T080630Z
 DTEND:20261225T081100Z
 SUMMARY:[FERMATA] REG 5540 (REGGIO DI CALABRIA CENTRALE -> PAOLA) ore 09:10
@@ -167,17 +146,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
-DTSTART:20261225T082233Z
-DTEND:20261225T082703Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
+DTSTART:20261225T082241Z
+DTEND:20261225T082711Z
 SUMMARY:[TRANSITO VELOCE] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
  NI) ore 09:26
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 09:22:33 - 09:27:03\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 09:22:41 - 09:27:11\nTreni coinvolti nella chiusu
  ra:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Transito]\n
  Ritardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (60% tratta LAMEZIA TERME CENTR
+ /euristica: Transito stimato senza fermata (61% tratta LAMEZIA TERME CENTR
  ALE -> AMANTEA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
@@ -189,8 +168,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261224-S11739@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T084315Z
 DTEND:20261225T084800Z
 SUMMARY:[FERMATA] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
@@ -211,8 +190,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261224-S11739@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:1
+DTSTAMP:20261225T213830Z
+SEQUENCE:2
 DTSTART:20261225T085045Z
 DTEND:20261225T085530Z
 SUMMARY:[FERMATA] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
@@ -233,8 +212,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5577--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T085858Z
 DTEND:20261225T090428Z
 SUMMARY:[TRANSITO VELOCE] REG 5577 (NAPOLI CENTRALE -> PAOLA) ore 10:03
@@ -242,7 +221,7 @@ DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: TRANSITO VELOCE\n
  Chiusura sbarre stimata: 09:58:58 - 10:04:28\nTreni coinvolti nella chiusu
  ra:\n  - REG 5577 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo massimo r
  ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (65% tratta DIAMANTE BUONVICINO -> BELVEDERE MARI
+ to stimato senza fermata (64% tratta DIAMANTE BUONVICINO -> BELVEDERE MARI
  TTIMO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
@@ -254,8 +233,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5577--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T093430Z
 DTEND:20261225T094400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:34 - 10:44 (primo: REG 5577)
@@ -276,61 +255,57 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8333--20261224-S11739@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T095900Z
 DTEND:20261225T100330Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:59 - 11:03 (primo: TRENO 8333) (+1
-  min)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 10:59:00 - 11:03:30\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
- LE) (+1m) [Arrivo]\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CEN
- TRALE) (+1m) [Arrivo]\nRitardo massimo rilevato: 1 min\nAffidabilità stim
- a: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+SUMMARY:[FERMATA] TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
+ ore 11:02 (+1 min)
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 10:59:00 - 11:03:30\nTreni coinvolti nella chiusura:\n  -
+  TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (+1m) [Arrivo]\n
+ Ritardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Rilevamento reale da circuito di binario (impegno itinerario in
+ gresso stazione)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8333--20261224-S11739@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T101530Z
 DTEND:20261225T102000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:15 - 11:20 (primo: TRENO 8333) (+1
-  min)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 11:15:30 - 11:20:00\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
- LE) (+1m) [Partenza]\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA C
- ENTRALE) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità 
- stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
+SUMMARY:[FERMATA] TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
+ ore 11:19 (+1 min)
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 11:15:30 - 11:20:00\nTreni coinvolti nella chiusura:\n  -
+  TRENO 8333 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (+1m) [Partenza]
+ \nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativ
+ a/euristica: Rilevamento reale da circuito di binario (impegno itinerario 
+ partenza stazione)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-556--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T102332Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T102339Z
 DTEND:20261225T103100Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:23 - 11:31 (primo: IC 556)
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 11:23:32 - 11:31:00\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 11:23:39 - 11:31:00\nTreni coinvolti 
  nella chiusura:\n  - IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) 
  [Transito]\n  - IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Tran
  sito]\n  - IC 538 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo m
@@ -347,8 +322,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-556--20261224-S11739@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T104245Z
 DTEND:20261225T104730Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:42 - 11:47 (primo: IC 556) (+1 min
@@ -371,8 +346,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-556--20261224-S11739@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T105145Z
 DTEND:20261225T105630Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:51 - 11:56 (primo: IC 556) (+1 min
@@ -395,8 +370,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5592--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T111430Z
 DTEND:20261225T111900Z
 SUMMARY:[FERMATA] REG 5592 (PAOLA -> NAPOLI CENTRALE) ore 12:18
@@ -415,8 +390,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-723--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T113215Z
 DTEND:20261225T113700Z
 SUMMARY:[FERMATA] IC 723 (ROMA TERMINI -> PALERMO CENTRALE) ore 12:36
@@ -435,152 +410,145 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8863--20261224-S11739@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T114700Z
 DTEND:20261225T115130Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:47 - 12:51 (primo: TRENO 8863)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 12:47:00 - 12:51:30\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
- LE) [Arrivo]\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)
-  [Arrivo]\nRitardo massimo rilevato: -7 min\nAffidabilità stima: 99%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
+ ore 12:50
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 12:47:00 - 12:51:30\nTreni coinvolti nella chiusura:\n  -
+  TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Arrivo]\nRitard
+ o massimo rilevato: -7 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Rilevamento reale da circuito di binario (impegno itinerario ingress
+ o stazione)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8863--20261224-S11739@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T115630Z
 DTEND:20261225T120100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:56 - 13:01 (primo: TRENO 8863)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 12:56:30 - 13:01:00\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
- LE) [Partenza]\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRAL
- E) [Partenza]\nRitardo massimo rilevato: -7 min\nAffidabilità stima: 99%\
- nNota normativa/euristica: Chiusura continua per 2 treni: intervallo utile
-  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
- 0s)
+SUMMARY:[FERMATA] TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
+ ore 13:00
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 12:56:30 - 13:01:00\nTreni coinvolti nella chiusura:\n  -
+  TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [Partenza]\nRita
+ rdo massimo rilevato: -7 min\nAffidabilità stima: 99%\nNota normativa/eur
+ istica: Rilevamento reale da circuito di binario (impegno itinerario parte
+ nza stazione)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-734--20261224-S11739@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T120445Z
 DTEND:20261225T120930Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:04 - 13:09 (primo: IC 734)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 13:04:45 - 13:09:30\nTreni coinvolti 
- nella chiusura:\n  - IC 734 (PALERMO CENTRALE -> ROMA TERMINI) [Arrivo]\n 
-  - IC 734 (PALERMO CENTRALE -> ROMA TERMINI) [Arrivo]\nRitardo massimo ril
- evato: -3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 734 (PALERMO CENTRALE -> ROMA TERMINI) ore 13:08
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 13:04:45 - 13:09:30\nTreni coinvolti nella chiusura:\n  -
+  IC 734 (PALERMO CENTRALE -> ROMA TERMINI) [Arrivo]\nRitardo massimo rilev
+ ato: -3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamen
+ to reale da circuito di binario (impegno itinerario ingresso stazione)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-734--20261224-S11739@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T121515Z
 DTEND:20261225T122000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:15 - 13:20 (primo: IC 734)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 13:15:15 - 13:20:00\nTreni coinvolti 
- nella chiusura:\n  - IC 734 (PALERMO CENTRALE -> ROMA TERMINI) [Partenza]\
- n  - IC 734 (PALERMO CENTRALE -> ROMA TERMINI) [Partenza]\nRitardo massimo
-  rilevato: -3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 734 (PALERMO CENTRALE -> ROMA TERMINI) ore 13:19
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 13:15:15 - 13:20:00\nTreni coinvolti nella chiusura:\n  -
+  IC 734 (PALERMO CENTRALE -> ROMA TERMINI) [Partenza]\nRitardo massimo ril
+ evato: -3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevam
+ ento reale da circuito di binario (impegno itinerario partenza stazione)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9658--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T122830Z
 DTEND:20261225T124100Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 13:28 - 13:41 (primo: TRENO 9658) (+3
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 13:28 - 13:41 (primo: TRENO 9658) (+3
   min)
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 5 TRENI\nChiusura sbarre stimata: 13:28:30 - 13:41:00\nTreni coinvolti 
+  - 4 TRENI\nChiusura sbarre stimata: 13:28:30 - 13:41:00\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE -> MILANO CEN
  TRALE)\n  - REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA) [Transito]\n  
- - REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA) [Transito]\n  - REG 5580
-  (PAOLA -> NAPOLI CENTRALE) (+3m)\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE)
-  (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Chiusura continua per 5 treni: intervallo utile tra i p
- assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ - REG 5580 (PAOLA -> NAPOLI CENTRALE) (+3m)\n  - REG 5580 (PAOLA -> NAPOLI
+  CENTRALE) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78
+ %\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo uti
+ le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
+ 120s)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5560--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T130600Z
 DTEND:20261225T131030Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:06 - 14:10 (primo: REG 5560)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 14:06:00 - 14:10:30\nTreni coinvolti 
- nella chiusura:\n  - REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA)\n  - 
- REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA)\nRitardo massimo rilevato:
-  -2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA) ore 14:09
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 14:06:00 - 14:10:30\nTreni coinvolti nella chiusura:\n  -
+  REG 5560 (REGGIO DI CALABRIA CENTRALE -> PAOLA)\nRitardo massimo rilevato
+ : -2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevamento 
+ reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5655--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T141437Z
-DTEND:20261225T142007Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T141436Z
+DTEND:20261225T142006Z
 SUMMARY:[TRANSITO VELOCE] REG 5655 (NAPOLI CENTRALE -> PAOLA) ore 15:18
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 15:14:37 - 15:20:07\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 15:14:36 - 15:20:06\nTreni coinvolti nella chiusu
  ra:\n  - REG 5655 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo massimo r
  ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (65% tratta DIAMANTE BUONVICINO -> BELVEDERE MARI
+ to stimato senza fermata (64% tratta DIAMANTE BUONVICINO -> BELVEDERE MARI
  TTIMO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
@@ -592,8 +560,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5655--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T144830Z
 DTEND:20261225T145300Z
 SUMMARY:[FERMATA] REG 5655 (NAPOLI CENTRALE -> PAOLA) ore 15:52
@@ -612,17 +580,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-560--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T153221Z
-DTEND:20261225T153651Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T153231Z
+DTEND:20261225T153701Z
 SUMMARY:[TRANSITO VELOCE] IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
- NI) ore 16:35
+ NI) ore 16:36
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 16:32:21 - 16:36:51\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 16:32:31 - 16:37:01\nTreni coinvolti nella chiusu
  ra:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (60% tratta LAMEZIA TERME CENTRA
+ euristica: Transito stimato senza fermata (61% tratta LAMEZIA TERME CENTRA
  LE -> AMANTEA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
@@ -634,220 +602,204 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9583--20261224-S11739@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T155600Z
 DTEND:20261225T160300Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:56 - 17:03 (primo: TRENO 9583) (+1
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:56 - 17:03 (primo: TRENO 9583) (+1
   min)
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 16:56:00 - 17:03:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 16:56:00 - 17:03:00\nTreni coinvolti 
  nella chiusura:\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA 
- CENTRALE) (+1m) [Arrivo]\n  - TRENO 9583 (TORINO PORTA NUOVA -> REGGIO DI 
- CALABRIA CENTRALE) (+1m) [Arrivo]\n  - IC 560 (REGGIO DI CALABRIA CENTRALE
-  -> ROMA TERMINI)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ CENTRALE) (+1m) [Arrivo]\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA 
+ TERMINI)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5576--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T161130Z
 DTEND:20261225T161600Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:11 - 17:16 (primo: REG 5576) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:11 - 17:16 (primo: REG 5576) (+1 m
  in)
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 17:11:30 - 17:16:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 17:11:30 - 17:16:00\nTreni coinvolti 
  nella chiusura:\n  - REG 5576 (PAOLA -> NAPOLI CENTRALE)\n  - TRENO 9583 (
- TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Partenza]\n  - T
- RENO 9583 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Parte
- nza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota norm
- ativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+1m) [Partenza]\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8332--20261224-S11739@pl-tracker.local-arr
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T162330Z
 DTEND:20261225T162800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:23 - 17:28 (primo: TRENO 8332) (+1
-  min)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 17:23:30 - 17:28:00\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
- NI) (+1m) [Arrivo]\n  - TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TE
- RMINI) (+1m) [Arrivo]\nRitardo massimo rilevato: 1 min\nAffidabilità stim
- a: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+SUMMARY:[FERMATA] TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) 
+ ore 17:27 (+1 min)
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:23:30 - 17:28:00\nTreni coinvolti nella chiusura:\n  -
+  TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) (+1m) [Arrivo]\n
+ Ritardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Rilevamento reale da circuito di binario (impegno itinerario in
+ gresso stazione)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8332--20261224-S11739@pl-tracker.local-dep
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T163200Z
 DTEND:20261225T163630Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:32 - 17:36 (primo: TRENO 8332) (+1
-  min)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 17:32:00 - 17:36:30\nTreni coinvolti 
- nella chiusura:\n  - TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
- NI) (+1m) [Partenza]\n  - TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA 
- TERMINI) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità 
- stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
+SUMMARY:[FERMATA] TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) 
+ ore 17:35 (+1 min)
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:32:00 - 17:36:30\nTreni coinvolti nella chiusura:\n  -
+  TRENO 8332 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) (+1m) [Partenza]
+ \nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativ
+ a/euristica: Rilevamento reale da circuito di binario (impegno itinerario 
+ partenza stazione)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-553--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T165415Z
 DTEND:20261225T165900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:54 - 17:59 (primo: IC 553)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 17:54:15 - 17:59:00\nTreni coinvolti 
- nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\
- n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massimo
-  rilevato: -7 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
+ 17:58
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:54:15 - 17:59:00\nTreni coinvolti nella chiusura:\n  -
+  IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massimo ril
+ evato: -7 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
+ one con anticipo (-7 min)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5574--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:0
+DTSTAMP:20261225T213830Z
+SEQUENCE:1
 DTSTART:20261225T174530Z
 DTEND:20261225T175000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:45 - 18:50 (primo: REG 5574)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 18:45:30 - 18:50:00\nTreni coinvolti 
- nella chiusura:\n  - REG 5574 (PAOLA -> REGGIO DI CALABRIA CENTRALE)\n  - 
- REG 5574 (PAOLA -> REGGIO DI CALABRIA CENTRALE)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 5574 (PAOLA -> REGGIO DI CALABRIA CENTRALE) ore 18:49
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 18:45:30 - 18:50:00\nTreni coinvolti nella chiusura:\n  -
+  REG 5574 (PAOLA -> REGGIO DI CALABRIA CENTRALE)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
-DTSTART:20261225T190924Z
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
+DTSTART:20261225T190939Z
 DTEND:20261225T191900Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 20:09 - 20:19 (primo: ICN 1962) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:09 - 20:19 (primo: ICN 1962) (+1 m
  in)
 DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 20:09:24 - 20:19:00\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 20:09:39 - 20:19:00\nTreni coinvolti 
  nella chiusura:\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Trans
- ito]\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Transito]\n  - I
- C 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\n  - IC 555 (ROMA TERM
- INI -> REGGIO DI CALABRIA CENTRALE)\n  - TRENO 8419 (VENEZIA S.LUCIA -> RE
- GGIO DI CALABRIA CENTRALE) (+1m)\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGI
- O DI CALABRIA CENTRALE) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabili
- tà stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+ ito]\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\n  - TRENO 
+ 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA CENTRALE) (+1m)\nRitardo massi
+ mo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T193715Z
 DTEND:20261225T194200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:37 - 20:42 (primo: ICN 1962)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 20:37:15 - 20:42:00\nTreni coinvolti 
- nella chiusura:\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE)\n  - I
- CN 1962 (CATANIA CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) ore 20:41
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 20:37:15 - 20:42:00\nTreni coinvolti nella chiusura:\n  -
+  ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9639--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T201130Z
 DTEND:20261225T201600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:11 - 21:16 (primo: TRENO 9639)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 21:11:30 - 21:16:00\nTreni coinvolti 
- nella chiusura:\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA CEN
- TRALE)\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA CENTRALE)\nR
- itardo massimo rilevato: -8 min\nAffidabilità stima: 90%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA CENTRAL
+ E) ore 21:15
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 21:11:30 - 21:16:00\nTreni coinvolti nella chiusura:\n  -
+  TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA CENTRALE)\nRitardo mass
+ imo rilevato: -8 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Previsione con anticipo (-8 min)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-8
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9641--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261225T210130Z
 DTEND:20261225T210600Z
 SUMMARY:[FERMATA] TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) ore 22:05
@@ -866,30 +818,29 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-795--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261226T044815Z
 DTEND:20261226T045300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:48 - 05:53 (primo: ICN 795)
-DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 05:48:15 - 05:53:00\nTreni coinvolti 
- nella chiusura:\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CEN
- TRALE)\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE)\nR
- itardo massimo rilevato: -5 min\nAffidabilità stima: 90%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRAL
+ E) ore 05:52
+DESCRIPTION:Stazione/PL: PAOLA (S11739)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 05:48:15 - 05:53:00\nTreni coinvolti nella chiusura:\n  -
+  ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE)\nRitardo mass
+ imo rilevato: -5 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Previsione con anticipo (-5 min)
 LOCATION:Passaggio a Livello / Stazione PAOLA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:-5
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1963--20261224-S11739@pl-tracker.local
-DTSTAMP:20261225T163813Z
-SEQUENCE:2
+DTSTAMP:20261225T213830Z
+SEQUENCE:3
 DTSTART:20261226T074115Z
 DTEND:20261226T074600Z
 SUMMARY:[FERMATA] ICN 1963 (MILANO CENTRALE -> CATANIA CENTRALE) ore 08:45
