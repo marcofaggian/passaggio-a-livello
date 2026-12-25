@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:c56ffa8c303e55a0de2b0d968b73e136f503f6763617a2fef4228dcb5638
- 9d12
+X-CONTENT-HASH:15c04340819474a0e30bce9f188bf9b26fe90ded51e162119b4b6f81de96
+ 6336
 BEGIN:VEVENT
 UID:train-4211--20261224-S07808@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T085730Z
 DTEND:20261225T090200Z
 SUMMARY:[FERMATA] REG 4211 (ANCONA -> PESCARA) ore 10:01
@@ -33,35 +33,33 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4213--20261224-S07808@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T123730Z
 DTEND:20261225T124200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:37 - 13:42 (primo: REG 4213)
-DESCRIPTION:Stazione/PL: MONTESILVANO (S07808)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:37:30 - 13:42:00\nTreni coi
- nvolti nella chiusura:\n  - REG 4213 (ANCONA -> PESCARA)\n  - REG 4213 (AN
- CONA -> PESCARA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90
- %\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+SUMMARY:[FERMATA] REG 4213 (ANCONA -> PESCARA) ore 13:41
+DESCRIPTION:Stazione/PL: MONTESILVANO (S07808)\nRegime chiusura: FERMATA\nC
+ hiusura sbarre stimata: 13:37:30 - 13:42:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 4213 (ANCONA -> PESCARA)\nRitardo massimo rilevato: 0 min\nAff
+ idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
+ ria regolare
 LOCATION:Passaggio a Livello / Stazione MONTESILVANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1728--20261224-S07808@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T132949Z
-DTEND:20261225T133519Z
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T132950Z
+DTEND:20261225T133520Z
 SUMMARY:[TRANSITO VELOCE] REG 1728 (PESCARA -> BOLOGNA CENTRALE) ore 14:34
 DESCRIPTION:Stazione/PL: MONTESILVANO (S07808)\nRegime chiusura: TRANSITO V
- ELOCE\nChiusura sbarre stimata: 14:29:49 - 14:35:19\nTreni coinvolti nella
+ ELOCE\nChiusura sbarre stimata: 14:29:50 - 14:35:20\nTreni coinvolti nella
   chiusura:\n  - REG 1728 (PESCARA -> BOLOGNA CENTRALE) [Transito]\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
  ca: Transito stimato senza fermata (26% tratta PINETO ATRI -> GIULIANOVA\;
@@ -73,5 +71,28 @@ CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-614--20261224-S07808@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T162527Z
+DTEND:20261225T162957Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:25 - 17:29 (primo: IC 614) (+5 min
+ )
+DESCRIPTION:Stazione/PL: MONTESILVANO (S07808)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:25:27 - 17:29:57\nTreni coi
+ nvolti nella chiusura:\n  - IC 614 (LECCE -> MILANO CENTRALE) (+5m) [Trans
+ ito]\n  - IC 614 (LECCE -> MILANO CENTRALE) (+5m) [Transito]\nRitardo mass
+ imo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MONTESILVANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 END:VCALENDAR

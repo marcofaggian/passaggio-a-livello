@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a07f78564823037c3a8c9e52573db751671377b3c01a25d7e7980329de26
- b879
+X-CONTENT-HASH:8e133060ac2af8afe4049a8a3c9f71d7aaf50c8878f90b329e653e820df1
+ 0d44
 BEGIN:VEVENT
 UID:train-12727--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T054800Z
 DTEND:20261225T060100Z
 SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 06:48 - 07:01 (primo: REG 12727) (+3 
@@ -39,63 +39,82 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21059--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T065600Z
 DTEND:20261225T070200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:56 - 08:02 (primo: REG 21059) (+9 
- min)
-DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:56:00 - 08:02:00\nTren
- i coinvolti nella chiusura:\n  - REG 21059 (ROMA TERMINI -> NAPOLI CENTRAL
- E) (+9m)\n  - REG 21059 (ROMA TERMINI -> NAPOLI CENTRALE) (+9m)\nRitardo m
- assimo rilevato: 9 min\nAffidabilità stima: 99%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 21059 (ROMA TERMINI -> NAPOLI CENTRALE) ore 08:01 (+9
+  min)
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: FERMA
+ TA\nChiusura sbarre stimata: 07:56:00 - 08:02:00\nTreni coinvolti nella ch
+ iusura:\n  - REG 21059 (ROMA TERMINI -> NAPOLI CENTRALE) (+9m)\nRitardo ma
+ ssimo rilevato: 9 min\nAffidabilità stima: 99%\nNota normativa/euristica:
+  Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-20234--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
+UID:train-21062--20261224-S08601@pl-tracker.local
+DTSTAMP:20261225T163813Z
 SEQUENCE:0
-DTSTART:20261225T090630Z
-DTEND:20261225T091200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:06 - 10:12 (primo: REG 20234) (+2 
- min)
-DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:06:30 - 10:12:00\nTren
- i coinvolti nella chiusura:\n  - REG 20234 (NETTUNO -> ROMA TERMINI) (+2m)
-  [Transito]\n  - REG 20234 (NETTUNO -> ROMA TERMINI) (+2m) [Transito]\nRit
- ardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTART:20261225T080329Z
+DTEND:20261225T080859Z
+SUMMARY:[TRANSITO VELOCE] REG 21062 (NAPOLI CENTRALE -> ROMA TERMINI) ore 0
+ 9:07
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 09:03:29 - 09:08:59\nTreni coinvolti 
+ nella chiusura:\n  - REG 21062 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito
+ ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Transito stimato senza fermata (27% tratta CAMPOLEONE -> ROM
+ A TERMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20234--20261224-S08601@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
+DTSTART:20261225T090724Z
+DTEND:20261225T091254Z
+SUMMARY:[TRANSITO VELOCE] REG 20234 (NETTUNO -> ROMA TERMINI) ore 10:11 (+2
+  min)
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 10:07:24 - 10:12:54\nTreni coinvolti 
+ nella chiusura:\n  - REG 20234 (NETTUNO -> ROMA TERMINI) (+2m) [Transito]\
+ nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (24% tratta TORRICOLA -> ROMA T
+ ERMINI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21065--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T104629Z
-DTEND:20261225T105159Z
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T104634Z
+DTEND:20261225T105204Z
 SUMMARY:[TRANSITO VELOCE] REG 21065 (ROMA TERMINI -> NAPOLI CENTRALE) ore 1
  1:50
 DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 11:46:29 - 11:51:59\nTreni coinvolti 
+ ITO VELOCE\nChiusura sbarre stimata: 11:46:34 - 11:52:04\nTreni coinvolti 
  nella chiusura:\n  - REG 21065 (ROMA TERMINI -> NAPOLI CENTRALE) [Transito
  ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Transito stimato senza fermata (70% tratta ROMA TERMINI -> C
+ va/euristica: Transito stimato senza fermata (71% tratta ROMA TERMINI -> C
  AMPOLEONE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
 STATUS:CONFIRMED
@@ -107,37 +126,62 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-20243--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T105630Z
-DTEND:20261225T110100Z
-SUMMARY:[FERMATA] REG 20243 (ROMA TERMINI -> NETTUNO) ore 12:00
-DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: FERMA
- TA\nChiusura sbarre stimata: 11:56:30 - 12:01:00\nTreni coinvolti nella ch
- iusura:\n  - REG 20243 (ROMA TERMINI -> NETTUNO)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
-  traccia oraria regolare
+DTEND:20261225T110300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:56 - 12:03 (primo: REG 20243) (+1 
+ min)
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:56:30 - 12:03:00\nTren
+ i coinvolti nella chiusura:\n  - REG 20243 (ROMA TERMINI -> NETTUNO) (+1m)
+ \n  - REG 20243 (ROMA TERMINI -> NETTUNO) (+1m)\nRitardo massimo rilevato:
+  1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21073--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T144544Z
+DTEND:20261225T145114Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:45 - 15:51 (primo: REG 21073)
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:45:44 - 15:51:14\nTren
+ i coinvolti nella chiusura:\n  - REG 21073 (ROMA TERMINI -> NAPOLI CENTRAL
+ E) [Transito]\n  - REG 21073 (ROMA TERMINI -> NAPOLI CENTRALE) [Transito]\
+ nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21081--20261224-S08601@pl-tracker.local
+DTSTAMP:20261225T163813Z
 SEQUENCE:1
-DTSTART:20261225T144629Z
-DTEND:20261225T145159Z
-SUMMARY:[TRANSITO VELOCE] REG 21073 (ROMA TERMINI -> NAPOLI CENTRALE) ore 1
- 5:50
+DTSTART:20261225T154634Z
+DTEND:20261225T155204Z
+SUMMARY:[TRANSITO VELOCE] REG 21081 (ROMA TERMINI -> NAPOLI CENTRALE) ore 1
+ 6:50
 DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: TRANS
- ITO VELOCE\nChiusura sbarre stimata: 15:46:29 - 15:51:59\nTreni coinvolti 
- nella chiusura:\n  - REG 21073 (ROMA TERMINI -> NAPOLI CENTRALE) [Transito
+ ITO VELOCE\nChiusura sbarre stimata: 16:46:34 - 16:52:04\nTreni coinvolti 
+ nella chiusura:\n  - REG 21081 (ROMA TERMINI -> NAPOLI CENTRALE) [Transito
  ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Transito stimato senza fermata (70% tratta ROMA TERMINI -> C
+ va/euristica: Transito stimato senza fermata (71% tratta ROMA TERMINI -> C
  AMPOLEONE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
 STATUS:CONFIRMED
@@ -148,31 +192,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-21081--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
-DTSTART:20261225T154629Z
-DTEND:20261225T155159Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:46 - 16:51 (primo: REG 21081)
-DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: CHIUS
- URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:46:29 - 16:51:59\nTren
- i coinvolti nella chiusura:\n  - REG 21081 (ROMA TERMINI -> NAPOLI CENTRAL
- E) [Transito]\n  - REG 21081 (ROMA TERMINI -> NAPOLI CENTRALE) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-20261--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T155700Z
 DTEND:20261225T160130Z
 SUMMARY:[FERMATA] REG 20261 (ROMA TERMINI -> NETTUNO) ore 17:00
@@ -190,9 +212,98 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-21092--20261224-S08601@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T170329Z
+DTEND:20261225T170859Z
+SUMMARY:[TRANSITO VELOCE] REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI) ore 1
+ 8:07
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 18:03:29 - 18:08:59\nTreni coinvolti 
+ nella chiusura:\n  - REG 21092 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito
+ ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Transito stimato senza fermata (27% tratta CAMPOLEONE -> ROM
+ A TERMINI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-20278--20261224-S08601@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T172330Z
+DTEND:20261225T172800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:23 - 18:28 (primo: REG 20278) (+4 
+ min)
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:23:30 - 18:28:00\nTren
+ i coinvolti nella chiusura:\n  - REG 20278 (NETTUNO -> ROMA TERMINI) (+4m)
+ \n  - REG 20278 (NETTUNO -> ROMA TERMINI) (+4m)\nRitardo massimo rilevato:
+  4 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21089--20261224-S08601@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T174716Z
+DTEND:20261225T175246Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:47 - 18:52 (primo: REG 21089)
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:47:16 - 18:52:46\nTren
+ i coinvolti nella chiusura:\n  - REG 21089 (ROMA TERMINI -> NAPOLI CENTRAL
+ E) [Transito]\n  - REG 21089 (ROMA TERMINI -> NAPOLI CENTRALE) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21094--20261224-S08601@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T180429Z
+DTEND:20261225T180959Z
+SUMMARY:[TRANSITO VELOCE] REG 21094 (NAPOLI CENTRALE -> ROMA TERMINI) ore 1
+ 9:08 (+1 min)
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 19:04:29 - 19:09:59\nTreni coinvolti 
+ nella chiusura:\n  - REG 21094 (NAPOLI CENTRALE -> ROMA TERMINI) (+1m) [Tr
+ ansito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Transito stimato senza fermata (27% tratta CAMPOLEONE 
+ -> ROMA TERMINI\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-20281--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T205330Z
 DTEND:20261225T205800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:53 - 21:58 (primo: REG 20281)
@@ -213,8 +324,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12665--20261224-S08601@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T212030Z
 DTEND:20261225T212500Z
 SUMMARY:[FERMATA] REG 12665 (ROMA TERMINI -> FORMIA-GAETA) ore 22:24
@@ -229,6 +340,28 @@ TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21038--20261224-S08601@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T221801Z
+DTEND:20261225T222331Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:18 - 23:23 (primo: REG 21038)
+DESCRIPTION:Stazione/PL: POMEZIA-S.PALOMBA (S08601)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:18:01 - 23:23:31\nTren
+ i coinvolti nella chiusura:\n  - REG 21038 (NAPOLI CENTRALE -> ROMA TERMIN
+ I) [Transito]\n  - REG 21038 (NAPOLI CENTRALE -> ROMA TERMINI) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POMEZIA-S.PALOMBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

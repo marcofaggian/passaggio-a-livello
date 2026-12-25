@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:1e90b1c2e66ef82d62f8fea9936923c83f4c8f27f8da6cbc1f5bd6401502
- 443a
+X-CONTENT-HASH:9f8ae016c26b5e2c2d164ebd0bc230e640b9907a74f89e472658e70ebbce
+ bf7a
 BEGIN:VEVENT
 UID:train-5214--20261224-S11708@pl-tracker.local-arr
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T053930Z
 DTEND:20261225T054730Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:39 - 06:47 (primo: REG 5214) (+2 m
@@ -38,8 +38,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5969--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T063300Z
 DTEND:20261225T063930Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:33 - 07:39 (primo: REG 5969) (+2 m
@@ -61,8 +61,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5577--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T072430Z
 DTEND:20261225T072900Z
 SUMMARY:[FERMATA] REG 5577 (NAPOLI CENTRALE -> PAOLA) ore 08:28
@@ -81,8 +81,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5211--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T080930Z
 DTEND:20261225T081400Z
 SUMMARY:[FERMATA] REG 5211 (NAPOLI CENTRALE -> SAPRI) ore 09:13
@@ -100,29 +100,54 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5655--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T123330Z
-DTEND:20261225T123800Z
-SUMMARY:[FERMATA] REG 5655 (NAPOLI CENTRALE -> PAOLA) ore 13:37
-DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 13:33:30 - 13:38:00\nTreni coinvolti nella chi
- usura:\n  - REG 5655 (NAPOLI CENTRALE -> PAOLA)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
- traccia oraria regolare
+UID:train-5215--20261224-S11708@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T082900Z
+DTEND:20261225T083530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:29 - 09:35 (primo: REG 5215) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:29:00 - 09:35:30\nTreni
+  coinvolti nella chiusura:\n  - REG 5215 (NAPOLI CENTRALE -> SAPRI) (+2m)\
+ n  - REG 5215 (NAPOLI CENTRALE -> SAPRI) (+2m)\nRitardo massimo rilevato: 
+ 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5655--20261224-S11708@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T123330Z
+DTEND:20261225T124417Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:33 - 13:44 (primo: REG 5655)
+DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:33:30 - 13:44:17\nTreni
+  coinvolti nella chiusura:\n  - REG 5655 (NAPOLI CENTRALE -> PAOLA)\n  - I
+ C 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (107s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5592--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T133830Z
 DTEND:20261225T134300Z
 SUMMARY:[FERMATA] REG 5592 (PAOLA -> NAPOLI CENTRALE) ore 14:42
@@ -140,86 +165,89 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5580--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
+UID:train-5580--20261224-S11708@pl-tracker.local-arr
+DTSTAMP:20261225T163813Z
 SEQUENCE:0
-DTSTART:20261225T144430Z
-DTEND:20261225T144900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:44 - 15:49 (primo: REG 5580)
+DTSTART:20261225T144300Z
+DTEND:20261225T145100Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:43 - 15:51 (primo: REG 5580) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:44:30 - 15:49:00\nTreni
-  coinvolti nella chiusura:\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE)\n  - R
- EG 5580 (PAOLA -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
+ RA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:43:00 - 15:51:00\nTreni
+  coinvolti nella chiusura:\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE) (+1m) 
+ [Arrivo]\n  - REG 5580 (PAOLA -> NAPOLI CENTRALE) (+1m) [Arrivo]\n  - REG 
+ 5580 (PAOLA -> NAPOLI CENTRALE) (+1m) [Partenza]\n  - REG 5580 (PAOLA -> N
+ APOLI CENTRALE) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidab
+ ilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-553--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T151646Z
-DTEND:20261225T152116Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:16 - 16:21 (primo: IC 553)
-DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:16:46 - 16:21:16\nTreni
-  coinvolti nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA
-  CENTRALE) [Transito]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENT
- RALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T151551Z
+DTEND:20261225T152021Z
+SUMMARY:[TRANSITO VELOCE] IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
+ LE) ore 16:19
+DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 16:15:51 - 16:20:21\nTreni coinvolti n
+ ella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [
+ Transito]\nRitardo massimo rilevato: -7 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (77% tratta AGROPOLI
+  CASTELLABATE -> VALLO DELLA LUCANIA-CASTELNUOVO\; pedale annuncio fisso V
+ max)
 LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-555--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T171900Z
-DTEND:20261225T172330Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:19 - 18:23 (primo: IC 555)
-DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:19:00 - 18:23:30\nTreni
-  coinvolti nella chiusura:\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA
-  CENTRALE) [Transito]\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENT
- RALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
- %\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T171403Z
+DTEND:20261225T171833Z
+SUMMARY:[TRANSITO VELOCE] IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
+ LE) ore 18:17
+DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 18:14:03 - 18:18:33\nTreni coinvolti n
+ ella chiusura:\n  - IC 555 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) [
+ Transito]\nRitardo massimo rilevato: -5 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (77% tratta AGROPOLI
+  CASTELLABATE -> VALLO DELLA LUCANIA-CASTELNUOVO\; pedale annuncio fisso V
+ max)
 LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-560--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T173414Z
-DTEND:20261225T173844Z
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T173356Z
+DTEND:20261225T173826Z
 SUMMARY:[TRANSITO VELOCE] IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
  NI) ore 18:37
 DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 18:34:14 - 18:38:44\nTreni coinvolti n
+ TO VELOCE\nChiusura sbarre stimata: 18:33:56 - 18:38:26\nTreni coinvolti n
  ella chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [
  Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Transito stimato senza fermata (25% tratta VALLO DEL
+  normativa/euristica: Transito stimato senza fermata (23% tratta VALLO DEL
  LA LUCANIA-CASTELNUOVO -> AGROPOLI CASTELLABATE\; pedale annuncio fisso Vm
  ax)
 LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
@@ -232,37 +260,55 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5576--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T182330Z
 DTEND:20261225T182800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:23 - 19:28 (primo: REG 5576)
-DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:23:30 - 19:28:00\nTreni
-  coinvolti nella chiusura:\n  - REG 5576 (PAOLA -> NAPOLI CENTRALE)\n  - R
- EG 5576 (PAOLA -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
+SUMMARY:[FERMATA] REG 5576 (PAOLA -> NAPOLI CENTRALE) ore 19:27
+DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: FERMAT
+ A\nChiusura sbarre stimata: 19:23:30 - 19:28:00\nTreni coinvolti nella chi
+ usura:\n  - REG 5576 (PAOLA -> NAPOLI CENTRALE)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5208--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T195930Z
 DTEND:20261225T200400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:59 - 21:04 (primo: REG 5208)
+SUMMARY:[FERMATA] REG 5208 (SAPRI -> NAPOLI CENTRALE) ore 21:03
+DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: FERMAT
+ A\nChiusura sbarre stimata: 20:59:30 - 21:04:00\nTreni coinvolti nella chi
+ usura:\n  - REG 5208 (SAPRI -> NAPOLI CENTRALE)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5247--20261224-S11708@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T210730Z
+DTEND:20261225T211200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:07 - 22:12 (primo: REG 5247)
 DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:59:30 - 21:04:00\nTreni
-  coinvolti nella chiusura:\n  - REG 5208 (SAPRI -> NAPOLI CENTRALE)\n  - R
- EG 5208 (SAPRI -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffid
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:07:30 - 22:12:00\nTreni
+  coinvolti nella chiusura:\n  - REG 5247 (NAPOLI CENTRALE -> SAPRI)\n  - R
+ EG 5247 (NAPOLI CENTRALE -> SAPRI)\nRitardo massimo rilevato: 0 min\nAffid
  abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
  ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
  gombero stradale (120s)
@@ -275,44 +321,23 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5249--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T215429Z
-DTEND:20261225T215959Z
-SUMMARY:[TRANSITO VELOCE] REG 5249 (NAPOLI CENTRALE -> SAPRI) ore 22:58
+UID:train-1962--20261224-S11708@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T212724Z
+DTEND:20261225T213154Z
+SUMMARY:[TRANSITO VELOCE] ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) or
+ e 22:30
 DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 22:54:29 - 22:59:59\nTreni coinvolti n
- ella chiusura:\n  - REG 5249 (NAPOLI CENTRALE -> SAPRI) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (77% tratta AGROPOLI CASTELLABATE -> V
- ALLO DELLA LUCANIA-CASTELNUOVO\; pedale annuncio fisso Vmax)
+ TO VELOCE\nChiusura sbarre stimata: 22:27:24 - 22:31:54\nTreni coinvolti n
+ ella chiusura:\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Transi
+ to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (23% tratta VALLO DELLA LUC
+ ANIA-CASTELNUOVO -> AGROPOLI CASTELLABATE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-1963--20261224-S11708@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261226T055514Z
-DTEND:20261226T055944Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:55 - 06:59 (primo: ICN 1963)
-DESCRIPTION:Stazione/PL: OMIGNANO SALENTO (S11708)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:55:14 - 06:59:44\nTreni
-  coinvolti nella chiusura:\n  - ICN 1963 (MILANO CENTRALE -> CATANIA CENTR
- ALE) [Transito]\n  - ICN 1963 (MILANO CENTRALE -> CATANIA CENTRALE) [Trans
- ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
- ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione OMIGNANO SALENTO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN

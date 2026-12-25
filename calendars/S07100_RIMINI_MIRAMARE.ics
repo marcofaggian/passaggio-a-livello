@@ -9,84 +9,63 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ebcedc1e0fb0a88d46f9f33d82d9857f76f820058e195742b32616a1c69f
- f32c
+X-CONTENT-HASH:7958e9840ae328b3c27454edb2170ddc14106dacf6b77ca94bea0d065373
+ 00ef
 BEGIN:VEVENT
 UID:train-3906--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T065030Z
-DTEND:20261225T065500Z
-SUMMARY:[FERMATA] REG 3906 (ANCONA -> PIACENZA) ore 07:54
-DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 07:50:30 - 07:55:00\nTreni coinvolti nella chiu
- sura:\n  - REG 3906 (ANCONA -> PIACENZA)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
-  oraria regolare
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T065230Z
+DTEND:20261225T065800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:52 - 07:58 (primo: REG 3906) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:52:30 - 07:58:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3906 (ANCONA -> BOLOGNA CENTRALE) (+2m)
+ \n  - REG 3906 (ANCONA -> BOLOGNA CENTRALE) (+2m)\nRitardo massimo rilevat
+ o: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8806--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T070217Z
+UID:train-3901--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T070258Z
 DTEND:20261225T070828Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:02 - 08:08 (primo: TRENO 8806) (+4
- 5 min)
-DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:02:17 - 08:08:28\nTreni 
- coinvolti nella chiusura:\n  - TRENO 8806 (PESCARA -> MILANO CENTRALE) (+4
- 5m) [Transito]\n  - TRENO 8806 (PESCARA -> MILANO CENTRALE) (+45m) [Transi
- to]\n  - REG 3901 (BOLOGNA CENTRALE -> ANCONA) [Transito]\nRitardo massimo
-  rilevato: 45 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:45
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-604--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T083635Z
-DTEND:20261225T084105Z
-SUMMARY:[TRANSITO VELOCE] IC 604 (PESCARA -> MILANO CENTRALE) ore 09:40
+SUMMARY:[TRANSITO VELOCE] REG 3901 (BOLOGNA CENTRALE -> ANCONA) ore 08:07
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 09:36:35 - 09:41:05\nTreni coinvolti ne
- lla chiusura:\n  - IC 604 (PESCARA -> MILANO CENTRALE) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (45% tratta RICCIONE -> RIMINI\; pedale
-  annuncio fisso Vmax)
+ O VELOCE\nChiusura sbarre stimata: 08:02:58 - 08:08:28\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3901 (BOLOGNA CENTRALE -> ANCONA) [Transito]\nRitar
+ do massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; ped
+ ale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3910--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T084531Z
-DTEND:20261225T085101Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:45 - 09:51 (primo: REG 3910)
+UID:train-3905--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T080350Z
+DTEND:20261225T080920Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:03 - 09:09 (primo: REG 3905)
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:45:31 - 09:51:01\nTreni 
- coinvolti nella chiusura:\n  - REG 3910 (ANCONA -> PIACENZA) [Transito]\n 
-  - REG 3910 (ANCONA -> PIACENZA) [Transito]\nRitardo massimo rilevato: -5 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:03:50 - 09:09:20\nTreni 
+ coinvolti nella chiusura:\n  - REG 3905 (PIACENZA -> ANCONA) [Transito]\n 
+  - REG 3905 (PIACENZA -> ANCONA) [Transito]\nRitardo massimo rilevato: -2 
  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
   per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
  inima di sgombero stradale (120s)
@@ -94,45 +73,66 @@ LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-5
+X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8810--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
+UID:train-603--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
 SEQUENCE:0
-DTSTART:20261225T090447Z
-DTEND:20261225T091017Z
-SUMMARY:[TRANSITO VELOCE] TRENO 8810 (BARI CENTRALE -> MILANO CENTRALE) ore
-  10:09
+DTSTART:20261225T082013Z
+DTEND:20261225T082443Z
+SUMMARY:[TRANSITO VELOCE] IC 603 (MILANO CENTRALE -> LECCE) ore 09:23
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 10:04:47 - 10:10:17\nTreni coinvolti ne
- lla chiusura:\n  - TRENO 8810 (BARI CENTRALE -> MILANO CENTRALE) [Transito
- ]\nRitardo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (45% tratta RICCIONE -> RIMI
- NI\; pedale annuncio fisso Vmax)
+ O VELOCE\nChiusura sbarre stimata: 09:20:13 - 09:24:43\nTreni coinvolti ne
+ lla chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo m
+ assimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Transito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pedale 
+ annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3907--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T090620Z
+DTEND:20261225T091150Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:06 - 10:11 (primo: REG 3907)
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:06:20 - 10:11:50\nTreni 
+ coinvolti nella chiusura:\n  - REG 3907 (PIACENZA -> ANCONA) [Transito]\n 
+  - REG 3907 (PIACENZA -> ANCONA) [Transito]\nRitardo massimo rilevato: -4 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:-4
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-606--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T103835Z
-DTEND:20261225T104305Z
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T104030Z
+DTEND:20261225T104500Z
 SUMMARY:[TRANSITO VELOCE] IC 606 (BARI CENTRALE -> MILANO CENTRALE) ore 11:
- 42 (+2 min)
+ 44 (+2 min)
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 11:38:35 - 11:43:05\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 11:40:30 - 11:45:00\nTreni coinvolti ne
  lla chiusura:\n  - IC 606 (BARI CENTRALE -> MILANO CENTRALE) (+2m) [Transi
  to]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Transito stimato senza fermata (45% tratta RICCIONE -> RIM
+ tiva/euristica: Transito stimato senza fermata (67% tratta RICCIONE -> RIM
  INI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
@@ -144,8 +144,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3913--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T110455Z
 DTEND:20261225T111025Z
 SUMMARY:[TRANSITO VELOCE] REG 3913 (PIACENZA -> BOLOGNA CENTRALE) ore 12:09
@@ -165,74 +165,204 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3916--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T114545Z
-DTEND:20261225T115115Z
-SUMMARY:[TRANSITO VELOCE] REG 3916 (ANCONA -> PIACENZA) ore 12:50
+UID:train-8803--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T120924Z
+DTEND:20261225T121454Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8803 (MILANO CENTRALE -> BARI CENTRALE) ore
+  13:13 (+138 min)
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 12:45:45 - 12:51:15\nTreni coinvolti ne
- lla chiusura:\n  - REG 3916 (ANCONA -> PIACENZA) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (45% tratta RICCIONE -> RIMINI\; pedale annun
- cio fisso Vmax)
+ O VELOCE\nChiusura sbarre stimata: 13:09:24 - 13:14:54\nTreni coinvolti ne
+ lla chiusura:\n  - TRENO 8803 (MILANO CENTRALE -> BARI CENTRALE) (+138m) [
+ Transito]\nRitardo massimo rilevato: 138 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (72% tratta RIMINI 
+ -> RICCIONE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:138
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9805--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T122224Z
+DTEND:20261225T122754Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:22 - 13:27 (primo: TRENO 9805) (+3
+ 7 min)
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:22:24 - 13:27:54\nTreni 
+ coinvolti nella chiusura:\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) (+
+ 37m) [Transito]\n  - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) (+37m) [Tran
+ sito]\nRitardo massimo rilevato: 37 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:37
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3915--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
+DTSTART:20261225T122330Z
+DTEND:20261225T122800Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 3915 (PIACENZA -> BOLOGNA CENTRALE) ore 1
+ 3:27 (+2 min)
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 13:23:30 - 13:28:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 3915 (PIACENZA -> BOLOGNA CENTRALE) (+2m)\nRitardo massimo 
+ rilevato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione con ritardo propagato (+2 min)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3915--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
+DTSTART:20261225T122330Z
+DTEND:20261225T122800Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 3915 (PIACENZA -> BOLOGNA CENTRALE) ore 1
+ 3:27 (+2 min)
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 13:23:30 - 13:28:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 3915 (PIACENZA -> BOLOGNA CENTRALE) (+2m)\nRitardo massimo 
+ rilevato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previ
+ sione con ritardo propagato (+2 min)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-607--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T122357Z
+DTEND:20261225T123309Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:23 - 13:33 (primo: IC 607) (+131 m
+ in)
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:23:57 - 13:33:09\nTreni 
+ coinvolti nella chiusura:\n  - IC 607 (MILANO PORTA GARIBALDI -> LECCE) (+
+ 8m) [Transito]\n  - IC 605 (MILANO CENTRALE -> LECCE) (+131m) [Transito]\n
+   - IC 605 (MILANO CENTRALE -> LECCE) (+131m) [Transito]\nRitardo massimo 
+ rilevato: 131 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:131
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3918--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T125145Z
+DTEND:20261225T125715Z
+SUMMARY:[TRANSITO VELOCE] REG 3918 (ANCONA -> PIACENZA) ore 13:56
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 13:51:45 - 13:57:15\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3918 (ANCONA -> PIACENZA) [Transito]\nRitardo massi
+ mo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (67% tratta RICCIONE -> RIMINI\; pedale annu
+ ncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-609--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T141557Z
+DTEND:20261225T142027Z
+SUMMARY:[TRANSITO VELOCE] IC 609 (MILANO CENTRALE -> LECCE) ore 15:19
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 15:15:57 - 15:20:27\nTreni coinvolti ne
+ lla chiusura:\n  - IC 609 (MILANO CENTRALE -> LECCE) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pedale a
+ nnuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3915--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
+UID:train-3925--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
 SEQUENCE:0
-DTSTART:20261225T121730Z
-DTEND:20261225T122200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:17 - 13:22 (primo: REG 3915)
-DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:17:30 - 13:22:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3915 (PIACENZA -> ANCONA)\n  - REG 3915
-  (PIACENZA -> ANCONA)\nRitardo massimo rilevato: -4 min\nAffidabilità sti
- ma: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
-LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-4
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-608--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T124235Z
-DTEND:20261225T124705Z
-SUMMARY:[TRANSITO VELOCE] IC 608 (LECCE -> MILANO CENTRALE) ore 13:46 (+6 m
- in)
+DTSTART:20261225T150433Z
+DTEND:20261225T151003Z
+SUMMARY:[TRANSITO VELOCE] REG 3925 (PIACENZA -> ANCONA) ore 16:08
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 13:42:35 - 13:47:05\nTreni coinvolti ne
- lla chiusura:\n  - IC 608 (LECCE -> MILANO CENTRALE) (+6m) [Transito]\nRit
- ardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (45% tratta RICCIONE -> RIMINI\; pe
- dale annuncio fisso Vmax)
+ O VELOCE\nChiusura sbarre stimata: 16:04:33 - 16:10:03\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3925 (PIACENZA -> ANCONA) [Transito]\nRitardo massi
+ mo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pedale annu
+ ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:6
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8813--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T154146Z
+DTEND:20261225T154716Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8813 (MILANO CENTRALE -> LECCE) ore 16:46
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 16:41:46 - 16:47:16\nTreni coinvolti ne
+ lla chiusura:\n  - TRENO 8813 (MILANO CENTRALE -> LECCE) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; peda
+ le annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3927--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T160330Z
 DTEND:20261225T160800Z
 SUMMARY:[FERMATA] REG 3927 (PIACENZA -> PESARO) ore 17:07
@@ -250,40 +380,102 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-612--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T163435Z
-DTEND:20261225T163905Z
-SUMMARY:[TRANSITO VELOCE] IC 612 (LECCE -> MILANO CENTRALE) ore 17:38
+UID:train-611--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T161557Z
+DTEND:20261225T162027Z
+SUMMARY:[TRANSITO VELOCE] IC 611 (BOLZANO -> BARI CENTRALE) ore 17:19
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 17:34:35 - 17:39:05\nTreni coinvolti ne
- lla chiusura:\n  - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\nRitardo m
- assimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (45% tratta RICCIONE -> RIMINI\; pedale 
- annuncio fisso Vmax)
+ O VELOCE\nChiusura sbarre stimata: 17:15:57 - 17:20:27\nTreni coinvolti ne
+ lla chiusura:\n  - IC 611 (BOLZANO -> BARI CENTRALE) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Transito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pedale a
+ nnuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:-2
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9808--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T170550Z
-DTEND:20261225T171120Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9808 (LECCE -> TORINO PORTA NUOVA) ore 18:1
- 0
+UID:train-3928--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T174445Z
+DTEND:20261225T175015Z
+SUMMARY:[TRANSITO VELOCE] REG 3928 (PESARO -> PIACENZA) ore 18:49
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 18:05:50 - 18:11:20\nTreni coinvolti ne
- lla chiusura:\n  - TRENO 9808 (LECCE -> TORINO PORTA NUOVA) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Transito stimato senza fermata (45% tratta RICCIONE -> RIMINI\; p
- edale annuncio fisso Vmax)
+ O VELOCE\nChiusura sbarre stimata: 18:44:45 - 18:50:15\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3928 (PESARO -> PIACENZA) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
+ ansito stimato senza fermata (67% tratta RICCIONE -> RIMINI\; pedale annun
+ cio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3931--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T180229Z
+DTEND:20261225T180759Z
+SUMMARY:[TRANSITO VELOCE] REG 3931 (PIACENZA -> ANCONA) ore 19:06
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 19:02:29 - 19:07:59\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3931 (PIACENZA -> ANCONA) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
+ ansito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pedale annun
+ cio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3935--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T190255Z
+DTEND:20261225T190825Z
+SUMMARY:[TRANSITO VELOCE] REG 3935 (PIACENZA -> ANCONA) ore 20:07
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 20:02:55 - 20:08:25\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3935 (PIACENZA -> ANCONA) [Transito]\nRitardo massi
+ mo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pedale annu
+ ncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8823--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T195029Z
+DTEND:20261225T195559Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8823 (MILANO CENTRALE -> PESCARA) ore 20:54
+DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 20:50:29 - 20:55:59\nTreni coinvolti ne
+ lla chiusura:\n  - TRENO 8823 (MILANO CENTRALE -> PESCARA) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pe
+ dale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -293,38 +485,17 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-613--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
+UID:train-3939--20261224-S07100@pl-tracker.local
+DTSTAMP:20261225T163813Z
 SEQUENCE:0
-DTSTART:20261225T181557Z
-DTEND:20261225T182027Z
-SUMMARY:[TRANSITO VELOCE] IC 613 (MILANO CENTRALE -> PESCARA) ore 19:19
+DTSTART:20261225T210355Z
+DTEND:20261225T210925Z
+SUMMARY:[TRANSITO VELOCE] REG 3939 (PIACENZA -> ANCONA) ore 22:08
 DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 19:15:57 - 19:20:27\nTreni coinvolti ne
- lla chiusura:\n  - IC 613 (MILANO CENTRALE -> PESCARA) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Transito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pedale
-  annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3930--20261224-S07100@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T184439Z
-DTEND:20261225T185009Z
-SUMMARY:[TRANSITO VELOCE] REG 3930 (ANCONA -> PIACENZA) ore 19:48
-DESCRIPTION:Stazione/PL: RIMINI MIRAMARE (S07100)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 19:44:39 - 19:50:09\nTreni coinvolti ne
- lla chiusura:\n  - REG 3930 (ANCONA -> PIACENZA) [Transito]\nRitardo massi
+ O VELOCE\nChiusura sbarre stimata: 22:03:55 - 22:09:25\nTreni coinvolti ne
+ lla chiusura:\n  - REG 3939 (PIACENZA -> ANCONA) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (45% tratta RICCIONE -> RIMINI\; pedale annun
+ ansito stimato senza fermata (72% tratta RIMINI -> RICCIONE\; pedale annun
  cio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI MIRAMARE
 STATUS:CONFIRMED

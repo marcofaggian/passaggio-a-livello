@@ -9,27 +9,51 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:8514f092858b613181731c227378cefca58cda66230acd24e6daa6e4d542
- 68d0
+X-CONTENT-HASH:7d120ef6ba643b79d77a7d17a2456cc6ff09817cd4e0f9bb488995e4ddfd
+ 601a
 BEGIN:VEVENT
 UID:train-18308--20261224-S06032@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T132230Z
-DTEND:20261225T132700Z
-SUMMARY:[FERMATA] REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 1
- 4:26
-DESCRIPTION:Stazione/PL: VIGNALE RIOTORTO (S06032)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 14:22:30 - 14:27:00\nTreni coinvolti nella chi
- usura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Previsione da traccia oraria regolare
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T132630Z
+DTEND:20261225T133200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:26 - 14:32 (primo: REG 18308) (+4 
+ min)
+DESCRIPTION:Stazione/PL: VIGNALE RIOTORTO (S06032)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:26:30 - 14:32:00\nTreni
+  coinvolti nella chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA
+  NOVELLA) (+4m)\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) (
+ +4m)\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VIGNALE RIOTORTO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-522--20261224-S06032@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T203754Z
+DTEND:20261225T204224Z
+SUMMARY:[TRANSITO VELOCE] IC 522 (NAPOLI CENTRALE -> SESTRI LEVANTE) ore 21
+ :41
+DESCRIPTION:Stazione/PL: VIGNALE RIOTORTO (S06032)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 21:37:54 - 21:42:24\nTreni coinvolti n
+ ella chiusura:\n  - IC 522 (NAPOLI CENTRALE -> SESTRI LEVANTE) [Transito]\
+ nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (64% tratta FOLLONICA -> CAMPI
+ GLIA MARITTIMA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VIGNALE RIOTORTO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 END:VCALENDAR

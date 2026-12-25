@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:993e63cef95cb2717f5a0eef76a93ce33a09c28f8574b63349f64599ae48
- b5b7
+X-CONTENT-HASH:b75e971b0064c44eb9b2d314f8a097441cbfec81fea9a1ddbfcef445b09b
+ 908b
 BEGIN:VEVENT
 UID:train-3998--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T043130Z
 DTEND:20261225T043900Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:31 - 05:39 (primo: REG 3998) (+3 m
@@ -36,50 +36,52 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17942--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T055030Z
-DTEND:20261225T055500Z
-SUMMARY:[FERMATA] REG 17942 (BOLOGNA CENTRALE -> FERRARA) ore 06:54
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
- ATA\nChiusura sbarre stimata: 06:50:30 - 06:55:00\nTreni coinvolti nella c
- hiusura:\n  - REG 17942 (BOLOGNA CENTRALE -> FERRARA)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
- ne da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8801--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
-DTSTART:20261225T071017Z
-DTEND:20261225T071547Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:10 - 08:15 (primo: TRENO 8801)
+DTEND:20261225T055630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:50 - 06:56 (primo: REG 17942) (+1 
+ min)
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:10:17 - 08:15:47\nTre
- ni coinvolti nella chiusura:\n  - TRENO 8801 (VENEZIA S.LUCIA -> LECCE) [T
- ransito]\n  - TRENO 8801 (VENEZIA S.LUCIA -> LECCE) [Transito]\nRitardo ma
- ssimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:50:30 - 06:56:30\nTre
+ ni coinvolti nella chiusura:\n  - REG 17942 (BOLOGNA CENTRALE -> FERRARA) 
+ (+1m)\n  - REG 17942 (BOLOGNA CENTRALE -> FERRARA) (+1m)\nRitardo massimo 
+ rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8801--20261224-S05722@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
+DTSTART:20261225T071033Z
+DTEND:20261225T071603Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8801 (VENEZIA S.LUCIA -> LECCE) ore 08:14
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: TRAN
+ SITO VELOCE\nChiusura sbarre stimata: 08:10:33 - 08:16:03\nTreni coinvolti
+  nella chiusura:\n  - TRENO 8801 (VENEZIA S.LUCIA -> LECCE) [Transito]\nRi
+ tardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (36% tratta FERRARA -> BOLOGNA CE
+ NTRALE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3963--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T072600Z
 DTEND:20261225T073230Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:26 - 08:32 (primo: REG 3963) (+1 m
@@ -100,83 +102,87 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3970--20261224-S05722@pl-tracker.local-arr
-DTSTAMP:20261225T091153Z
+UID:train-3965--20261224-S05722@pl-tracker.local-arr
+DTSTAMP:20261225T163813Z
 SEQUENCE:0
-DTSTART:20261225T082130Z
+DTSTART:20261225T081400Z
 DTEND:20261225T083000Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:21 - 09:30 (primo: REG 3970) (+1 m
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 09:14 - 09:30 (primo: REG 3965) (+5 m
  in)
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 09:21:30 - 09:30:00\nTre
- ni coinvolti nella chiusura:\n  - REG 3970 (BOLOGNA CENTRALE -> VENEZIA S.
- LUCIA) (+1m) [Arrivo]\n  - REG 3970 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) 
- (+1m) [Arrivo]\n  - REG 3970 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [
- Partenza]\n  - REG 3970 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Parte
- nza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota norm
- ativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i pas
- saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ SURA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 09:14:00 - 09:30:00\nTre
+ ni coinvolti nella chiusura:\n  - REG 3965 (VENEZIA S.LUCIA -> BOLOGNA CEN
+ TRALE) (+5m) [Arrivo]\n  - REG 3965 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) 
+ (+5m) [Arrivo]\n  - REG 3965 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+5m) [
+ Partenza]\n  - REG 3965 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+5m) [Parte
+ nza]\n  - REG 3970 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Arrivo]\n 
+  - REG 3970 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Arrivo]\n  - REG 
+ 3970 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Partenza]\n  - REG 3970 
+ (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m) [Partenza]\nRitardo massimo ri
+ levato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
+ a continua per 8 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3972--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T092230Z
+UID:train-3972--20261224-S05722@pl-tracker.local-arr
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T092100Z
 DTEND:20261225T093200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:22 - 10:32 (primo: REG 3972) (+2 m
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 10:21 - 10:32 (primo: REG 3972) (+2 m
  in)
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:22:30 - 10:32:00\nTre
+ SURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 10:21:00 - 10:32:00\nTre
  ni coinvolti nella chiusura:\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.
- LUCIA)\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\n  - REG 3967 (
- VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+2m)\n  - REG 3967 (VENEZIA S.LUCIA 
- -> BOLOGNA CENTRALE) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità
-  stima: 90%\nNota normativa/euristica: Chiusura continua per 4 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+ LUCIA) [Arrivo]\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) [Arriv
+ o]\n  - REG 3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) [Partenza]\n  - REG
+  3972 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) [Partenza]\n  - REG 3967 (VENE
+ ZIA S.LUCIA -> BOLOGNA CENTRALE) (+2m)\nRitardo massimo rilevato: 2 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 5
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17950--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T094930Z
-DTEND:20261225T095621Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:49 - 10:56 (primo: REG 17950) (+4 
+DTEND:20261225T095640Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:49 - 10:56 (primo: REG 17950) (+4 
  min)
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 10:49:30 - 10:56:21\nTre
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:49:30 - 10:56:40\nTre
  ni coinvolti nella chiusura:\n  - REG 17950 (BOLOGNA CENTRALE -> FERRARA)\
- n  - IC 584 (TRIESTE CENTRALE -> ROMA TERMINI) (+4m) [Transito]\n  - IC 58
- 4 (TRIESTE CENTRALE -> ROMA TERMINI) (+4m) [Transito]\nRitardo massimo ril
- evato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ n  - IC 584 (TRIESTE CENTRALE -> ROMA TERMINI) (+4m) [Transito]\nRitardo m
+ assimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3994--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T102330Z
 DTEND:20261225T102800Z
 SUMMARY:[FERMATA] REG 3994 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 11:27
@@ -195,198 +201,212 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3971--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T111330Z
 DTEND:20261225T111800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:13 - 12:18 (primo: REG 3971)
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:13:30 - 12:18:00\nTre
- ni coinvolti nella chiusura:\n  - REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CEN
- TRALE)\n  - REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 12:17
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
+ ATA\nChiusura sbarre stimata: 12:13:30 - 12:18:00\nTreni coinvolti nella c
+ hiusura:\n  - REG 3971 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3974--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T112330Z
-DTEND:20261225T112800Z
-SUMMARY:[FERMATA] REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 12:27
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
- ATA\nChiusura sbarre stimata: 12:23:30 - 12:28:00\nTreni coinvolti nella c
- hiusura:\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
- revisione da traccia oraria regolare
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T112500Z
+DTEND:20261225T113100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:25 - 12:31 (primo: REG 3974) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:25:00 - 12:31:00\nTre
+ ni coinvolti nella chiusura:\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.
+ LUCIA) (+2m)\n  - REG 3974 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+2m)\nRi
+ tardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3973--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T121330Z
-DTEND:20261225T121800Z
-SUMMARY:[FERMATA] REG 3973 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 13:17
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
- ATA\nChiusura sbarre stimata: 13:13:30 - 13:18:00\nTreni coinvolti nella c
- hiusura:\n  - REG 3973 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
- revisione da traccia oraria regolare
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T121400Z
+DTEND:20261225T122030Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:14 - 13:20 (primo: REG 3973) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:14:00 - 13:20:30\nTre
+ ni coinvolti nella chiusura:\n  - REG 3973 (VENEZIA S.LUCIA -> BOLOGNA CEN
+ TRALE) (+2m)\n  - REG 3973 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) (+2m)\nRi
+ tardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8816--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T132211Z
-DTEND:20261225T132741Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:22 - 14:27 (primo: TRENO 8816)
+UID:train-3980--20261224-S05722@pl-tracker.local-arr
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T133630Z
+DTEND:20261225T135117Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 14:36 - 14:51 (primo: REG 3980) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:22:11 - 14:27:41\nTre
- ni coinvolti nella chiusura:\n  - TRENO 8816 (LECCE -> VENEZIA S.LUCIA) [T
- ransito]\n  - TRENO 8816 (LECCE -> VENEZIA S.LUCIA) [Transito]\nRitardo ma
- ssimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ SURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 14:36:30 - 14:51:17\nTre
+ ni coinvolti nella chiusura:\n  - REG 3980 (BOLOGNA CENTRALE -> VENEZIA S.
+ LUCIA) [Arrivo]\n  - REG 3980 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) [Arriv
+ o]\n  - REG 3980 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) [Partenza]\n  - REG
+  3980 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) [Partenza]\n  - TRENO 8816 (LE
+ CCE -> VENEZIA S.LUCIA) (+2m) [Transito]\n  - TRENO 8816 (LECCE -> VENEZIA
+  S.LUCIA) (+2m) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-588--20261224-S05722@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T140250Z
+DTEND:20261225T140720Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:02 - 15:07 (primo: IC 588) (+6 min
+ )
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:02:50 - 15:07:20\nTre
+ ni coinvolti nella chiusura:\n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE
+ ) (+6m) [Transito]\n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) (+6m) [T
+ ransito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3982--20261224-S05722@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T142330Z
+DTEND:20261225T143000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:23 - 15:30 (primo: REG 3982) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:23:30 - 15:30:00\nTre
+ ni coinvolti nella chiusura:\n  - REG 3982 (BOLOGNA CENTRALE -> VENEZIA S.
+ LUCIA) (+1m)\n  - REG 3982 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m)\nRi
+ tardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8815--20261224-S05722@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T150841Z
+DTEND:20261225T151411Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:08 - 16:14 (primo: TRENO 8815)
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:08:41 - 16:14:11\nTre
+ ni coinvolti nella chiusura:\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE) [T
+ ransito]\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE) [Transito]\nRitardo ma
+ ssimo rilevato: -7 min\nAffidabilità stima: 78%\nNota normativa/euristica
  : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
  riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-588--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T135734Z
-DTEND:20261225T140204Z
-SUMMARY:[TRANSITO VELOCE] IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) ore 15:
- 01
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 14:57:34 - 15:02:04\nTreni coinvolti
-  nella chiusura:\n  - IC 588 (ROMA TERMINI -> TRIESTE CENTRALE) [Transito]
- \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (54% tratta BOLOGNA CENTRALE -
- > FERRARA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3982--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T142330Z
-DTEND:20261225T142800Z
-SUMMARY:[FERMATA] REG 3982 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 15:27
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
- ATA\nChiusura sbarre stimata: 15:23:30 - 15:28:00\nTreni coinvolti nella c
- hiusura:\n  - REG 3982 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
- revisione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8815--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T150852Z
-DTEND:20261225T151422Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:08 - 16:14 (primo: TRENO 8815)
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:08:52 - 16:14:22\nTre
- ni coinvolti nella chiusura:\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE) [T
- ransito]\n  - TRENO 8815 (VENEZIA S.LUCIA -> LECCE) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3984--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T152330Z
-DTEND:20261225T152800Z
-SUMMARY:[FERMATA] REG 3984 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 16:27
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T152400Z
+DTEND:20261225T153000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:24 - 16:30 (primo: REG 3984) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:24:00 - 16:30:00\nTre
+ ni coinvolti nella chiusura:\n  - REG 3984 (BOLOGNA CENTRALE -> VENEZIA S.
+ LUCIA) (+1m)\n  - REG 3984 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) (+1m)\nRi
+ tardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3981--20261224-S05722@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T161330Z
+DTEND:20261225T161800Z
+SUMMARY:[FERMATA] REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 17:17
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
- ATA\nChiusura sbarre stimata: 16:23:30 - 16:28:00\nTreni coinvolti nella c
- hiusura:\n  - REG 3984 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo mass
+ ATA\nChiusura sbarre stimata: 17:13:30 - 17:18:00\nTreni coinvolti nella c
+ hiusura:\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo mass
  imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
  revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3981--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T161330Z
-DTEND:20261225T161800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:13 - 17:18 (primo: REG 3981)
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:13:30 - 17:18:00\nTre
- ni coinvolti nella chiusura:\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CEN
- TRALE)\n  - REG 3981 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3986--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T162330Z
 DTEND:20261225T162800Z
 SUMMARY:[FERMATA] REG 3986 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 17:27
@@ -405,15 +425,37 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3983--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
-DTSTART:20261225T171330Z
-DTEND:20261225T171800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:13 - 18:18 (primo: REG 3983)
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
+DTSTART:20261225T170630Z
+DTEND:20261225T171100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:06 - 18:11 (primo: REG 3983)
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:13:30 - 18:18:00\nTre
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:06:30 - 18:11:00\nTre
  ni coinvolti nella chiusura:\n  - REG 3983 (VENEZIA S.LUCIA -> BOLOGNA CEN
  TRALE)\n  - REG 3983 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo massim
+ o rilevato: -7 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-7
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3988--20261224-S05722@pl-tracker.local
+DTSTAMP:20261225T163813Z
+SEQUENCE:0
+DTSTART:20261225T172330Z
+DTEND:20261225T172800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:23 - 18:28 (primo: REG 3988)
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:23:30 - 18:28:00\nTre
+ ni coinvolti nella chiusura:\n  - REG 3988 (BOLOGNA CENTRALE -> VENEZIA S.
+ LUCIA)\n  - REG 3988 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
  usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
   alla soglia minima di sgombero stradale (120s)
@@ -427,8 +469,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3990--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T182330Z
 DTEND:20261225T182800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:23 - 19:28 (primo: REG 3990)
@@ -449,14 +491,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-592--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T191158Z
-DTEND:20261225T191628Z
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T191203Z
+DTEND:20261225T191633Z
 SUMMARY:[TRANSITO VELOCE] IC 592 (ROMA TERMINI -> TRIESTE CENTRALE) ore 20:
  15
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 20:11:58 - 20:16:28\nTreni coinvolti
+ SITO VELOCE\nChiusura sbarre stimata: 20:12:03 - 20:16:33\nTreni coinvolti
   nella chiusura:\n  - IC 592 (ROMA TERMINI -> TRIESTE CENTRALE) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
  a/euristica: Transito stimato senza fermata (54% tratta BOLOGNA CENTRALE -
@@ -471,13 +513,13 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8828--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261225T192416Z
-DTEND:20261225T192946Z
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261225T192419Z
+DTEND:20261225T192949Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8828 (LECCE -> VENEZIA S.LUCIA) ore 20:28
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 20:24:16 - 20:29:46\nTreni coinvolti
+ SITO VELOCE\nChiusura sbarre stimata: 20:24:19 - 20:29:49\nTreni coinvolti
   nella chiusura:\n  - TRENO 8828 (LECCE -> VENEZIA S.LUCIA) [Transito]\nRi
  tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
  ristica: Transito stimato senza fermata (54% tratta BOLOGNA CENTRALE -> FE
@@ -492,79 +534,73 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17972--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
 DTSTART:20261225T195030Z
 DTEND:20261225T195500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:50 - 20:55 (primo: REG 17972)
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:50:30 - 20:55:00\nTre
- ni coinvolti nella chiusura:\n  - REG 17972 (BOLOGNA CENTRALE -> FERRARA)\
- n  - REG 17972 (BOLOGNA CENTRALE -> FERRARA)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua
-  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
- inima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 17972 (BOLOGNA CENTRALE -> FERRARA) ore 20:54
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
+ ATA\nChiusura sbarre stimata: 20:50:30 - 20:55:00\nTreni coinvolti nella c
+ hiusura:\n  - REG 17972 (BOLOGNA CENTRALE -> FERRARA)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3992--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T202330Z
 DTEND:20261225T202800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:23 - 21:28 (primo: REG 3992)
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:23:30 - 21:28:00\nTre
- ni coinvolti nella chiusura:\n  - REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.
- LUCIA)\n  - REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA) ore 21:27
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
+ ATA\nChiusura sbarre stimata: 21:23:30 - 21:28:00\nTreni coinvolti nella c
+ hiusura:\n  - REG 3992 (BOLOGNA CENTRALE -> VENEZIA S.LUCIA)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3993--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
 DTSTART:20261225T221430Z
 DTEND:20261225T221900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:14 - 23:19 (primo: REG 3993)
-DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:14:30 - 23:19:00\nTre
- ni coinvolti nella chiusura:\n  - REG 3993 (VENEZIA S.LUCIA -> BOLOGNA CEN
- TRALE)\n  - REG 3993 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chi
- usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3993 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE) ore 23:18
+DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: FERM
+ ATA\nChiusura sbarre stimata: 23:14:30 - 23:19:00\nTreni coinvolti nella c
+ hiusura:\n  - REG 3993 (VENEZIA S.LUCIA -> BOLOGNA CENTRALE)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: P
+ revisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.PIETRO IN CASALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-770--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:0
-DTSTART:20261225T223037Z
-DTEND:20261225T223507Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:30 - 23:35 (primo: ICN 770)
+DTSTAMP:20261225T163813Z
+SEQUENCE:1
+DTSTART:20261225T223100Z
+DTEND:20261225T223530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:31 - 23:35 (primo: ICN 770)
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:30:37 - 23:35:07\nTre
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:31:00 - 23:35:30\nTre
  ni coinvolti nella chiusura:\n  - ICN 770 (TRIESTE CENTRALE -> ROMA TERMIN
  I) [Transito]\n  - ICN 770 (TRIESTE CENTRALE -> ROMA TERMINI) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
@@ -580,14 +616,14 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-774--20261224-S05722@pl-tracker.local
-DTSTAMP:20261225T091153Z
-SEQUENCE:1
-DTSTART:20261226T033626Z
-DTEND:20261226T034056Z
+DTSTAMP:20261225T163813Z
+SEQUENCE:2
+DTSTART:20261226T033630Z
+DTEND:20261226T034100Z
 SUMMARY:[TRANSITO VELOCE] ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) ore 04
- :39
+ :40
 DESCRIPTION:Stazione/PL: S.PIETRO IN CASALE (S05722)\nRegime chiusura: TRAN
- SITO VELOCE\nChiusura sbarre stimata: 04:36:26 - 04:40:56\nTreni coinvolti
+ SITO VELOCE\nChiusura sbarre stimata: 04:36:30 - 04:41:00\nTreni coinvolti
   nella chiusura:\n  - ICN 774 (ROMA TERMINI -> TRIESTE CENTRALE) [Transito
  ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
  va/euristica: Transito stimato senza fermata (54% tratta BOLOGNA CENTRALE 
