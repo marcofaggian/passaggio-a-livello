@@ -9,44 +9,65 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:0bff07c3d5fc9f181bb53832324d81a68dbae48bc963de540eb36dad48b3
- 88b0
+X-CONTENT-HASH:b81deb08ad8ef2473c485b4694ddeaa13f3f26d5d0e0c09199dbd5a4f899
+ 9dbf
 BEGIN:VEVENT
 UID:train-25020--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
-DTSTART:20261225T063030Z
-DTEND:20261225T063500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:30 - 07:35 (primo: REG 25020)
-DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:30:30 - 07:35:00\nTreni c
- oinvolti nella chiusura:\n  - REG 25020 (MILANO PORTA GARIBALDI -> COMO S.
- GIOVANNI)\n  - REG 25020 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T061355Z
+DTEND:20261225T061925Z
+SUMMARY:[TRANSITO VELOCE] REG 25020 (MILANO PORTA GARIBALDI -> COMO S.GIOVA
+ NNI) ore 07:18
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 07:13:55 - 07:19:25\nTreni coinvolti nel
+ la chiusura:\n  - REG 25020 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (64% tratta CAMNAGO-LE
+ NTATE -> CARIMATE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25020--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T063030Z
+DTEND:20261225T063500Z
+SUMMARY:[FERMATA] REG 25020 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) ore
+  07:34
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 07:30:30 - 07:35:00\nTreni coinvolti nella chius
+ ura:\n  - REG 25020 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
-DTSTART:20261225T063941Z
-DTEND:20261225T064411Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:39 - 07:44 (primo: EC 10)
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T064003Z
+DTEND:20261225T064925Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:40 - 07:49 (primo: EC 10)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:39:41 - 07:44:11\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:40:03 - 07:49:25\nTreni c
  oinvolti nella chiusura:\n  - EC 10 (MILANO CENTRALE -> CHIASSO) [Transito
- ]\n  - EC 10 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ ]\n  - REG 25022 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -57,96 +78,277 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25022--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
 DTSTART:20261225T070030Z
 DTEND:20261225T070500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:00 - 08:05 (primo: REG 25022)
-DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:00:30 - 08:05:00\nTreni c
- oinvolti nella chiusura:\n  - REG 25022 (MILANO PORTA GARIBALDI -> COMO S.
- GIOVANNI)\n  - REG 25022 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 25022 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) ore
+  08:04
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 08:00:30 - 08:05:00\nTreni coinvolti nella chius
+ ura:\n  - REG 25022 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25024--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
-DTSTART:20261225T073030Z
-DTEND:20261225T073500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:30 - 08:35 (primo: REG 25024)
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T071401Z
+DTEND:20261225T072000Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:14 - 08:20 (primo: REG 25024) (+1 
+ min)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:30:30 - 08:35:00\nTreni c
+  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:14:01 - 08:20:00\nTreni c
  oinvolti nella chiusura:\n  - REG 25024 (MILANO PORTA GARIBALDI -> COMO S.
- GIOVANNI)\n  - REG 25024 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+ GIOVANNI) [Transito]\n  - REG 25024 (MILANO PORTA GARIBALDI -> COMO S.GIOV
+ ANNI) [Transito]\n  - REG 25508 (MILANO CENTRALE -> CHIASSO) (+1m)\n  - RE
+ G 25508 (MILANO CENTRALE -> CHIASSO) (+1m)\nRitardo massimo rilevato: 1 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25024--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T073130Z
+DTEND:20261225T073700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:31 - 08:37 (primo: REG 25024) (+1 
+ min)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:31:30 - 08:37:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 25024 (MILANO PORTA GARIBALDI -> COMO S.
+ GIOVANNI) (+1m)\n  - REG 25024 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)
+  (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T073901Z
+DTEND:20261225T074331Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:39 - 08:43 (primo: EC 12) (+2 min)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:39:01 - 08:43:31\nTreni c
+ oinvolti nella chiusura:\n  - EC 12 (MILANO CENTRALE -> CHIASSO) (+2m) [Tr
+ ansito]\n  - EC 12 (MILANO CENTRALE -> CHIASSO) (+2m) [Transito]\nRitardo 
+ massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25033--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:0
+DTSTART:20261225T082230Z
+DTEND:20261225T082730Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:22 - 09:27 (primo: REG 25033) (+2 
+ min)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:22:30 - 09:27:30\nTreni c
+ oinvolti nella chiusura:\n  - REG 25033 (COMO S.GIOVANNI -> MILANO PORTA G
+ ARIBALDI) (+2m)\n  - REG 25033 (COMO S.GIOVANNI -> MILANO PORTA GARIBALDI)
+  (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25513--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:0
+DTSTART:20261225T083930Z
+DTEND:20261225T084500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:39 - 09:45 (primo: REG 25513) (+3 
+ min)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:39:30 - 09:45:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 25513 (CHIASSO -> MILANO CENTRALE) (+3m)
+ \n  - REG 25513 (CHIASSO -> MILANO CENTRALE) (+3m)\nRitardo massimo rileva
+ to: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25035--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:0
+DTSTART:20261225T085030Z
+DTEND:20261225T085500Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 25035 (COMO S.GIOVANNI -> MILANO PORTA GA
+ RIBALDI) ore 09:54
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 09:50:30 - 09:55:00\nTreni coinvolti nella chius
+ ura:\n  - REG 25035 (COMO S.GIOVANNI -> MILANO PORTA GARIBALDI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
+UID:train-25035--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
 SEQUENCE:0
-DTSTART:20261225T073941Z
-DTEND:20261225T074411Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:39 - 08:44 (primo: EC 12)
+DTSTART:20261225T085030Z
+DTEND:20261225T085500Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 25035 (COMO S.GIOVANNI -> MILANO PORTA GA
+ RIBALDI) ore 09:54
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 09:50:30 - 09:55:00\nTreni coinvolti nella chius
+ ura:\n  - REG 25035 (COMO S.GIOVANNI -> MILANO PORTA GARIBALDI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-13--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:0
+DTSTART:20261225T091229Z
+DTEND:20261225T091659Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:12 - 10:16 (primo: EC 13)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:39:41 - 08:44:11\nTreni c
- oinvolti nella chiusura:\n  - EC 12 (MILANO CENTRALE -> CHIASSO) [Transito
- ]\n  - EC 12 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:12:29 - 10:16:59\nTreni c
+ oinvolti nella chiusura:\n  - EC 13 (CHIASSO -> MILANO CENTRALE) [Transito
+ ]\n  - EC 13 (CHIASSO -> MILANO CENTRALE) [Transito]\nRitardo massimo rile
+ vato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25037--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:0
+DTSTART:20261225T092030Z
+DTEND:20261225T092840Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:20 - 10:28 (primo: REG 25037)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 10:20:30 - 10:28:40\nTreni c
+ oinvolti nella chiusura:\n  - REG 25037 (COMO S.GIOVANNI -> MILANO PORTA G
+ ARIBALDI)\n  - REG 25037 (COMO S.GIOVANNI -> MILANO PORTA GARIBALDI)\n  - 
+ REG 2820 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-178--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:0
+DTSTART:20261225T094338Z
+DTEND:20261225T094808Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:43 - 10:48 (primo: EC 178)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:43:38 - 10:48:08\nTreni c
+ oinvolti nella chiusura:\n  - EC 178 (MILANO CENTRALE -> CHIASSO) [Transit
+ o]\n  - EC 178 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo ri
+ levato: -3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25514--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
 DTSTART:20261225T101330Z
-DTEND:20261225T101800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:13 - 11:18 (primo: REG 25514)
+DTEND:20261225T101925Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:13 - 11:19 (primo: REG 25514)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:13:30 - 11:18:00\nTreni c
+  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:13:30 - 11:19:25\nTreni c
  oinvolti nella chiusura:\n  - REG 25514 (MILANO CENTRALE -> CHIASSO)\n  - 
- REG 25514 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+ REG 25036 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) [Transito]\n  - REG 
+ 25036 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25036--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
 DTSTART:20261225T103030Z
 DTEND:20261225T103500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:30 - 11:35 (primo: REG 25036)
@@ -167,13 +369,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-150--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
-DTSTART:20261225T103941Z
-DTEND:20261225T104411Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:39 - 11:44 (primo: EC 150)
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T104003Z
+DTEND:20261225T104433Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:40 - 11:44 (primo: EC 150)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:39:41 - 11:44:11\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:40:03 - 11:44:33\nTreni c
  oinvolti nella chiusura:\n  - EC 150 (MILANO CENTRALE -> CHIASSO) [Transit
  o]\n  - EC 150 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo ri
  levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
@@ -188,31 +390,74 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25516--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
+UID:train-25038--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
 SEQUENCE:0
-DTSTART:20261225T111330Z
-DTEND:20261225T111800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:13 - 12:18 (primo: REG 25516)
-DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:13:30 - 12:18:00\nTreni c
- oinvolti nella chiusura:\n  - REG 25516 (MILANO CENTRALE -> CHIASSO)\n  - 
- REG 25516 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+DTSTART:20261225T110030Z
+DTEND:20261225T110500Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 25038 (MILANO PORTA GARIBALDI -> COMO S.G
+ IOVANNI) ore 12:04
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 12:00:30 - 12:05:00\nTreni coinvolti nella chius
+ ura:\n  - REG 25038 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25040--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
+UID:train-25038--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
 SEQUENCE:0
+DTSTART:20261225T110030Z
+DTEND:20261225T110500Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 25038 (MILANO PORTA GARIBALDI -> COMO S.G
+ IOVANNI) ore 12:04
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 12:00:30 - 12:05:00\nTreni coinvolti nella chius
+ ura:\n  - REG 25038 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25516--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T111330Z
+DTEND:20261225T111925Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:13 - 12:19 (primo: REG 25516)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:13:30 - 12:19:25\nTreni c
+ oinvolti nella chiusura:\n  - REG 25516 (MILANO CENTRALE -> CHIASSO)\n  - 
+ REG 25040 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) [Transito]\n  - REG 
+ 25040 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) [Transito]\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25040--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
 DTSTART:20261225T113030Z
 DTEND:20261225T113500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:30 - 12:35 (primo: REG 25040)
@@ -233,18 +478,61 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25042--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T114355Z
+DTEND:20261225T114925Z
+SUMMARY:[TRANSITO VELOCE] REG 25042 (MILANO PORTA GARIBALDI -> COMO S.GIOVA
+ NNI) ore 12:48
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 12:43:55 - 12:49:25\nTreni coinvolti nel
+ la chiusura:\n  - REG 25042 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (64% tratta CAMNAGO-LE
+ NTATE -> CARIMATE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25042--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
 DTSTART:20261225T120030Z
 DTEND:20261225T120500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:00 - 13:05 (primo: REG 25042)
+SUMMARY:[FERMATA] REG 25042 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) ore
+  13:04
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 13:00:30 - 13:05:00\nTreni coinvolti nella chius
+ ura:\n  - REG 25042 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25524--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:0
+DTSTART:20261225T151330Z
+DTEND:20261225T151800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:13 - 16:18 (primo: REG 25524)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:00:30 - 13:05:00\nTreni c
- oinvolti nella chiusura:\n  - REG 25042 (MILANO PORTA GARIBALDI -> COMO S.
- GIOVANNI)\n  - REG 25042 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:13:30 - 16:18:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 25524 (MILANO CENTRALE -> CHIASSO)\n  - 
+ REG 25524 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -254,14 +542,35 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-28--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
+UID:train-2832--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
 SEQUENCE:0
-DTSTART:20261225T153941Z
-DTEND:20261225T154411Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:39 - 16:44 (primo: EC 28)
+DTSTART:20261225T152310Z
+DTEND:20261225T152840Z
+SUMMARY:[TRANSITO VELOCE] REG 2832 (MILANO CENTRALE -> TIRANO) ore 16:27
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 16:23:10 - 16:28:40\nTreni coinvolti nel
+ la chiusura:\n  - REG 2832 (MILANO CENTRALE -> TIRANO) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Transito stimato senza fermata (70% tratta MILANO CENTRALE -> MONZA\; 
+ pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-28--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T154003Z
+DTEND:20261225T154433Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:40 - 16:44 (primo: EC 28)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:39:41 - 16:44:11\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:40:03 - 16:44:33\nTreni c
  oinvolti nella chiusura:\n  - EC 28 (MILANO CENTRALE -> CHIASSO) [Transito
  ]\n  - EC 28 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo rile
  vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
@@ -277,35 +586,78 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25060--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
-DTSTART:20261225T163030Z
-DTEND:20261225T163500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:30 - 17:35 (primo: REG 25060)
-DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:30:30 - 17:35:00\nTreni c
- oinvolti nella chiusura:\n  - REG 25060 (MILANO PORTA GARIBALDI -> COMO S.
- GIOVANNI)\n  - REG 25060 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T161355Z
+DTEND:20261225T161925Z
+SUMMARY:[TRANSITO VELOCE] REG 25060 (MILANO PORTA GARIBALDI -> COMO S.GIOVA
+ NNI) ore 17:18
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 17:13:55 - 17:19:25\nTreni coinvolti nel
+ la chiusura:\n  - REG 25060 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (64% tratta CAMNAGO-LE
+ NTATE -> CARIMATE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25060--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T163030Z
+DTEND:20261225T163500Z
+SUMMARY:[FERMATA] REG 25060 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI) ore
+  17:34
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 17:30:30 - 17:35:00\nTreni coinvolti nella chius
+ ura:\n  - REG 25060 (MILANO PORTA GARIBALDI -> COMO S.GIOVANNI)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-232--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
+UID:train-30--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
 SEQUENCE:0
-DTSTART:20261225T173832Z
-DTEND:20261225T174302Z
+DTSTART:20261225T164003Z
+DTEND:20261225T164433Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:40 - 17:44 (primo: EC 30)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:40:03 - 17:44:33\nTreni c
+ oinvolti nella chiusura:\n  - EC 30 (MILANO CENTRALE -> CHIASSO) [Transito
+ ]\n  - EC 30 (MILANO CENTRALE -> CHIASSO) [Transito]\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-232--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T173857Z
+DTEND:20261225T174327Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:38 - 18:43 (primo: EC 232)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:38:32 - 18:43:02\nTreni c
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:38:57 - 18:43:27\nTreni c
  oinvolti nella chiusura:\n  - EC 232 (VENEZIA S.LUCIA -> CHIASSO) [Transit
  o]\n  - EC 232 (VENEZIA S.LUCIA -> CHIASSO) [Transito]\nRitardo massimo ri
  levato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
@@ -321,30 +673,32 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25534--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
 DTSTART:20261225T201330Z
-DTEND:20261225T201800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:13 - 21:18 (primo: REG 25534)
+DTEND:20261225T201925Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:13 - 21:19 (primo: REG 25534)
 DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:13:30 - 21:18:00\nTreni c
+  CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:13:30 - 21:19:25\nTreni c
  oinvolti nella chiusura:\n  - REG 25534 (MILANO CENTRALE -> CHIASSO)\n  - 
- REG 25534 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+ REG 25534 (MILANO CENTRALE -> CHIASSO)\n  - REG 25076 (MILANO PORTA GARIBA
+ LDI -> COMO S.GIOVANNI) [Transito]\n  - REG 25076 (MILANO PORTA GARIBALDI 
+ -> COMO S.GIOVANNI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-25076--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
-SEQUENCE:0
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
 DTSTART:20261225T203030Z
 DTEND:20261225T203500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:30 - 21:35 (primo: REG 25076)
@@ -364,9 +718,53 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-25190--20261224-S01308@pl-tracker.local
-DTSTAMP:20261225T021456Z
+UID:train-25536--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
 SEQUENCE:0
+DTSTART:20261225T211330Z
+DTEND:20261225T211800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:13 - 22:18 (primo: REG 25536)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:13:30 - 22:18:00\nTreni c
+ oinvolti nella chiusura:\n  - REG 25536 (MILANO CENTRALE -> CHIASSO)\n  - 
+ REG 25536 (MILANO CENTRALE -> CHIASSO)\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25190--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
+DTSTART:20261225T214355Z
+DTEND:20261225T214925Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:43 - 22:49 (primo: REG 25190)
+DESCRIPTION:Stazione/PL: COMO CAMERLATA (S01308)\nRegime chiusura: CHIUSURA
+  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:43:55 - 22:49:25\nTreni c
+ oinvolti nella chiusura:\n  - REG 25190 (MILANO PORTA GARIBALDI -> CHIASSO
+ ) [Transito]\n  - REG 25190 (MILANO PORTA GARIBALDI -> CHIASSO) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione COMO CAMERLATA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-25190--20261224-S01308@pl-tracker.local
+DTSTAMP:20261225T091153Z
+SEQUENCE:1
 DTSTART:20261225T220030Z
 DTEND:20261225T220500Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:00 - 23:05 (primo: REG 25190)
