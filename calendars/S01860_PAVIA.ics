@@ -9,41 +9,62 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6eceef8e41e15d7ec6aced738997c43f15cbf5554cc189e0b474fafa2ef6
- 03fa
+X-CONTENT-HASH:2b9e021b0bbf96daf9a1e7aeee2f1b909b91b16eaa1a305772aaba3c6f1b
+ 9fe7
 BEGIN:VEVENT
-UID:train-603--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
+UID:train-2451--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
 SEQUENCE:0
-DTSTART:20261226T042740Z
-DTEND:20261226T043443Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 05:27 - 05:34 (primo: IC 603)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 05:27:40 - 05:34:43\nTreni coinvolti 
- nella chiusura:\n  - IC 603 (MILANO CENTRALE -> LECCE) [Transito]\n  - REG
-  2111 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  - REG 2111 (TO
- RINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+DTSTART:20261226T042028Z
+DTEND:20261226T042558Z
+SUMMARY:[TRANSITO VELOCE] REG 2451 (MILANO CENTRALE -> BOLOGNA CENTRALE) or
+ e 05:24
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 05:20:28 - 05:25:58\nTreni coinvolti nella chiusu
+ ra:\n  - REG 2451 (MILANO CENTRALE -> BOLOGNA CENTRALE) [Transito]\nRitard
+ o massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (56% tratta MILANO CENTRALE -> MILANO
+  ROGOREDO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2111--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:0
+DTSTART:20261226T042914Z
+DTEND:20261226T043444Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:29 - 05:34 (primo: REG 2111)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 05:29:14 - 05:34:44\nTreni coinvolti 
+ nella chiusura:\n  - REG 2111 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Tra
+ nsito]\n  - REG 2111 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\nR
+ itardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2354--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T043941Z
-DTEND:20261226T044511Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261226T043943Z
+DTEND:20261226T044513Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:39 - 05:45 (primo: REG 2354) (+1 m
  in)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 05:39:41 - 05:45:11\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 05:39:43 - 05:45:13\nTreni coinvolti 
  nella chiusura:\n  - REG 2354 (VOGHERA -> MILANO CENTRALE) (+1m) [Transito
  ]\n  - REG 2354 (VOGHERA -> MILANO CENTRALE) (+1m) [Transito]\nRitardo mas
  simo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
@@ -58,71 +79,72 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9303--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T044912Z
-DTEND:20261226T051457Z
-SUMMARY:[CHIUSURA CONTINUA - 13 TRENI] 05:49 - 06:14 (primo: TRENO 9303) (+
+UID:train-9607--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:0
+DTSTART:20261226T045212Z
+DTEND:20261226T051456Z
+SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 05:52 - 06:14 (primo: TRENO 9607) (+
  67 min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 13 TRENI\nChiusura sbarre stimata: 05:49:12 - 06:14:57\nTreni coinvolti
-  nella chiusura:\n  - TRENO 9303 (MILANO CENTRALE -> ROMA TERMINI) [Transi
- to]\n  - TRENO 9607 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+67m) [Transi
- to]\n  - TRENO 9607 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (+67m) [Transi
- to]\n  - REG 2354 (VOGHERA -> MILANO CENTRALE) (+3m) [Arrivo]\n  - REG 235
- 4 (VOGHERA -> MILANO CENTRALE) (+3m) [Arrivo]\n  - REG 2354 (VOGHERA -> MI
- LANO CENTRALE) (+3m) [Partenza]\n  - REG 2354 (VOGHERA -> MILANO CENTRALE)
-  (+3m) [Partenza]\n  - IC 503 (TORINO PORTA NUOVA -> SAVONA) [Transito]\n 
-  - IC 503 (TORINO PORTA NUOVA -> SAVONA) [Transito]\n  - REG 24316 (PAVIA 
- -> MILANO BOVISA POLITECNICO) (+4m)\n  - REG 24316 (PAVIA -> MILANO BOVISA
-  POLITECNICO) (+4m)\n  - REG 10452 (PIACENZA -> MILANO PORTA GARIBALDI) (+
- 2m) [Transito]\n  - REG 10452 (PIACENZA -> MILANO PORTA GARIBALDI) (+2m) [
- Transito]\nRitardo massimo rilevato: 67 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 13 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+  - 12 TRENI\nChiusura sbarre stimata: 05:52:12 - 06:14:56\nTreni coinvolti
+  nella chiusura:\n  - TRENO 9607 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (
+ +67m) [Transito]\n  - TRENO 9607 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) (
+ +67m) [Transito]\n  - REG 2354 (VOGHERA -> MILANO CENTRALE) (+3m) [Arrivo]
+ \n  - REG 2354 (VOGHERA -> MILANO CENTRALE) (+3m) [Arrivo]\n  - REG 2354 (
+ VOGHERA -> MILANO CENTRALE) (+3m) [Partenza]\n  - REG 2354 (VOGHERA -> MIL
+ ANO CENTRALE) (+3m) [Partenza]\n  - IC 503 (TORINO PORTA NUOVA -> SAVONA) 
+ [Transito]\n  - IC 503 (TORINO PORTA NUOVA -> SAVONA) [Transito]\n  - REG 
+ 24316 (PAVIA -> MILANO BOVISA POLITECNICO) (+4m)\n  - REG 24316 (PAVIA -> 
+ MILANO BOVISA POLITECNICO) (+4m)\n  - REG 10452 (PIACENZA -> MILANO PORTA 
+ GARIBALDI) (+2m) [Transito]\n  - REG 10452 (PIACENZA -> MILANO PORTA GARIB
+ ALDI) (+2m) [Transito]\nRitardo massimo rilevato: 67 min\nAffidabilità st
+ ima: 78%\nNota normativa/euristica: Chiusura continua per 12 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 13 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 12 TRENI,FERROVIA
 X-PL-DELAY-MIN:67
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3115--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
-DTSTART:20261226T052413Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
+DTSTART:20261226T052414Z
 DTEND:20261226T054300Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 06:24 - 06:43 (primo: REG 3115) (+5 
+SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 06:24 - 06:43 (primo: REG 3115) (+5 
  min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 10 TRENI\nChiusura sbarre stimata: 06:24:13 - 06:43:00\nTreni coinvolti
+  - 11 TRENI\nChiusura sbarre stimata: 06:24:14 - 06:43:00\nTreni coinvolti
   nella chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) [Transi
  to]\n  - REG 24313 (MILANO BOVISA POLITECNICO -> PAVIA) (+5m) [Transito]\n
    - REG 24313 (MILANO BOVISA POLITECNICO -> PAVIA) (+5m) [Transito]\n  - I
  C 651 (MILANO CENTRALE -> LIVORNO CENTRALE) (+1m) [Arrivo]\n  - IC 651 (MI
  LANO CENTRALE -> LIVORNO CENTRALE) (+1m) [Arrivo]\n  - IC 651 (MILANO CENT
  RALE -> LIVORNO CENTRALE) (+1m) [Partenza]\n  - IC 651 (MILANO CENTRALE ->
-  LIVORNO CENTRALE) (+1m) [Partenza]\n  - REG 26655 (TORINO PORTA NUOVA -> 
- ASTI) [Transito]\n  - REG 24300 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)
- \n  - REG 24300 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)\nRitardo massim
- o rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 10 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+  LIVORNO CENTRALE) (+1m) [Partenza]\n  - REG 3016 (SESTRI LEVANTE -> MILAN
+ O CENTRALE) [Transito]\n  - REG 26655 (TORINO PORTA NUOVA -> ASTI) [Transi
+ to]\n  - REG 24300 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)\n  - REG 243
+ 00 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)\nRitardo massimo rilevato: 5
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 11 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10452--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
 DTSTART:20261226T054630Z
 DTEND:20261226T060600Z
 SUMMARY:[CHIUSURA CONTINUA - 15 TRENI] 06:46 - 07:06 (primo: REG 10452) (+5
@@ -155,14 +177,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24302--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
 DTSTART:20261226T060830Z
-DTEND:20261226T064509Z
-SUMMARY:[CHIUSURA CONTINUA - 30 TRENI] 07:08 - 07:45 (primo: REG 24302) (+7
- 9 min)
+DTEND:20261226T064510Z
+SUMMARY:[CHIUSURA CONTINUA - 29 TRENI] 07:08 - 07:45 (primo: REG 24302) (+8
+  min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 30 TRENI\nChiusura sbarre stimata: 07:08:30 - 07:45:09\nTreni coinvolti
+  - 29 TRENI\nChiusura sbarre stimata: 07:08:30 - 07:45:10\nTreni coinvolti
   nella chiusura:\n  - REG 24302 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)
  \n  - REG 24302 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)\n  - REG 2066 (
  BOLOGNA CENTRALE -> VOGHERA) [Transito]\n  - REG 2066 (BOLOGNA CENTRALE ->
@@ -185,31 +207,30 @@ DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
   [Arrivo]\n  - REG 2314 (TORTONA -> MILANO GRECO PIRELLI) (+6m) [Arrivo]\n
    - REG 24304 (PAVIA -> MILANO BOVISA POLITECNICO)\n  - REG 2314 (TORTONA 
  -> MILANO GRECO PIRELLI) (+6m) [Partenza]\n  - REG 2314 (TORTONA -> MILANO
-  GRECO PIRELLI) (+6m) [Partenza]\n  - TRENO 9604 (BRESCIA -> NAPOLI CENTRA
- LE) (+79m) [Transito]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRA
- LE) (+1m) [Transito]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAPOLI CENTRAL
- E) (+1m) [Transito]\nRitardo massimo rilevato: 79 min\nAffidabilità stima
- : 78%\nNota normativa/euristica: Chiusura continua per 30 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+  GRECO PIRELLI) (+6m) [Partenza]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NA
+ POLI CENTRALE) (+1m) [Transito]\n  - TRENO 9391 (TORINO PORTA NUOVA -> NAP
+ OLI CENTRALE) (+1m) [Transito]\nRitardo massimo rilevato: 8 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 29 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 30 TRENI,FERROVIA
-X-PL-DELAY-MIN:79
+CATEGORIES:CHIUSURA CONTINUA - 29 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-500--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T064854Z
-DTEND:20261226T081637Z
-SUMMARY:[CHIUSURA CONTINUA - 51 TRENI] 07:48 - 09:16 (primo: IC 500) (+10 m
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
+DTSTART:20261226T064858Z
+DTEND:20261226T081542Z
+SUMMARY:[CHIUSURA CONTINUA - 48 TRENI] 07:48 - 09:15 (primo: IC 500) (+10 m
  in)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 51 TRENI\nChiusura sbarre stimata: 07:48:54 - 09:16:37\nTreni coinvolti
+  - 48 TRENI\nChiusura sbarre stimata: 07:48:58 - 09:15:42\nTreni coinvolti
   nella chiusura:\n  - IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Tran
  sito]\n  - IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\n  - 
  REG 10454 (PIACENZA -> MILANO PORTA GARIBALDI) (+8m)\n  - REG 10454 (PIACE
@@ -226,49 +247,68 @@ DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
  RINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) (+8m) [Transito]\n  - TRE
  NO 9715 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) (+4m) [Transito]\n  - REG 
  10456 (PIACENZA -> MILANO PORTA GARIBALDI) (+4m) [Transito]\n  - REG 24324
-  (PAVIA -> MILANO BOVISA POLITECNICO) (+8m)\n  - REG 3018 (GENOVA BRIGNOLE
-  -> MILANO GRECO PIRELLI) [Transito]\n  - REG 24319 (MILANO BOVISA POLITEC
- NICO -> PAVIA) (+2m)\n  - REG 24319 (MILANO BOVISA POLITECNICO -> PAVIA) (
- +2m)\n  - REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE)\n  - IC 653 (V
- ENTIMIGLIA -> MILANO CENTRALE) (+7m) [Arrivo]\n  - IC 653 (VENTIMIGLIA -> 
- MILANO CENTRALE) (+7m) [Arrivo]\n  - REG 24301 (MILANO BOVISA POLITECNICO 
- -> PAVIA) (+6m) [Transito]\n  - REG 24301 (MILANO BOVISA POLITECNICO -> PA
- VIA) (+6m) [Transito]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+7m) [
- Partenza]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+7m) [Partenza]\n 
-  - REG 2119 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  - REG 30
- 18 (GENOVA BRIGNOLE -> MILANO GRECO PIRELLI) (+4m)\n  - REG 3018 (GENOVA B
- RIGNOLE -> MILANO GRECO PIRELLI) (+4m)\n  - REG 2118 (GENOVA BRIGNOLE -> T
- ORINO PORTA NUOVA) (+10m) [Transito]\n  - TRENO 9504 (ROMA TERMINI -> MILA
- NO CENTRALE) [Transito]\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENT
- RALE) (+9m) [Transito]\n  - TRENO 9311 (TORINO PORTA NUOVA -> NAPOLI CENTR
- ALE) (+9m) [Transito]\n  - REG 10456 (PIACENZA -> MILANO PORTA GARIBALDI) 
- (+1m)\n  - REG 24301 (MILANO BOVISA POLITECNICO -> PAVIA) (+6m)\n  - REG 2
- 4301 (MILANO BOVISA POLITECNICO -> PAVIA) (+6m)\n  - REG 2070 (RAVENNA -> 
- GENOVA BRIGNOLE) [Transito]\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE)
- \n  - REG 2070 (RAVENNA -> GENOVA BRIGNOLE) [Transito]\n  - REG 3069 (MILA
- NO CENTRALE -> GENOVA BRIGNOLE) (+1m)\n  - TRENO 9600 (MILANO CENTRALE -> 
- TORINO PORTA NUOVA) (+4m) [Transito]\n  - TRENO 9600 (MILANO CENTRALE -> T
- ORINO PORTA NUOVA) (+4m) [Transito]\n  - REG 2014 (MILANO CENTRALE -> TORI
- NO PORTA NUOVA) [Transito]\n  - REG 2014 (MILANO CENTRALE -> TORINO PORTA 
- NUOVA) [Transito]\n  - REG 2361 (ASTI -> MILANO CENTRALE) [Transito]\n  - 
- REG 24328 (PAVIA -> MILANO BOVISA POLITECNICO) (+5m)\n  - TRENO 9805 (TORI
- NO PORTA NUOVA -> LECCE) [Transito]\n  - REG 2320 (NOVI LIGURE -> MILANO G
- RECO PIRELLI) (+5m) [Transito]\nRitardo massimo rilevato: 10 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 51 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+  (PAVIA -> MILANO BOVISA POLITECNICO) (+8m)\n  - REG 24319 (MILANO BOVISA 
+ POLITECNICO -> PAVIA) (+2m)\n  - REG 24319 (MILANO BOVISA POLITECNICO -> P
+ AVIA) (+2m)\n  - REG 3015 (MILANO GRECO PIRELLI -> SESTRI LEVANTE)\n  - IC
+  653 (VENTIMIGLIA -> MILANO CENTRALE) (+7m) [Arrivo]\n  - IC 653 (VENTIMIG
+ LIA -> MILANO CENTRALE) (+7m) [Arrivo]\n  - REG 24301 (MILANO BOVISA POLIT
+ ECNICO -> PAVIA) (+6m) [Transito]\n  - REG 24301 (MILANO BOVISA POLITECNIC
+ O -> PAVIA) (+6m) [Transito]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) 
+ (+7m) [Partenza]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) (+7m) [Parte
+ nza]\n  - REG 2119 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  -
+  REG 3018 (GENOVA BRIGNOLE -> MILANO GRECO PIRELLI) (+4m)\n  - REG 3018 (G
+ ENOVA BRIGNOLE -> MILANO GRECO PIRELLI) (+4m)\n  - REG 2118 (GENOVA BRIGNO
+ LE -> TORINO PORTA NUOVA) (+10m) [Transito]\n  - TRENO 9311 (TORINO PORTA 
+ NUOVA -> NAPOLI CENTRALE) (+9m) [Transito]\n  - TRENO 9311 (TORINO PORTA N
+ UOVA -> NAPOLI CENTRALE) (+9m) [Transito]\n  - REG 10456 (PIACENZA -> MILA
+ NO PORTA GARIBALDI) (+1m)\n  - REG 24301 (MILANO BOVISA POLITECNICO -> PAV
+ IA) (+6m)\n  - REG 24301 (MILANO BOVISA POLITECNICO -> PAVIA) (+6m)\n  - R
+ EG 2070 (RAVENNA -> GENOVA BRIGNOLE) [Transito]\n  - REG 3019 (VENTIMIGLIA
+  -> MILANO CENTRALE)\n  - REG 2070 (RAVENNA -> GENOVA BRIGNOLE) [Transito]
+ \n  - REG 3069 (MILANO CENTRALE -> GENOVA BRIGNOLE) (+1m)\n  - TRENO 9600 
+ (MILANO CENTRALE -> TORINO PORTA NUOVA) (+4m) [Transito]\n  - TRENO 9600 (
+ MILANO CENTRALE -> TORINO PORTA NUOVA) (+4m) [Transito]\n  - REG 2014 (MIL
+ ANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - REG 2014 (MILANO CENTR
+ ALE -> TORINO PORTA NUOVA) [Transito]\n  - REG 2361 (ASTI -> MILANO CENTRA
+ LE) [Transito]\n  - REG 24328 (PAVIA -> MILANO BOVISA POLITECNICO) (+5m)\n
+   - TRENO 9805 (TORINO PORTA NUOVA -> LECCE) [Transito]\nRitardo massimo r
+ ilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 48 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 51 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 48 TRENI,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-2320--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:0
+DTSTART:20261226T081907Z
+DTEND:20261226T082437Z
+SUMMARY:[TRANSITO VELOCE] REG 2320 (NOVI LIGURE -> MILANO GRECO PIRELLI) or
+ e 09:23 (+5 min)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 09:19:07 - 09:24:37\nTreni coinvolti nella chiusu
+ ra:\n  - REG 2320 (NOVI LIGURE -> MILANO GRECO PIRELLI) (+5m) [Transito]\n
+ Ritardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Transito stimato senza fermata (59% tratta VOGHERA -> PIZZALE-L
+ UNGAVILLA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-659--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
 DTSTART:20261226T083015Z
 DTEND:20261226T084000Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:30 - 09:40 (primo: IC 659) (+5 min
@@ -291,39 +331,38 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1549--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
 DTSTART:20261226T085115Z
-DTEND:20261226T090529Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 09:51 - 10:05 (primo: IC 1549) (+11 m
- in)
+DTEND:20261226T090530Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:51 - 10:05 (primo: IC 1549)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 5 TRENI\nChiusura sbarre stimata: 09:51:15 - 10:05:29\nTreni coinvolti 
+  - 4 TRENI\nChiusura sbarre stimata: 09:51:15 - 10:05:30\nTreni coinvolti 
  nella chiusura:\n  - IC 1549 (MILANO CENTRALE -> SAVONA)\n  - REG 24327 (M
  ILANO BOVISA POLITECNICO -> PAVIA) [Transito]\n  - REG 2361 (ASTI -> MILAN
- O CENTRALE)\n  - IC 1545 (MILANO CENTRALE -> LECCE) (+11m) [Transito]\n  -
-  TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) [Transito]
- \nRitardo massimo rilevato: 11 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 5 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ O CENTRALE)\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENT
+ RALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78
+ %\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo uti
+ le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
+ 120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:11
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24332--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
 DTSTART:20261226T090830Z
 DTEND:20261226T094544Z
-SUMMARY:[CHIUSURA CONTINUA - 15 TRENI] 10:08 - 10:45 (primo: REG 24332) (+6
+SUMMARY:[CHIUSURA CONTINUA - 14 TRENI] 10:08 - 10:45 (primo: REG 24332) (+6
   min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 15 TRENI\nChiusura sbarre stimata: 10:08:30 - 10:45:44\nTreni coinvolti
+  - 14 TRENI\nChiusura sbarre stimata: 10:08:30 - 10:45:44\nTreni coinvolti
   nella chiusura:\n  - REG 24332 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)
  \n  - REG 24332 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)\n  - TRENO 9300
   (PERUGIA -> TORINO PORTA NUOVA) (+3m) [Transito]\n  - REG 24327 (MILANO B
@@ -335,61 +374,59 @@ DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
  NO CENTRALE -> MILANO CENTRALE) (+6m) [Partenza]\n  - IC 662 (LIVORNO CENT
  RALE -> MILANO CENTRALE) (+6m) [Partenza]\n  - REG 2123 (TORINO PORTA NUOV
  A -> GENOVA BRIGNOLE) [Transito]\n  - REG 24334 (PAVIA -> MILANO BOVISA PO
- LITECNICO)\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) [Transito]\n  - IC 
- 511 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo massimo rilevato: 
- 6 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 15 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ LITECNICO)\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitardo
+  massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 14 treni: intervallo utile tra i passaggi (74s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 15 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 14 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24329--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
 DTSTART:20261226T095130Z
 DTEND:20261226T101000Z
-SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 10:51 - 11:10 (primo: REG 24329) (+1
+SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 10:51 - 11:10 (primo: REG 24329) (+1
  3 min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 12 TRENI\nChiusura sbarre stimata: 10:51:30 - 11:10:00\nTreni coinvolti
+  - 11 TRENI\nChiusura sbarre stimata: 10:51:30 - 11:10:00\nTreni coinvolti
   nella chiusura:\n  - REG 24329 (MILANO BOVISA POLITECNICO -> PAVIA) (+4m)
  \n  - REG 24329 (MILANO BOVISA POLITECNICO -> PAVIA) (+4m)\n  - REG 24331 
  (MILANO BOVISA POLITECNICO -> PAVIA) (+3m) [Transito]\n  - REG 24331 (MILA
  NO BOVISA POLITECNICO -> PAVIA) (+3m) [Transito]\n  - REG 2023 (TORINO POR
  TA NUOVA -> MILANO CENTRALE) [Transito]\n  - REG 2023 (TORINO PORTA NUOVA 
  -> MILANO CENTRALE) [Transito]\n  - TRENO 9535 (TORINO PORTA NUOVA -> NAPO
- LI CENTRALE) (+13m) [Transito]\n  - TRENO 9535 (TORINO PORTA NUOVA -> NAPO
  LI CENTRALE) (+13m) [Transito]\n  - TRENO 9712 (TRIESTE CENTRALE -> TORINO
   PORTA NUOVA) (+8m) [Transito]\n  - TRENO 9712 (TRIESTE CENTRALE -> TORINO
   PORTA NUOVA) (+8m) [Transito]\n  - REG 2018 (MILANO CENTRALE -> TORINO PO
  RTA NUOVA) (+2m) [Transito]\n  - REG 24336 (PAVIA -> MILANO BOVISA POLITEC
  NICO)\nRitardo massimo rilevato: 13 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Chiusura continua per 12 treni: intervallo utile tra i 
+ rmativa/euristica: Chiusura continua per 11 treni: intervallo utile tra i 
  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 12 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
 X-PL-DELAY-MIN:13
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24331--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
 DTSTART:20261226T102030Z
-DTEND:20261226T103602Z
+DTEND:20261226T103605Z
 SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 11:20 - 11:36 (primo: REG 24331) (+3 
  min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 9 TRENI\nChiusura sbarre stimata: 11:20:30 - 11:36:02\nTreni coinvolti 
+  - 9 TRENI\nChiusura sbarre stimata: 11:20:30 - 11:36:05\nTreni coinvolti 
  nella chiusura:\n  - REG 24331 (MILANO BOVISA POLITECNICO -> PAVIA) (+3m)\
  n  - REG 24331 (MILANO BOVISA POLITECNICO -> PAVIA) (+3m)\n  - REG 24333 (
  MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\n  - REG 3223 (TORINO PORTA
@@ -411,62 +448,40 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24338--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
 DTSTART:20261226T103830Z
-DTEND:20261226T104300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:38 - 11:43 (primo: REG 24338) (+3 
- min)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 11:38:30 - 11:43:00\nTreni coinvolti 
- nella chiusura:\n  - REG 24338 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)\
- n  - REG 24338 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)\nRitardo massimo
-  rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PAVIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.99
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24333--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T104730Z
-DTEND:20261226T111529Z
-SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 11:47 - 12:15 (primo: REG 24333) (+7
+DTEND:20261226T111444Z
+SUMMARY:[CHIUSURA CONTINUA - 13 TRENI] 11:38 - 12:14 (primo: REG 24338) (+7
   min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 11 TRENI\nChiusura sbarre stimata: 11:47:30 - 12:15:29\nTreni coinvolti
-  nella chiusura:\n  - REG 24333 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - 
- TRENO 9716 (VENEZIA S.LUCIA -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9
- 716 (VENEZIA S.LUCIA -> TORINO PORTA NUOVA) [Transito]\n  - REG 2025 (TORI
- NO PORTA NUOVA -> MILANO CENTRALE) [Transito]\n  - REG 2076 (PIACENZA -> V
- OGHERA) (+1m) [Transito]\n  - REG 2076 (PIACENZA -> VOGHERA) (+1m) [Transi
- to]\n  - REG 24335 (MILANO BOVISA POLITECNICO -> PAVIA) (+7m) [Transito]\n
-   - REG 24335 (MILANO BOVISA POLITECNICO -> PAVIA) (+7m) [Transito]\n  - T
- RENO 9612 (BATTIPAGLIA -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9304 (
- NAPOLI CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - REG 3026 (GENOVA PI
- AZZA PRINCIPE -> MILANO GRECO PIRELLI) [Transito]\nRitardo massimo rilevat
- o: 7 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
- tinua per 11 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+  - 13 TRENI\nChiusura sbarre stimata: 11:38:30 - 12:14:44\nTreni coinvolti
+  nella chiusura:\n  - REG 24338 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)
+ \n  - REG 24338 (PAVIA -> MILANO BOVISA POLITECNICO) (+3m)\n  - TRENO 9516
+  (SALERNO -> TORINO PORTA NUOVA) (+1m) [Transito]\n  - REG 24333 (MILANO B
+ OVISA POLITECNICO -> PAVIA)\n  - TRENO 9716 (VENEZIA S.LUCIA -> TORINO POR
+ TA NUOVA) [Transito]\n  - TRENO 9716 (VENEZIA S.LUCIA -> TORINO PORTA NUOV
+ A) [Transito]\n  - REG 2025 (TORINO PORTA NUOVA -> MILANO CENTRALE) [Trans
+ ito]\n  - REG 2076 (PIACENZA -> VOGHERA) (+1m) [Transito]\n  - REG 2076 (P
+ IACENZA -> VOGHERA) (+1m) [Transito]\n  - REG 24335 (MILANO BOVISA POLITEC
+ NICO -> PAVIA) (+7m) [Transito]\n  - REG 24335 (MILANO BOVISA POLITECNICO 
+ -> PAVIA) (+7m) [Transito]\n  - TRENO 9612 (BATTIPAGLIA -> TORINO PORTA NU
+ OVA) [Transito]\n  - TRENO 9304 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) [T
+ ransito]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 13 treni: intervallo utile tra 
+ i passaggi (100s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 13 TRENI,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-631--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
 DTSTART:20261226T112015Z
 DTEND:20261226T113700Z
 SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 12:20 - 12:37 (primo: IC 631) (+10 mi
@@ -492,40 +507,60 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2078--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
+UID:train-9520--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
 SEQUENCE:0
-DTSTART:20261226T113936Z
-DTEND:20261226T120529Z
-SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 12:39 - 13:05 (primo: REG 2078) (+10
+DTSTART:20261226T114311Z
+DTEND:20261226T114850Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:43 - 12:48 (primo: TRENO 9520) (+2
   min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 12 TRENI\nChiusura sbarre stimata: 12:39:36 - 13:05:29\nTreni coinvolti
-  nella chiusura:\n  - REG 2078 (GENOVA BRIGNOLE -> PIACENZA) [Transito]\n 
-  - TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) (+2m) [Transito]\n  - I
- C 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\n  - IC 515 (SAVONA -> TOR
- INO PORTA NUOVA) [Transito]\n  - TRENO 9516 (SALERNO -> TORINO PORTA NUOVA
- ) (+1m) [Transito]\n  - REG 3028 (GENOVA BRIGNOLE -> MILANO CENTRALE)\n  -
-  TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 860
- 6 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - REG 24337 (MILANO B
- OVISA POLITECNICO -> PAVIA) (+10m)\n  - REG 24337 (MILANO BOVISA POLITECNI
- CO -> PAVIA) (+10m)\n  - REG 2022 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
- [Transito]\n  - TRENO 9543 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRit
- ardo massimo rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 12 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+  - 3 TRENI\nChiusura sbarre stimata: 12:43:11 - 12:48:50\nTreni coinvolti 
+ nella chiusura:\n  - TRENO 9520 (NAPOLI CENTRALE -> MILANO CENTRALE) (+2m)
+  [Transito]\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\n  - IC 
+ 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 2
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 12 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3028--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:0
+DTSTART:20261226T115530Z
+DTEND:20261226T120530Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 12:55 - 13:05 (primo: REG 3028) (+10 
+ min)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
+  - 7 TRENI\nChiusura sbarre stimata: 12:55:30 - 13:05:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 3028 (GENOVA BRIGNOLE -> MILANO CENTRALE)\n  - TR
+ ENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 8606 (
+ ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\n  - REG 24337 (MILANO BOVI
+ SA POLITECNICO -> PAVIA) (+10m)\n  - REG 24337 (MILANO BOVISA POLITECNICO 
+ -> PAVIA) (+10m)\n  - REG 2022 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Tr
+ ansito]\n  - TRENO 9543 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitard
+ o massimo rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 7 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
 X-PL-DELAY-MIN:10
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-124--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
 DTSTART:20261226T121715Z
 DTEND:20261226T122200Z
 SUMMARY:[FERMATA] EC 124 (LA SPEZIA CENTRALE -> CHIASSO) ore 13:21 (+1 min)
@@ -544,14 +579,14 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-666--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
 DTSTART:20261226T122615Z
-DTEND:20261226T123443Z
+DTEND:20261226T123444Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:26 - 13:34 (primo: IC 666) (+6 min
  )
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 13:26:15 - 13:34:43\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 13:26:15 - 13:34:44\nTreni coinvolti 
  nella chiusura:\n  - IC 666 (LIVORNO CENTRALE -> MILANO CENTRALE) (+6m)\n 
   - REG 2129 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\nRitardo ma
  ssimo rilevato: 6 min\nAffidabilità stima: 78%\nNota normativa/euristica:
@@ -567,14 +602,14 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9321--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
-DTSTART:20261226T123959Z
-DTEND:20261226T124529Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
+DTSTART:20261226T124000Z
+DTEND:20261226T124530Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) o
  re 13:44
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 13:39:59 - 13:45:29\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 13:40:00 - 13:45:30\nTreni coinvolti nella chiusu
  ra:\n  - TRENO 9321 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
  tica: Transito stimato senza fermata (53% tratta TORINO PORTA NUOVA -> TOR
@@ -589,14 +624,14 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9641--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T124959Z
-DTEND:20261226T125529Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
+DTSTART:20261226T125000Z
+DTEND:20261226T125530Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) ore 13:5
  4
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 13:49:59 - 13:55:29\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 13:50:00 - 13:55:30\nTreni coinvolti nella chiusu
  ra:\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) [Transito]\nRitardo mass
  imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
  ransito stimato senza fermata (53% tratta TORINO PORTA NUOVA -> TORINO POR
@@ -611,13 +646,13 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2024--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T125737Z
-DTEND:20261226T130307Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
+DTSTART:20261226T125738Z
+DTEND:20261226T130308Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:57 - 14:03 (primo: REG 2024)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 13:57:37 - 14:03:07\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 13:57:38 - 14:03:08\nTreni coinvolti 
  nella chiusura:\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Tra
  nsito]\n  - REG 2024 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nR
  itardo massimo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/
@@ -633,14 +668,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9308--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
-DTSTART:20261226T130912Z
-DTEND:20261226T131442Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
+DTSTART:20261226T130914Z
+DTEND:20261226T131444Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) o
  re 14:13
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 14:09:12 - 14:14:42\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 14:09:14 - 14:14:44\nTreni coinvolti nella chiusu
  ra:\n  - TRENO 9308 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
  tica: Transito stimato senza fermata (46% tratta TORINO PORTA SUSA -> TORI
@@ -655,152 +690,157 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-119--20261225-S01860@pl-tracker.local-arr
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
 DTSTART:20261226T132915Z
-DTEND:20261226T134300Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 14:29 - 14:43 (primo: EC 119) (+3 min
+DTEND:20261226T133500Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:29 - 14:35 (primo: EC 119) (+3 min
  )
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 7 TRENI\nChiusura sbarre stimata: 14:29:15 - 14:43:00\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 14:29:15 - 14:35:00\nTreni coinvolti 
  nella chiusura:\n  - EC 119 (CHIASSO -> LA SPEZIA CENTRALE) (+3m) [Arrivo]
- \n  - EC 119 (CHIASSO -> LA SPEZIA CENTRALE) (+3m) [Arrivo]\n  - REG 2131 
- (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  - IC 669 (MILANO CEN
- TRALE -> LIVORNO CENTRALE)\n  - REG 3071 (ALBENGA -> MILANO CENTRALE) [Tra
- nsito]\n  - EC 119 (CHIASSO -> LA SPEZIA CENTRALE) (+3m) [Partenza]\n  - E
- C 119 (CHIASSO -> LA SPEZIA CENTRALE) (+3m) [Partenza]\nRitardo massimo ri
- levato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusur
- a continua per 7 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ \n  - REG 2131 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  - IC 
+ 669 (MILANO CENTRALE -> LIVORNO CENTRALE)\nRitardo massimo rilevato: 3 min
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2082--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
-DTSTART:20261226T134721Z
-DTEND:20261226T143639Z
-SUMMARY:[CHIUSURA CONTINUA - 29 TRENI] 14:47 - 15:36 (primo: REG 2082) (+7 
- min)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 29 TRENI\nChiusura sbarre stimata: 14:47:21 - 15:36:39\nTreni coinvolti
-  nella chiusura:\n  - REG 2082 (PIACENZA -> GENOVA BRIGNOLE) [Transito]\n 
-  - TRENO 9645 (TORINO PORTA NUOVA -> ROMA TERMINI) (+7m) [Transito]\n  - T
- RENO 9645 (TORINO PORTA NUOVA -> ROMA TERMINI) (+7m) [Transito]\n  - REG 3
- 029 (MILANO CENTRALE -> ALBENGA)\n  - REG 3071 (ALBENGA -> MILANO CENTRALE
- )\n  - REG 2031 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+1m) [Transito]\n
-   - REG 2031 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+1m) [Transito]\n  -
-  TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9635 (PAOL
- A -> TORINO PORTA NUOVA) [Transito]\n  - REG 2393 (ASTI -> MILANO CENTRALE
- ) [Transito]\n  - REG 2393 (ASTI -> MILANO CENTRALE) [Transito]\n  - TRENO
-  9743 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\n  - TRENO 9743 (
- TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\n  - REG 24352 (PAVIA ->
-  MILANO BOVISA POLITECNICO)\n  - REG 10470 (STRADELLA -> MILANO PORTA GARI
- BALDI) (+5m) [Transito]\n  - REG 10470 (STRADELLA -> MILANO PORTA GARIBALD
- I) (+5m) [Transito]\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) [
- Transito]\n  - TRENO 9310 (NAPOLI CENTRALE -> TORINO PORTA NUOVA) (+1m) [T
- ransito]\n  - REG 2332 (NOVI LIGURE -> MILANO GRECO PIRELLI) [Transito]\n 
-  - TRENO 9547 (MILANO CENTRALE -> TARANTO) (+7m) [Transito]\n  - ICN 795 (
- TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) [Transito]\n  - ICN 795
-  (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) [Transito]\n  - IC 67
- 0 (LIVORNO CENTRALE -> MILANO CENTRALE)\n  - REG 24349 (MILANO BOVISA POLI
- TECNICO -> PAVIA) [Transito]\n  - REG 3231 (TORINO PORTA NUOVA -> CUNEO) [
- Transito]\n  - REG 2332 (NOVI LIGURE -> MILANO GRECO PIRELLI)\n  - REG 213
- 3 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  - REG 2132 (GENOVA
-  BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\n  - REG 2132 (GENOVA BRIGNOLE
-  -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 7 min\nAffid
- abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 29 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+UID:train-119--20261225-S01860@pl-tracker.local-dep
+DTSTAMP:20261226T192603Z
+SEQUENCE:0
+DTSTART:20261226T133815Z
+DTEND:20261226T134300Z
+SUMMARY:[FERMATA] EC 119 (CHIASSO -> LA SPEZIA CENTRALE) ore 14:42 (+3 min)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 14:38:15 - 14:43:00\nTreni coinvolti nella chiusura:\n  -
+  EC 119 (CHIASSO -> LA SPEZIA CENTRALE) (+3m) [Partenza]\nRitardo massimo 
+ rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilev
+ amento reale da circuito di binario (impegno itinerario partenza stazione)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 29 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:EC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2082--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
+DTSTART:20261226T134718Z
+DTEND:20261226T143643Z
+SUMMARY:[CHIUSURA CONTINUA - 21 TRENI] 14:47 - 15:36 (primo: REG 2082) (+7 
+ min)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
+  - 21 TRENI\nChiusura sbarre stimata: 14:47:18 - 15:36:43\nTreni coinvolti
+  nella chiusura:\n  - REG 2082 (PIACENZA -> GENOVA BRIGNOLE) [Transito]\n 
+  - TRENO 9645 (TORINO PORTA NUOVA -> ROMA TERMINI) (+7m) [Transito]\n  - R
+ EG 3029 (MILANO CENTRALE -> ALBENGA)\n  - REG 3071 (ALBENGA -> MILANO CENT
+ RALE)\n  - REG 2031 (TORINO PORTA NUOVA -> MILANO CENTRALE) (+1m) [Transit
+ o]\n  - TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 963
+ 5 (PAOLA -> TORINO PORTA NUOVA) [Transito]\n  - REG 2393 (ASTI -> MILANO C
+ ENTRALE) [Transito]\n  - TRENO 9743 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA
+ ) [Transito]\n  - REG 24352 (PAVIA -> MILANO BOVISA POLITECNICO)\n  - REG 
+ 10470 (STRADELLA -> MILANO PORTA GARIBALDI) (+5m) [Transito]\n  - TRENO 86
+ 23 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\n  - TRENO 9310 (NAPOLI
+  CENTRALE -> TORINO PORTA NUOVA) (+1m) [Transito]\n  - REG 2332 (NOVI LIGU
+ RE -> MILANO GRECO PIRELLI) [Transito]\n  - ICN 795 (TORINO PORTA NUOVA ->
+  REGGIO DI CALABRIA CENTRALE) [Transito]\n  - IC 670 (LIVORNO CENTRALE -> 
+ MILANO CENTRALE)\n  - REG 24349 (MILANO BOVISA POLITECNICO -> PAVIA) [Tran
+ sito]\n  - REG 3231 (TORINO PORTA NUOVA -> CUNEO) [Transito]\n  - REG 2332
+  (NOVI LIGURE -> MILANO GRECO PIRELLI)\n  - REG 2133 (TORINO PORTA NUOVA -
+ > GENOVA BRIGNOLE) [Transito]\n  - REG 2132 (GENOVA BRIGNOLE -> TORINO POR
+ TA NUOVA) [Transito]\nRitardo massimo rilevato: 7 min\nAffidabilità stima
+ : 78%\nNota normativa/euristica: Chiusura continua per 21 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 21 TRENI,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9325--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T143959Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
+DTSTART:20261226T144000Z
 DTEND:20261226T150230Z
-SUMMARY:[CHIUSURA CONTINUA - 14 TRENI] 15:39 - 16:02 (primo: TRENO 9325) (+
+SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 15:40 - 16:02 (primo: TRENO 9325) (+
  7 min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 14 TRENI\nChiusura sbarre stimata: 15:39:59 - 16:02:30\nTreni coinvolti
+  - 10 TRENI\nChiusura sbarre stimata: 15:40:00 - 16:02:30\nTreni coinvolti
   nella chiusura:\n  - TRENO 9325 (TORINO PORTA NUOVA -> NAPOLI CENTRALE) [
  Transito]\n  - REG 24354 (PAVIA -> MILANO BOVISA POLITECNICO) (+6m)\n  - R
- EG 24354 (PAVIA -> MILANO BOVISA POLITECNICO) (+6m)\n  - REG 24349 (MILANO
-  BOVISA POLITECNICO -> PAVIA)\n  - TRENO 9649 (TORINO PORTA NUOVA -> ROMA 
- TERMINI) [Transito]\n  - REG 10470 (STRADELLA -> MILANO PORTA GARIBALDI) (
- +4m)\n  - REG 10470 (STRADELLA -> MILANO PORTA GARIBALDI) (+4m)\n  - REG 2
- 393 (ASTI -> MILANO CENTRALE) (+2m) [Arrivo]\n  - REG 2393 (ASTI -> MILANO
-  CENTRALE) (+2m) [Arrivo]\n  - REG 2033 (TORINO PORTA NUOVA -> MILANO CENT
- RALE) [Transito]\n  - REG 2371 (MILANO CENTRALE -> ASTI)\n  - TRENO 9514 (
- TARANTO -> TORINO PORTA NUOVA) (+7m) [Transito]\n  - REG 2393 (ASTI -> MIL
- ANO CENTRALE) (+2m) [Partenza]\n  - REG 2393 (ASTI -> MILANO CENTRALE) (+2
- m) [Partenza]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 14 treni: intervallo utile
-  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
- 0s)
+ EG 24349 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - TRENO 9649 (TORINO PORT
+ A NUOVA -> ROMA TERMINI) [Transito]\n  - REG 10470 (STRADELLA -> MILANO PO
+ RTA GARIBALDI) (+4m)\n  - REG 2393 (ASTI -> MILANO CENTRALE) (+2m) [Arrivo
+ ]\n  - REG 2033 (TORINO PORTA NUOVA -> MILANO CENTRALE) [Transito]\n  - RE
+ G 2371 (MILANO CENTRALE -> ASTI)\n  - TRENO 9514 (TARANTO -> TORINO PORTA 
+ NUOVA) (+7m) [Transito]\n  - REG 2393 (ASTI -> MILANO CENTRALE) (+2m) [Par
+ tenza]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota no
+ rmativa/euristica: Chiusura continua per 10 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 14 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10473--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
 DTSTART:20261226T150430Z
 DTEND:20261226T151000Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:04 - 16:10 (primo: REG 10473)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:04 - 16:10 (primo: REG 10473)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 16:04:30 - 16:10:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 16:04:30 - 16:10:00\nTreni coinvolti 
  nella chiusura:\n  - REG 10473 (MILANO PORTA GARIBALDI -> STRADELLA)\n  - 
- REG 24388 (PAVIA -> MILANO BOVISA POLITECNICO)\n  - REG 24388 (PAVIA -> MI
- LANO BOVISA POLITECNICO)\nRitardo massimo rilevato: 0 min\nAffidabilità s
- tima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: interv
- allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
- radale (120s)
+ REG 24388 (PAVIA -> MILANO BOVISA POLITECNICO)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1539--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
 DTSTART:20261226T152015Z
-DTEND:20261226T154003Z
-SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 16:20 - 16:40 (primo: IC 1539)
+DTEND:20261226T154450Z
+SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 16:20 - 16:44 (primo: IC 1539)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 9 TRENI\nChiusura sbarre stimata: 16:20:15 - 16:40:03\nTreni coinvolti 
+  - 9 TRENI\nChiusura sbarre stimata: 16:20:15 - 16:44:50\nTreni coinvolti 
  nella chiusura:\n  - IC 1539 (SAVONA -> MILANO CENTRALE)\n  - REG 3031 (MI
  LANO GRECO PIRELLI -> GENOVA PIAZZA PRINCIPE)\n  - REG 3133 (TORINO PORTA 
  NUOVA -> SAVONA) [Transito]\n  - REG 3034 (GENOVA BRIGNOLE -> MILANO GRECO
   PIRELLI)\n  - REG 2135 (TORINO PORTA NUOVA -> ALESSANDRIA) [Transito]\n  
- - IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE)\n  - REG 3075 (ALBENGA -> M
- ILANO CENTRALE) [Transito]\n  - REG 24390 (PAVIA -> MILANO BOVISA POLITECN
- ICO)\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 9 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ - IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE)\n  - REG 24390 (PAVIA -> MI
+ LANO BOVISA POLITECNICO)\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Tran
+ sito]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) 
+ [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 9 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -811,189 +851,173 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24355--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T155147Z
-DTEND:20261226T161029Z
-SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 16:51 - 17:10 (primo: REG 24355)
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261226T155145Z
+DTEND:20261226T161030Z
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 16:51 - 17:10 (primo: REG 24355)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 11 TRENI\nChiusura sbarre stimata: 16:51:47 - 17:10:29\nTreni coinvolti
-  nella chiusura:\n  - REG 24355 (MILANO BOVISA POLITECNICO -> PAVIA) [Tran
- sito]\n  - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE) [Transito]\n  
- - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE) [Transito]\n  - REG 307
- 3 (MILANO CENTRALE -> SAVONA)\n  - REG 3073 (MILANO CENTRALE -> SAVONA)\n 
-  - REG 3075 (ALBENGA -> MILANO CENTRALE)\n  - TRENO 9559 (TORINO PORTA NUO
- VA -> ROMA TERMINI) [Transito]\n  - TRENO 9559 (TORINO PORTA NUOVA -> ROMA
-  TERMINI) [Transito]\n  - REG 10475 (MILANO PORTA GARIBALDI -> STRADELLA)\
- n  - TRENO 9753 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\n  - TR
- ENO 9753 (TORINO PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 11 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+  - 7 TRENI\nChiusura sbarre stimata: 16:51:45 - 17:10:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 24355 (MILANO BOVISA POLITECNICO -> PAVIA) [Trans
+ ito]\n  - REG 2035 (TORINO PORTA NUOVA -> MILANO CENTRALE) [Transito]\n  -
+  REG 3073 (MILANO CENTRALE -> SAVONA)\n  - REG 3075 (ALBENGA -> MILANO CEN
+ TRALE)\n  - TRENO 9559 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\n  
+ - REG 10475 (MILANO PORTA GARIBALDI -> STRADELLA)\n  - TRENO 9753 (TORINO 
+ PORTA NUOVA -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua p
+ er 7 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24355--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
 DTSTART:20261226T161730Z
-DTEND:20261226T162717Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:17 - 17:27 (primo: REG 24355)
+DTEND:20261226T162715Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:17 - 17:27 (primo: REG 24355)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 17:17:30 - 17:27:17\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 17:17:30 - 17:27:15\nTreni coinvolti 
  nella chiusura:\n  - REG 24355 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - I
  C 674 (LIVORNO CENTRALE -> MILANO CENTRALE)\n  - REG 24357 (MILANO BOVISA 
- POLITECNICO -> PAVIA) [Transito]\n  - REG 24357 (MILANO BOVISA POLITECNICO
-  -> PAVIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ POLITECNICO -> PAVIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-675--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
 DTSTART:20261226T163015Z
-DTEND:20261226T163603Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 17:30 - 17:36 (primo: IC 675) (+3 min
+DTEND:20261226T163608Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:30 - 17:36 (primo: IC 675) (+3 min
  )
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 17:30:15 - 17:36:03\nTreni coinvolti 
- nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 675 (
- MILANO CENTRALE -> VENTIMIGLIA)\n  - REG 3134 (SAVONA -> TORINO PORTA NUOV
- A) (+3m) [Transito]\n  - REG 3134 (SAVONA -> TORINO PORTA NUOVA) (+3m) [Tr
- ansito]\n  - REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\n
-   - REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\nRitardo m
- assimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+  - 3 TRENI\nChiusura sbarre stimata: 17:30:15 - 17:36:08\nTreni coinvolti 
+ nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA)\n  - REG 3134
+  (SAVONA -> TORINO PORTA NUOVA) (+3m) [Transito]\n  - REG 2136 (GENOVA BRI
+ GNOLE -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 3 min\n
+ Affidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 
+ 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24357--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
 DTSTART:20261226T164730Z
-DTEND:20261226T170259Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 17:47 - 18:02 (primo: REG 24357)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 17:47:30 - 18:02:59\nTreni coinvolti 
- nella chiusura:\n  - REG 24357 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - R
- EG 24357 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - TRENO 9584 (REGGIO DI C
- ALABRIA CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - REG 2088 (PIACENZA
-  -> VOGHERA) [Transito]\n  - REG 2088 (PIACENZA -> VOGHERA) [Transito]\n  
- - REG 2032 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+DTEND:20261226T165200Z
+SUMMARY:[FERMATA] REG 24357 (MILANO BOVISA POLITECNICO -> PAVIA) ore 17:51
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:47:30 - 17:52:00\nTreni coinvolti nella chiusura:\n  -
+  REG 24357 (MILANO BOVISA POLITECNICO -> PAVIA)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2088--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:0
+DTSTART:20261226T165629Z
+DTEND:20261226T170302Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:56 - 18:03 (primo: REG 2088)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 17:56:29 - 18:03:02\nTreni coinvolti 
+ nella chiusura:\n  - REG 2088 (PIACENZA -> VOGHERA) [Transito]\n  - REG 20
+ 32 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9744--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T172146Z
-DTEND:20261226T172716Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9744 (VENEZIA S.LUCIA -> GENOVA BRIGNOLE) o
- re 18:26
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 18:21:46 - 18:27:16\nTreni coinvolti nella chiusu
- ra:\n  - TRENO 9744 (VENEZIA S.LUCIA -> GENOVA BRIGNOLE) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (56% tratta MILANO CENTRALE -> MILANO
-  ROGOREDO\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione PAVIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-3038--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
 DTSTART:20261226T172930Z
-DTEND:20261226T174029Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 18:29 - 18:40 (primo: REG 3038)
+DTEND:20261226T174030Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 18:29 - 18:40 (primo: REG 3038)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 18:29:30 - 18:40:29\nTreni coinvolti 
+  - 5 TRENI\nChiusura sbarre stimata: 18:29:30 - 18:40:30\nTreni coinvolti 
  nella chiusura:\n  - REG 3038 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO PIRE
  LLI)\n  - REG 2139 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n  -
   IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE)\n  - REG 2138 (GENOVA BRIGNO
- LE -> TORINO PORTA NUOVA) [Transito]\n  - REG 2138 (GENOVA BRIGNOLE -> TOR
- INO PORTA NUOVA) [Transito]\n  - TRENO 9759 (TORINO PORTA NUOVA -> TRIESTE
-  CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ LE -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9759 (TORINO PORTA NUOVA -
+ > TRIESTE CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2090--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
 DTSTART:20261226T174857Z
-DTEND:20261226T180927Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 18:48 - 19:09 (primo: REG 2090)
+DTEND:20261226T180734Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 18:48 - 19:07 (primo: REG 2090)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 10 TRENI\nChiusura sbarre stimata: 18:48:57 - 19:09:27\nTreni coinvolti
-  nella chiusura:\n  - REG 2090 (GENOVA BRIGNOLE -> RIMINI) [Transito]\n  -
-  TRENO 9744 (VENEZIA S.LUCIA -> GENOVA BRIGNOLE)\n  - TRENO 9744 (VENEZIA 
- S.LUCIA -> GENOVA BRIGNOLE)\n  - REG 3037 (MILANO CENTRALE -> GENOVA BRIGN
- OLE)\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  -
-  REG 2034 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 95
- 67 (TORINO PORTA NUOVA -> ROMA TERMINI) [Transito]\n  - TRENO 9567 (TORINO
-  PORTA NUOVA -> ROMA TERMINI) [Transito]\n  - TRENO 9642 (REGGIO DI CALABR
- IA CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - IC 685 (MILANO CENTRALE
-  -> LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 10 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+  - 6 TRENI\nChiusura sbarre stimata: 18:48:57 - 19:07:34\nTreni coinvolti 
+ nella chiusura:\n  - REG 2090 (GENOVA BRIGNOLE -> RIMINI) [Transito]\n  - 
+ TRENO 9744 (VENEZIA S.LUCIA -> GENOVA BRIGNOLE)\n  - REG 3037 (MILANO CENT
+ RALE -> GENOVA BRIGNOLE)\n  - REG 2034 (MILANO CENTRALE -> TORINO PORTA NU
+ OVA) [Transito]\n  - TRENO 9567 (TORINO PORTA NUOVA -> ROMA TERMINI) [Tran
+ sito]\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) 
+ [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 6 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-680--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
 DTSTART:20261226T182015Z
 DTEND:20261226T182500Z
 SUMMARY:[FERMATA] IC 680 (LA SPEZIA CENTRALE -> MILANO CENTRALE) ore 19:24
@@ -1012,124 +1036,93 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2141--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T182913Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
+DTSTART:20261226T182914Z
 DTEND:20261226T183500Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:29 - 19:35 (primo: REG 2141)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:29 - 19:35 (primo: REG 2141)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 19:29:13 - 19:35:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 19:29:14 - 19:35:00\nTreni coinvolti 
  nella chiusura:\n  - REG 2141 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Tra
- nsito]\n  - REG 2141 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) [Transito]\n 
-  - IC 685 (MILANO CENTRALE -> LIVORNO CENTRALE)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+ nsito]\n  - IC 685 (MILANO CENTRALE -> LIVORNO CENTRALE)\nRitardo massimo 
+ rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8620--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
 DTSTART:20261226T190330Z
-DTEND:20261226T191427Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:03 - 20:14 (primo: TRENO 8620) (+3
+DTEND:20261226T191000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:03 - 20:10 (primo: TRENO 8620) (+3
   min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 20:03:30 - 20:14:27\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 20:03:30 - 20:10:00\nTreni coinvolti 
  nella chiusura:\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENTRALE) (+3m)\n 
-  - TRENO 8620 (ROMA TERMINI -> MILANO CENTRALE) (+3m)\n  - REG 24372 (PAVI
- A -> MILANO BOVISA POLITECNICO)\n  - REG 3042 (GENOVA PIAZZA PRINCIPE -> M
- ILANO GRECO PIRELLI) [Transito]\nRitardo massimo rilevato: 3 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+  - REG 24372 (PAVIA -> MILANO BOVISA POLITECNICO)\nRitardo massimo rilevat
+ o: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3039--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
 DTSTART:20261226T192130Z
 DTEND:20261226T194000Z
-SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 20:21 - 20:40 (primo: REG 3039)
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 20:21 - 20:40 (primo: REG 3039)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 12 TRENI\nChiusura sbarre stimata: 20:21:30 - 20:40:00\nTreni coinvolti
-  nella chiusura:\n  - REG 3039 (MILANO GRECO PIRELLI -> GENOVA BRIGNOLE)\n
-   - REG 3039 (MILANO GRECO PIRELLI -> GENOVA BRIGNOLE)\n  - REG 24399 (MIL
- ANO BOVISA POLITECNICO -> PAVIA) [Transito]\n  - REG 3143 (TORINO PORTA NU
- OVA -> SAVONA) [Transito]\n  - REG 2783 (TORINO PORTA NUOVA -> IVREA) [Tra
- nsito]\n  - REG 3042 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO PIRELLI)\n  -
-  IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\n  - ICN 797 (TORINO PORTA NUOVA 
- -> SALERNO) [Transito]\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRALE) 
- [Transito]\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRALE) [Transito]\n
-   - REG 24374 (PAVIA -> MILANO BOVISA POLITECNICO)\n  - REG 24374 (PAVIA -
- > MILANO BOVISA POLITECNICO)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 12 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+  - 8 TRENI\nChiusura sbarre stimata: 20:21:30 - 20:40:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 3039 (MILANO GRECO PIRELLI -> GENOVA BRIGNOLE)\n 
+  - REG 24399 (MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\n  - REG 3143
+  (TORINO PORTA NUOVA -> SAVONA) [Transito]\n  - REG 2783 (TORINO PORTA NUO
+ VA -> IVREA) [Transito]\n  - REG 3042 (GENOVA PIAZZA PRINCIPE -> MILANO GR
+ ECO PIRELLI)\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\n  - ICN 797 (TO
+ RINO PORTA NUOVA -> SALERNO) [Transito]\n  - REG 24374 (PAVIA -> MILANO BO
+ VISA POLITECNICO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 8 treni: intervallo ut
+ ile tra i passaggi (14s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 12 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-24399--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
 DTSTART:20261226T194730Z
 DTEND:20261226T200000Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 20:47 - 21:00 (primo: REG 24399)
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 20:47 - 21:00 (primo: REG 24399)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 20:47:30 - 21:00:00\nTreni coinvolti 
+  - 5 TRENI\nChiusura sbarre stimata: 20:47:30 - 21:00:00\nTreni coinvolti 
  nella chiusura:\n  - REG 24399 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - I
  CN 757 (TORINO PORTA NUOVA -> LECCE) [Transito]\n  - TRENO 9588 (REGGIO DI
   CALABRIA CENTRALE -> TORINO PORTA NUOVA) [Transito]\n  - REG 24371 (MILAN
  O BOVISA POLITECNICO -> PAVIA) [Transito]\n  - REG 3044 (GENOVA BRIGNOLE -
- > MILANO CENTRALE)\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRALE)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PAVIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10483--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T200430Z
-DTEND:20261226T201242Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 21:04 - 21:12 (primo: REG 10483)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 5 TRENI\nChiusura sbarre stimata: 21:04:30 - 21:12:42\nTreni coinvolti 
- nella chiusura:\n  - REG 10483 (MILANO PORTA GARIBALDI -> PIACENZA)\n  - R
- EG 24376 (PAVIA -> MILANO BOVISA POLITECNICO)\n  - REG 2344 (NOVI LIGURE -
- > MILANO GRECO PIRELLI) [Transito]\n  - REG 10482 (CASTEL S.GIOVANNI -> MI
- LANO PORTA GARIBALDI) [Transito]\n  - REG 10482 (CASTEL S.GIOVANNI -> MILA
- NO PORTA GARIBALDI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 5 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+ > MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1139,156 +1132,21 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-24371--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:1
-DTSTART:20261226T201730Z
-DTEND:20261226T210000Z
-SUMMARY:[CHIUSURA CONTINUA - 27 TRENI] 21:17 - 22:00 (primo: REG 24371) (+1
-  min)
+UID:train-10483--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261226T200430Z
+DTEND:20261226T201241Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:04 - 21:12 (primo: REG 10483)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 27 TRENI\nChiusura sbarre stimata: 21:17:30 - 22:00:00\nTreni coinvolti
-  nella chiusura:\n  - REG 24371 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - 
- IC 684 (GROSSETO -> MILANO CENTRALE)\n  - REG 2341 (MILANO GRECO PIRELLI -
- > TORTONA)\n  - REG 2341 (MILANO GRECO PIRELLI -> TORTONA)\n  - REG 24373 
- (MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\n  - REG 24373 (MILANO BOV
- ISA POLITECNICO -> PAVIA) [Transito]\n  - REG 3243 (TORINO PORTA NUOVA -> 
- CUNEO) [Transito]\n  - IC 612 (LECCE -> MILANO CENTRALE) [Transito]\n  - R
- EG 2344 (NOVI LIGURE -> MILANO GRECO PIRELLI)\n  - REG 2145 (TORINO PORTA 
- NUOVA -> GENOVA BRIGNOLE) [Transito]\n  - REG 2145 (TORINO PORTA NUOVA -> 
- GENOVA BRIGNOLE) [Transito]\n  - IC 687 (MILANO CENTRALE -> LA SPEZIA CENT
- RALE)\n  - IC 687 (MILANO CENTRALE -> LA SPEZIA CENTRALE)\n  - REG 2144 (G
- ENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\n  - REG 24378 (PAVIA -> 
- MILANO BOVISA POLITECNICO)\n  - TRENO 9808 (LECCE -> TORINO PORTA NUOVA) (
- +1m) [Transito]\n  - TRENO 9808 (LECCE -> TORINO PORTA NUOVA) (+1m) [Trans
- ito]\n  - REG 10482 (CASTEL S.GIOVANNI -> MILANO PORTA GARIBALDI)\n  - REG
-  10482 (CASTEL S.GIOVANNI -> MILANO PORTA GARIBALDI)\n  - REG 24373 (MILAN
- O BOVISA POLITECNICO -> PAVIA)\n  - REG 24373 (MILANO BOVISA POLITECNICO -
- > PAVIA)\n  - REG 24375 (MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\n 
-  - REG 24375 (MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\n  - ICN 799 
- (TORINO PORTA NUOVA -> SALERNO) [Transito]\n  - ICN 799 (TORINO PORTA NUOV
- A -> SALERNO) [Transito]\n  - REG 2045 (TORINO PORTA NUOVA -> MILANO CENTR
- ALE) [Transito]\n  - REG 2383 (MILANO CENTRALE -> ALESSANDRIA)\nRitardo ma
- ssimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 27 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PAVIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 27 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-10485--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T210430Z
-DTEND:20261226T211427Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:04 - 22:14 (primo: REG 10485)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 22:04:30 - 22:14:27\nTreni coinvolti 
- nella chiusura:\n  - REG 10485 (MILANO PORTA GARIBALDI -> PIACENZA)\n  - R
- EG 3046 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO PIRELLI) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PAVIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24375--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T211730Z
-DTEND:20261226T212717Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 22:17 - 22:27 (primo: REG 24375)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 22:17:30 - 22:27:17\nTreni coinvolti 
- nella chiusura:\n  - REG 24375 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - R
- EG 24375 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - REG 3043 (MILANO GRECO 
- PIRELLI -> GENOVA BRIGNOLE)\n  - REG 3043 (MILANO GRECO PIRELLI -> GENOVA 
- BRIGNOLE)\n  - REG 24377 (MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\n
-   - REG 24377 (MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PAVIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3046--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T212930Z
-DTEND:20261226T213927Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 22:29 - 22:39 (primo: REG 3046)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 6 TRENI\nChiusura sbarre stimata: 22:29:30 - 22:39:27\nTreni coinvolti 
- nella chiusura:\n  - REG 3046 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO PIRE
- LLI)\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\n  -
-  REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\n  - REG 3045
-  (MILANO CENTRALE -> GENOVA BRIGNOLE)\n  - REG 3045 (MILANO CENTRALE -> GE
- NOVA BRIGNOLE)\n  - REG 3047 (ALBENGA -> MILANO CENTRALE) [Transito]\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PAVIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-24377--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T214730Z
-DTEND:20261226T215200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:47 - 22:52 (primo: REG 24377)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 22:47:30 - 22:52:00\nTreni coinvolti 
- nella chiusura:\n  - REG 24377 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - R
- EG 24377 (MILANO BOVISA POLITECNICO -> PAVIA)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PAVIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3047--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T215530Z
-DTEND:20261226T220259Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:55 - 23:02 (primo: REG 3047)
-DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 22:55:30 - 23:02:59\nTreni coinvolti 
- nella chiusura:\n  - REG 3047 (ALBENGA -> MILANO CENTRALE)\n  - REG 3047 (
- ALBENGA -> MILANO CENTRALE)\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA
-  NUOVA) [Transito]\n  - REG 2042 (MILANO CENTRALE -> TORINO PORTA NUOVA) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+  - 4 TRENI\nChiusura sbarre stimata: 21:04:30 - 21:12:41\nTreni coinvolti 
+ nella chiusura:\n  - REG 10483 (MILANO PORTA GARIBALDI -> PIACENZA)\n  - R
+ EG 24376 (PAVIA -> MILANO BOVISA POLITECNICO)\n  - REG 2344 (NOVI LIGURE -
+ > MILANO GRECO PIRELLI) [Transito]\n  - REG 10482 (CASTEL S.GIOVANNI -> MI
+ LANO PORTA GARIBALDI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1298,37 +1156,200 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9326--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:0
-DTSTART:20261226T220912Z
-DTEND:20261226T221442Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:09 - 23:14 (primo: TRENO 9326)
+UID:train-24371--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:2
+DTSTART:20261226T201730Z
+DTEND:20261226T210002Z
+SUMMARY:[CHIUSURA CONTINUA - 17 TRENI] 21:17 - 22:00 (primo: REG 24371) (+1
+  min)
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 23:09:12 - 23:14:42\nTreni coinvolti 
- nella chiusura:\n  - TRENO 9326 (ROMA TERMINI -> TORINO PORTA NUOVA) [Tran
- sito]\n  - TRENO 9326 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+  - 17 TRENI\nChiusura sbarre stimata: 21:17:30 - 22:00:02\nTreni coinvolti
+  nella chiusura:\n  - REG 24371 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - 
+ IC 684 (GROSSETO -> MILANO CENTRALE)\n  - REG 2341 (MILANO GRECO PIRELLI -
+ > TORTONA)\n  - REG 24373 (MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\
+ n  - REG 3243 (TORINO PORTA NUOVA -> CUNEO) [Transito]\n  - REG 2344 (NOVI
+  LIGURE -> MILANO GRECO PIRELLI)\n  - REG 2145 (TORINO PORTA NUOVA -> GENO
+ VA BRIGNOLE) [Transito]\n  - IC 687 (MILANO CENTRALE -> LA SPEZIA CENTRALE
+ )\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\n  - RE
+ G 24378 (PAVIA -> MILANO BOVISA POLITECNICO)\n  - TRENO 9808 (LECCE -> TOR
+ INO PORTA NUOVA) (+1m) [Transito]\n  - REG 10482 (CASTEL S.GIOVANNI -> MIL
+ ANO PORTA GARIBALDI)\n  - REG 24373 (MILANO BOVISA POLITECNICO -> PAVIA)\n
+   - REG 24375 (MILANO BOVISA POLITECNICO -> PAVIA) [Transito]\n  - ICN 799
+  (TORINO PORTA NUOVA -> SALERNO) [Transito]\n  - REG 2045 (TORINO PORTA NU
+ OVA -> MILANO CENTRALE) [Transito]\n  - REG 2383 (MILANO CENTRALE -> ALESS
+ ANDRIA)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 17 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 17 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10485--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261226T210430Z
+DTEND:20261226T210900Z
+SUMMARY:[FERMATA] REG 10485 (MILANO PORTA GARIBALDI -> PIACENZA) ore 22:08
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 22:04:30 - 22:09:00\nTreni coinvolti nella chiusura:\n  -
+  REG 10485 (MILANO PORTA GARIBALDI -> PIACENZA)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24375--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
+DTSTART:20261226T211730Z
+DTEND:20261226T212715Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:17 - 22:27 (primo: REG 24375)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
+  - 3 TRENI\nChiusura sbarre stimata: 22:17:30 - 22:27:15\nTreni coinvolti 
+ nella chiusura:\n  - REG 24375 (MILANO BOVISA POLITECNICO -> PAVIA)\n  - R
+ EG 3043 (MILANO GRECO PIRELLI -> GENOVA BRIGNOLE)\n  - REG 24377 (MILANO B
+ OVISA POLITECNICO -> PAVIA) [Transito]\nRitardo massimo rilevato: 0 min\nA
+ ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3046--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261226T212930Z
+DTEND:20261226T213608Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:29 - 22:36 (primo: REG 3046)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
+  - 3 TRENI\nChiusura sbarre stimata: 22:29:30 - 22:36:08\nTreni coinvolti 
+ nella chiusura:\n  - REG 3046 (GENOVA PIAZZA PRINCIPE -> MILANO GRECO PIRE
+ LLI)\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [Transito]\n  -
+  REG 3045 (MILANO CENTRALE -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-24377--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261226T214730Z
+DTEND:20261226T215200Z
+SUMMARY:[FERMATA] REG 24377 (MILANO BOVISA POLITECNICO -> PAVIA) ore 22:51
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 22:47:30 - 22:52:00\nTreni coinvolti nella chiusura:\n  -
+  REG 24377 (MILANO BOVISA POLITECNICO -> PAVIA)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3047--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261226T215530Z
+DTEND:20261226T220302Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:55 - 23:03 (primo: REG 3047)
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 22:55:30 - 23:03:02\nTreni coinvolti 
+ nella chiusura:\n  - REG 3047 (ALBENGA -> MILANO CENTRALE)\n  - REG 2042 (
+ MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9326--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:1
+DTSTART:20261226T220914Z
+DTEND:20261226T221444Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9326 (ROMA TERMINI -> TORINO PORTA NUOVA) o
+ re 23:13
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 23:09:14 - 23:14:44\nTreni coinvolti nella chiusu
+ ra:\n  - TRENO 9326 (ROMA TERMINI -> TORINO PORTA NUOVA) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (46% tratta TORINO PORTA SUSA -> TORI
+ NO PORTA NUOVA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-2494--20261225-S01860@pl-tracker.local
+DTSTAMP:20261226T192603Z
+SEQUENCE:0
+DTSTART:20261226T222457Z
+DTEND:20261226T223027Z
+SUMMARY:[TRANSITO VELOCE] REG 2494 (PESCARA -> MILANO CENTRALE) ore 23:29
+DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 23:24:57 - 23:30:27\nTreni coinvolti nella chiusu
+ ra:\n  - REG 2494 (PESCARA -> MILANO CENTRALE) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
+ sito stimato senza fermata (38% tratta MILANO ROGOREDO -> MILANO CENTRALE\
+ ; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PAVIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-2044--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261226T225729Z
-DTEND:20261226T230259Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261226T225732Z
+DTEND:20261226T230302Z
 SUMMARY:[TRANSITO VELOCE] REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) 
  ore 00:01
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 23:57:29 - 00:02:59\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 23:57:32 - 00:03:02\nTreni coinvolti nella chiusu
  ra:\n  - REG 2044 (MILANO CENTRALE -> TORINO PORTA NUOVA) [Transito]\nRita
  rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
  stica: Transito stimato senza fermata (46% tratta TORINO PORTA SUSA -> TOR
@@ -1343,16 +1364,16 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-796--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261227T055804Z
-DTEND:20261227T060234Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261227T055810Z
+DTEND:20261227T060240Z
 SUMMARY:[TRANSITO VELOCE] ICN 796 (SALERNO -> TORINO PORTA NUOVA) ore 07:01
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 06:58:04 - 07:02:34\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 06:58:10 - 07:02:40\nTreni coinvolti nella chiusu
  ra:\n  - ICN 796 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
- ansito stimato senza fermata (25% tratta ALESSANDRIA -> ASTI\; pedale annu
+ ansito stimato senza fermata (26% tratta ALESSANDRIA -> ASTI\; pedale annu
  ncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
@@ -1364,16 +1385,16 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-754--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261227T064003Z
-DTEND:20261227T064433Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261227T063951Z
+DTEND:20261227T064421Z
 SUMMARY:[TRANSITO VELOCE] ICN 754 (LECCE -> TORINO PORTA NUOVA) ore 07:43
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 07:40:03 - 07:44:33\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 07:39:51 - 07:44:21\nTreni coinvolti nella chiusu
  ra:\n  - ICN 754 (LECCE -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tran
- sito stimato senza fermata (76% tratta PIACENZA -> VOGHERA\; pedale annunc
+ sito stimato senza fermata (75% tratta PIACENZA -> VOGHERA\; pedale annunc
  io fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
@@ -1385,13 +1406,13 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-798--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261227T080819Z
-DTEND:20261227T081249Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261227T080822Z
+DTEND:20261227T081252Z
 SUMMARY:[TRANSITO VELOCE] ICN 798 (SALERNO -> TORINO PORTA NUOVA) ore 09:11
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 09:08:19 - 09:12:49\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 09:08:22 - 09:12:52\nTreni coinvolti nella chiusu
  ra:\n  - ICN 798 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
  ansito stimato senza fermata (46% tratta TORINO PORTA SUSA -> TORINO PORTA
@@ -1406,17 +1427,17 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-794--20261225-S01860@pl-tracker.local
-DTSTAMP:20261226T150749Z
-SEQUENCE:2
-DTSTART:20261227T123733Z
-DTEND:20261227T124203Z
+DTSTAMP:20261226T192603Z
+SEQUENCE:3
+DTSTART:20261227T123739Z
+DTEND:20261227T124209Z
 SUMMARY:[TRANSITO VELOCE] ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PO
  RTA NUOVA) ore 13:41
 DESCRIPTION:Stazione/PL: PAVIA (S01860)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 13:37:33 - 13:42:03\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 13:37:39 - 13:42:09\nTreni coinvolti nella chiusu
  ra:\n  - ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOVA) [Tran
  sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
- mativa/euristica: Transito stimato senza fermata (25% tratta ALESSANDRIA -
+ mativa/euristica: Transito stimato senza fermata (26% tratta ALESSANDRIA -
  > ASTI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione PAVIA
 STATUS:CONFIRMED
