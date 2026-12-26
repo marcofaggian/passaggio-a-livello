@@ -9,32 +9,35 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ec6ae39fbbfccbbc8b813a6c07a73c4e9df59a69e9786c1c5d6103e51fec
- 9f6e
+X-CONTENT-HASH:6e790e4ce914b2126abd9fc6ddf56a7abc1398900423a2d92825aa85829c
+ 4938
 BEGIN:VEVENT
 UID:train-2154--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T052330Z
-DTEND:20261226T052800Z
-SUMMARY:[FERMATA] REG 2154 (BOZZOLO -> MILANO CENTRALE) ore 06:27
-DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: FERMATA\nC
- hiusura sbarre stimata: 06:23:30 - 06:28:00\nTreni coinvolti nella chiusur
- a:\n  - REG 2154 (BOZZOLO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
- accia oraria regolare
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T053000Z
+DTEND:20261226T053700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:30 - 06:37 (primo: REG 2154) (+8 m
+ in)
+DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:30:00 - 06:37:00\nTreni coi
+ nvolti nella chiusura:\n  - REG 2154 (BOZZOLO -> MILANO CENTRALE) (+8m)\n 
+  - REG 2154 (BOZZOLO -> MILANO CENTRALE) (+8m)\nRitardo massimo rilevato: 
+ 8 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2156--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T060130Z
 DTEND:20261226T061300Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:01 - 07:13 (primo: REG 2156) (+3 m
@@ -57,14 +60,83 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2162--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T084130Z
+DTEND:20261226T084900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:41 - 09:49 (primo: REG 2162) (+4 m
+ in)
+DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:41:30 - 09:49:00\nTreni coi
+ nvolti nella chiusura:\n  - REG 2162 (BOZZOLO -> MILANO CENTRALE) (+4m)\n 
+  - REG 2162 (BOZZOLO -> MILANO CENTRALE) (+4m)\nRitardo massimo rilevato: 
+ 4 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-10819--20261225-S01912@pl-tracker.local
+DTSTAMP:20261226T150749Z
 SEQUENCE:1
-DTSTART:20261226T083930Z
-DTEND:20261226T084400Z
-SUMMARY:[FERMATA] REG 2162 (BOZZOLO -> MILANO CENTRALE) ore 09:43
+DTSTART:20261226T085359Z
+DTEND:20261226T085929Z
+SUMMARY:[TRANSITO VELOCE] REG 10819 (BRESCIA -> PARMA) ore 09:58
+DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: TRANSITO V
+ ELOCE\nChiusura sbarre stimata: 09:53:59 - 09:59:29\nTreni coinvolti nella
+  chiusura:\n  - REG 10819 (BRESCIA -> PARMA) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
+ to stimato senza fermata (26% tratta PIADENA -> S.GIOVANNI IN CROCE\; peda
+ le annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2161--20261225-S01912@pl-tracker.local-arr
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T100630Z
+DTEND:20261226T101430Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:06 - 11:14 (primo: REG 2161) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:06:30 - 11:14:30\nTreni coi
+ nvolti nella chiusura:\n  - REG 2161 (MILANO CENTRALE -> BOZZOLO) (+1m) [A
+ rrivo]\n  - REG 2161 (MILANO CENTRALE -> BOZZOLO) (+1m) [Arrivo]\n  - REG 
+ 2161 (MILANO CENTRALE -> BOZZOLO) (+1m) [Partenza]\n  - REG 2161 (MILANO C
+ ENTRALE -> BOZZOLO) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAff
+ idabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 t
+ reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
+  sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2174--20261225-S01912@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T143930Z
+DTEND:20261226T144400Z
+SUMMARY:[FERMATA] REG 2174 (BOZZOLO -> MILANO CENTRALE) ore 15:43
 DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: FERMATA\nC
- hiusura sbarre stimata: 09:39:30 - 09:44:00\nTreni coinvolti nella chiusur
- a:\n  - REG 2162 (BOZZOLO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0
+ hiusura sbarre stimata: 15:39:30 - 15:44:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 2174 (BOZZOLO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0
   min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
  accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
@@ -76,75 +148,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-10819--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T085405Z
-DTEND:20261226T085935Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:54 - 09:59 (primo: REG 10819)
-DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:54:05 - 09:59:35\nTreni coi
- nvolti nella chiusura:\n  - REG 10819 (BRESCIA -> PARMA) [Transito]\n  - R
- EG 10819 (BRESCIA -> PARMA) [Transito]\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2161--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T100830Z
-DTEND:20261226T101300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:08 - 11:13 (primo: REG 2161)
-DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:08:30 - 11:13:00\nTreni coi
- nvolti nella chiusura:\n  - REG 2161 (MILANO CENTRALE -> BOZZOLO)\n  - REG
-  2161 (MILANO CENTRALE -> BOZZOLO)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2174--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T143930Z
-DTEND:20261226T144400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:39 - 15:44 (primo: REG 2174)
-DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:39:30 - 15:44:00\nTreni coi
- nvolti nella chiusura:\n  - REG 2174 (BOZZOLO -> MILANO CENTRALE)\n  - REG
-  2174 (BOZZOLO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-2173--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T160830Z
 DTEND:20261226T161300Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:08 - 17:13 (primo: REG 2173)
@@ -165,14 +171,36 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2175--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T170330Z
 DTEND:20261226T170800Z
-SUMMARY:[FERMATA] REG 2175 (MILANO CENTRALE -> BOZZOLO) ore 18:07
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:03 - 18:08 (primo: REG 2175)
+DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:03:30 - 18:08:00\nTreni coi
+ nvolti nella chiusura:\n  - REG 2175 (MILANO CENTRALE -> BOZZOLO)\n  - REG
+  2175 (MILANO CENTRALE -> BOZZOLO)\nRitardo massimo rilevato: 0 min\nAffid
+ abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2182--20261225-S01912@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T183930Z
+DTEND:20261226T184400Z
+SUMMARY:[FERMATA] REG 2182 (BOZZOLO -> MILANO CENTRALE) ore 19:43
 DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: FERMATA\nC
- hiusura sbarre stimata: 18:03:30 - 18:08:00\nTreni coinvolti nella chiusur
- a:\n  - REG 2175 (MILANO CENTRALE -> BOZZOLO)\nRitardo massimo rilevato: 0
+ hiusura sbarre stimata: 19:39:30 - 19:44:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 2182 (BOZZOLO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0
   min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
  accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
@@ -184,45 +212,21 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2182--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T183930Z
-DTEND:20261226T184400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:39 - 19:44 (primo: REG 2182)
-DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:39:30 - 19:44:00\nTreni coi
- nvolti nella chiusura:\n  - REG 2182 (BOZZOLO -> MILANO CENTRALE)\n  - REG
-  2182 (BOZZOLO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-2181--20261225-S01912@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T200830Z
 DTEND:20261226T201300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:08 - 21:13 (primo: REG 2181)
-DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:08:30 - 21:13:00\nTreni coi
- nvolti nella chiusura:\n  - REG 2181 (MILANO CENTRALE -> BOZZOLO)\n  - REG
-  2181 (MILANO CENTRALE -> BOZZOLO)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
+SUMMARY:[FERMATA] REG 2181 (MILANO CENTRALE -> BOZZOLO) ore 21:12
+DESCRIPTION:Stazione/PL: PONTE D'ADDA (S01912)\nRegime chiusura: FERMATA\nC
+ hiusura sbarre stimata: 21:08:30 - 21:13:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 2181 (MILANO CENTRALE -> BOZZOLO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione PONTE D'ADDA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

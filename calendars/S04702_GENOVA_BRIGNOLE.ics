@@ -9,22 +9,22 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:8e1e5367e898d8d99b9e32e0f09bb17c7f6596ffc3cce15cbe2435bf26c2
- 84f0
+X-CONTENT-HASH:42cbc00fd97076c4c977081624293735ab0c8c71df21161c9b04b59130b8
+ 6d9b
 BEGIN:VEVENT
 UID:train-3016--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T034811Z
-DTEND:20261226T035341Z
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T035258Z
+DTEND:20261226T035828Z
 SUMMARY:[TRANSITO VELOCE] REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE) ore 
- 04:52
+ 04:57
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 04:48:11 - 04:53:41\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 04:52:58 - 04:58:28\nTreni coinvolti ne
  lla chiusura:\n  - REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (61% tratta RAPALLO -> S.MARGH
- ERITA LIGURE PORTOFINO\; pedale annuncio fisso Vmax)
+ a/euristica: Transito stimato senza fermata (54% tratta S.MARGHERITA LIGUR
+ E PORTOFINO -> CAMOGLI S.FRUTTUOSO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -34,9 +34,32 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-8601--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T041630Z
+DTEND:20261226T042400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:16 - 05:24 (primo: TRENO 8601) (+1
+ 4 min)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 05:16:30 - 05:24:00\nTreni 
+ coinvolti nella chiusura:\n  - TRENO 8601 (GENOVA PIAZZA PRINCIPE -> ROMA 
+ TERMINI) (+14m)\n  - TRENO 8601 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) (
+ +14m)\nRitardo massimo rilevato: 14 min\nAffidabilità stima: 99%\nNota no
+ rmativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i p
+ assaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:14
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3016--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T042830Z
 DTEND:20261226T043300Z
 SUMMARY:[FERMATA] REG 3016 (SESTRI LEVANTE -> MILANO CENTRALE) ore 05:32
@@ -55,17 +78,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-652--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T045732Z
-DTEND:20261226T050202Z
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T045036Z
+DTEND:20261226T045506Z
 SUMMARY:[TRANSITO VELOCE] IC 652 (LA SPEZIA CENTRALE -> MILANO CENTRALE) or
- e 06:01
+ e 05:54
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: TRANSIT
- O VELOCE\nChiusura sbarre stimata: 05:57:32 - 06:02:02\nTreni coinvolti ne
+ O VELOCE\nChiusura sbarre stimata: 05:50:36 - 05:55:06\nTreni coinvolti ne
  lla chiusura:\n  - IC 652 (LA SPEZIA CENTRALE -> MILANO CENTRALE) [Transit
  o]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Transito stimato senza fermata (61% tratta RAPALLO -> S.MA
+ tiva/euristica: Transito stimato senza fermata (53% tratta CHIAVARI -> RAP
+ ALLO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-652--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T045729Z
+DTEND:20261226T050159Z
+SUMMARY:[TRANSITO VELOCE] IC 652 (LA SPEZIA CENTRALE -> MILANO CENTRALE) or
+ e 06:00
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 05:57:29 - 06:01:59\nTreni coinvolti ne
+ lla chiusura:\n  - IC 652 (LA SPEZIA CENTRALE -> MILANO CENTRALE) [Transit
+ o]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (60% tratta RAPALLO -> S.MA
  RGHERITA LIGURE PORTOFINO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
@@ -77,8 +122,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12306--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T051130Z
 DTEND:20261226T052100Z
 SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:11 - 06:21 (primo: REG 12306) (+2 
@@ -101,79 +146,65 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12316--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T052423Z
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T052420Z
 DTEND:20261226T053730Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 06:24 - 06:37 (primo: REG 12316) (+2 
+SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 06:24 - 06:37 (primo: REG 12316) (+2 
  min)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 6 TRENI\nChiusura sbarre stimata: 06:24:23 - 06:37:30\nTreni 
+ A CONTINUA - 7 TRENI\nChiusura sbarre stimata: 06:24:20 - 06:37:30\nTreni 
  coinvolti nella chiusura:\n  - REG 12316 (LA SPEZIA CENTRALE -> SAVONA) [T
  ransito]\n  - REG 12311 (SAVONA -> SESTRI LEVANTE)\n  - IC 652 (LA SPEZIA 
  CENTRALE -> MILANO CENTRALE) (+2m) [Arrivo]\n  - IC 652 (LA SPEZIA CENTRAL
- E -> MILANO CENTRALE) (+2m) [Arrivo]\n  - IC 652 (LA SPEZIA CENTRALE -> MI
- LANO CENTRALE) (+2m) [Partenza]\n  - IC 652 (LA SPEZIA CENTRALE -> MILANO 
- CENTRALE) (+2m) [Partenza]\nRitardo massimo rilevato: 2 min\nAffidabilità
-  stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+ E -> MILANO CENTRALE) (+2m) [Arrivo]\n  - REG 12316 (LA SPEZIA CENTRALE ->
+  SAVONA) [Transito]\n  - IC 652 (LA SPEZIA CENTRALE -> MILANO CENTRALE) (+
+ 2m) [Partenza]\n  - IC 652 (LA SPEZIA CENTRALE -> MILANO CENTRALE) (+2m) [
+ Partenza]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 7 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3018--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T054030Z
-DTEND:20261226T054749Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:40 - 06:47 (primo: REG 3018) (+1 m
+DTEND:20261226T060000Z
+SUMMARY:[CHIUSURA CONTINUA - 9 TRENI] 06:40 - 07:00 (primo: REG 3018) (+2 m
  in)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 06:40:30 - 06:47:49\nTreni 
+ A CONTINUA - 9 TRENI\nChiusura sbarre stimata: 06:40:30 - 07:00:00\nTreni 
  coinvolti nella chiusura:\n  - REG 3018 (GENOVA BRIGNOLE -> MILANO GRECO P
  IRELLI) (+1m)\n  - REG 3018 (GENOVA BRIGNOLE -> MILANO GRECO PIRELLI) (+1m
- )\n  - REG 12316 (LA SPEZIA CENTRALE -> SAVONA) [Transito]\nRitardo massim
- o rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+ )\n  - IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) (+1m)\n  - IC 500 (G
+ ENOVA BRIGNOLE -> TORINO PORTA NUOVA) (+1m)\n  - TRENO 8605 (GENOVA PIAZZA
+  PRINCIPE -> ROMA TERMINI) (+2m) [Arrivo]\n  - TRENO 8605 (GENOVA PIAZZA P
+ RINCIPE -> ROMA TERMINI) (+2m) [Arrivo]\n  - TRENO 9710 (GENOVA BRIGNOLE -
+ > VENEZIA S.LUCIA)\n  - TRENO 8605 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI
+ ) (+2m) [Partenza]\n  - TRENO 8605 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI
+ ) (+2m) [Partenza]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 
+ 90%\nNota normativa/euristica: Chiusura continua per 9 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
+CATEGORIES:CHIUSURA CONTINUA - 9 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-9710--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T055430Z
-DTEND:20261226T055900Z
-SUMMARY:[FERMATA] TRENO 9710 (GENOVA BRIGNOLE -> VENEZIA S.LUCIA) ore 06:58
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 06:54:30 - 06:59:00\nTreni coinvolti nella chiu
- sura:\n  - TRENO 9710 (GENOVA BRIGNOLE -> VENEZIA S.LUCIA)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
- visione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-12116--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T060430Z
 DTEND:20261226T060930Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:04 - 07:09 (primo: REG 12116) (+6 
@@ -197,34 +228,33 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12323--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T061330Z
 DTEND:20261226T062200Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 07:13 - 07:22 (primo: REG 12323) (+6 
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:13 - 07:22 (primo: REG 12323) (+6 
  min)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 07:13:30 - 07:22:00\nTreni 
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:13:30 - 07:22:00\nTreni 
  coinvolti nella chiusura:\n  - REG 12323 (SAVONA -> LA SPEZIA CENTRALE)\n 
   - REG 12316 (LA SPEZIA CENTRALE -> SAVONA) (+6m) [Partenza]\n  - REG 1231
  6 (LA SPEZIA CENTRALE -> SAVONA) (+6m) [Partenza]\n  - REG 2118 (GENOVA BR
- IGNOLE -> TORINO PORTA NUOVA) (+3m)\n  - REG 2118 (GENOVA BRIGNOLE -> TORI
- NO PORTA NUOVA) (+3m)\nRitardo massimo rilevato: 6 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 5 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ IGNOLE -> TORINO PORTA NUOVA) (+3m)\nRitardo massimo rilevato: 6 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 4 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2111--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T064000Z
 DTEND:20261226T064430Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:40 - 07:44 (primo: REG 2111)
@@ -245,8 +275,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12022--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T064830Z
 DTEND:20261226T070230Z
 SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 07:48 - 08:02 (primo: REG 12022) (+1 
@@ -273,57 +303,76 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12216--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T071454Z
-DTEND:20261226T072600Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:14 - 08:26 (primo: REG 12216)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:14:54 - 08:26:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIA
- ZZA PRINCIPE) [Transito]\n  - REG 3013 (MILANO CENTRALE -> GENOVA BRIGNOLE
- )\n  - REG 3013 (MILANO CENTRALE -> GENOVA BRIGNOLE)\nRitardo massimo rile
- vato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T070751Z
+DTEND:20261226T071321Z
+SUMMARY:[TRANSITO VELOCE] REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PR
+ INCIPE) ore 08:12
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 08:07:51 - 08:13:21\nTreni coinvolti ne
+ lla chiusura:\n  - REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRINCIPE
+ ) [Transito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Transito stimato senza fermata (53% tratta CHIAV
+ ARI -> RAPALLO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-662--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
+UID:train-3013--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
 SEQUENCE:0
-DTSTART:20261226T073316Z
-DTEND:20261226T074246Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 08:33 - 08:42 (primo: IC 662) (+2 min
- )
+DTSTART:20261226T072130Z
+DTEND:20261226T072600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:21 - 08:26 (primo: REG 3013)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 08:33:16 - 08:42:46\nTreni 
- coinvolti nella chiusura:\n  - IC 662 (LIVORNO CENTRALE -> MILANO CENTRALE
- ) (+2m) [Transito]\n  - IC 662 (LIVORNO CENTRALE -> MILANO CENTRALE) (+2m)
-  [Transito]\n  - REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRINCIPE) 
- [Transito]\n  - REG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito
- ]\n  - REG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito]\nRitard
- o massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 5 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:21:30 - 08:26:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3013 (MILANO CENTRALE -> GENOVA BRIGNOL
+ E)\n  - REG 3013 (MILANO CENTRALE -> GENOVA BRIGNOLE)\nRitardo massimo ril
+ evato: -6 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
+ a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-6
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-662--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T073314Z
+DTEND:20261226T074244Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:33 - 08:42 (primo: IC 662)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:33:14 - 08:42:44\nTreni 
+ coinvolti nella chiusura:\n  - IC 662 (LIVORNO CENTRALE -> MILANO CENTRALE
+ ) [Transito]\n  - REG 12216 (LA SPEZIA CENTRALE -> GENOVA PIAZZA PRINCIPE)
+  [Transito]\n  - REG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transit
+ o]\n  - REG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito]\nRitar
+ do massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T075515Z
 DTEND:20261226T080230Z
 SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 08:55 - 09:02 (primo: IC 505) (+2 min
@@ -348,350 +397,331 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-662--20261225-S04702@pl-tracker.local-dep
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T080615Z
 DTEND:20261226T081500Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 09:06 - 09:15 (primo: IC 662) (+1 min
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 09:06 - 09:15 (primo: IC 662) (+1 min
  )
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 6 TRENI\nChiusura sbarre stimata: 09:06:15 - 09:15:00\nTreni 
+ A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 09:06:15 - 09:15:00\nTreni 
  coinvolti nella chiusura:\n  - IC 662 (LIVORNO CENTRALE -> MILANO CENTRALE
  ) (+1m) [Partenza]\n  - IC 662 (LIVORNO CENTRALE -> MILANO CENTRALE) (+1m)
   [Partenza]\n  - REG 3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)\n  - REG
   3258 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)\n  - REG 12120 (GENOVA BRIGN
- OLE -> ACQUI TERME) (+1m)\n  - REG 12120 (GENOVA BRIGNOLE -> ACQUI TERME) 
- (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota nor
- mativa/euristica: Chiusura continua per 6 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ OLE -> ACQUI TERME) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità 
+ stima: 99%\nNota normativa/euristica: Chiusura continua per 5 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12027--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T083630Z
 DTEND:20261226T085500Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 09:36 - 09:55 (primo: REG 12027) (+2 
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 09:36 - 09:55 (primo: REG 12027) (+2 
  min)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 7 TRENI\nChiusura sbarre stimata: 09:36:30 - 09:55:00\nTreni 
+ A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 09:36:30 - 09:55:00\nTreni 
  coinvolti nella chiusura:\n  - REG 12027 (ARQUATA SCRIVIA -> GENOVA BRIGNO
- LE) (+2m)\n  - REG 12027 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE) (+2m)\n  - R
- EG 2117 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\n  - REG 12352 (SESTRI LEV
- ANTE -> SAVONA) [Transito]\n  - REG 12352 (SESTRI LEVANTE -> SAVONA) [Tran
- sito]\n  - REG 12343 (SAVONA -> GENOVA BRIGNOLE) (+1m)\n  - REG 12343 (SAV
- ONA -> GENOVA BRIGNOLE) (+1m)\nRitardo massimo rilevato: 2 min\nAffidabili
- tà stima: 78%\nNota normativa/euristica: Chiusura continua per 7 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+ LE) (+2m)\n  - REG 2117 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\n  - REG 1
+ 2352 (SESTRI LEVANTE -> SAVONA) [Transito]\n  - REG 12352 (SESTRI LEVANTE 
+ -> SAVONA) [Transito]\n  - REG 12343 (SAVONA -> GENOVA BRIGNOLE) (+1m)\nRi
+ tardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Chiusura continua per 5 treni: intervallo utile tra i passaggi (9
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3015--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T090630Z
-DTEND:20261226T092600Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 10:06 - 10:26 (primo: REG 3015)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 6 TRENI\nChiusura sbarre stimata: 10:06:30 - 10:26:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3015 (MILANO GRECO PIRELLI -> SESTRI LE
- VANTE)\n  - REG 12353 (SAVONA -> SESTRI LEVANTE)\n  - REG 12353 (SAVONA ->
-  SESTRI LEVANTE)\n  - REG 2124 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\n  
- - REG 12032 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA)\n  - REG 3361 (VENTIMIGLI
- A -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 90%\nNota normativa/euristica: Chiusura continua per 6 treni: intervall
- o utile tra i passaggi (30s) inferiore alla soglia minima di sgombero stra
- dale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12352--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T092830Z
-DTEND:20261226T095641Z
-SUMMARY:[CHIUSURA CONTINUA - 12 TRENI] 10:28 - 10:56 (primo: REG 12352) (+1
-  min)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 12 TRENI\nChiusura sbarre stimata: 10:28:30 - 10:56:41\nTreni
-  coinvolti nella chiusura:\n  - REG 12352 (SESTRI LEVANTE -> SAVONA)\n  - 
- REG 12352 (SESTRI LEVANTE -> SAVONA)\n  - REG 2070 (RAVENNA -> GENOVA BRIG
- NOLE)\n  - REG 3069 (MILANO CENTRALE -> GENOVA BRIGNOLE) (+1m)\n  - REG 30
- 69 (MILANO CENTRALE -> GENOVA BRIGNOLE) (+1m)\n  - REG 2119 (TORINO PORTA 
- NUOVA -> GENOVA BRIGNOLE)\n  - REG 3265 (GENOVA BRIGNOLE -> LA SPEZIA CENT
- RALE)\n  - REG 3265 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE)\n  - EC 124 (L
- A SPEZIA CENTRALE -> CHIASSO) (+1m) [Transito]\n  - EC 124 (LA SPEZIA CENT
- RALE -> CHIASSO) (+1m) [Transito]\n  - REG 12121 (ACQUI TERME -> GENOVA BR
- IGNOLE)\n  - REG 3261 (PARMA -> GENOVA BRIGNOLE) [Transito]\nRitardo massi
- mo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 12 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 12 TRENI,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8588--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T100830Z
-DTEND:20261226T101800Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 11:08 - 11:18 (primo: TRENO 8588) (+1
- 0 min)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 6 TRENI\nChiusura sbarre stimata: 11:08:30 - 11:18:00\nTreni 
- coinvolti nella chiusura:\n  - TRENO 8588 (ROMA TERMINI -> GENOVA PIAZZA P
- RINCIPE) (+10m)\n  - TRENO 8588 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) (
- +10m)\n  - REG 12124 (GENOVA BRIGNOLE -> ACQUI TERME)\n  - REG 12363 (SAVO
- NA -> SESTRI LEVANTE)\n  - REG 2078 (GENOVA BRIGNOLE -> PIACENZA)\n  - REG
-  2078 (GENOVA BRIGNOLE -> PIACENZA)\nRitardo massimo rilevato: 10 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 6 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:10
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3261--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T102430Z
-DTEND:20261226T103600Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:24 - 11:36 (primo: REG 3261)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:24:30 - 11:36:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3261 (PARMA -> GENOVA BRIGNOLE)\n  - RE
- G 3028 (GENOVA BRIGNOLE -> MILANO CENTRALE)\n  - REG 3028 (GENOVA BRIGNOLE
-  -> MILANO CENTRALE)\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\n  - R
- EG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
-  5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
- a di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-666--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T104225Z
-DTEND:20261226T104655Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:42 - 11:46 (primo: IC 666) (+6 min
- )
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:42:25 - 11:46:55\nTreni 
- coinvolti nella chiusura:\n  - IC 666 (LIVORNO CENTRALE -> MILANO CENTRALE
- ) (+6m) [Transito]\n  - IC 666 (LIVORNO CENTRALE -> MILANO CENTRALE) (+6m)
-  [Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:6
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12362--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T105130Z
-DTEND:20261226T110100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:51 - 12:01 (primo: REG 12362)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:51:30 - 12:01:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12362 (GENOVA BRIGNOLE -> ALBENGA)\n  -
-  TRENO 8613 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (30s) inferiore alla
-  soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12037--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T110430Z
-DTEND:20261226T111800Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 12:04 - 12:18 (primo: REG 12037) (+6 
+DTEND:20261226T094000Z
+SUMMARY:[CHIUSURA CONTINUA - 13 TRENI] 10:06 - 10:40 (primo: REG 3015) (+5 
  min)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 6 TRENI\nChiusura sbarre stimata: 12:04:30 - 12:18:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNO
- LE)\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE)\n  - IC 666 (LIVOR
- NO CENTRALE -> MILANO CENTRALE) (+6m)\n  - IC 666 (LIVORNO CENTRALE -> MIL
- ANO CENTRALE) (+6m)\n  - REG 12373 (SAVONA -> SESTRI LEVANTE)\n  - REG 123
- 73 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 6 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 6 treni: i
+ A CONTINUA - 13 TRENI\nChiusura sbarre stimata: 10:06:30 - 10:40:00\nTreni
+  coinvolti nella chiusura:\n  - REG 3015 (MILANO GRECO PIRELLI -> SESTRI L
+ EVANTE)\n  - REG 12353 (SAVONA -> SESTRI LEVANTE)\n  - REG 2124 (GENOVA BR
+ IGNOLE -> TORINO PORTA NUOVA) (+1m)\n  - REG 2124 (GENOVA BRIGNOLE -> TORI
+ NO PORTA NUOVA) (+1m)\n  - REG 12032 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA)\
+ n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1m)\n  - REG 3361 (VENTIM
+ IGLIA -> GENOVA BRIGNOLE) (+1m)\n  - REG 2070 (RAVENNA -> GENOVA BRIGNOLE)
+ \n  - REG 2070 (RAVENNA -> GENOVA BRIGNOLE)\n  - REG 3069 (MILANO CENTRALE
+  -> GENOVA BRIGNOLE) (+1m)\n  - REG 12352 (SESTRI LEVANTE -> SAVONA) (+5m)
+ \n  - REG 12352 (SESTRI LEVANTE -> SAVONA) (+5m)\n  - REG 2119 (TORINO POR
+ TA NUOVA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 5 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Chiusura continua per 13 treni: i
  ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
  ro stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
-X-PL-DELAY-MIN:6
+CATEGORIES:CHIUSURA CONTINUA - 13 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-511--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
+UID:train-3265--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
 SEQUENCE:0
-DTSTART:20261226T112615Z
-DTEND:20261226T113100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:26 - 12:31 (primo: IC 511)
+DTSTART:20261226T094330Z
+DTEND:20261226T095614Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 10:43 - 10:56 (primo: REG 3265) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:26:15 - 12:31:00\nTreni 
- coinvolti nella chiusura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO)\n  -
-  IC 511 (TORINO PORTA NUOVA -> SALERNO)\nRitardo massimo rilevato: 0 min\n
- Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
- 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
-  di sgombero stradale (120s)
+ A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 10:43:30 - 10:56:14\nTreni 
+ coinvolti nella chiusura:\n  - REG 3265 (GENOVA BRIGNOLE -> LA SPEZIA CENT
+ RALE) (+2m)\n  - REG 3265 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) (+2m)\n 
+  - EC 124 (LA SPEZIA CENTRALE -> CHIASSO) (+1m) [Transito]\n  - REG 12121 
+ (ACQUI TERME -> GENOVA BRIGNOLE)\n  - REG 3261 (PARMA -> GENOVA BRIGNOLE) 
+ [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 5 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3261--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T100636Z
+DTEND:20261226T102700Z
+SUMMARY:[CHIUSURA CONTINUA - 11 TRENI] 11:06 - 11:27 (primo: REG 3261) (+10
+  min)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 11 TRENI\nChiusura sbarre stimata: 11:06:36 - 11:27:00\nTreni
+  coinvolti nella chiusura:\n  - REG 3261 (PARMA -> GENOVA BRIGNOLE) [Trans
+ ito]\n  - TRENO 8588 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) (+10m)\n  - 
+ REG 12124 (GENOVA BRIGNOLE -> ACQUI TERME) (+1m)\n  - REG 12124 (GENOVA BR
+ IGNOLE -> ACQUI TERME) (+1m)\n  - REG 2078 (GENOVA BRIGNOLE -> PIACENZA)\n
+   - REG 12363 (SAVONA -> SESTRI LEVANTE) (+2m) [Arrivo]\n  - REG 12363 (SA
+ VONA -> SESTRI LEVANTE) (+2m) [Arrivo]\n  - REG 12363 (SAVONA -> SESTRI LE
+ VANTE) (+2m) [Partenza]\n  - REG 12363 (SAVONA -> SESTRI LEVANTE) (+2m) [P
+ artenza]\n  - REG 3261 (PARMA -> GENOVA BRIGNOLE)\n  - REG 3261 (PARMA -> 
+ GENOVA BRIGNOLE)\nRitardo massimo rilevato: 10 min\nAffidabilità stima: 7
+ 8%\nNota normativa/euristica: Chiusura continua per 11 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 11 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3028--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T103030Z
+DTEND:20261226T103600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:30 - 11:36 (primo: REG 3028)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:30:30 - 11:36:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3028 (GENOVA BRIGNOLE -> MILANO CENTRAL
+ E)\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8606--20261225-S04702@pl-tracker.local-arr
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T104700Z
+DTEND:20261226T110500Z
+SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 11:47 - 12:05 (primo: TRENO 8606) (+1
+  min)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 8 TRENI\nChiusura sbarre stimata: 11:47:00 - 12:05:00\nTreni 
+ coinvolti nella chiusura:\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NU
+ OVA) (+1m) [Arrivo]\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) (
+ +1m) [Arrivo]\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) (+1m) [
+ Partenza]\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) (+1m) [Part
+ enza]\n  - REG 12362 (GENOVA BRIGNOLE -> ALBENGA)\n  - TRENO 8613 (GENOVA 
+ PIAZZA PRINCIPE -> ROMA TERMINI)\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA
+  BRIGNOLE)\n  - REG 12037 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE)\nRitardo ma
+ ssimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Chiusura continua per 8 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-666--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T110915Z
+DTEND:20261226T112230Z
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 12:09 - 12:22 (primo: IC 666) (+6 min
+ )
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 12:09:15 - 12:22:30\nTreni 
+ coinvolti nella chiusura:\n  - IC 666 (LIVORNO CENTRALE -> MILANO CENTRALE
+ ) (+6m)\n  - REG 12373 (SAVONA -> SESTRI LEVANTE) (+2m) [Arrivo]\n  - REG 
+ 12373 (SAVONA -> SESTRI LEVANTE) (+2m) [Arrivo]\n  - REG 12373 (SAVONA -> 
+ SESTRI LEVANTE) (+2m) [Partenza]\n  - REG 12373 (SAVONA -> SESTRI LEVANTE)
+  (+2m) [Partenza]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 9
+ 0%\nNota normativa/euristica: Chiusura continua per 5 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3266--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T113711Z
-DTEND:20261226T114900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:37 - 12:49 (primo: REG 3266)
+UID:train-511--20261225-S04702@pl-tracker.local-arr
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T112545Z
+DTEND:20261226T113430Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 12:25 - 12:34 (primo: IC 511) (+1 min
+ )
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:37:11 - 12:49:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIG
- NOLE) [Transito]\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Tr
- ansito]\n  - REG 2123 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\n  - REG 212
- 3 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
- r 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 12:25:45 - 12:34:30\nTreni 
+ coinvolti nella chiusura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) (+1m
+ ) [Arrivo]\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) (+1m) [Arrivo]\n  -
+  IC 511 (TORINO PORTA NUOVA -> SALERNO) (+1m) [Partenza]\n  - IC 511 (TORI
+ NO PORTA NUOVA -> SALERNO) (+1m) [Partenza]\nRitardo massimo rilevato: 1 m
+ in\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua 
+ per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3266--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T113708Z
+DTEND:20261226T114900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:37 - 12:49 (primo: REG 3266)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:37:08 - 12:49:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIG
+ NOLE) [Transito]\n  - REG 2123 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\nRi
+ tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (1
+ 11s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3266--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T121130Z
 DTEND:20261226T121600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:11 - 13:16 (primo: REG 3266)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:11:30 - 13:16:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIG
- NOLE)\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) ore 13:1
+ 5
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 13:11:30 - 13:16:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 3266 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2125--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T123730Z
-DTEND:20261226T124302Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 13:37 - 13:43 (primo: REG 2125)
+DTEND:20261226T124259Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:37 - 13:42 (primo: REG 2125)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 13:37:30 - 13:43:02\nTreni 
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:37:30 - 13:42:59\nTreni 
  coinvolti nella chiusura:\n  - REG 2125 (TORINO PORTA NUOVA -> GENOVA BRIG
- NOLE)\n  - REG 2125 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\n  - IC 670 (L
- IVORNO CENTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
- ua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+ NOLE)\n  - IC 670 (LIVORNO CENTRALE -> MILANO CENTRALE) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-665--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T124915Z
 DTEND:20261226T125400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:49 - 13:54 (primo: IC 665)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:49:15 - 13:54:00\nTreni 
- coinvolti nella chiusura:\n  - IC 665 (MILANO CENTRALE -> LA SPEZIA CENTRA
- LE)\n  - IC 665 (MILANO CENTRALE -> LA SPEZIA CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 665 (MILANO CENTRALE -> LA SPEZIA CENTRALE) ore 13:53
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 13:49:15 - 13:54:00\nTreni coinvolti nella chiu
+ sura:\n  - IC 665 (MILANO CENTRALE -> LA SPEZIA CENTRALE)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-670--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T130315Z
 DTEND:20261226T130800Z
 SUMMARY:[FERMATA] IC 670 (LIVORNO CENTRALE -> MILANO CENTRALE) ore 14:07
@@ -709,33 +739,57 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-12402--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
+UID:train-2132--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
 SEQUENCE:0
-DTSTART:20261226T134811Z
-DTEND:20261226T135500Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:48 - 14:55 (primo: REG 12402)
+DTSTART:20261226T131530Z
+DTEND:20261226T132000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:15 - 14:20 (primo: REG 2132) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 14:48:11 - 14:55:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12402 (SESTRI LEVANTE -> SAVONA) [Trans
- ito]\n  - REG 12402 (SESTRI LEVANTE -> SAVONA) [Transito]\n  - REG 3034 (G
- ENOVA BRIGNOLE -> MILANO GRECO PIRELLI)\n  - REG 3034 (GENOVA BRIGNOLE -> 
- MILANO GRECO PIRELLI)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
- o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
- ale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:15:30 - 14:20:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 2132 (GENOVA BRIGNOLE -> TORINO PORTA N
+ UOVA) (+1m)\n  - REG 2132 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) (+1m)\nR
+ itardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3273--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T134330Z
+DTEND:20261226T135500Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:43 - 14:55 (primo: REG 3273) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 14:43:30 - 14:55:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3273 (GENOVA BRIGNOLE -> LA SPEZIA CENT
+ RALE) (+2m)\n  - REG 3273 (GENOVA BRIGNOLE -> LA SPEZIA CENTRALE) (+2m)\n 
+  - REG 12402 (SESTRI LEVANTE -> SAVONA) [Transito]\n  - REG 3034 (GENOVA B
+ RIGNOLE -> MILANO GRECO PIRELLI)\nRitardo massimo rilevato: 2 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12052--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T141630Z
 DTEND:20261226T142100Z
 SUMMARY:[FERMATA] REG 12052 (GENOVA BRIGNOLE -> ARQUATA SCRIVIA) ore 15:20
@@ -754,205 +808,141 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-510--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T143015Z
-DTEND:20261226T144302Z
-SUMMARY:[CHIUSURA CONTINUA - 7 TRENI] 15:30 - 15:43 (primo: IC 510)
+DTEND:20261226T144259Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:30 - 15:42 (primo: IC 510)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 7 TRENI\nChiusura sbarre stimata: 15:30:15 - 15:43:02\nTreni 
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:30:15 - 15:42:59\nTreni 
  coinvolti nella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA)\n  -
-  IC 510 (SALERNO -> TORINO PORTA NUOVA)\n  - REG 12402 (SESTRI LEVANTE -> 
- SAVONA)\n  - REG 12402 (SESTRI LEVANTE -> SAVONA)\n  - REG 2129 (TORINO PO
- RTA NUOVA -> GENOVA BRIGNOLE)\n  - REG 2129 (TORINO PORTA NUOVA -> GENOVA 
- BRIGNOLE)\n  - IC 674 (LIVORNO CENTRALE -> MILANO CENTRALE) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 7 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
+  REG 12402 (SESTRI LEVANTE -> SAVONA)\n  - REG 2129 (TORINO PORTA NUOVA ->
+  GENOVA BRIGNOLE)\n  - IC 674 (LIVORNO CENTRALE -> MILANO CENTRALE) [Trans
+ ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 7 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-669--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T144915Z
-DTEND:20261226T145441Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:49 - 15:54 (primo: IC 669)
+DTEND:20261226T145426Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:49 - 15:54 (primo: IC 669) (+2 min
+ )
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:49:15 - 15:54:41\nTreni 
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:49:15 - 15:54:26\nTreni 
  coinvolti nella chiusura:\n  - IC 669 (MILANO CENTRALE -> LIVORNO CENTRALE
- )\n  - IC 669 (MILANO CENTRALE -> LIVORNO CENTRALE)\n  - REG 12412 (SESTRI
-  LEVANTE -> SAVONA) [Transito]\n  - REG 12412 (SESTRI LEVANTE -> SAVONA) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ )\n  - REG 12412 (SESTRI LEVANTE -> SAVONA) (+2m) [Transito]\n  - REG 1241
+ 2 (SESTRI LEVANTE -> SAVONA) (+2m) [Transito]\nRitardo massimo rilevato: 2
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12053--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T150200Z
+DTEND:20261226T152600Z
+SUMMARY:[CHIUSURA CONTINUA - 13 TRENI] 16:02 - 16:26 (primo: REG 12053) (+2
+  min)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 13 TRENI\nChiusura sbarre stimata: 16:02:00 - 16:26:00\nTreni
+  coinvolti nella chiusura:\n  - REG 12053 (ARQUATA SCRIVIA -> GENOVA BRIGN
+ OLE)\n  - REG 12053 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE)\n  - IC 674 (LIVO
+ RNO CENTRALE -> MILANO CENTRALE)\n  - EC 119 (CHIASSO -> LA SPEZIA CENTRAL
+ E) (+1m) [Transito]\n  - EC 119 (CHIASSO -> LA SPEZIA CENTRALE) (+1m) [Tra
+ nsito]\n  - REG 12134 (GENOVA BRIGNOLE -> ACQUI TERME)\n  - REG 12413 (SAV
+ ONA -> SESTRI LEVANTE) (+2m)\n  - REG 12413 (SAVONA -> SESTRI LEVANTE) (+2
+ m)\n  - REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\n  - REG 2136 (GE
+ NOVA BRIGNOLE -> TORINO PORTA NUOVA)\n  - REG 12056 (GENOVA BRIGNOLE -> AR
+ QUATA SCRIVIA)\n  - REG 2082 (PIACENZA -> GENOVA BRIGNOLE)\n  - REG 3371 (
+ VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 2 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 13 treni
+ : intervallo utile tra i passaggi (30s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 13 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12412--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T153530Z
+DTEND:20261226T154738Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:35 - 16:47 (primo: REG 12412) (+2 
+ min)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:35:30 - 16:47:38\nTreni 
+ coinvolti nella chiusura:\n  - REG 12412 (SESTRI LEVANTE -> SAVONA) (+2m)\
+ n  - REG 12412 (SESTRI LEVANTE -> SAVONA) (+2m)\n  - REG 2131 (TORINO PORT
+ A NUOVA -> GENOVA BRIGNOLE)\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BR
+ IGNOLE) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-674--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T150215Z
-DTEND:20261226T152813Z
-SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 16:02 - 16:28 (primo: IC 674)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 10 TRENI\nChiusura sbarre stimata: 16:02:15 - 16:28:13\nTreni
-  coinvolti nella chiusura:\n  - IC 674 (LIVORNO CENTRALE -> MILANO CENTRAL
- E)\n  - REG 12053 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE)\n  - REG 12134 (GEN
- OVA BRIGNOLE -> ACQUI TERME)\n  - REG 12134 (GENOVA BRIGNOLE -> ACQUI TERM
- E)\n  - REG 12413 (SAVONA -> SESTRI LEVANTE)\n  - REG 12056 (GENOVA BRIGNO
- LE -> ARQUATA SCRIVIA)\n  - REG 2082 (PIACENZA -> GENOVA BRIGNOLE)\n  - RE
- G 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE)\n  - TRENO 8616 (ROMA TERMINI -> G
- ENOVA PIAZZA PRINCIPE) [Transito]\n  - TRENO 8616 (ROMA TERMINI -> GENOVA 
- PIAZZA PRINCIPE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 78%\nNota normativa/euristica: Chiusura continua per 10 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12412--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T153330Z
-DTEND:20261226T153800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:33 - 16:38 (primo: REG 12412)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:33:30 - 16:38:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12412 (SESTRI LEVANTE -> SAVONA)\n  - R
- EG 12412 (SESTRI LEVANTE -> SAVONA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2131--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T154030Z
-DTEND:20261226T154741Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:40 - 16:47 (primo: REG 2131)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:40:30 - 16:47:41\nTreni 
- coinvolti nella chiusura:\n  - REG 2131 (TORINO PORTA NUOVA -> GENOVA BRIG
- NOLE)\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) [Transito]\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
- ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
- s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8623--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T155230Z
 DTEND:20261226T155700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:52 - 16:57 (primo: TRENO 8623)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:52:30 - 16:57:00\nTreni 
- coinvolti nella chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERM
- INI)\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) ore 16:56
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 16:52:30 - 16:57:00\nTreni coinvolti nella chiu
+ sura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI)\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
+ visione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2090--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T160230Z
 DTEND:20261226T160800Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 17:02 - 17:08 (primo: REG 2090)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:02 - 17:08 (primo: REG 2090)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 17:02:30 - 17:08:00\nTreni 
- coinvolti nella chiusura:\n  - REG 2090 (GENOVA BRIGNOLE -> RIMINI)\n  - R
- EG 2090 (GENOVA BRIGNOLE -> RIMINI)\n  - REG 3274 (LA SPEZIA CENTRALE -> G
- ENOVA BRIGNOLE) [Transito]\n  - TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA 
- PRINCIPE)\n  - TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 5 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-795--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T161315Z
-DTEND:20261226T161800Z
-SUMMARY:[FERMATA] ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRAL
- E) ore 17:17
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 17:13:15 - 17:18:00\nTreni coinvolti nella chiu
- sura:\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE)\nRi
- tardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eu
- ristica: Previsione da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:ICN
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3274--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T162330Z
-DTEND:20261226T162800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:23 - 17:28 (primo: REG 3274)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:23:30 - 17:28:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIG
- NOLE)\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:02:30 - 17:08:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 2090 (GENOVA BRIGNOLE -> RIMINI)\n  - T
+ RENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -962,41 +952,107 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2133--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T163730Z
-DTEND:20261226T164302Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:37 - 17:43 (primo: REG 2133)
+UID:train-795--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T161315Z
+DTEND:20261226T161900Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:13 - 17:19 (primo: ICN 795)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:37:30 - 17:43:02\nTreni 
- coinvolti nella chiusura:\n  - REG 2133 (TORINO PORTA NUOVA -> GENOVA BRIG
- NOLE)\n  - REG 2133 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\n  - IC 680 (L
- A SPEZIA CENTRALE -> MILANO CENTRALE) [Transito]\n  - IC 680 (LA SPEZIA CE
- NTRALE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:13:15 - 17:19:00\nTreni 
+ coinvolti nella chiusura:\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CA
+ LABRIA CENTRALE)\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA CE
+ NTRALE)\n  - REG 2138 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\n  - REG 213
+ 8 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
+ r 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:ICN
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3274--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T162330Z
+DTEND:20261226T162800Z
+SUMMARY:[FERMATA] REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE) ore 17:2
+ 7
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 17:23:30 - 17:28:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 3274 (LA SPEZIA CENTRALE -> GENOVA BRIGNOLE)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2133--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T163730Z
+DTEND:20261226T164259Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:37 - 17:42 (primo: REG 2133)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:37:30 - 17:42:59\nTreni 
+ coinvolti nella chiusura:\n  - REG 2133 (TORINO PORTA NUOVA -> GENOVA BRIG
+ NOLE)\n  - IC 680 (LA SPEZIA CENTRALE -> MILANO CENTRALE) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-673--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T164915Z
+UID:train-12135--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T164730Z
 DTEND:20261226T165400Z
-SUMMARY:[FERMATA] IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE) ore 17:53
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:47 - 17:54 (primo: REG 12135)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:47:30 - 17:54:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12135 (ACQUI TERME -> GENOVA BRIGNOLE)\
+ n  - REG 12135 (ACQUI TERME -> GENOVA BRIGNOLE)\n  - IC 673 (MILANO CENTRA
+ LE -> LIVORNO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
+ ima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-680--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T170215Z
+DTEND:20261226T170700Z
+SUMMARY:[FERMATA] IC 680 (LA SPEZIA CENTRALE -> MILANO CENTRALE) ore 18:06
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 17:49:15 - 17:54:00\nTreni coinvolti nella chiu
- sura:\n  - IC 673 (MILANO CENTRALE -> LIVORNO CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
- ione da traccia oraria regolare
+ \nChiusura sbarre stimata: 18:02:15 - 18:07:00\nTreni coinvolti nella chiu
+ sura:\n  - IC 680 (LA SPEZIA CENTRALE -> MILANO CENTRALE)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -1006,16 +1062,355 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-680--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T170215Z
-DTEND:20261226T170700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:02 - 18:07 (primo: IC 680)
+UID:train-8620--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T175330Z
+DTEND:20261226T175800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:53 - 18:58 (primo: TRENO 8620) (+3
+  min)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:02:15 - 18:07:00\nTreni 
- coinvolti nella chiusura:\n  - IC 680 (LA SPEZIA CENTRALE -> MILANO CENTRA
- LE)\n  - IC 680 (LA SPEZIA CENTRALE -> MILANO CENTRALE)\nRitardo massimo r
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:53:30 - 18:58:00\nTreni 
+ coinvolti nella chiusura:\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENTRALE
+ ) (+3m)\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENTRALE) (+3m)\nRitardo m
+ assimo rilevato: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12448--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T182208Z
+DTEND:20261226T182738Z
+SUMMARY:[TRANSITO VELOCE] REG 12448 (SESTRI LEVANTE -> SAVONA) ore 19:26
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 19:22:08 - 19:27:38\nTreni coinvolti ne
+ lla chiusura:\n  - REG 12448 (SESTRI LEVANTE -> SAVONA) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (60% tratta RAPALLO -> S.MARGHERITA LI
+ GURE PORTOFINO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3044--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T183230Z
+DTEND:20261226T184259Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:32 - 19:42 (primo: REG 3044)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:32:30 - 19:42:59\nTreni 
+ coinvolti nella chiusura:\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRAL
+ E)\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRALE)\n  - IC 684 (GROSSET
+ O -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni
+ : intervallo utile tra i passaggi (89s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-679--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T184815Z
+DTEND:20261226T185828Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:48 - 19:58 (primo: IC 679)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:48:15 - 19:58:28\nTreni 
+ coinvolti nella chiusura:\n  - IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE
+ )\n  - REG 12452 (SESTRI LEVANTE -> SAVONA) [Transito]\n  - REG 12452 (SES
+ TRI LEVANTE -> SAVONA) [Transito]\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-684--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T190315Z
+DTEND:20261226T190900Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:03 - 20:09 (primo: IC 684)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:03:15 - 20:09:00\nTreni 
+ coinvolti nella chiusura:\n  - IC 684 (GROSSETO -> MILANO CENTRALE)\n  - T
+ RENO 9744 (VENEZIA S.LUCIA -> GENOVA BRIGNOLE)\n  - TRENO 9744 (VENEZIA S.
+ LUCIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\nAffidabilità 
+ stima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12448--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T191130Z
+DTEND:20261226T191700Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:11 - 20:17 (primo: REG 12448)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:11:30 - 20:17:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12448 (SESTRI LEVANTE -> SAVONA)\n  - R
+ EG 12453 (SAVONA -> SESTRI LEVANTE)\n  - REG 2144 (GENOVA BRIGNOLE -> TORI
+ NO PORTA NUOVA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%
+ \nNota normativa/euristica: Chiusura continua per 3 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3379--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T192130Z
+DTEND:20261226T192600Z
+SUMMARY:[FERMATA] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 20:25
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 20:21:30 - 20:26:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3037--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T192830Z
+DTEND:20261226T194000Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:28 - 20:40 (primo: REG 3037)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:28:30 - 20:40:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 3037 (MILANO CENTRALE -> GENOVA BRIGNOL
+ E)\n  - REG 12452 (SESTRI LEVANTE -> SAVONA)\n  - REG 12452 (SESTRI LEVANT
+ E -> SAVONA)\n  - REG 2139 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12074--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T194630Z
+DTEND:20261226T195400Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:46 - 20:54 (primo: REG 12074) (+1 
+ min)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:46:30 - 20:54:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12074 (GENOVA BRIGNOLE -> NOVI LIGURE)\
+ n  - REG 12074 (GENOVA BRIGNOLE -> NOVI LIGURE)\n  - IC 518 (ROMA TERMINI 
+ -> VENTIMIGLIA) (+1m) [Transito]\n  - IC 685 (MILANO CENTRALE -> LIVORNO C
+ ENTRALE)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12073--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T200430Z
+DTEND:20261226T201100Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:04 - 21:11 (primo: REG 12073)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:04:30 - 21:11:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12073 (ARQUATA SCRIVIA -> GENOVA BRIGNO
+ LE)\n  - REG 12073 (ARQUATA SCRIVIA -> GENOVA BRIGNOLE)\n  - REG 12463 (SA
+ VONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
+ ima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2146--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T201430Z
+DTEND:20261226T202400Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:14 - 21:24 (primo: REG 2146) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:14:30 - 21:24:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA N
+ UOVA)\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\n  - IC 518 (R
+ OMA TERMINI -> VENTIMIGLIA) (+1m)\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA
+ ) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota n
+ ormativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2141--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T203530Z
+DTEND:20261226T204100Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:35 - 21:41 (primo: REG 2141)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:35:30 - 21:41:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 2141 (TORINO PORTA NUOVA -> GENOVA BRIG
+ NOLE)\n  - REG 2141 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\n  - REG 12460
+  (GENOVA BRIGNOLE -> SAVONA)\nRitardo massimo rilevato: 0 min\nAffidabilit
+ à stima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8626--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T205730Z
+DTEND:20261226T210200Z
+SUMMARY:[FERMATA] TRENO 8626 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) ore 2
+ 2:01
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 21:57:30 - 22:02:00\nTreni coinvolti nella chiu
+ sura:\n  - TRENO 8626 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12143--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T210430Z
+DTEND:20261226T211100Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:04 - 22:11 (primo: REG 12143)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 22:04:30 - 22:11:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12143 (ACQUI TERME -> GENOVA BRIGNOLE)\
+ n  - REG 3039 (MILANO GRECO PIRELLI -> GENOVA BRIGNOLE)\n  - REG 3039 (MIL
+ ANO GRECO PIRELLI -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 3 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-12471--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T211530Z
+DTEND:20261226T212000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:15 - 22:20 (primo: REG 12471)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:15:30 - 22:20:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 12471 (GENOVA PIAZZA PRINCIPE -> SESTRI
+  LEVANTE)\n  - REG 12471 (GENOVA PIAZZA PRINCIPE -> SESTRI LEVANTE)\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-687--20261225-S04702@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T214915Z
+DTEND:20261226T215400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:49 - 22:54 (primo: IC 687)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:49:15 - 22:54:00\nTreni 
+ coinvolti nella chiusura:\n  - IC 687 (MILANO CENTRALE -> LA SPEZIA CENTRA
+ LE)\n  - IC 687 (MILANO CENTRALE -> LA SPEZIA CENTRALE)\nRitardo massimo r
  ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
  ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
  la soglia minima di sgombero stradale (120s)
@@ -1028,300 +1423,9 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8620--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T175030Z
-DTEND:20261226T175500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:50 - 18:55 (primo: TRENO 8620)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:50:30 - 18:55:00\nTreni 
- coinvolti nella chiusura:\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENTRALE
- )\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENTRALE)\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3044--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T183230Z
-DTEND:20261226T184302Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:32 - 19:43 (primo: REG 3044)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:32:30 - 19:43:02\nTreni 
- coinvolti nella chiusura:\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRAL
- E)\n  - REG 3044 (GENOVA BRIGNOLE -> MILANO CENTRALE)\n  - IC 684 (GROSSET
- O -> MILANO CENTRALE) [Transito]\n  - IC 684 (GROSSETO -> MILANO CENTRALE)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 4 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-679--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T184815Z
-DTEND:20261226T185759Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:48 - 19:57 (primo: IC 679)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:48:15 - 19:57:59\nTreni 
- coinvolti nella chiusura:\n  - IC 679 (MILANO CENTRALE -> LIVORNO CENTRALE
- )\n  - REG 12452 (SESTRI LEVANTE -> SAVONA) [Transito]\n  - REG 12452 (SES
- TRI LEVANTE -> SAVONA) [Transito]\n  - REG 12448 (SESTRI LEVANTE -> SAVONA
- ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Chiusura continua per 4 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-684--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T190315Z
-DTEND:20261226T190800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:03 - 20:08 (primo: IC 684)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:03:15 - 20:08:00\nTreni 
- coinvolti nella chiusura:\n  - IC 684 (GROSSETO -> MILANO CENTRALE)\n  - I
- C 684 (GROSSETO -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12448--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T191130Z
-DTEND:20261226T191700Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:11 - 20:17 (primo: REG 12448)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:11:30 - 20:17:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12448 (SESTRI LEVANTE -> SAVONA)\n  - R
- EG 12453 (SAVONA -> SESTRI LEVANTE)\n  - REG 2144 (GENOVA BRIGNOLE -> TORI
- NO PORTA NUOVA)\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
- istica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3379--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T192130Z
-DTEND:20261226T192600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:21 - 20:26 (primo: REG 3379)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:21:30 - 20:26:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\n
-   - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3037--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T192830Z
-DTEND:20261226T194000Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 20:28 - 20:40 (primo: REG 3037)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 5 TRENI\nChiusura sbarre stimata: 20:28:30 - 20:40:00\nTreni 
- coinvolti nella chiusura:\n  - REG 3037 (MILANO CENTRALE -> GENOVA BRIGNOL
- E)\n  - REG 12452 (SESTRI LEVANTE -> SAVONA)\n  - REG 12452 (SESTRI LEVANT
- E -> SAVONA)\n  - REG 2139 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\n  - RE
- G 2139 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 
- 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 5 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12074--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T194630Z
-DTEND:20261226T195400Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 20:46 - 20:54 (primo: REG 12074)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 20:46:30 - 20:54:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12074 (GENOVA BRIGNOLE -> NOVI LIGURE)\
- n  - REG 12074 (GENOVA BRIGNOLE -> NOVI LIGURE)\n  - IC 685 (MILANO CENTRA
- LE -> LIVORNO CENTRALE)\n  - IC 685 (MILANO CENTRALE -> LIVORNO CENTRALE)\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa
- /euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12463--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T200630Z
-DTEND:20261226T201100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:06 - 21:11 (primo: REG 12463)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:06:30 - 21:11:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12463 (SAVONA -> SESTRI LEVANTE)\n  - R
- EG 12463 (SAVONA -> SESTRI LEVANTE)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-2146--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T201430Z
-DTEND:20261226T201900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:14 - 21:19 (primo: REG 2146)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:14:30 - 21:19:00\nTreni 
- coinvolti nella chiusura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA N
- UOVA)\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12460--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T203630Z
-DTEND:20261226T204100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:36 - 21:41 (primo: REG 12460)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:36:30 - 21:41:00\nTreni 
- coinvolti nella chiusura:\n  - REG 12460 (GENOVA BRIGNOLE -> SAVONA)\n  - 
- REG 12460 (GENOVA BRIGNOLE -> SAVONA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-8626--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T205730Z
-DTEND:20261226T210200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:57 - 22:02 (primo: TRENO 8626)
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:57:30 - 22:02:00\nTreni 
- coinvolti nella chiusura:\n  - TRENO 8626 (ROMA TERMINI -> GENOVA PIAZZA P
- RINCIPE)\n  - TRENO 8626 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-12143--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T210430Z
-DTEND:20261226T210900Z
-SUMMARY:[FERMATA] REG 12143 (ACQUI TERME -> GENOVA BRIGNOLE) ore 22:08
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 22:04:30 - 22:09:00\nTreni coinvolti nella chiu
- sura:\n  - REG 12143 (ACQUI TERME -> GENOVA BRIGNOLE)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
- ne da traccia oraria regolare
-LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-8630--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T222330Z
 DTEND:20261226T222800Z
 SUMMARY:[FERMATA] TRENO 8630 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) ore 2
@@ -1341,52 +1445,53 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2145--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T223530Z
 DTEND:20261226T224000Z
-SUMMARY:[FERMATA] REG 2145 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE) ore 23:3
- 9
-DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: FERMATA
- \nChiusura sbarre stimata: 23:35:30 - 23:40:00\nTreni coinvolti nella chiu
- sura:\n  - REG 2145 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
- evisione da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:35 - 23:40 (primo: REG 2145)
+DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
+ A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:35:30 - 23:40:00\nTreni 
+ coinvolti nella chiusura:\n  - REG 2145 (TORINO PORTA NUOVA -> GENOVA BRIG
+ NOLE)\n  - REG 2145 (TORINO PORTA NUOVA -> GENOVA BRIGNOLE)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3043--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T225530Z
 DTEND:20261226T230000Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 23:55 - 00:00 (primo: REG 3043)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 23:55 - 00:00 (primo: REG 3043)
 DESCRIPTION:Stazione/PL: GENOVA BRIGNOLE (S04702)\nRegime chiusura: CHIUSUR
- A CONTINUA - 3 TRENI\nChiusura sbarre stimata: 23:55:30 - 00:00:00\nTreni 
+ A CONTINUA - 4 TRENI\nChiusura sbarre stimata: 23:55:30 - 00:00:00\nTreni 
  coinvolti nella chiusura:\n  - REG 3043 (MILANO GRECO PIRELLI -> GENOVA BR
  IGNOLE)\n  - REG 3043 (MILANO GRECO PIRELLI -> GENOVA BRIGNOLE)\n  - ICN 7
- 99 (TORINO PORTA NUOVA -> SALERNO)\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 90%\nNota normativa/euristica: Chiusura continua per 3 tre
- ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
- gombero stradale (120s)
+ 99 (TORINO PORTA NUOVA -> SALERNO)\n  - ICN 799 (TORINO PORTA NUOVA -> SAL
+ ERNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
+ mativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GENOVA BRIGNOLE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3045--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T230630Z
 DTEND:20261226T231100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 00:06 - 00:11 (primo: REG 3045)
@@ -1407,8 +1512,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-796--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261227T044415Z
 DTEND:20261227T044900Z
 SUMMARY:[FERMATA] ICN 796 (SALERNO -> TORINO PORTA NUOVA) ore 05:48
@@ -1427,8 +1532,8 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-794--20261225-S04702@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261227T113715Z
 DTEND:20261227T114200Z
 SUMMARY:[FERMATA] ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUOV

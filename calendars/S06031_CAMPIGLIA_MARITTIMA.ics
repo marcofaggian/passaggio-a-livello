@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:1403920982f4be0df243ee35245c1ef353cce2c5c79dad7560670b567f26
- 7eff
+X-CONTENT-HASH:6bf40071ccb09154bae4f52b12c28582baa57a28bc68e6258df857a75e46
+ fe5e
 BEGIN:VEVENT
 UID:train-18268--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T052230Z
 DTEND:20261226T052700Z
 SUMMARY:[FERMATA] REG 18268 (CAMPIGLIA MARITTIMA -> FIRENZE SANTA MARIA NOV
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4125--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T054230Z
 DTEND:20261226T054700Z
 SUMMARY:[FERMATA] REG 4125 (PISA CENTRALE -> ROMA TERMINI) ore 06:46
@@ -54,51 +54,96 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-501--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T064115Z
-DTEND:20261226T064600Z
-SUMMARY:[FERMATA] IC 501 (SESTRI LEVANTE -> NAPOLI CENTRALE) ore 07:45
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
- MATA\nChiusura sbarre stimata: 07:41:15 - 07:46:00\nTreni coinvolti nella 
- chiusura:\n  - IC 501 (SESTRI LEVANTE -> NAPOLI CENTRALE)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
- isione da traccia oraria regolare
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T061743Z
+DTEND:20261226T062213Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:17 - 07:22 (primo: IC 501)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:17:43 - 07:22:13\nTr
+ eni coinvolti nella chiusura:\n  - IC 501 (SESTRI LEVANTE -> NAPOLI CENTRA
+ LE) [Transito]\n  - IC 501 (SESTRI LEVANTE -> NAPOLI CENTRALE) [Transito]\
+ nRitardo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Chiusura continua per 2 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-19410--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T071330Z
-DTEND:20261226T071930Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:13 - 08:19 (primo: REG 19410) (+2 
- min)
+UID:train-501--20261225-S06031@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T064215Z
+DTEND:20261226T064830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:42 - 07:48 (primo: IC 501) (+1 min
+ )
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:13:30 - 08:19:30\nTr
- eni coinvolti nella chiusura:\n  - REG 19410 (GROSSETO -> PISA CENTRALE) (
- +2m)\n  - REG 19410 (GROSSETO -> PISA CENTRALE) (+2m)\nRitardo massimo ril
- evato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:42:15 - 07:48:30\nTr
+ eni coinvolti nella chiusura:\n  - IC 501 (SESTRI LEVANTE -> NAPOLI CENTRA
+ LE) (+1m)\n  - IC 501 (SESTRI LEVANTE -> NAPOLI CENTRALE) (+1m)\nRitardo m
+ assimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8601--20261225-S06031@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T065330Z
+DTEND:20261226T065930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:53 - 07:59 (primo: TRENO 8601) (+2
+  min)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:53:30 - 07:59:30\nTr
+ eni coinvolti nella chiusura:\n  - TRENO 8601 (GENOVA PIAZZA PRINCIPE -> R
+ OMA TERMINI) (+2m)\n  - TRENO 8601 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI
+ ) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota n
+ ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19410--20261225-S06031@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T071330Z
+DTEND:20261226T071930Z
+SUMMARY:[FERMATA] REG 19410 (GROSSETO -> PISA CENTRALE) ore 08:18 (+2 min)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 08:13:30 - 08:19:30\nTreni coinvolti nella 
+ chiusura:\n  - REG 19410 (GROSSETO -> PISA CENTRALE) (+2m)\nRitardo massim
+ o rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ril
+ evamento reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4127--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T074630Z
 DTEND:20261226T075100Z
 SUMMARY:[FERMATA] REG 4127 (PISA CENTRALE -> ROMA TERMINI) ore 08:50
@@ -116,64 +161,91 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18267--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T075758Z
+UID:train-8606--20261225-S06031@pl-tracker.local-arr
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T075400Z
 DTEND:20261226T080830Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:57 - 09:08 (primo: REG 18267) (+5 
- min)
+SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 08:54 - 09:08 (primo: TRENO 8606) (+5
+  min)
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 08:57:58 - 09:08:30\nTr
- eni coinvolti nella chiusura:\n  - REG 18267 (FIRENZE SANTA MARIA NOVELLA 
- -> GROSSETO) [Transito]\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+5m
- )\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+5m)\nRitardo massimo ril
- evato: 5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
-  continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
+ USURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 08:54:00 - 09:08:30\nTr
+ eni coinvolti nella chiusura:\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORT
+ A NUOVA) (+3m) [Arrivo]\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOV
+ A) (+3m) [Arrivo]\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) (+3
+ m) [Partenza]\n  - TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) (+3m) [
+ Partenza]\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+5m)\nRitardo mas
+ simo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: 
+ Chiusura continua per 5 treni: intervallo utile tra i passaggi (30s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18267--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T081930Z
-DTEND:20261226T082400Z
-SUMMARY:[FERMATA] REG 18267 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) ore 0
- 9:23
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
- MATA\nChiusura sbarre stimata: 09:19:30 - 09:24:00\nTreni coinvolti nella 
- chiusura:\n  - REG 18267 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Previsione da traccia oraria regolare
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T082000Z
+DTEND:20261226T082530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:20 - 09:25 (primo: REG 18267) (+1 
+ min)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:20:00 - 09:25:30\nTr
+ eni coinvolti nella chiusura:\n  - REG 18267 (FIRENZE SANTA MARIA NOVELLA 
+ -> GROSSETO) (+1m)\n  - REG 18267 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO
+ ) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota n
+ ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8605--20261225-S06031@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T085330Z
+DTEND:20261226T090000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:53 - 10:00 (primo: TRENO 8605) (+2
+  min)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:53:30 - 10:00:00\nTr
+ eni coinvolti nella chiusura:\n  - TRENO 8605 (GENOVA PIAZZA PRINCIPE -> R
+ OMA TERMINI) (+2m)\n  - TRENO 8605 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI
+ ) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota n
+ ormativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T103630Z
-DTEND:20261226T104712Z
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T103646Z
+DTEND:20261226T104717Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:36 - 11:47 (primo: IC 505)
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:36:30 - 11:47:12\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:36:46 - 11:47:17\nTr
  eni coinvolti nella chiusura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) [T
  ransito]\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitardo m
  assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (102s) in
- feriore alla soglia minima di sgombero stradale (120s)
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (90s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -184,31 +256,53 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-510--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T105915Z
 DTEND:20261226T110700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:59 - 12:07 (primo: IC 510)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:59 - 12:07 (primo: IC 510)
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:59:15 - 12:07:00\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:59:15 - 12:07:00\nTr
  eni coinvolti nella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA)\
- n  - IC 510 (SALERNO -> TORINO PORTA NUOVA)\n  - REG 19415 (PISA CENTRALE 
- -> GROSSETO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nN
- ota normativa/euristica: Chiusura continua per 3 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
+ n  - REG 19415 (PISA CENTRALE -> GROSSETO)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-4131--20261225-S06031@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T114230Z
+DTEND:20261226T114930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:42 - 12:49 (primo: REG 4131) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:42:30 - 12:49:30\nTr
+ eni coinvolti nella chiusura:\n  - REG 4131 (PISA CENTRALE -> ROMA TERMINI
+ ) (+1m)\n  - REG 4131 (PISA CENTRALE -> ROMA TERMINI) (+1m)\nRitardo massi
+ mo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-18287--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T124130Z
 DTEND:20261226T124600Z
 SUMMARY:[FERMATA] REG 18287 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) ore 1
@@ -228,74 +322,70 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8616--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T125430Z
 DTEND:20261226T125900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:54 - 13:59 (primo: TRENO 8616)
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:54:30 - 13:59:00\nTr
- eni coinvolti nella chiusura:\n  - TRENO 8616 (ROMA TERMINI -> GENOVA PIAZ
- ZA PRINCIPE)\n  - TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) ore 1
+ 3:58
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 13:54:30 - 13:59:00\nTreni coinvolti nella 
+ chiusura:\n  - TRENO 8616 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4133--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
+UID:train-18308--20261225-S06031@pl-tracker.local
+DTSTAMP:20261226T150749Z
 SEQUENCE:0
-DTSTART:20261226T132813Z
+DTSTART:20261226T132930Z
 DTEND:20261226T133400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:28 - 14:34 (primo: REG 4133)
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:28:13 - 14:34:00\nTr
- eni coinvolti nella chiusura:\n  - REG 4133 (PISA CENTRALE -> ROMA TERMINI
- ) [Transito]\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 1
+ 4:33
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 14:29:30 - 14:34:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4133--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T134030Z
 DTEND:20261226T134500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:40 - 14:45 (primo: REG 4133)
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:40:30 - 14:45:00\nTr
- eni coinvolti nella chiusura:\n  - REG 4133 (PISA CENTRALE -> ROMA TERMINI
- )\n  - REG 4133 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4133 (PISA CENTRALE -> ROMA TERMINI) ore 14:44
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 14:40:30 - 14:45:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 4133 (PISA CENTRALE -> ROMA TERMINI)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8613--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T135230Z
 DTEND:20261226T135700Z
 SUMMARY:[FERMATA] TRENO 8613 (GENOVA PIAZZA PRINCIPE -> ROMA TERMINI) ore 1
@@ -315,97 +405,94 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4132--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T140030Z
 DTEND:20261226T140500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:00 - 15:05 (primo: REG 4132)
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:00:30 - 15:05:00\nTr
- eni coinvolti nella chiusura:\n  - REG 4132 (ROMA TERMINI -> PISA CENTRALE
- )\n  - REG 4132 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
- nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 4132 (ROMA TERMINI -> PISA CENTRALE) ore 15:04
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 15:00:30 - 15:05:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 4132 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
+ ione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-511--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T143715Z
-DTEND:20261226T144200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:37 - 15:42 (primo: IC 511)
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T143915Z
+DTEND:20261226T145130Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:39 - 15:51 (primo: IC 511) (+2 min
+ )
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:37:15 - 15:42:00\nTr
- eni coinvolti nella chiusura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO)\
- n  - IC 511 (TORINO PORTA NUOVA -> SALERNO)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:39:15 - 15:51:30\nTr
+ eni coinvolti nella chiusura:\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) 
+ (+2m)\n  - IC 511 (TORINO PORTA NUOVA -> SALERNO) (+2m)\n  - TRENO 8620 (R
+ OMA TERMINI -> MILANO CENTRALE) (+2m)\n  - TRENO 8620 (ROMA TERMINI -> MIL
+ ANO CENTRALE) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima:
+  99%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo 
+ utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
+ e (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8620--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T144430Z
-DTEND:20261226T144900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:44 - 15:49 (primo: TRENO 8620)
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:44:30 - 15:49:00\nTr
- eni coinvolti nella chiusura:\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENT
- RALE)\n  - TRENO 8620 (ROMA TERMINI -> MILANO CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
 UID:train-684--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T152415Z
-DTEND:20261226T153626Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:24 - 16:36 (primo: IC 684)
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:24:15 - 16:36:26\nTr
- eni coinvolti nella chiusura:\n  - IC 684 (GROSSETO -> MILANO CENTRALE)\n 
-  - IC 684 (GROSSETO -> MILANO CENTRALE)\n  - REG 4135 (PISA CENTRALE -> RO
- MA TERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità sti
- ma: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interval
- lo utile tra i passaggi (116s) inferiore alla soglia minima di sgombero st
- radale (120s)
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T150821Z
+DTEND:20261226T151251Z
+SUMMARY:[TRANSITO VELOCE] IC 684 (GROSSETO -> MILANO CENTRALE) ore 16:11
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 16:08:21 - 16:12:51\nTreni coinvolt
+ i nella chiusura:\n  - IC 684 (GROSSETO -> MILANO CENTRALE) [Transito]\nRi
+ tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Transito stimato senza fermata (71% tratta GROSSETO -> FOLLONICA\
+ ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-684--20261225-S06031@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T152415Z
+DTEND:20261226T152900Z
+SUMMARY:[FERMATA] IC 684 (GROSSETO -> MILANO CENTRALE) ore 16:28
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 16:24:15 - 16:29:00\nTreni coinvolti nella 
+ chiusura:\n  - IC 684 (GROSSETO -> MILANO CENTRALE)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-4135--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T154330Z
 DTEND:20261226T154800Z
 SUMMARY:[FERMATA] REG 4135 (PISA CENTRALE -> ROMA TERMINI) ore 16:47
@@ -423,9 +510,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-518--20261225-S06031@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T170415Z
+DTEND:20261226T170845Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:04 - 18:08 (primo: IC 518) (+1 min
+ )
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:04:15 - 18:08:45\nTr
+ eni coinvolti nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) (+
+ 1m) [Transito]\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) (+1m) [Transito]\
+ nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
+  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-4137--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T174330Z
 DTEND:20261226T174800Z
 SUMMARY:[FERMATA] REG 4137 (PISA CENTRALE -> ROMA TERMINI) ore 18:47
@@ -444,148 +554,151 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8626--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T180030Z
 DTEND:20261226T181000Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 19:00 - 19:10 (primo: TRENO 8626)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:00 - 19:10 (primo: TRENO 8626)
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 19:00:30 - 19:10:00\nTr
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:00:30 - 19:10:00\nTr
  eni coinvolti nella chiusura:\n  - TRENO 8626 (ROMA TERMINI -> GENOVA PIAZ
- ZA PRINCIPE)\n  - TRENO 8626 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)\n  -
-  REG 4136 (ROMA TERMINI -> PISA CENTRALE)\n  - REG 4136 (ROMA TERMINI -> P
- ISA CENTRALE)\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA NOV
- ELLA)\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA NOVELLA)\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
- uristica: Chiusura continua per 6 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ZA PRINCIPE)\n  - REG 4136 (ROMA TERMINI -> PISA CENTRALE)\n  - REG 4136 (
+ ROMA TERMINI -> PISA CENTRALE)\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZ
+ E SANTA MARIA NOVELLA)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
+ ma: 90%\nNota normativa/euristica: Chiusura continua per 4 treni: interval
+ lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
+ dale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8623--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T183425Z
-DTEND:20261226T183955Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:34 - 19:39 (primo: TRENO 8623)
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T183440Z
+DTEND:20261226T184200Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 19:34 - 19:42 (primo: TRENO 8623)
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:34:25 - 19:39:55\nTr
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 19:34:40 - 19:42:00\nTr
  eni coinvolti nella chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA 
- TERMINI) [Transito]\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) [
- Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TERMINI) [Transito]\n  - REG 18307 (FIRENZE SANTA MARIA NOVELLA -> GROSSET
+ O)\n  - REG 18307 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 3 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8623--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T190130Z
 DTEND:20261226T190600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:01 - 20:06 (primo: TRENO 8623)
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:01:30 - 20:06:00\nTr
- eni coinvolti nella chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA 
- TERMINI)\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI)\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI) ore 20:05
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 20:01:30 - 20:06:00\nTreni coinvolti nella 
+ chiusura:\n  - TRENO 8623 (TORINO PORTA NUOVA -> ROMA TERMINI)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8630--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T192730Z
-DTEND:20261226T193200Z
-SUMMARY:[FERMATA] TRENO 8630 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE) ore 2
- 0:31
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
- MATA\nChiusura sbarre stimata: 20:27:30 - 20:32:00\nTreni coinvolti nella 
- chiusura:\n  - TRENO 8630 (ROMA TERMINI -> GENOVA PIAZZA PRINCIPE)\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
- ica: Previsione da traccia oraria regolare
+DTEND:20261226T193500Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:27 - 20:35 (primo: TRENO 8630)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:27:30 - 20:35:00\nTr
+ eni coinvolti nella chiusura:\n  - TRENO 8630 (ROMA TERMINI -> GENOVA PIAZ
+ ZA PRINCIPE)\n  - REG 18309 (FIRENZE SANTA MARIA NOVELLA -> CAMPIGLIA MARI
+ TTIMA)\n  - REG 18309 (FIRENZE SANTA MARIA NOVELLA -> CAMPIGLIA MARITTIMA)
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativ
+ a/euristica: Chiusura continua per 3 treni: intervallo utile tra i passagg
+ i (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-795--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T200453Z
-DTEND:20261226T200923Z
-SUMMARY:[TRANSITO VELOCE] ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA
-  CENTRALE) ore 21:08
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 21:04:53 - 21:09:23\nTreni coinvolt
- i nella chiusura:\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABRIA C
- ENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Transito stimato senza fermata (58% tratta
-  LIVORNO CENTRALE -> GROSSETO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T200212Z
+DTEND:20261226T200642Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:02 - 21:06 (primo: ICN 795)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:02:12 - 21:06:42\nTr
+ eni coinvolti nella chiusura:\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO D
+ I CALABRIA CENTRALE) [Transito]\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO
+  DI CALABRIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4140--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T220330Z
 DTEND:20261226T220800Z
-SUMMARY:[FERMATA] REG 4140 (ROMA TERMINI -> PISA CENTRALE) ore 23:07
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: FER
- MATA\nChiusura sbarre stimata: 23:03:30 - 23:08:00\nTreni coinvolti nella 
- chiusura:\n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previs
- ione da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:03 - 23:08 (primo: REG 4140)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:03:30 - 23:08:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE
+ )\n  - REG 4140 (ROMA TERMINI -> PISA CENTRALE)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-796--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261227T011948Z
-DTEND:20261227T012418Z
-SUMMARY:[TRANSITO VELOCE] ICN 796 (SALERNO -> TORINO PORTA NUOVA) ore 02:23
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261227T011820Z
+DTEND:20261227T012250Z
+SUMMARY:[TRANSITO VELOCE] ICN 796 (SALERNO -> TORINO PORTA NUOVA) ore 02:21
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 02:19:48 - 02:24:18\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 02:18:20 - 02:22:50\nTreni coinvolt
  i nella chiusura:\n  - ICN 796 (SALERNO -> TORINO PORTA NUOVA) [Transito]\
  nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (43% tratta GROSSETO -> LIVORNO
+ /euristica: Transito stimato senza fermata (41% tratta GROSSETO -> LIVORNO
   CENTRALE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
@@ -597,38 +710,39 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-799--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261227T022216Z
-DTEND:20261227T022646Z
-SUMMARY:[TRANSITO VELOCE] ICN 799 (TORINO PORTA NUOVA -> SALERNO) ore 03:25
-DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 03:22:16 - 03:26:46\nTreni coinvolt
- i nella chiusura:\n  - ICN 799 (TORINO PORTA NUOVA -> SALERNO) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (58% tratta LIVORNO CENTRALE ->
-  GROSSETO\; pedale annuncio fisso Vmax)
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261227T021911Z
+DTEND:20261227T022341Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 03:19 - 03:23 (primo: ICN 799)
+DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 03:19:11 - 03:23:41\nTr
+ eni coinvolti nella chiusura:\n  - ICN 799 (TORINO PORTA NUOVA -> SALERNO)
+  [Transito]\n  - ICN 799 (TORINO PORTA NUOVA -> SALERNO) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-794--20261225-S06031@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261227T072105Z
-DTEND:20261227T072535Z
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261227T071942Z
+DTEND:20261227T072412Z
 SUMMARY:[TRANSITO VELOCE] ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PO
- RTA NUOVA) ore 08:24
+ RTA NUOVA) ore 08:23
 DESCRIPTION:Stazione/PL: CAMPIGLIA MARITTIMA (S06031)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 08:21:05 - 08:25:35\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 08:19:42 - 08:24:12\nTreni coinvolt
  i nella chiusura:\n  - ICN 794 (REGGIO DI CALABRIA CENTRALE -> TORINO PORT
  A NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Transito stimato senza fermata (43% tratta
+  78%\nNota normativa/euristica: Transito stimato senza fermata (41% tratta
   GROSSETO -> LIVORNO CENTRALE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CAMPIGLIA MARITTIMA
 STATUS:CONFIRMED

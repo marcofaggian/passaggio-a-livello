@@ -9,33 +9,34 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:fd9f00eeb721d365d757cd17503dbb1193e106894a3c979ba44e559ec5fa
- a6de
+X-CONTENT-HASH:4ffa20065b9006194cadbd18ebbe0fd8fbe9508c76811b0e0af2c3b10895
+ 57e7
 BEGIN:VEVENT
 UID:train-653--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T050052Z
-DTEND:20261226T050522Z
-SUMMARY:[TRANSITO VELOCE] IC 653 (VENTIMIGLIA -> MILANO CENTRALE) ore 06:04
-DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 06:00:52 - 06:05:22\nTreni coinvolti nell
- a chiusura:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (40% tratta FINALE LIGURE MARINA -> S
- AVONA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T050747Z
+DTEND:20261226T051217Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:07 - 06:12 (primo: IC 653)
+DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:07:47 - 06:12:17\nTreni co
+ involti nella chiusura:\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) [Tran
+ sito]\n  - IC 653 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3019--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T052530Z
 DTEND:20261226T053000Z
 SUMMARY:[FERMATA] REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) ore 06:29
@@ -54,8 +55,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-505--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T065141Z
 DTEND:20261226T065611Z
 SUMMARY:[TRANSITO VELOCE] IC 505 (VENTIMIGLIA -> ROMA TERMINI) ore 07:55
@@ -75,8 +76,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3115--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T075830Z
 DTEND:20261226T080300Z
 SUMMARY:[FERMATA] REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) ore 09:02
@@ -94,38 +95,65 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3361--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T081630Z
-DTEND:20261226T082100Z
-SUMMARY:[FERMATA] REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 09:20
-DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: FERMATA\n
- Chiusura sbarre stimata: 09:16:30 - 09:21:00\nTreni coinvolti nella chiusu
- ra:\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rileva
- to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
- da traccia oraria regolare
+UID:train-3361--20261225-S04526@pl-tracker.local-arr
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T082030Z
+DTEND:20261226T082500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:20 - 09:25 (primo: REG 3361) (+10 
+ min)
+DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:20:30 - 09:25:00\nTreni co
+ involti nella chiusura:\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1
+ 0m) [Arrivo]\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+10m) [Arrivo
+ ]\nRitardo massimo rilevato: 10 min\nAffidabilità stima: 99%\nNota normat
+ iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-633--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T083338Z
-DTEND:20261226T083808Z
-SUMMARY:[TRANSITO VELOCE] IC 633 (MILANO CENTRALE -> VENTIMIGLIA) ore 09:37
+UID:train-3361--20261225-S04526@pl-tracker.local-dep
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T082730Z
+DTEND:20261226T083811Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:27 - 09:38 (primo: REG 3361) (+10 
+ min)
+DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 3 TRENI\nChiusura sbarre stimata: 09:27:30 - 09:38:11\nTreni co
+ involti nella chiusura:\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+1
+ 0m) [Partenza]\n  - REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+10m) [Part
+ enza]\n  - IC 633 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitardo mas
+ simo rilevato: 10 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 3 treni: intervallo utile tra i passaggi (101s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:10
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-631--20261225-S04526@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T091752Z
+DTEND:20261226T092222Z
+SUMMARY:[TRANSITO VELOCE] IC 631 (VENTIMIGLIA -> MILANO CENTRALE) ore 10:21
 DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 09:33:38 - 09:38:08\nTreni coinvolti nell
- a chiusura:\n  - IC 633 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitar
+ VELOCE\nChiusura sbarre stimata: 10:17:52 - 10:22:22\nTreni coinvolti nell
+ a chiusura:\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (68% tratta SAVONA -> FINALE LIGURE M
- ARINA\; pedale annuncio fisso Vmax)
+ tica: Transito stimato senza fermata (40% tratta FINALE LIGURE MARINA -> S
+ AVONA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -135,77 +163,53 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-631--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T091752Z
-DTEND:20261226T092222Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:17 - 10:22 (primo: IC 631)
-DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:17:52 - 10:22:22\nTreni co
- involti nella chiusura:\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) [Tran
- sito]\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
 UID:train-659--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
-DTSTART:20261226T103719Z
-DTEND:20261226T104149Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:37 - 11:41 (primo: IC 659) (+3 min
- )
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
+DTSTART:20261226T104200Z
+DTEND:20261226T104630Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:42 - 11:46 (primo: IC 659)
 DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:37:19 - 11:41:49\nTreni co
- involti nella chiusura:\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+3m)
-  [Transito]\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+3m) [Transito]\
- nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:42:00 - 11:46:30\nTreni co
+ involti nella chiusura:\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) [Tran
+ sito]\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitardo mas
+ simo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:3
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3071--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T113130Z
 DTEND:20261226T113600Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 12:31 - 12:36 (primo: REG 3071)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:31 - 12:36 (primo: REG 3071)
 DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
- CONTINUA - 3 TRENI\nChiusura sbarre stimata: 12:31:30 - 12:36:00\nTreni co
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:31:30 - 12:36:00\nTreni co
  involti nella chiusura:\n  - REG 3071 (ALBENGA -> MILANO CENTRALE)\n  - RE
- G 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\n  - REG 3368 (GENOVA BRIGNOLE -> 
- VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nN
- ota normativa/euristica: Chiusura continua per 3 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
+ G 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 
+ 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima
+  di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-12362--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T121230Z
 DTEND:20261226T121700Z
 SUMMARY:[FERMATA] REG 12362 (GENOVA BRIGNOLE -> ALBENGA) ore 13:16
@@ -224,30 +228,29 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-637--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T123338Z
-DTEND:20261226T123808Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:33 - 13:38 (primo: IC 637)
-DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:33:38 - 13:38:08\nTreni co
- involti nella chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) [Tran
- sito]\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T123341Z
+DTEND:20261226T123811Z
+SUMMARY:[TRANSITO VELOCE] IC 637 (MILANO CENTRALE -> VENTIMIGLIA) ore 13:37
+DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 13:33:41 - 13:38:11\nTreni coinvolti nell
+ a chiusura:\n  - IC 637 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (68% tratta SAVONA -> FINALE LIGURE M
+ ARINA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3075--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T133430Z
 DTEND:20261226T133900Z
 SUMMARY:[FERMATA] REG 3075 (ALBENGA -> MILANO CENTRALE) ore 14:38
@@ -266,8 +269,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3371--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T141630Z
 DTEND:20261226T142100Z
 SUMMARY:[FERMATA] REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 15:20
@@ -286,73 +289,70 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3029--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T163930Z
 DTEND:20261226T164400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:39 - 17:44 (primo: REG 3029)
-DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:39:30 - 17:44:00\nTreni co
- involti nella chiusura:\n  - REG 3029 (MILANO CENTRALE -> ALBENGA)\n  - RE
- G 3029 (MILANO CENTRALE -> ALBENGA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3029 (MILANO CENTRALE -> ALBENGA) ore 17:43
+DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 17:39:30 - 17:44:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 3029 (MILANO CENTRALE -> ALBENGA)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3379--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:0
+DTSTAMP:20261226T150749Z
+SEQUENCE:1
 DTSTART:20261226T181630Z
 DTEND:20261226T182100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:16 - 19:21 (primo: REG 3379)
-DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:16:30 - 19:21:00\nTreni co
- involti nella chiusura:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\n  
- - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 19:20
+DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 19:16:30 - 19:21:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-675--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T183338Z
-DTEND:20261226T183808Z
-SUMMARY:[TRANSITO VELOCE] IC 675 (MILANO CENTRALE -> VENTIMIGLIA) ore 19:37
-DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 19:33:38 - 19:38:08\nTreni coinvolti nell
- a chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (68% tratta SAVONA -> FINALE LIGURE M
- ARINA\; pedale annuncio fisso Vmax)
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T183341Z
+DTEND:20261226T183811Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:33 - 19:38 (primo: IC 675)
+DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:33:41 - 19:38:11\nTreni co
+ involti nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA) [Tran
+ sito]\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3047--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
 DTSTART:20261226T193230Z
 DTEND:20261226T193700Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:32 - 20:37 (primo: REG 3047)
@@ -372,23 +372,45 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-689--20261225-S04526@pl-tracker.local
-DTSTAMP:20261226T082111Z
-SEQUENCE:1
-DTSTART:20261226T213459Z
-DTEND:20261226T213929Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:34 - 22:39 (primo: IC 689)
+UID:train-518--20261225-S04526@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:0
+DTSTART:20261226T211541Z
+DTEND:20261226T212011Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:15 - 22:20 (primo: IC 518) (+1 min
+ )
 DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:34:59 - 22:39:29\nTreni co
- involti nella chiusura:\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA) [Tran
- sito]\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:15:41 - 22:20:11\nTreni co
+ involti nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) (+1m) [T
+ ransito]\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA) (+1m) [Transito]\nRitar
+ do massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-689--20261225-S04526@pl-tracker.local
+DTSTAMP:20261226T150749Z
+SEQUENCE:2
+DTSTART:20261226T213503Z
+DTEND:20261226T213933Z
+SUMMARY:[TRANSITO VELOCE] IC 689 (MILANO CENTRALE -> VENTIMIGLIA) ore 22:38
+DESCRIPTION:Stazione/PL: SPOTORNO NOLI (S04526)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 22:35:03 - 22:39:33\nTreni coinvolti nell
+ a chiusura:\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (68% tratta SAVONA -> FINALE LIGURE M
+ ARINA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SPOTORNO NOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
