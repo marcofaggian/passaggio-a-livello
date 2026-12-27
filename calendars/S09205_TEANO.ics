@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:7a1c4e3e62b95320690e7723b3b5c274a5759c671586b49e4e3f4455f7a2
- c114
+X-CONTENT-HASH:03343f3a09dd8d4cdaba114a76090de377ed08fc355044f647263505127b
+ d19d
 BEGIN:VEVENT
 UID:train-5806--20261226-S09205@pl-tracker.local
-DTSTAMP:20261227T022525Z
-SEQUENCE:1
+DTSTAMP:20261227T091649Z
+SEQUENCE:2
 DTSTART:20261227T074709Z
 DTEND:20261227T075239Z
 SUMMARY:[TRANSITO VELOCE] REG 5806 (NAPOLI CENTRALE -> CASSINO) ore 08:51
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5806--20261226-S09205@pl-tracker.local
-DTSTAMP:20261227T022525Z
-SEQUENCE:1
+DTSTAMP:20261227T091649Z
+SEQUENCE:2
 DTSTART:20261227T081530Z
 DTEND:20261227T082000Z
 SUMMARY:[FERMATA] REG 5806 (NAPOLI CENTRALE -> CASSINO) ore 09:19
@@ -53,43 +53,88 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5841--20261226-S09205@pl-tracker.local
-DTSTAMP:20261227T022525Z
-SEQUENCE:1
-DTSTART:20261227T183230Z
-DTEND:20261227T183700Z
-SUMMARY:[FERMATA] REG 5841 (ROMA TERMINI -> CASERTA) ore 19:36
-DESCRIPTION:Stazione/PL: TEANO (S09205)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 19:32:30 - 19:37:00\nTreni coinvolti nella chiusura:\n  -
-  REG 5841 (ROMA TERMINI -> CASERTA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
- ia regolare
+UID:train-5196--20261226-S09205@pl-tracker.local
+DTSTAMP:20261227T091649Z
+SEQUENCE:0
+DTSTART:20261227T165409Z
+DTEND:20261227T165939Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:54 - 17:59 (primo: REG 5196)
+DESCRIPTION:Stazione/PL: TEANO (S09205)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 17:54:09 - 17:59:39\nTreni coinvolti 
+ nella chiusura:\n  - REG 5196 (NAPOLI CENTRALE -> BOIANO) [Transito]\n  - 
+ REG 5196 (NAPOLI CENTRALE -> BOIANO) [Transito]\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione TEANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5196--20261226-S09205@pl-tracker.local
+DTSTAMP:20261227T091649Z
+SEQUENCE:0
+DTSTART:20261227T172330Z
+DTEND:20261227T172800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:23 - 18:28 (primo: REG 5196)
+DESCRIPTION:Stazione/PL: TEANO (S09205)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 18:23:30 - 18:28:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 5196 (NAPOLI CENTRALE -> BOIANO)\n  - REG 5196 (N
+ APOLI CENTRALE -> BOIANO)\nRitardo massimo rilevato: 0 min\nAffidabilità 
+ stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
+ vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
+ tradale (120s)
+LOCATION:Passaggio a Livello / Stazione TEANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5841--20261226-S09205@pl-tracker.local
+DTSTAMP:20261227T091649Z
+SEQUENCE:2
+DTSTART:20261227T183230Z
+DTEND:20261227T183700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:32 - 19:37 (primo: REG 5841)
+DESCRIPTION:Stazione/PL: TEANO (S09205)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 19:32:30 - 19:37:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 5841 (ROMA TERMINI -> CASERTA)\n  - REG 5841 (ROM
+ A TERMINI -> CASERTA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione TEANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-704--20261226-S09205@pl-tracker.local
-DTSTAMP:20261227T022525Z
-SEQUENCE:1
-DTSTART:20261227T192807Z
-DTEND:20261227T193237Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:28 - 20:32 (primo: IC 704)
-DESCRIPTION:Stazione/PL: TEANO (S09205)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 20:28:07 - 20:32:37\nTreni coinvolti 
- nella chiusura:\n  - IC 704 (BARI CENTRALE -> ROMA TERMINI) [Transito]\n  
- - IC 704 (BARI CENTRALE -> ROMA TERMINI) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+DTSTAMP:20261227T091649Z
+SEQUENCE:2
+DTSTART:20261227T192942Z
+DTEND:20261227T193412Z
+SUMMARY:[TRANSITO VELOCE] IC 704 (BARI CENTRALE -> ROMA TERMINI) ore 20:33
+DESCRIPTION:Stazione/PL: TEANO (S09205)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 20:29:42 - 20:34:12\nTreni coinvolti nella chiusu
+ ra:\n  - IC 704 (BARI CENTRALE -> ROMA TERMINI) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
+ nsito stimato senza fermata (77% tratta CASERTA -> VAIRANO-CAIANELLO\; ped
+ ale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione TEANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
