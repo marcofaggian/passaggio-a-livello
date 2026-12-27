@@ -9,32 +9,35 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:3513f9bdaddbe4313cef6bea7a021e60e426ee3a05333da707be0bf5fbae
- cbcb
+X-CONTENT-HASH:a8385e91bad008875246b68ccdeab4bb9e17b88620932f4280f9f94b9676
+ 2a0b
 BEGIN:VEVENT
 UID:train-16080--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T054630Z
-DTEND:20261227T055100Z
-SUMMARY:[FERMATA] REG 16080 (VENEZIA S.LUCIA -> BELLUNO) ore 06:50
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T054730Z
+DTEND:20261227T055300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:47 - 06:53 (primo: REG 16080) (+1 
+ min)
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  FERMATA\nChiusura sbarre stimata: 06:46:30 - 06:51:00\nTreni coinvolti ne
- lla chiusura:\n  - REG 16080 (VENEZIA S.LUCIA -> BELLUNO)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
- isione da traccia oraria regolare
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:47:30 - 06:53:00
+ \nTreni coinvolti nella chiusura:\n  - REG 16080 (VENEZIA S.LUCIA -> BELLU
+ NO) (+1m)\n  - REG 16080 (VENEZIA S.LUCIA -> BELLUNO) (+1m)\nRitardo massi
+ mo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16766--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T063030Z
 DTEND:20261227T063600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:30 - 07:36 (primo: REG 16766) (+1 
@@ -56,17 +59,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3865--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T064029Z
-DTEND:20261227T064559Z
-SUMMARY:[TRANSITO VELOCE] REG 3865 (UDINE -> VENEZIA S.LUCIA) ore 07:44
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T063904Z
+DTEND:20261227T064434Z
+SUMMARY:[TRANSITO VELOCE] REG 3865 (UDINE -> VENEZIA S.LUCIA) ore 07:43
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  TRANSITO VELOCE\nChiusura sbarre stimata: 07:40:29 - 07:45:59\nTreni coin
+  TRANSITO VELOCE\nChiusura sbarre stimata: 07:39:04 - 07:44:34\nTreni coin
  volti nella chiusura:\n  - REG 3865 (UDINE -> VENEZIA S.LUCIA) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (39% tratta MOGLIANO VENETO -> 
- VENEZIA MESTRE\; pedale annuncio fisso Vmax)
+ nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (45% tratta MOGLIANO VENETO ->
+  VENEZIA MESTRE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16776--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T071141Z
+DTEND:20261227T071711Z
+SUMMARY:[TRANSITO VELOCE] REG 16776 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) o
+ re 08:15
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  TRANSITO VELOCE\nChiusura sbarre stimata: 08:11:41 - 08:17:11\nTreni coin
+ volti nella chiusura:\n  - REG 16776 (VENEZIA S.LUCIA -> TRIESTE CENTRALE)
+  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (49% tratta VENEZIA
+  MESTRE -> MOGLIANO VENETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -76,19 +101,19 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3858--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
+UID:train-3876--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:0
-DTSTART:20261227T084142Z
-DTEND:20261227T084712Z
-SUMMARY:[TRANSITO VELOCE] REG 3858 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) or
- e 09:45
+DTSTART:20261227T090407Z
+DTEND:20261227T090937Z
+SUMMARY:[TRANSITO VELOCE] REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) or
+ e 10:08
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  TRANSITO VELOCE\nChiusura sbarre stimata: 09:41:42 - 09:47:12\nTreni coin
- volti nella chiusura:\n  - REG 3858 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) 
+  TRANSITO VELOCE\nChiusura sbarre stimata: 10:04:07 - 10:09:37\nTreni coin
+ volti nella chiusura:\n  - REG 3876 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) 
  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Transito stimato senza fermata (39% tratta MOGLIANO
-  VENETO -> VENEZIA MESTRE\; pedale annuncio fisso Vmax)
+ a normativa/euristica: Transito stimato senza fermata (49% tratta VENEZIA 
+ MESTRE -> MOGLIANO VENETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -99,17 +124,110 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3603--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T094029Z
-DTEND:20261227T094559Z
-SUMMARY:[TRANSITO VELOCE] REG 3603 (UDINE -> VENEZIA S.LUCIA) ore 10:44
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T094248Z
+DTEND:20261227T094818Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:42 - 10:48 (primo: REG 3603)
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  TRANSITO VELOCE\nChiusura sbarre stimata: 10:40:29 - 10:45:59\nTreni coin
- volti nella chiusura:\n  - REG 3603 (UDINE -> VENEZIA S.LUCIA) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (39% tratta MOGLIANO VENETO -> 
- VENEZIA MESTRE\; pedale annuncio fisso Vmax)
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:42:48 - 10:48:18
+ \nTreni coinvolti nella chiusura:\n  - REG 3603 (UDINE -> VENEZIA S.LUCIA)
+  [Transito]\n  - REG 3603 (UDINE -> VENEZIA S.LUCIA) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16748--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T102400Z
+DTEND:20261227T103530Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:24 - 11:35 (primo: REG 16748) (+1 
+ min)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:24:00 - 11:35:30
+ \nTreni coinvolti nella chiusura:\n  - REG 16748 (VENEZIA S.LUCIA -> UDINE
+ ) [Transito]\n  - REG 16748 (VENEZIA S.LUCIA -> UDINE) (+1m)\n  - REG 1674
+ 8 (VENEZIA S.LUCIA -> UDINE) (+1m)\nRitardo massimo rilevato: 1 min\nAffid
+ abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tre
+ ni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di s
+ gombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3400--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T103956Z
+DTEND:20261227T104526Z
+SUMMARY:[TRANSITO VELOCE] REG 3400 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) or
+ e 11:44
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  TRANSITO VELOCE\nChiusura sbarre stimata: 11:39:56 - 11:45:26\nTreni coin
+ volti nella chiusura:\n  - REG 3400 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) 
+ [Transito]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (45% tratta MOGLIAN
+ O VENETO -> VENEZIA MESTRE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16736--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T104930Z
+DTEND:20261227T110030Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:49 - 12:00 (primo: REG 16736) (+2 
+ min)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:49:30 - 12:00:30
+ \nTreni coinvolti nella chiusura:\n  - REG 16736 (VENEZIA S.LUCIA -> BELLU
+ NO)\n  - REG 16232 (BELLUNO -> VENEZIA S.LUCIA) (+2m)\n  - REG 16232 (BELL
+ UNO -> VENEZIA S.LUCIA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Chiusura continua per 3 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3438--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T110407Z
+DTEND:20261227T110937Z
+SUMMARY:[TRANSITO VELOCE] REG 3438 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) or
+ e 12:08
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  TRANSITO VELOCE\nChiusura sbarre stimata: 12:04:07 - 12:09:37\nTreni coin
+ volti nella chiusura:\n  - REG 3438 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) 
+ [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (49% tratta VENEZIA 
+ MESTRE -> MOGLIANO VENETO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -119,160 +237,41 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16736--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T104217Z
-DTEND:20261227T105800Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 11:42 - 11:58 (primo: REG 16736) (+2 
+UID:train-16777--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T112430Z
+DTEND:20261227T112930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:24 - 12:29 (primo: REG 16777) (+3 
  min)
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  CHIUSURA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 11:42:17 - 11:58:00
- \nTreni coinvolti nella chiusura:\n  - REG 16736 (VENEZIA S.LUCIA -> BELLU
- NO) [Transito]\n  - REG 16736 (VENEZIA S.LUCIA -> BELLUNO) [Transito]\n  -
-  REG 3400 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+2m) [Transito]\n  - REG 
- 3400 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) (+2m) [Transito]\n  - REG 16736
-  (VENEZIA S.LUCIA -> BELLUNO)\n  - REG 16736 (VENEZIA S.LUCIA -> BELLUNO)\
- n  - REG 16232 (BELLUNO -> VENEZIA S.LUCIA)\n  - REG 16232 (BELLUNO -> VEN
- EZIA S.LUCIA)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 8 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:24:30 - 12:29:30
+ \nTreni coinvolti nella chiusura:\n  - REG 16777 (UDINE -> VENEZIA S.LUCIA
+ ) (+3m)\n  - REG 16777 (UDINE -> VENEZIA S.LUCIA) (+3m)\nRitardo massimo r
+ ilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:2
-X-PL-CONFIDENCE:0.78
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3556--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T124142Z
-DTEND:20261227T124712Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:41 - 13:47 (primo: REG 3556)
-DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:41:42 - 13:47:12
- \nTreni coinvolti nella chiusura:\n  - REG 3556 (TRIESTE CENTRALE -> VENEZ
- IA S.LUCIA) [Transito]\n  - REG 3556 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3404--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T144142Z
-DTEND:20261227T145300Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 15:41 - 15:53 (primo: REG 3404)
-DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  CHIUSURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 15:41:42 - 15:53:00
- \nTreni coinvolti nella chiusura:\n  - REG 3404 (TRIESTE CENTRALE -> VENEZ
- IA S.LUCIA) [Transito]\n  - REG 16526 (VENEZIA S.LUCIA -> BELLUNO) [Transi
- to]\n  - REG 16526 (VENEZIA S.LUCIA -> BELLUNO) [Transito]\n  - REG 16526 
- (VENEZIA S.LUCIA -> BELLUNO)\n  - REG 16526 (VENEZIA S.LUCIA -> BELLUNO)\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 5 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3657--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
+DTSTAMP:20261227T162937Z
 SEQUENCE:1
-DTSTART:20261227T150121Z
-DTEND:20261227T151313Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:01 - 16:13 (primo: REG 3657)
+DTSTART:20261227T124308Z
+DTEND:20261227T124838Z
+SUMMARY:[TRANSITO VELOCE] REG 3556 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) or
+ e 13:47
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:01:21 - 16:13:13
- \nTreni coinvolti nella chiusura:\n  - REG 3657 (CONEGLIANO -> VENEZIA S.L
- UCIA) [Transito]\n  - REG 3657 (CONEGLIANO -> VENEZIA S.LUCIA) [Transito]\
- n  - REG 3550 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transito]\nRitardo ma
- ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
-  Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) infer
- iore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-16801--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T152330Z
-DTEND:20261227T152800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:23 - 16:28 (primo: REG 16801)
-DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:23:30 - 16:28:00
- \nTreni coinvolti nella chiusura:\n  - REG 16801 (UDINE -> VENEZIA S.LUCIA
- )\n  - REG 16801 (UDINE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 m
- in\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua 
- per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
- nima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-16812--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T162312Z
-DTEND:20261227T163400Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:23 - 17:34 (primo: REG 16812)
-DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:23:12 - 17:34:00
- \nTreni coinvolti nella chiusura:\n  - REG 16812 (VENEZIA S.LUCIA -> UDINE
- ) [Transito]\n  - REG 16812 (VENEZIA S.LUCIA -> UDINE)\n  - REG 16812 (VEN
- EZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
- ma: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interval
- lo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stra
- dale (120s)
-LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3894--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T184142Z
-DTEND:20261227T184712Z
-SUMMARY:[TRANSITO VELOCE] REG 3894 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) or
- e 19:45
-DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  TRANSITO VELOCE\nChiusura sbarre stimata: 19:41:42 - 19:47:12\nTreni coin
- volti nella chiusura:\n  - REG 3894 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) 
+  TRANSITO VELOCE\nChiusura sbarre stimata: 13:43:08 - 13:48:38\nTreni coin
+ volti nella chiusura:\n  - REG 3556 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) 
  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Transito stimato senza fermata (39% tratta MOGLIANO
+ a normativa/euristica: Transito stimato senza fermata (45% tratta MOGLIANO
   VENETO -> VENEZIA MESTRE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
@@ -283,9 +282,235 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16825--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
+UID:train-16526--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T144930Z
+DTEND:20261227T145500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:49 - 15:55 (primo: REG 16526) (+1 
+ min)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:49:30 - 15:55:00
+ \nTreni coinvolti nella chiusura:\n  - REG 16526 (VENEZIA S.LUCIA -> BELLU
+ NO) (+1m)\n  - REG 16526 (VENEZIA S.LUCIA -> BELLUNO) (+1m)\nRitardo massi
+ mo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3657--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
+DTSTART:20261227T150113Z
+DTEND:20261227T150655Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:01 - 16:06 (primo: REG 3657)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:01:13 - 16:06:55
+ \nTreni coinvolti nella chiusura:\n  - REG 3657 (CONEGLIANO -> VENEZIA S.L
+ UCIA) [Transito]\n  - REG 3550 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Tran
+ sito]\n  - REG 3550 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16801--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:1
+DTSTART:20261227T152430Z
+DTEND:20261227T153000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:24 - 16:30 (primo: REG 16801) (+1 
+ min)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:24:30 - 16:30:00
+ \nTreni coinvolti nella chiusura:\n  - REG 16801 (UDINE -> VENEZIA S.LUCIA
+ ) (+1m)\n  - REG 16801 (UDINE -> VENEZIA S.LUCIA) (+1m)\nRitardo massimo r
+ ilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3616--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T160407Z
+DTEND:20261227T160937Z
+SUMMARY:[TRANSITO VELOCE] REG 3616 (VENEZIA S.LUCIA -> UDINE) ore 17:08
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  TRANSITO VELOCE\nChiusura sbarre stimata: 17:04:07 - 17:09:37\nTreni coin
+ volti nella chiusura:\n  - REG 3616 (VENEZIA S.LUCIA -> UDINE) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (49% tratta VENEZIA MESTRE -> M
+ OGLIANO VENETO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16812--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T162800Z
+DTEND:20261227T163330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:28 - 17:33 (primo: REG 16812) (+6 
+ min)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:28:00 - 17:33:30
+ \nTreni coinvolti nella chiusura:\n  - REG 16812 (VENEZIA S.LUCIA -> UDINE
+ ) (+6m) [Transito]\n  - REG 16812 (VENEZIA S.LUCIA -> UDINE) (+6m) [Transi
+ to]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16812--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T163530Z
+DTEND:20261227T164000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:35 - 17:40 (primo: REG 16812) (+6 
+ min)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:35:30 - 17:40:00
+ \nTreni coinvolti nella chiusura:\n  - REG 16812 (VENEZIA S.LUCIA -> UDINE
+ ) (+6m)\n  - REG 16812 (VENEZIA S.LUCIA -> UDINE) (+6m)\nRitardo massimo r
+ ilevato: 6 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16815--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T172530Z
+DTEND:20261227T173000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:25 - 18:30 (primo: REG 16815) (+2 
+ min)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:25:30 - 18:30:00
+ \nTreni coinvolti nella chiusura:\n  - REG 16815 (UDINE -> VENEZIA S.LUCIA
+ ) (+2m)\n  - REG 16815 (UDINE -> VENEZIA S.LUCIA) (+2m)\nRitardo massimo r
+ ilevato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3674--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T174310Z
+DTEND:20261227T174840Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:43 - 18:48 (primo: REG 3674)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:43:10 - 18:48:40
+ \nTreni coinvolti nella chiusura:\n  - REG 3674 (VENEZIA S.LUCIA -> SACILE
+ ) [Transito]\n  - REG 3674 (VENEZIA S.LUCIA -> SACILE) [Transito]\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16020--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T180407Z
+DTEND:20261227T180937Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:04 - 19:09 (primo: REG 16020)
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:04:07 - 19:09:37
+ \nTreni coinvolti nella chiusura:\n  - REG 16020 (VENEZIA S.LUCIA -> TRIES
+ TE CENTRALE) [Transito]\n  - REG 16020 (VENEZIA S.LUCIA -> TRIESTE CENTRAL
+ E) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3896--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T190407Z
+DTEND:20261227T190937Z
+SUMMARY:[TRANSITO VELOCE] REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) or
+ e 20:08
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  TRANSITO VELOCE\nChiusura sbarre stimata: 20:04:07 - 20:09:37\nTreni coin
+ volti nella chiusura:\n  - REG 3896 (VENEZIA S.LUCIA -> TRIESTE CENTRALE) 
+ [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (49% tratta VENEZIA 
+ MESTRE -> MOGLIANO VENETO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16825--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T192330Z
 DTEND:20261227T192800Z
 SUMMARY:[FERMATA] REG 16825 (UDINE -> VENEZIA S.LUCIA) ore 20:27
@@ -304,37 +529,38 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3629--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T194142Z
-DTEND:20261227T194712Z
-SUMMARY:[TRANSITO VELOCE] REG 3629 (UDINE -> VENEZIA S.LUCIA) ore 20:45
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T194308Z
+DTEND:20261227T194838Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:43 - 20:48 (primo: REG 3629)
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  TRANSITO VELOCE\nChiusura sbarre stimata: 20:41:42 - 20:47:12\nTreni coin
- volti nella chiusura:\n  - REG 3629 (UDINE -> VENEZIA S.LUCIA) [Transito]\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Transito stimato senza fermata (39% tratta MOGLIANO VENETO -> 
- VENEZIA MESTRE\; pedale annuncio fisso Vmax)
+  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:43:08 - 20:48:38
+ \nTreni coinvolti nella chiusura:\n  - REG 3629 (UDINE -> VENEZIA S.LUCIA)
+  [Transito]\n  - REG 3629 (UDINE -> VENEZIA S.LUCIA) [Transito]\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica
+ : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
+ riore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3515--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T200839Z
-DTEND:20261227T201409Z
-SUMMARY:[TRANSITO VELOCE] REG 3515 (SACILE -> VENEZIA S.LUCIA) ore 21:12
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T201024Z
+DTEND:20261227T201554Z
+SUMMARY:[TRANSITO VELOCE] REG 3515 (SACILE -> VENEZIA S.LUCIA) ore 21:14
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  TRANSITO VELOCE\nChiusura sbarre stimata: 21:08:39 - 21:14:09\nTreni coin
+  TRANSITO VELOCE\nChiusura sbarre stimata: 21:10:24 - 21:15:54\nTreni coin
  volti nella chiusura:\n  - REG 3515 (SACILE -> VENEZIA S.LUCIA) [Transito]
  \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
- a/euristica: Transito stimato senza fermata (39% tratta MOGLIANO VENETO ->
+ a/euristica: Transito stimato senza fermata (45% tratta MOGLIANO VENETO ->
   VENEZIA MESTRE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
@@ -346,45 +572,88 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16831--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
 DTSTART:20261227T202130Z
 DTEND:20261227T203400Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:21 - 21:34 (primo: REG 16831)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:21 - 21:34 (primo: REG 16831)
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:21:30 - 21:34:00
+  CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:21:30 - 21:34:00
  \nTreni coinvolti nella chiusura:\n  - REG 16831 (UDINE -> VENEZIA S.LUCIA
  )\n  - REG 16830 (VENEZIA S.LUCIA -> UDINE) [Transito]\n  - REG 16830 (VEN
- EZIA S.LUCIA -> UDINE)\n  - REG 16830 (VENEZIA S.LUCIA -> UDINE)\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+ EZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
+ ma: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interval
+ lo utile tra i passaggi (105s) inferiore alla soglia minima di sgombero st
+ radale (120s)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3898--20261226-S02517@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T204142Z
-DTEND:20261227T204712Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:41 - 21:47 (primo: REG 3898)
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T204308Z
+DTEND:20261227T204838Z
+SUMMARY:[TRANSITO VELOCE] REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) or
+ e 21:47
 DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
-  CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:41:42 - 21:47:12
- \nTreni coinvolti nella chiusura:\n  - REG 3898 (TRIESTE CENTRALE -> VENEZ
- IA S.LUCIA) [Transito]\n  - REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)
-  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+  TRANSITO VELOCE\nChiusura sbarre stimata: 21:43:08 - 21:48:38\nTreni coin
+ volti nella chiusura:\n  - REG 3898 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) 
+ [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (45% tratta MOGLIANO
+  VENETO -> VENEZIA MESTRE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16016--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T210407Z
+DTEND:20261227T210937Z
+SUMMARY:[TRANSITO VELOCE] REG 16016 (VENEZIA S.LUCIA -> UDINE) ore 22:08
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  TRANSITO VELOCE\nChiusura sbarre stimata: 22:04:07 - 22:09:37\nTreni coin
+ volti nella chiusura:\n  - REG 16016 (VENEZIA S.LUCIA -> UDINE) [Transito]
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (49% tratta VENEZIA MESTRE -> 
+ MOGLIANO VENETO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16022--20261226-S02517@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T223649Z
+DTEND:20261227T224219Z
+SUMMARY:[TRANSITO VELOCE] REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA) o
+ re 23:41
+DESCRIPTION:Stazione/PL: VENEZIA MESTRE OSPEDALE (S02517)\nRegime chiusura:
+  TRANSITO VELOCE\nChiusura sbarre stimata: 23:36:49 - 23:42:19\nTreni coin
+ volti nella chiusura:\n  - REG 16022 (TRIESTE CENTRALE -> VENEZIA S.LUCIA)
+  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (45% tratta MOGLIAN
+ O VENETO -> VENEZIA MESTRE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VENEZIA MESTRE OSPEDALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG

@@ -9,12 +9,33 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:6d5777bf710b68ead1a0e492743fed347b5e73dfef94e401a4df9fa47e72
- b89d
+X-CONTENT-HASH:be6c202a41f217eb004970e006eefacc1c2ea6d1fad278372dd144a5b51b
+ 3368
 BEGIN:VEVENT
 UID:train-18553--20261226-S06401@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
+DTSTART:20261227T061046Z
+DTEND:20261227T061616Z
+SUMMARY:[TRANSITO VELOCE] REG 18553 (PISA CENTRALE -> LUCCA) ore 07:15
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 07:10:46 - 07:16:16\nTreni coinvolti nella chius
+ ura:\n  - REG 18553 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
+ to stimato senza fermata (93% tratta PISA/BINARI PISA S.ROSSORE -> S.GIULI
+ ANO TERME\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18553--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T062030Z
 DTEND:20261227T062500Z
 SUMMARY:[FERMATA] REG 18553 (PISA CENTRALE -> LUCCA) ore 07:24
@@ -33,40 +54,113 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19155--20261226-S06401@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T071000Z
-DTEND:20261227T071700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:10 - 08:17 (primo: REG 19155) (+9 
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
+DTSTART:20261227T065552Z
+DTEND:20261227T070600Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:55 - 08:06 (primo: REG 19155) (+9 
  min)
 DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 08:10:00 - 08:17:00\nTreni coinvolti
-  nella chiusura:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+9m)\n
-   - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+9m)\nRitardo massimo ri
- levato: 9 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
- a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
- a soglia minima di sgombero stradale (120s)
+ A - 3 TRENI\nChiusura sbarre stimata: 07:55:52 - 08:06:00\nTreni coinvolti
+  nella chiusura:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) (+3m) [
+ Transito]\n  - REG 18488 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) (+
+ 9m) [Arrivo]\n  - REG 18488 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)
+  (+9m) [Arrivo]\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Chiusura continua per 3 treni: intervallo util
+ e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
+ 20s)
 LOCATION:Passaggio a Livello / Stazione RIGOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18488--20261226-S06401@pl-tracker.local-dep
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T071130Z
+DTEND:20261227T071700Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:11 - 08:17 (primo: REG 18488) (+9 
+ min)
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: CHIUSURA CONTINU
+ A - 3 TRENI\nChiusura sbarre stimata: 08:11:30 - 08:17:00\nTreni coinvolti
+  nella chiusura:\n  - REG 18488 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTR
+ ALE) (+9m) [Partenza]\n  - REG 18488 (FIRENZE SANTA MARIA NOVELLA -> PISA 
+ CENTRALE) (+9m) [Partenza]\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIAN
+ A) (+9m)\nRitardo massimo rilevato: 9 min\nAffidabilità stima: 99%\nNota 
+ normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18583--20261226-S06401@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T150053Z
-DTEND:20261227T150623Z
-SUMMARY:[TRANSITO VELOCE] REG 18583 (PISA CENTRALE -> LUCCA) ore 16:05
+UID:train-18502--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T073527Z
+DTEND:20261227T074057Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:35 - 08:40 (primo: REG 18502) (+4 
+ min)
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 08:35:27 - 08:40:57\nTreni coinvolti
+  nella chiusura:\n  - REG 18502 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO)
+  (+4m) [Transito]\n  - REG 18502 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO
+ ) (+4m) [Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18509--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T081949Z
+DTEND:20261227T082519Z
+SUMMARY:[TRANSITO VELOCE] REG 18509 (VIAREGGIO -> FIRENZE SANTA MARIA NOVEL
+ LA) ore 09:24 (+7 min)
 DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 16:00:53 - 16:06:23\nTreni coinvolti nella chius
- ura:\n  - REG 18583 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (69% tratta S.GIULIANO TERME -> RIPAFRATTA\; peda
- le annuncio fisso Vmax)
+ nChiusura sbarre stimata: 09:19:49 - 09:25:19\nTreni coinvolti nella chius
+ ura:\n  - REG 18509 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA) (+7m) [Tran
+ sito]\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (77% tratta VIAREGGIO -> 
+ LUCCA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:7
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18506--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T083146Z
+DTEND:20261227T083716Z
+SUMMARY:[TRANSITO VELOCE] REG 18506 (FIRENZE SANTA MARIA NOVELLA -> VIAREGG
+ IO) ore 09:36
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 09:31:46 - 09:37:16\nTreni coinvolti nella chius
+ ura:\n  - REG 18506 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (33% tratta LUCCA -> VIAREGGIO\
+ ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIGOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -76,19 +170,63 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18495--20261226-S06401@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T153012Z
-DTEND:20261227T153542Z
-SUMMARY:[TRANSITO VELOCE] REG 18495 (PISA CENTRALE -> FIRENZE SANTA MARIA N
- OVELLA) ore 16:34
+UID:train-18512--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T123146Z
+DTEND:20261227T123716Z
+SUMMARY:[TRANSITO VELOCE] REG 18512 (FIRENZE SANTA MARIA NOVELLA -> VIAREGG
+ IO) ore 13:36
 DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 16:30:12 - 16:35:42\nTreni coinvolti nella chius
+ nChiusura sbarre stimata: 13:31:46 - 13:37:16\nTreni coinvolti nella chius
+ ura:\n  - REG 18512 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (33% tratta LUCCA -> VIAREGGIO\
+ ; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18583--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T145522Z
+DTEND:20261227T150052Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:55 - 16:00 (primo: REG 18583)
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 15:55:22 - 16:00:52\nTreni coinvolti
+  nella chiusura:\n  - REG 18583 (PISA CENTRALE -> LUCCA) [Transito]\n  - R
+ EG 18583 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo rilevato: -2
+  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
+ a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
+ minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18495--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T152509Z
+DTEND:20261227T153039Z
+SUMMARY:[TRANSITO VELOCE] REG 18495 (PISA CENTRALE -> FIRENZE SANTA MARIA N
+ OVELLA) ore 16:29
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 16:25:09 - 16:30:39\nTreni coinvolti nella chius
  ura:\n  - REG 18495 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transi
  to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Transito stimato senza fermata (69% tratta S.GIULIANO TERM
- E -> RIPAFRATTA\; pedale annuncio fisso Vmax)
+ tiva/euristica: Transito stimato senza fermata (93% tratta PISA/BINARI PIS
+ A S.ROSSORE -> S.GIULIANO TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIGOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -99,17 +237,41 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18587--20261226-S06401@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T160134Z
-DTEND:20261227T160704Z
-SUMMARY:[TRANSITO VELOCE] REG 18587 (PISA CENTRALE -> LUCCA) ore 17:05
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
+DTSTART:20261227T155650Z
+DTEND:20261227T160220Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:56 - 17:02 (primo: REG 18587) (+2 
+ min)
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 16:56:50 - 17:02:20\nTreni coinvolti
+  nella chiusura:\n  - REG 18587 (PISA CENTRALE -> LUCCA) (+2m) [Transito]\
+ n  - REG 18587 (PISA CENTRALE -> LUCCA) (+2m) [Transito]\nRitardo massimo 
+ rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
+ ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
+ lla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18522--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T163146Z
+DTEND:20261227T163716Z
+SUMMARY:[TRANSITO VELOCE] REG 18522 (FIRENZE SANTA MARIA NOVELLA -> VIAREGG
+ IO) ore 17:36
 DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: TRANSITO VELOCE\
- nChiusura sbarre stimata: 17:01:34 - 17:07:04\nTreni coinvolti nella chius
- ura:\n  - REG 18587 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (69% tratta S.GIULIANO TERME -> RIPAFRATTA\; peda
- le annuncio fisso Vmax)
+ nChiusura sbarre stimata: 17:31:46 - 17:37:16\nTreni coinvolti nella chius
+ ura:\n  - REG 18522 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (33% tratta LUCCA -> VIAREGGIO\
+ ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIGOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -119,16 +281,16 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18599--20261226-S06401@pl-tracker.local
-DTSTAMP:20261227T091649Z
+UID:train-18595--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:0
-DTSTART:20261227T200134Z
-DTEND:20261227T200704Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:01 - 21:07 (primo: REG 18599)
+DTSTART:20261227T175546Z
+DTEND:20261227T180116Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:55 - 19:01 (primo: REG 18595)
 DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:01:34 - 21:07:04\nTreni coinvolti
-  nella chiusura:\n  - REG 18599 (PISA CENTRALE -> LUCCA) [Transito]\n  - R
- EG 18599 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo rilevato: 0 
+ A - 2 TRENI\nChiusura sbarre stimata: 18:55:46 - 19:01:16\nTreni coinvolti
+  nella chiusura:\n  - REG 18595 (PISA CENTRALE -> LUCCA) [Transito]\n  - R
+ EG 18595 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo rilevato: 0 
  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
   per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
  inima di sgombero stradale (120s)
@@ -141,14 +303,35 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18605--20261226-S06401@pl-tracker.local
-DTSTAMP:20261227T091649Z
+UID:train-18599--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:1
-DTSTART:20261227T210053Z
-DTEND:20261227T210623Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:00 - 22:06 (primo: REG 18605)
+DTSTART:20261227T195518Z
+DTEND:20261227T200048Z
+SUMMARY:[TRANSITO VELOCE] REG 18599 (PISA CENTRALE -> LUCCA) ore 20:59
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 20:55:18 - 21:00:48\nTreni coinvolti nella chius
+ ura:\n  - REG 18599 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo r
+ ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
+ to stimato senza fermata (93% tratta PISA/BINARI PISA S.ROSSORE -> S.GIULI
+ ANO TERME\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18605--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
+DTSTART:20261227T205518Z
+DTEND:20261227T210048Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:55 - 22:00 (primo: REG 18605)
 DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 22:00:53 - 22:06:23\nTreni coinvolti
+ A - 2 TRENI\nChiusura sbarre stimata: 21:55:18 - 22:00:48\nTreni coinvolti
   nella chiusura:\n  - REG 18605 (PISA CENTRALE -> LUCCA) [Transito]\n  - R
  EG 18605 (PISA CENTRALE -> LUCCA) [Transito]\nRitardo massimo rilevato: 0 
  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
@@ -158,6 +341,28 @@ LOCATION:Passaggio a Livello / Stazione RIGOLI
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18536--20261226-S06401@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T223146Z
+DTEND:20261227T223716Z
+SUMMARY:[TRANSITO VELOCE] REG 18536 (FIRENZE SANTA MARIA NOVELLA -> VIAREGG
+ IO) ore 23:36
+DESCRIPTION:Stazione/PL: RIGOLI (S06401)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 23:31:46 - 23:37:16\nTreni coinvolti nella chius
+ ura:\n  - REG 18536 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (33% tratta LUCCA -> VIAREGGIO\
+ ; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIGOLI
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG

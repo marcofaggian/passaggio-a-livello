@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:a01f1dab421d6e8beace0deba8c17ce36f64d04cc90a4e2e2b99fa695292
- 955d
+X-CONTENT-HASH:2244f357740560ac1be965525ff809ab6acdbe832741a630efcca1c6f407
+ 7187
 BEGIN:VEVENT
 UID:train-18251--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
 DTSTART:20261227T001730Z
 DTEND:20261227T002200Z
 SUMMARY:[FERMATA] REG 18251 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) 
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18255--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T050530Z
 DTEND:20261227T051100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:05 - 06:11 (primo: REG 18255) (+2 
@@ -58,8 +58,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18355--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
 DTSTART:20261227T054830Z
 DTEND:20261227T055400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:48 - 06:54 (primo: REG 18355) (+1 
@@ -81,31 +81,57 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4011--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T062312Z
-DTEND:20261227T062842Z
-SUMMARY:[TRANSITO VELOCE] REG 4011 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO 
- CENTRALE) ore 07:27
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 07:23:12 - 07:28:42\nTreni coinvolt
- i nella chiusura:\n  - REG 4011 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CE
- NTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Transito stimato senza fermata (43% tratta 
- EMPOLI -> PONTEDERA CASCIANA TERME\; pedale annuncio fisso Vmax)
+UID:train-18264--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T060909Z
+DTEND:20261227T061439Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:09 - 07:14 (primo: REG 18264)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:09:09 - 07:14:39\nTr
+ eni coinvolti nella chiusura:\n  - REG 18264 (PISA CENTRALE -> FIRENZE SAN
+ TA MARIA NOVELLA) [Transito]\n  - REG 18264 (PISA CENTRALE -> FIRENZE SANT
+ A MARIA NOVELLA) [Transito]\nRitardo massimo rilevato: -4 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18264--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T061830Z
+DTEND:20261227T062839Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:18 - 07:28 (primo: REG 18264) (+1 
+ min)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:18:30 - 07:28:39\nTr
+ eni coinvolti nella chiusura:\n  - REG 18264 (PISA CENTRALE -> FIRENZE SAN
+ TA MARIA NOVELLA) (+1m)\n  - REG 18264 (PISA CENTRALE -> FIRENZE SANTA MAR
+ IA NOVELLA) (+1m)\n  - REG 4011 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CE
+ NTRALE) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 
+ 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo u
+ tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
+  (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18267--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T063430Z
 DTEND:20261227T063930Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:34 - 07:39 (primo: REG 18267) (+2 
@@ -126,44 +152,45 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4013--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
+UID:train-4012--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:0
-DTSTART:20261227T065938Z
-DTEND:20261227T070555Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:59 - 08:05 (primo: REG 4013)
+DTSTART:20261227T070035Z
+DTEND:20261227T070630Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:00 - 08:06 (primo: REG 4012)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 07:59:38 - 08:05:55\nTr
- eni coinvolti nella chiusura:\n  - REG 4013 (FIRENZE SANTA MARIA NOVELLA -
- > LIVORNO CENTRALE) [Transito]\n  - REG 4012 (PISA CENTRALE -> FIRENZE SAN
- TA MARIA NOVELLA) [Transito]\n  - REG 4012 (PISA CENTRALE -> FIRENZE SANTA
-  MARIA NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità
-  stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: inte
- rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
- stradale (120s)
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 08:00:35 - 08:06:30\nTr
+ eni coinvolti nella chiusura:\n  - REG 4012 (PISA CENTRALE -> FIRENZE SANT
+ A MARIA NOVELLA) [Transito]\n  - REG 4012 (PISA CENTRALE -> FIRENZE SANTA 
+ MARIA NOVELLA) [Transito]\n  - REG 4013 (FIRENZE SANTA MARIA NOVELLA -> LI
+ VORNO CENTRALE) [Transito]\n  - REG 4013 (FIRENZE SANTA MARIA NOVELLA -> L
+ IVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: -2 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18274--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T072616Z
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T072623Z
 DTEND:20261227T073800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:26 - 08:38 (primo: REG 18274)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:26:16 - 08:38:00\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:26:23 - 08:38:00\nTr
  eni coinvolti nella chiusura:\n  - REG 18274 (LIVORNO CENTRALE -> FIRENZE 
  SANTA MARIA NOVELLA) [Transito]\n  - REG 18274 (LIVORNO CENTRALE -> FIRENZ
  E SANTA MARIA NOVELLA)\nRitardo massimo rilevato: 0 min\nAffidabilità sti
  ma: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interval
- lo utile tra i passaggi (103s) inferiore alla soglia minima di sgombero st
- radale (120s)
+ lo utile tra i passaggi (96s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -174,8 +201,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18277--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T074830Z
 DTEND:20261227T075400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:48 - 08:54 (primo: REG 18277) (+2 
@@ -198,69 +225,85 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18359--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T082830Z
-DTEND:20261227T083746Z
-SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 09:28 - 09:37 (primo: REG 18359) (+8 
+DTEND:20261227T083753Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:28 - 09:37 (primo: REG 18359) (+8 
  min)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 09:28:30 - 09:37:46\nTr
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 09:28:30 - 09:37:53\nTr
  eni coinvolti nella chiusura:\n  - REG 18359 (FIRENZE SANTA MARIA NOVELLA 
- -> LA SPEZIA CENTRALE) (+1m)\n  - REG 18359 (FIRENZE SANTA MARIA NOVELLA -
- > LA SPEZIA CENTRALE) (+1m)\n  - REG 4018 (LIVORNO CENTRALE -> FIRENZE SAN
- TA MARIA NOVELLA) (+3m) [Transito]\n  - REG 4018 (LIVORNO CENTRALE -> FIRE
- NZE SANTA MARIA NOVELLA) (+3m) [Transito]\n  - REG 18280 (PISA CENTRALE ->
-  FIRENZE SANTA MARIA NOVELLA) (+8m) [Transito]\n  - REG 18280 (PISA CENTRA
- LE -> FIRENZE SANTA MARIA NOVELLA) (+8m) [Transito]\nRitardo massimo rilev
- ato: 8 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 6 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ -> LA SPEZIA CENTRALE) (+1m)\n  - REG 4018 (LIVORNO CENTRALE -> FIRENZE SA
+ NTA MARIA NOVELLA) (+3m) [Transito]\n  - REG 18280 (PISA CENTRALE -> FIREN
+ ZE SANTA MARIA NOVELLA) (+8m) [Transito]\nRitardo massimo rilevato: 8 min\
+ nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per
+  3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:8
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18280--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T084030Z
 DTEND:20261227T084600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:40 - 09:46 (primo: REG 18280) (+1 
- min)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:40:30 - 09:46:00\nTr
- eni coinvolti nella chiusura:\n  - REG 18280 (PISA CENTRALE -> FIRENZE SAN
- TA MARIA NOVELLA) (+1m)\n  - REG 18280 (PISA CENTRALE -> FIRENZE SANTA MAR
- IA NOVELLA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 9
- 9%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+SUMMARY:[FERMATA] REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) 
+ ore 09:45 (+1 min)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 09:40:30 - 09:46:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) (+
+ 1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota norma
+ tiva/euristica: Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4019--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T090450Z
-DTEND:20261227T091020Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:04 - 10:10 (primo: REG 4019) (+4 m
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T090447Z
+DTEND:20261227T091017Z
+SUMMARY:[TRANSITO VELOCE] REG 4019 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO 
+ CENTRALE) ore 10:09 (+4 min)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 10:04:47 - 10:10:17\nTreni coinvolt
+ i nella chiusura:\n  - REG 4019 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CE
+ NTRALE) (+4m) [Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Transito stimato senza fermata (43% t
+ ratta EMPOLI -> PONTEDERA CASCIANA TERME\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4021--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T100043Z
+DTEND:20261227T100613Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:00 - 11:06 (primo: REG 4021) (+2 m
  in)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:04:50 - 10:10:20\nTr
- eni coinvolti nella chiusura:\n  - REG 4019 (FIRENZE SANTA MARIA NOVELLA -
- > LIVORNO CENTRALE) (+4m) [Transito]\n  - REG 4019 (FIRENZE SANTA MARIA NO
- VELLA -> LIVORNO CENTRALE) (+4m) [Transito]\nRitardo massimo rilevato: 4 m
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:00:43 - 11:06:13\nTr
+ eni coinvolti nella chiusura:\n  - REG 4021 (FIRENZE SANTA MARIA NOVELLA -
+ > LIVORNO CENTRALE) (+2m) [Transito]\n  - REG 4021 (FIRENZE SANTA MARIA NO
+ VELLA -> LIVORNO CENTRALE) (+2m) [Transito]\nRitardo massimo rilevato: 2 m
  in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
  nima di sgombero stradale (120s)
@@ -268,169 +311,188 @@ LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:4
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4021--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
+UID:train-18411--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:2
-DTSTART:20261227T095938Z
-DTEND:20261227T100508Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:59 - 11:05 (primo: REG 4021)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:59:38 - 11:05:08\nTr
- eni coinvolti nella chiusura:\n  - REG 4021 (FIRENZE SANTA MARIA NOVELLA -
- > LIVORNO CENTRALE) [Transito]\n  - REG 4021 (FIRENZE SANTA MARIA NOVELLA 
- -> LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+DTSTART:20261227T101123Z
+DTEND:20261227T101653Z
+SUMMARY:[TRANSITO VELOCE] REG 18411 (VIAREGGIO -> FIRENZE SANTA MARIA NOVEL
+ LA) ore 11:15
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: TRA
+ NSITO VELOCE\nChiusura sbarre stimata: 11:11:23 - 11:16:53\nTreni coinvolt
+ i nella chiusura:\n  - REG 18411 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA
+ ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Transito stimato senza fermata (83% tratta PONTED
+ ERA CASCIANA TERME -> S.ROMANO-MONTOPOLI-S.CROCE\; pedale annuncio fisso V
+ max)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18411--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T101116Z
-DTEND:20261227T101646Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:11 - 11:16 (primo: REG 18411)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:11:16 - 11:16:46\nTr
- eni coinvolti nella chiusura:\n  - REG 18411 (VIAREGGIO -> FIRENZE SANTA M
- ARIA NOVELLA) [Transito]\n  - REG 18411 (VIAREGGIO -> FIRENZE SANTA MARIA 
- NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
-LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18411--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T101930Z
-DTEND:20261227T103400Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 11:19 - 11:34 (primo: REG 18411)
+DTEND:20261227T102913Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:19 - 11:29 (primo: REG 18411)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 11:19:30 - 11:34:00\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:19:30 - 11:29:13\nTr
  eni coinvolti nella chiusura:\n  - REG 18411 (VIAREGGIO -> FIRENZE SANTA M
- ARIA NOVELLA)\n  - REG 18411 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA)\n 
-  - REG 4023 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRALE) [Transito]\n
-   - REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE)\n  - REG
-  18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
- usura continua per 5 treni: intervallo utile tra i passaggi (0s) inferiore
-  alla soglia minima di sgombero stradale (120s)
+ ARIA NOVELLA)\n  - REG 4023 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRA
+ LE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Chiusura continua per 2 treni: intervallo utile
+  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18365--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T103130Z
+DTEND:20261227T103700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:31 - 11:37 (primo: REG 18365) (+2 
+ min)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:31:30 - 11:37:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA 
+ -> LA SPEZIA CENTRALE) (+2m)\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA -
+ > LA SPEZIA CENTRALE) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilit
+ à stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4030--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T105430Z
-DTEND:20261227T110442Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:54 - 12:04 (primo: REG 4030) (+4 m
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T105442Z
+DTEND:20261227T110439Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:54 - 12:04 (primo: REG 4030) (+4 m
  in)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:54:30 - 12:04:42\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:54:42 - 12:04:39\nTr
  eni coinvolti nella chiusura:\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE
-  SANTA MARIA NOVELLA) (+4m) [Transito]\n  - REG 4030 (PIOMBINO MARITTIMA -
- > FIRENZE SANTA MARIA NOVELLA) (+4m) [Transito]\n  - REG 18287 (FIRENZE SA
- NTA MARIA NOVELLA -> GROSSETO) [Transito]\n  - REG 18287 (FIRENZE SANTA MA
- RIA NOVELLA -> GROSSETO) [Transito]\nRitardo massimo rilevato: 4 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+  SANTA MARIA NOVELLA) (+4m) [Transito]\n  - REG 18287 (FIRENZE SANTA MARIA
+  NOVELLA -> GROSSETO) [Transito]\nRitardo massimo rilevato: 4 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18289--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T111530Z
 DTEND:20261227T112000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:15 - 12:20 (primo: REG 18289)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:15:30 - 12:20:00\nTr
- eni coinvolti nella chiusura:\n  - REG 18289 (FIRENZE SANTA MARIA NOVELLA 
- -> LIVORNO CENTRALE)\n  - REG 18289 (FIRENZE SANTA MARIA NOVELLA -> LIVORN
- O CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18289 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRAL
+ E) ore 12:19
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 12:15:30 - 12:20:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 18289 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRALE)
+ \nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativ
+ a/euristica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4035--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T135938Z
-DTEND:20261227T140508Z
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T135947Z
+DTEND:20261227T140517Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:59 - 15:05 (primo: REG 4035)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:59:38 - 15:05:08\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:59:47 - 15:05:17\nTr
  eni coinvolti nella chiusura:\n  - REG 4035 (FIRENZE SANTA MARIA NOVELLA -
  > LIVORNO CENTRALE) [Transito]\n  - REG 4035 (FIRENZE SANTA MARIA NOVELLA 
- -> LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+ -> LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: -1 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4037--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T142346Z
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
+DTSTART:20261227T142700Z
 DTEND:20261227T143500Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:23 - 15:35 (primo: REG 4037)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:27 - 15:35 (primo: REG 4037)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:23:46 - 15:35:00\nTr
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:27:00 - 15:35:00\nTr
  eni coinvolti nella chiusura:\n  - REG 4037 (FIRENZE SANTA MARIA NOVELLA -
  > LIVORNO CENTRALE) [Transito]\n  - REG 4037 (FIRENZE SANTA MARIA NOVELLA 
  -> LIVORNO CENTRALE) [Transito]\n  - REG 18377 (FIRENZE SANTA MARIA NOVELL
- A -> LA SPEZIA CENTRALE)\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA
-  SPEZIA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 7
- 8%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+ A -> LA SPEZIA CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18415--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T151123Z
+DTEND:20261227T153043Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:11 - 16:30 (primo: REG 18415)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:11:23 - 16:30:43\nTr
+ eni coinvolti nella chiusura:\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZ
+ E SANTA MARIA NOVELLA) [Transito]\n  - REG 18301 (FIRENZE SANTA MARIA NOVE
+ LLA -> PISA CENTRALE)\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZE SANTA 
+ MARIA NOVELLA)\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i
+  passaggi (73s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -440,68 +502,39 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18415--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T151116Z
-DTEND:20261227T153034Z
-SUMMARY:[CHIUSURA CONTINUA - 8 TRENI] 16:11 - 16:30 (primo: REG 18415)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 8 TRENI\nChiusura sbarre stimata: 16:11:16 - 16:30:34\nTr
- eni coinvolti nella chiusura:\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZ
- E SANTA MARIA NOVELLA) [Transito]\n  - REG 18415 (LA SPEZIA CENTRALE -> FI
- RENZE SANTA MARIA NOVELLA) [Transito]\n  - REG 18301 (FIRENZE SANTA MARIA 
- NOVELLA -> PISA CENTRALE)\n  - REG 18301 (FIRENZE SANTA MARIA NOVELLA -> P
- ISA CENTRALE)\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NO
- VELLA)\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\
- n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) [Transito]\n  - R
- EG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 8 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 8 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18308--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T153330Z
 DTEND:20261227T153800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:33 - 16:38 (primo: REG 18308)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:33:30 - 16:38:00\nTr
- eni coinvolti nella chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MA
- RIA NOVELLA)\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
- istica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 1
+ 6:37
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 16:33:30 - 16:38:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4044--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T155230Z
-DTEND:20261227T155800Z
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
+DTSTART:20261227T155242Z
+DTEND:20261227T155812Z
 SUMMARY:[TRANSITO VELOCE] REG 4044 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA
   NOVELLA) ore 16:56
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 16:52:30 - 16:58:00\nTreni coinvolt
+ NSITO VELOCE\nChiusura sbarre stimata: 16:52:42 - 16:58:12\nTreni coinvolt
  i nella chiusura:\n  - REG 4044 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA N
  OVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Transito stimato senza fermata (63% tratta 
+ 78%\nNota normativa/euristica: Transito stimato senza fermata (64% tratta 
  PONTEDERA CASCIANA TERME -> EMPOLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
@@ -513,17 +546,67 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18399--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T161109Z
+DTEND:20261227T161639Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:11 - 17:16 (primo: REG 18399) (+1 
+ min)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:11:09 - 17:16:39\nTr
+ eni coinvolti nella chiusura:\n  - REG 18399 (LA SPEZIA CENTRALE -> FIRENZ
+ E SANTA MARIA NOVELLA) (+1m) [Transito]\n  - REG 18399 (LA SPEZIA CENTRALE
+  -> FIRENZE SANTA MARIA NOVELLA) (+1m) [Transito]\nRitardo massimo rilevat
+ o: 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18399--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T162030Z
+DTEND:20261227T163500Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:20 - 17:35 (primo: REG 18399) (+1 
+ min)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:20:30 - 17:35:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 18399 (LA SPEZIA CENTRALE -> FIRENZ
+ E SANTA MARIA NOVELLA) (+1m)\n  - REG 18399 (LA SPEZIA CENTRALE -> FIRENZE
+  SANTA MARIA NOVELLA) (+1m)\n  - REG 4046 (LIVORNO CENTRALE -> FIRENZE SAN
+ TA MARIA NOVELLA) [Transito]\n  - REG 18385 (FIRENZE SANTA MARIA NOVELLA -
+ > LA SPEZIA CENTRALE)\nRitardo massimo rilevato: 1 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Chiusura continua per 4 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18401--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:2
-DTSTART:20261227T161116Z
-DTEND:20261227T161646Z
-SUMMARY:[TRANSITO VELOCE] REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MA
- RIA NOVELLA) ore 17:15
+DTSTART:20261227T171123Z
+DTEND:20261227T171653Z
+SUMMARY:[TRANSITO VELOCE] REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA MA
+ RIA NOVELLA) ore 18:15
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 17:11:16 - 17:16:46\nTreni coinvolt
- i nella chiusura:\n  - REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARI
+ NSITO VELOCE\nChiusura sbarre stimata: 18:11:23 - 18:16:53\nTreni coinvolt
+ i nella chiusura:\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARI
  A NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stim
- a: 78%\nNota normativa/euristica: Transito stimato senza fermata (81% trat
+ a: 78%\nNota normativa/euristica: Transito stimato senza fermata (83% trat
  ta PONTEDERA CASCIANA TERME -> S.ROMANO-MONTOPOLI-S.CROCE\; pedale annunci
  o fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
@@ -535,19 +618,88 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18399--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
+UID:train-18401--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:2
-DTSTART:20261227T161930Z
-DTEND:20261227T163500Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:19 - 17:35 (primo: REG 18399)
+DTSTART:20261227T171930Z
+DTEND:20261227T173043Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:19 - 18:30 (primo: REG 18401)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:19:30 - 17:35:00\nTr
- eni coinvolti nella chiusura:\n  - REG 18399 (LA SPEZIA CENTRALE -> FIRENZ
- E SANTA MARIA NOVELLA)\n  - REG 4046 (LIVORNO CENTRALE -> FIRENZE SANTA MA
- RIA NOVELLA) [Transito]\n  - REG 18385 (FIRENZE SANTA MARIA NOVELLA -> LA 
- SPEZIA CENTRALE)\n  - REG 18385 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA 
- CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+ USURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 18:19:30 - 18:30:43\nTr
+ eni coinvolti nella chiusura:\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZ
+ E SANTA MARIA NOVELLA)\n  - REG 18314 (PISA CENTRALE -> FIRENZE SANTA MARI
+ A NOVELLA) [Transito]\n  - REG 18314 (PISA CENTRALE -> FIRENZE SANTA MARIA
+  NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima
+ : 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo
+  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
+ le (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18314--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T173330Z
+DTEND:20261227T173800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:33 - 18:38 (primo: REG 18314)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:33:30 - 18:38:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 18314 (PISA CENTRALE -> FIRENZE SAN
+ TA MARIA NOVELLA)\n  - REG 18314 (PISA CENTRALE -> FIRENZE SANTA MARIA NOV
+ ELLA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
+ mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
+ ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4047--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T175934Z
+DTEND:20261227T180504Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:59 - 19:05 (primo: REG 4047)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:59:34 - 19:05:04\nTr
+ eni coinvolti nella chiusura:\n  - REG 4047 (FIRENZE SANTA MARIA NOVELLA -
+ > LIVORNO CENTRALE) [Transito]\n  - REG 4047 (FIRENZE SANTA MARIA NOVELLA 
+ -> LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4049--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T182343Z
+DTEND:20261227T183400Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:23 - 19:34 (primo: REG 4049)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:23:43 - 19:34:00\nTr
+ eni coinvolti nella chiusura:\n  - REG 4049 (FIRENZE SANTA MARIA NOVELLA -
+ > PISA CENTRALE) [Transito]\n  - REG 4049 (FIRENZE SANTA MARIA NOVELLA -> 
+ PISA CENTRALE) [Transito]\n  - REG 18389 (FIRENZE SANTA MARIA NOVELLA -> B
+ ORGO VAL DI TARO)\n  - REG 18389 (FIRENZE SANTA MARIA NOVELLA -> BORGO VAL
+  DI TARO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
   normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
@@ -559,60 +711,14 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18401--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T171116Z
-DTEND:20261227T171646Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:11 - 18:16 (primo: REG 18401)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:11:16 - 18:16:46\nTr
- eni coinvolti nella chiusura:\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZ
- E SANTA MARIA NOVELLA) [Transito]\n  - REG 18401 (LA SPEZIA CENTRALE -> FI
- RENZE SANTA MARIA NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18401--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T171930Z
-DTEND:20261227T172400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:19 - 18:24 (primo: REG 18401)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:19:30 - 18:24:00\nTr
- eni coinvolti nella chiusura:\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZ
- E SANTA MARIA NOVELLA)\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA
-  MARIA NOVELLA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%
- \nNota normativa/euristica: Chiusura continua per 2 treni: intervallo util
- e tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (1
- 20s)
-LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-4051--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T185938Z
-DTEND:20261227T190508Z
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T185934Z
+DTEND:20261227T190504Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:59 - 20:05 (primo: REG 4051)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:59:38 - 20:05:08\nTr
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:59:34 - 20:05:04\nTr
  eni coinvolti nella chiusura:\n  - REG 4051 (FIRENZE SANTA MARIA NOVELLA -
  > LIVORNO CENTRALE) [Transito]\n  - REG 4051 (FIRENZE SANTA MARIA NOVELLA 
  -> LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
@@ -628,66 +734,110 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18325--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T201530Z
-DTEND:20261227T202000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:15 - 21:20 (primo: REG 18325)
+UID:train-4060--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T195416Z
+DTEND:20261227T195946Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:54 - 20:59 (primo: REG 4060)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:15:30 - 21:20:00\nTr
- eni coinvolti nella chiusura:\n  - REG 18325 (FIRENZE SANTA MARIA NOVELLA 
- -> PISA CENTRALE)\n  - REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENT
- RALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota nor
- mativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pa
- ssaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:54:16 - 20:59:46\nTr
+ eni coinvolti nella chiusura:\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE
+  SANTA MARIA NOVELLA) [Transito]\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRE
+ NZE SANTA MARIA NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18325--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T201530Z
+DTEND:20261227T202000Z
+SUMMARY:[FERMATA] REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) 
+ ore 21:19
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: FER
+ MATA\nChiusura sbarre stimata: 21:15:30 - 21:20:00\nTreni coinvolti nella 
+ chiusura:\n  - REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18322--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
-DTSTART:20261227T202504Z
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
+DTSTART:20261227T202513Z
 DTEND:20261227T203800Z
-SUMMARY:[CHIUSURA CONTINUA - 5 TRENI] 21:25 - 21:38 (primo: REG 18322)
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:25 - 21:38 (primo: REG 18322)
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 5 TRENI\nChiusura sbarre stimata: 21:25:04 - 21:38:00\nTr
+ USURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:25:13 - 21:38:00\nTr
  eni coinvolti nella chiusura:\n  - REG 18322 (PISA CENTRALE -> FIRENZE SAN
- TA MARIA NOVELLA) [Transito]\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANT
- A MARIA NOVELLA) [Transito]\n  - REG 18329 (FIRENZE SANTA MARIA NOVELLA ->
-  LIVORNO CENTRALE)\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NO
- VELLA)\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\nRita
- rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 5 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+ TA MARIA NOVELLA) [Transito]\n  - REG 18329 (FIRENZE SANTA MARIA NOVELLA -
+ > LIVORNO CENTRALE)\n  - REG 18329 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO
+  CENTRALE)\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\n
+ Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 4 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 5 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4062--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T205230Z
-DTEND:20261227T205800Z
-SUMMARY:[TRANSITO VELOCE] REG 4062 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA
-  NOVELLA) ore 21:56
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
+DTSTART:20261227T205242Z
+DTEND:20261227T205812Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:52 - 21:58 (primo: REG 4062)
+DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
+ USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:52:42 - 21:58:12\nTr
+ eni coinvolti nella chiusura:\n  - REG 4062 (LIVORNO CENTRALE -> FIRENZE S
+ ANTA MARIA NOVELLA) [Transito]\n  - REG 4062 (LIVORNO CENTRALE -> FIRENZE 
+ SANTA MARIA NOVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
+ lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
+  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
+ bero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18335--20261226-S06509@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T210134Z
+DTEND:20261227T210704Z
+SUMMARY:[TRANSITO VELOCE] REG 18335 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO
+  CENTRALE) ore 22:05
 DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: TRA
- NSITO VELOCE\nChiusura sbarre stimata: 21:52:30 - 21:58:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4062 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA N
- OVELLA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 78%\nNota normativa/euristica: Transito stimato senza fermata (63% tratta 
- PONTEDERA CASCIANA TERME -> EMPOLI\; pedale annuncio fisso Vmax)
+ NSITO VELOCE\nChiusura sbarre stimata: 22:01:34 - 22:07:04\nTreni coinvolt
+ i nella chiusura:\n  - REG 18335 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO C
+ ENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
+  78%\nNota normativa/euristica: Transito stimato senza fermata (43% tratta
+  EMPOLI -> PONTEDERA CASCIANA TERME\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -697,32 +847,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18335--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T210138Z
-DTEND:20261227T210708Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:01 - 22:07 (primo: REG 18335)
-DESCRIPTION:Stazione/PL: S.MINIATO FUCECCHIO (S06509)\nRegime chiusura: CHI
- USURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:01:38 - 22:07:08\nTr
- eni coinvolti nella chiusura:\n  - REG 18335 (FIRENZE SANTA MARIA NOVELLA 
- -> LIVORNO CENTRALE) [Transito]\n  - REG 18335 (FIRENZE SANTA MARIA NOVELL
- A -> LIVORNO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.MINIATO FUCECCHIO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18337--20261226-S06509@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T213830Z
 DTEND:20261227T214300Z
 SUMMARY:[FERMATA] REG 18337 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRAL

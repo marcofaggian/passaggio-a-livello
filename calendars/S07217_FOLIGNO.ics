@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:20cddbd49e6d87bd18d207806812869391ceec225ad538c9dee129a236f9
- 9d04
+X-CONTENT-HASH:e6f7f7cceb9c41f559b20cb0c29651602161369533f50ab5e5ed374598fa
+ 4238
 BEGIN:VEVENT
 UID:train-4151--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T034458Z
 DTEND:20261227T035028Z
 SUMMARY:[TRANSITO VELOCE] REG 4151 (ANCONA -> ROMA TERMINI) ore 04:49
@@ -34,8 +34,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4151--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T041630Z
 DTEND:20261227T042100Z
 SUMMARY:[FERMATA] REG 4151 (ANCONA -> ROMA TERMINI) ore 05:20
@@ -53,113 +53,226 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-580--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T045115Z
-DTEND:20261227T045600Z
-SUMMARY:[FERMATA] IC 580 (TERNI -> MILANO CENTRALE) ore 05:55
-DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 05:51:15 - 05:56:00\nTreni coinvolti nella chiusura:\n 
-  - IC 580 (TERNI -> MILANO CENTRALE)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
- ria regolare
+UID:train-580--20261226-S07217@pl-tracker.local-arr
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T044715Z
+DTEND:20261227T045200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:47 - 05:52 (primo: IC 580) (+2 min
+ )
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 05:47:15 - 05:52:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 580 (TERNI -> MILANO CENTRALE) (+2m) [Arrivo]\n 
+  - IC 580 (TERNI -> MILANO CENTRALE) (+2m) [Arrivo]\nRitardo massimo rilev
+ ato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-580--20261226-S07217@pl-tracker.local-dep
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T045445Z
+DTEND:20261227T045930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:54 - 05:59 (primo: IC 580) (+2 min
+ )
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 05:54:45 - 05:59:30\nTreni coinvolt
+ i nella chiusura:\n  - IC 580 (TERNI -> MILANO CENTRALE) (+2m) [Partenza]\
+ n  - IC 580 (TERNI -> MILANO CENTRALE) (+2m) [Partenza]\nRitardo massimo r
+ ilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-533--20261226-S07217@pl-tracker.local-arr
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T072915Z
 DTEND:20261227T073830Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 08:29 - 08:38 (primo: IC 533) (+32 mi
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:29 - 08:38 (primo: IC 533) (+32 mi
  n)
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 08:29:15 - 08:38:30\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:29:15 - 08:38:30\nTreni coinvolt
  i nella chiusura:\n  - IC 533 (ANCONA -> ROMA TERMINI) (+32m) [Arrivo]\n  
- - IC 533 (ANCONA -> ROMA TERMINI) (+32m) [Arrivo]\n  - IC 533 (ANCONA -> R
- OMA TERMINI) (+32m) [Partenza]\n  - IC 533 (ANCONA -> ROMA TERMINI) (+32m)
-  [Partenza]\nRitardo massimo rilevato: 32 min\nAffidabilità stima: 99%\nN
- ota normativa/euristica: Chiusura continua per 4 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
+ - IC 533 (ANCONA -> ROMA TERMINI) (+32m) [Partenza]\nRitardo massimo rilev
+ ato: 32 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:32
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4727--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T082446Z
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T082452Z
 DTEND:20261227T083400Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:24 - 09:34 (primo: REG 4727) (+9 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:24 - 09:34 (primo: REG 4727) (+9 m
  in)
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 09:24:46 - 09:34:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:24:52 - 09:34:00\nTreni coinvolt
  i nella chiusura:\n  - REG 4727 (PERUGIA -> ROMA TERMINI) (+9m) [Transito]
- \n  - REG 4727 (PERUGIA -> ROMA TERMINI) (+9m) [Transito]\n  - IC 534 (ROM
- A TERMINI -> ANCONA)\nRitardo massimo rilevato: 9 min\nAffidabilità stima
- : 78%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo
-  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
- le (120s)
+ \n  - IC 534 (ROMA TERMINI -> ANCONA)\nRitardo massimo rilevato: 9 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:9
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4726--20261226-S07217@pl-tracker.local-arr
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T085430Z
 DTEND:20261227T090300Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:54 - 10:03 (primo: REG 4726) (+7 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:54 - 10:03 (primo: REG 4726) (+7 m
  in)
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 09:54:30 - 10:03:00\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 09:54:30 - 10:03:00\nTreni coinvolt
  i nella chiusura:\n  - REG 4726 (ROMA TERMINI -> PERUGIA) (+7m) [Arrivo]\n
-   - REG 4726 (ROMA TERMINI -> PERUGIA) (+7m) [Arrivo]\n  - REG 4726 (ROMA 
- TERMINI -> PERUGIA) (+7m) [Partenza]\n  - REG 4726 (ROMA TERMINI -> PERUGI
- A) (+7m) [Partenza]\nRitardo massimo rilevato: 7 min\nAffidabilità stima:
-  99%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
+   - REG 4726 (ROMA TERMINI -> PERUGIA) (+7m) [Partenza]\nRitardo massimo r
+ ilevato: 7 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4727--20261226-S07217@pl-tracker.local-arr
-DTSTAMP:20261227T091649Z
-SEQUENCE:0
+DTSTAMP:20261227T162937Z
+SEQUENCE:1
 DTSTART:20261227T090930Z
 DTEND:20261227T091730Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:09 - 10:17 (primo: REG 4727) (+9 m
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:09 - 10:17 (primo: REG 4727) (+9 m
  in)
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 4 TRENI\nChiusura sbarre stimata: 10:09:30 - 10:17:30\nTreni coinvolt
+ UA - 2 TRENI\nChiusura sbarre stimata: 10:09:30 - 10:17:30\nTreni coinvolt
  i nella chiusura:\n  - REG 4727 (PERUGIA -> ROMA TERMINI) (+9m) [Arrivo]\n
-   - REG 4727 (PERUGIA -> ROMA TERMINI) (+9m) [Arrivo]\n  - REG 4727 (PERUG
- IA -> ROMA TERMINI) (+9m) [Partenza]\n  - REG 4727 (PERUGIA -> ROMA TERMIN
- I) (+9m) [Partenza]\nRitardo massimo rilevato: 9 min\nAffidabilità stima:
+   - REG 4727 (PERUGIA -> ROMA TERMINI) (+9m) [Partenza]\nRitardo massimo r
+ ilevato: 9 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:9
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4073--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T092144Z
+DTEND:20261227T092714Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:21 - 10:27 (primo: REG 4073) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 10:21:44 - 10:27:14\nTreni coinvolt
+ i nella chiusura:\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (
+ +2m) [Transito]\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (+2
+ m) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4073--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T095500Z
+DTEND:20261227T100000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:55 - 11:00 (primo: REG 4073) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 10:55:00 - 11:00:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (
+ +2m)\n  - REG 4073 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (+2m)\nRitardo
+  massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4729--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T130611Z
+DTEND:20261227T131141Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:06 - 14:11 (primo: REG 4729)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 14:06:11 - 14:11:41\nTreni coinvolt
+ i nella chiusura:\n  - REG 4729 (PERUGIA -> ROMA TERMINI) [Transito]\n  - 
+ REG 4729 (PERUGIA -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: -
+ 1 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura contin
+ ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
+  minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4729--20261226-S07217@pl-tracker.local-arr
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T133200Z
+DTEND:20261227T134030Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:32 - 14:40 (primo: REG 4729) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 4 TRENI\nChiusura sbarre stimata: 14:32:00 - 14:40:30\nTreni coinvolt
+ i nella chiusura:\n  - REG 4729 (PERUGIA -> ROMA TERMINI) (+2m) [Arrivo]\n
+   - REG 4729 (PERUGIA -> ROMA TERMINI) (+2m) [Arrivo]\n  - REG 4729 (PERUG
+ IA -> ROMA TERMINI) (+2m) [Partenza]\n  - REG 4729 (PERUGIA -> ROMA TERMIN
+ I) (+2m) [Partenza]\nRitardo massimo rilevato: 2 min\nAffidabilità stima:
   99%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo 
  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
  e (120s)
@@ -167,58 +280,14 @@ LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:9
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4729--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T130529Z
-DTEND:20261227T131059Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:05 - 14:10 (primo: REG 4729)
-DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 14:05:29 - 14:10:59\nTreni coinvolt
- i nella chiusura:\n  - REG 4729 (PERUGIA -> ROMA TERMINI) [Transito]\n  - 
- REG 4729 (PERUGIA -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0
-  min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continu
- a per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia 
- minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FOLIGNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4729--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T133230Z
-DTEND:20261227T133700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:32 - 14:37 (primo: REG 4729)
-DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 14:32:30 - 14:37:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4729 (PERUGIA -> ROMA TERMINI)\n  - REG 4729 (P
- ERUGIA -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
-LOCATION:Passaggio a Livello / Stazione FOLIGNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-540--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
 DTSTART:20261227T160015Z
 DTEND:20261227T160500Z
 SUMMARY:[FERMATA] IC 540 (ROMA TERMINI -> ANCONA) ore 17:04
@@ -237,62 +306,130 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-541--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T165215Z
-DTEND:20261227T165800Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:52 - 17:58 (primo: IC 541)
+DTEND:20261227T165907Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:52 - 17:59 (primo: IC 541)
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 3 TRENI\nChiusura sbarre stimata: 17:52:15 - 17:58:00\nTreni coinvolt
- i nella chiusura:\n  - IC 541 (ANCONA -> ROMA TERMINI)\n  - IC 541 (ANCONA
-  -> ROMA TERMINI)\n  - REG 4156 (ROMA TERMINI -> ANCONA)\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chius
- ura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+ UA - 4 TRENI\nChiusura sbarre stimata: 17:52:15 - 17:59:07\nTreni coinvolt
+ i nella chiusura:\n  - IC 541 (ANCONA -> ROMA TERMINI)\n  - REG 4156 (ROMA
+  TERMINI -> ANCONA)\n  - REG 4735 (PERUGIA -> ROMA TERMINI) [Transito]\n  
+ - REG 4735 (PERUGIA -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8852--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
+DTSTAMP:20261227T162937Z
+SEQUENCE:2
 DTSTART:20261227T170730Z
 DTEND:20261227T171200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:07 - 18:12 (primo: TRENO 8852)
+SUMMARY:[FERMATA] TRENO 8852 (ROMA TERMINI -> RAVENNA) ore 18:11
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 18:07:30 - 18:12:00\nTreni coinvolti nella chiusura:\n 
+  - TRENO 8852 (ROMA TERMINI -> RAVENNA)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4735--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T172630Z
+DTEND:20261227T173100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:26 - 18:31 (primo: REG 4735)
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:07:30 - 18:12:00\nTreni coinvolt
- i nella chiusura:\n  - TRENO 8852 (ROMA TERMINI -> RAVENNA)\n  - TRENO 885
- 2 (ROMA TERMINI -> RAVENNA)\nRitardo massimo rilevato: 0 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
- tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
- o stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:26:30 - 18:31:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4735 (PERUGIA -> ROMA TERMINI)\n  - REG 4735 (P
+ ERUGIA -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAffidabilità st
+ ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
+ llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
+ adale (120s)
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4081--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T173255Z
-DTEND:20261227T173825Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:32 - 18:38 (primo: REG 4081)
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T173907Z
+DTEND:20261227T174437Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:39 - 18:44 (primo: REG 4081) (+6 m
+ in)
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 18:32:55 - 18:38:25\nTreni coinvolt
- i nella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [
- Transito]\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) [Transito
- ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 18:39:07 - 18:44:37\nTreni coinvolt
+ i nella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (
+ +6m) [Transito]\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (+6
+ m) [Transito]\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4081--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T181730Z
+DTEND:20261227T182200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:17 - 19:22 (primo: REG 4081) (+6 m
+ in)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 19:17:30 - 19:22:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (
+ +6m)\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO) (+6m)\nRitardo
+  massimo rilevato: 6 min\nAffidabilità stima: 90%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4159--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T190430Z
+DTEND:20261227T191000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:04 - 20:10 (primo: REG 4159)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:04:30 - 20:10:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4159 (ANCONA -> ROMA TERMINI) [Transito]\n  - R
+ EG 4159 (ANCONA -> ROMA TERMINI) [Transito]\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -302,38 +439,16 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4081--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T181130Z
-DTEND:20261227T181600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:11 - 19:16 (primo: REG 4081)
+UID:train-4159--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T194030Z
+DTEND:20261227T194500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:40 - 20:45 (primo: REG 4159)
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 19:11:30 - 19:16:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\n
-   - REG 4081 (FIRENZE SANTA MARIA NOVELLA -> FOLIGNO)\nRitardo massimo ril
- evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
-  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
-  soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione FOLIGNO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4160--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:1
-DTSTART:20261227T220030Z
-DTEND:20261227T220500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:00 - 23:05 (primo: REG 4160)
-DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 23:00:30 - 23:05:00\nTreni coinvolt
- i nella chiusura:\n  - REG 4160 (ROMA TERMINI -> ANCONA)\n  - REG 4160 (RO
- MA TERMINI -> ANCONA)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ UA - 2 TRENI\nChiusura sbarre stimata: 20:40:30 - 20:45:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4159 (ANCONA -> ROMA TERMINI)\n  - REG 4159 (AN
+ CONA -> ROMA TERMINI)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
  a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
  o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
  ale (120s)
@@ -346,42 +461,109 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-599--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
-SEQUENCE:2
-DTSTART:20261227T222206Z
-DTEND:20261227T222636Z
-SUMMARY:[TRANSITO VELOCE] IC 599 (MILANO CENTRALE -> TERNI) ore 23:25
-DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: TRANSITO VELOCE
- \nChiusura sbarre stimata: 23:22:06 - 23:26:36\nTreni coinvolti nella chiu
- sura:\n  - IC 599 (MILANO CENTRALE -> TERNI) [Transito]\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transi
- to stimato senza fermata (86% tratta PERUGIA -> PERUGIA PONTE S.GIOVANNI\;
-  pedale annuncio fisso Vmax)
+UID:train-23779--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T214558Z
+DTEND:20261227T215128Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:45 - 22:51 (primo: REG 23779)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 22:45:58 - 22:51:28\nTreni coinvolt
+ i nella chiusura:\n  - REG 23779 (ANCONA -> FOLIGNO) [Transito]\n  - REG 2
+ 3779 (ANCONA -> FOLIGNO) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-599--20261226-S07217@pl-tracker.local
-DTSTAMP:20261227T091649Z
+UID:train-4160--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
 SEQUENCE:2
-DTSTART:20261227T224615Z
-DTEND:20261227T225100Z
-SUMMARY:[FERMATA] IC 599 (MILANO CENTRALE -> TERNI) ore 23:50
+DTSTART:20261227T220030Z
+DTEND:20261227T220500Z
+SUMMARY:[FERMATA] REG 4160 (ROMA TERMINI -> ANCONA) ore 23:04
 DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: FERMATA\nChiusu
- ra sbarre stimata: 23:46:15 - 23:51:00\nTreni coinvolti nella chiusura:\n 
-  - IC 599 (MILANO CENTRALE -> TERNI)\nRitardo massimo rilevato: 0 min\nAff
+ ra sbarre stimata: 23:00:30 - 23:05:00\nTreni coinvolti nella chiusura:\n 
+  - REG 4160 (ROMA TERMINI -> ANCONA)\nRitardo massimo rilevato: 0 min\nAff
  idabilità stima: 90%\nNota normativa/euristica: Previsione da traccia ora
  ria regolare
 LOCATION:Passaggio a Livello / Stazione FOLIGNO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-599--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T222214Z
+DTEND:20261227T222644Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:22 - 23:26 (primo: IC 599)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 23:22:14 - 23:26:44\nTreni coinvolt
+ i nella chiusura:\n  - IC 599 (MILANO CENTRALE -> TERNI) [Transito]\n  - I
+ C 599 (MILANO CENTRALE -> TERNI) [Transito]\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23779--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:0
+DTSTART:20261227T223130Z
+DTEND:20261227T223600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:31 - 23:36 (primo: REG 23779)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 23:31:30 - 23:36:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 23779 (ANCONA -> FOLIGNO)\n  - REG 23779 (ANCON
+ A -> FOLIGNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-599--20261226-S07217@pl-tracker.local
+DTSTAMP:20261227T162937Z
+SEQUENCE:3
+DTSTART:20261227T224615Z
+DTEND:20261227T225100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:46 - 23:51 (primo: IC 599)
+DESCRIPTION:Stazione/PL: FOLIGNO (S07217)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 23:46:15 - 23:51:00\nTreni coinvolt
+ i nella chiusura:\n  - IC 599 (MILANO CENTRALE -> TERNI)\n  - IC 599 (MILA
+ NO CENTRALE -> TERNI)\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
+LOCATION:Passaggio a Livello / Stazione FOLIGNO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
