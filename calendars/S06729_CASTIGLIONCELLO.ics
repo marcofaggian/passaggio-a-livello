@@ -9,35 +9,33 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:395e8422044e86957fce9926ea870ac8798e8ef73dc8c6c5a179d5b79000
- 1584
+X-CONTENT-HASH:9371060fa4b49f6e347683ecf3c370f7fe535b0fcfd31b8806d55550ad4d
+ 2176
 BEGIN:VEVENT
 UID:train-18270--20261227-S06729@pl-tracker.local
-DTSTAMP:20261228T075150Z
-SEQUENCE:0
+DTSTAMP:20261228T184452Z
+SEQUENCE:1
 DTSTART:20261228T060730Z
 DTEND:20261228T061230Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:07 - 07:12 (primo: REG 18270) (+4 
- min)
-DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:07:30 - 07:12:30\nTreni 
- coinvolti nella chiusura:\n  - REG 18270 (GROSSETO -> FIRENZE SANTA MARIA 
- NOVELLA) (+4m)\n  - REG 18270 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) (+
- 4m)\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18270 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 0
+ 7:11 (+4 min)
+DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 07:07:30 - 07:12:30\nTreni coinvolti nella chiu
+ sura:\n  - REG 18270 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) (+4m)\nRita
+ rdo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/euri
+ stica: Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione CASTIGLIONCELLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19405--20261227-S06729@pl-tracker.local
-DTSTAMP:20261228T075150Z
-SEQUENCE:1
+DTSTAMP:20261228T184452Z
+SEQUENCE:2
 DTSTART:20261228T064230Z
 DTEND:20261228T064700Z
 SUMMARY:[FERMATA] REG 19405 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) ore 07:4
@@ -56,54 +54,72 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4124--20261227-S06729@pl-tracker.local
-DTSTAMP:20261228T075150Z
+UID:train-19410--20261227-S06729@pl-tracker.local
+DTSTAMP:20261228T184452Z
 SEQUENCE:0
-DTSTART:20261228T083636Z
-DTEND:20261228T084206Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:36 - 09:42 (primo: REG 4124) (+4 m
- in)
-DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:36:36 - 09:42:06\nTreni 
- coinvolti nella chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+
- 4m) [Transito]\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+4m) [Transi
- to]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTART:20261228T074950Z
+DTEND:20261228T075520Z
+SUMMARY:[TRANSITO VELOCE] REG 19410 (GROSSETO -> PISA CENTRALE) ore 08:54
+DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 08:49:50 - 08:55:20\nTreni coinvolti ne
+ lla chiusura:\n  - REG 19410 (GROSSETO -> PISA CENTRALE) [Transito]\nRitar
+ do massimo rilevato: -4 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (23% tratta ROSIGNANO -> LIVORNO CEN
+ TRALE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASTIGLIONCELLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4124--20261227-S06729@pl-tracker.local
+DTSTAMP:20261228T184452Z
+SEQUENCE:1
+DTSTART:20261228T083636Z
+DTEND:20261228T084206Z
+SUMMARY:[TRANSITO VELOCE] REG 4124 (ROMA TERMINI -> PISA CENTRALE) ore 09:4
+ 0 (+4 min)
+DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 09:36:36 - 09:42:06\nTreni coinvolti ne
+ lla chiusura:\n  - REG 4124 (ROMA TERMINI -> PISA CENTRALE) (+4m) [Transit
+ o]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (23% tratta ROSIGNANO -> LIV
+ ORNO CENTRALE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione CASTIGLIONCELLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19473--20261227-S06729@pl-tracker.local
-DTSTAMP:20261228T075150Z
-SEQUENCE:1
+DTSTAMP:20261228T184452Z
+SEQUENCE:2
 DTSTART:20261228T114230Z
 DTEND:20261228T114700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:42 - 12:47 (primo: REG 19473)
-DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:42:30 - 12:47:00\nTreni 
- coinvolti nella chiusura:\n  - REG 19473 (PISA CENTRALE -> PIOMBINO MARITT
- IMA)\n  - REG 19473 (PISA CENTRALE -> PIOMBINO MARITTIMA)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiu
- sura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 19473 (PISA CENTRALE -> PIOMBINO MARITTIMA) ore 12:46
+DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 12:42:30 - 12:47:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 19473 (PISA CENTRALE -> PIOMBINO MARITTIMA)\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
+ visione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASTIGLIONCELLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4027--20261227-S06729@pl-tracker.local
-DTSTAMP:20261228T075150Z
-SEQUENCE:1
+DTSTAMP:20261228T184452Z
+SEQUENCE:2
 DTSTART:20261228T115630Z
 DTEND:20261228T120100Z
 SUMMARY:[FERMATA] REG 4027 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) ore 13
@@ -123,44 +139,64 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-19423--20261227-S06729@pl-tracker.local
-DTSTAMP:20261228T075150Z
-SEQUENCE:0
+DTSTAMP:20261228T184452Z
+SEQUENCE:1
 DTSTART:20261228T153830Z
 DTEND:20261228T154300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:38 - 16:43 (primo: REG 19423)
-DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:38:30 - 16:43:00\nTreni 
- coinvolti nella chiusura:\n  - REG 19423 (PISA CENTRALE -> CAMPIGLIA MARIT
- TIMA)\n  - REG 19423 (PISA CENTRALE -> CAMPIGLIA MARITTIMA)\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 19423 (PISA CENTRALE -> CAMPIGLIA MARITTIMA) ore 16:4
+ 2
+DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 16:38:30 - 16:43:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 19423 (PISA CENTRALE -> CAMPIGLIA MARITTIMA)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CASTIGLIONCELLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4060--20261227-S06729@pl-tracker.local
-DTSTAMP:20261228T075150Z
-SEQUENCE:1
-DTSTART:20261228T184730Z
-DTEND:20261228T185200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:47 - 19:52 (primo: REG 4060)
-DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: CHIUSUR
- A CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:47:30 - 19:52:00\nTreni 
- coinvolti nella chiusura:\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SAN
- TA MARIA NOVELLA)\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA
-  NOVELLA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota
-  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
- i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+UID:train-4134--20261227-S06729@pl-tracker.local
+DTSTAMP:20261228T184452Z
+SEQUENCE:0
+DTSTART:20261228T163839Z
+DTEND:20261228T164409Z
+SUMMARY:[TRANSITO VELOCE] REG 4134 (ROMA TERMINI -> PISA CENTRALE) ore 17:4
+ 2
+DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: TRANSIT
+ O VELOCE\nChiusura sbarre stimata: 17:38:39 - 17:44:09\nTreni coinvolti ne
+ lla chiusura:\n  - REG 4134 (ROMA TERMINI -> PISA CENTRALE) [Transito]\nRi
+ tardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eu
+ ristica: Transito stimato senza fermata (23% tratta ROSIGNANO -> LIVORNO C
+ ENTRALE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CASTIGLIONCELLO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4060--20261227-S06729@pl-tracker.local
+DTSTAMP:20261228T184452Z
+SEQUENCE:2
+DTSTART:20261228T184730Z
+DTEND:20261228T185200Z
+SUMMARY:[FERMATA] REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA NOVEL
+ LA) ore 19:51
+DESCRIPTION:Stazione/PL: CASTIGLIONCELLO (S06729)\nRegime chiusura: FERMATA
+ \nChiusura sbarre stimata: 19:47:30 - 19:52:00\nTreni coinvolti nella chiu
+ sura:\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA NOVELLA)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CASTIGLIONCELLO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
