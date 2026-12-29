@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:617b1c4db08fa62564b187b8e5b335429ea370fded045b9648eece241c26
- 4065
+X-CONTENT-HASH:94cdd5aab162e61e181dc9d5a4b4d5fbcda576d27afa4721d5a3d7a3f256
+ 4cae
 BEGIN:VEVENT
 UID:train-2462--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:0
+DTSTAMP:20261229T225207Z
+SEQUENCE:1
 DTSTART:20261229T041936Z
 DTEND:20261229T042506Z
 SUMMARY:[TRANSITO VELOCE] REG 2462 (RIMINI -> MILANO CENTRALE) ore 05:23
@@ -33,60 +33,78 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17543--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
-DTSTART:20261229T085701Z
-DTEND:20261229T090231Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:57 - 10:02 (primo: REG 17543) (+3 
- min)
-DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:57:01 - 10:02:31\nTreni c
- oinvolti nella chiusura:\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+3m)
-  [Transito]\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+3m) [Transito]\n
- Ritardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+UID:train-8851--20261228-S05820@pl-tracker.local
+DTSTAMP:20261229T225207Z
+SEQUENCE:0
+DTSTART:20261229T053651Z
+DTEND:20261229T054221Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8851 (RAVENNA -> ROMA TERMINI) ore 06:41 (+
+ 4 min)
+DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 06:36:51 - 06:42:21\nTreni coinvolti nel
+ la chiusura:\n  - TRENO 8851 (RAVENNA -> ROMA TERMINI) (+4m) [Transito]\nR
+ itardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (86% tratta RAVENNA -> RIMINI\; p
+ edale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI VISERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17543--20261228-S05820@pl-tracker.local
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
+DTSTART:20261229T085701Z
+DTEND:20261229T090231Z
+SUMMARY:[TRANSITO VELOCE] REG 17543 (BOLOGNA CENTRALE -> RIMINI) ore 10:01 
+ (+3 min)
+DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 09:57:01 - 10:02:31\nTreni coinvolti nel
+ la chiusura:\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+3m) [Transito]\
+ nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (91% tratta BELLARIA -> IGEA MA
+ RINA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione RIMINI VISERBA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17543--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T090600Z
 DTEND:20261229T091330Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:06 - 10:13 (primo: REG 17543) (+2 
- min)
-DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:06:00 - 10:13:30\nTreni c
- oinvolti nella chiusura:\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+2m)
- \n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+2m)\nRitardo massimo rileva
- to: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 17543 (BOLOGNA CENTRALE -> RIMINI) ore 10:12 (+2 min)
+DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 10:06:00 - 10:13:30\nTreni coinvolti nella chius
+ ura:\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+2m)\nRitardo massimo ri
+ levato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevam
+ ento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione RIMINI VISERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17549--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
-DTSTART:20261229T115422Z
-DTEND:20261229T115952Z
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
+DTSTART:20261229T115423Z
+DTEND:20261229T115953Z
 SUMMARY:[TRANSITO VELOCE] REG 17549 (BOLOGNA CENTRALE -> RIMINI) ore 12:58
 DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 12:54:22 - 12:59:52\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 12:54:23 - 12:59:53\nTreni coinvolti nel
  la chiusura:\n  - REG 17549 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
  tica: Transito stimato senza fermata (91% tratta BELLARIA -> IGEA MARINA\;
@@ -101,8 +119,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17549--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T120630Z
 DTEND:20261229T121100Z
 SUMMARY:[FERMATA] REG 17549 (BOLOGNA CENTRALE -> RIMINI) ore 13:10
@@ -121,13 +139,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17551--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
-DTSTART:20261229T125422Z
-DTEND:20261229T125952Z
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
+DTSTART:20261229T125423Z
+DTEND:20261229T125953Z
 SUMMARY:[TRANSITO VELOCE] REG 17551 (BOLOGNA CENTRALE -> RIMINI) ore 13:58
 DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 13:54:22 - 13:59:52\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 13:54:23 - 13:59:53\nTreni coinvolti nel
  la chiusura:\n  - REG 17551 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
  tica: Transito stimato senza fermata (91% tratta BELLARIA -> IGEA MARINA\;
@@ -142,8 +160,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17551--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T130630Z
 DTEND:20261229T131100Z
 SUMMARY:[FERMATA] REG 17551 (BOLOGNA CENTRALE -> RIMINI) ore 14:10
@@ -162,31 +180,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17558--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:0
+DTSTAMP:20261229T225207Z
+SEQUENCE:1
 DTSTART:20261229T154500Z
 DTEND:20261229T155130Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:45 - 16:51 (primo: REG 17558) (+2 
- min)
-DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:45:00 - 16:51:30\nTreni c
- oinvolti nella chiusura:\n  - REG 17558 (RIMINI -> BOLOGNA CENTRALE) (+2m)
- \n  - REG 17558 (RIMINI -> BOLOGNA CENTRALE) (+2m)\nRitardo massimo rileva
- to: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura co
- ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
- glia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 17558 (RIMINI -> BOLOGNA CENTRALE) ore 16:50 (+2 min)
+DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 16:45:00 - 16:51:30\nTreni coinvolti nella chius
+ ura:\n  - REG 17558 (RIMINI -> BOLOGNA CENTRALE) (+2m)\nRitardo massimo ri
+ levato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilevam
+ ento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione RIMINI VISERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17559--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:2
+DTSTAMP:20261229T225207Z
+SEQUENCE:3
 DTSTART:20261229T165531Z
 DTEND:20261229T170101Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:55 - 18:01 (primo: REG 17559)
@@ -207,8 +222,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17559--20261228-S05820@pl-tracker.local-arr
-DTSTAMP:20261229T173430Z
-SEQUENCE:0
+DTSTAMP:20261229T225207Z
+SEQUENCE:1
 DTSTART:20261229T170600Z
 DTEND:20261229T171400Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:06 - 18:14 (primo: REG 17559) (+2 
@@ -232,13 +247,13 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17561--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
-DTSTART:20261229T175422Z
-DTEND:20261229T175952Z
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
+DTSTART:20261229T175423Z
+DTEND:20261229T175953Z
 SUMMARY:[TRANSITO VELOCE] REG 17561 (BOLOGNA CENTRALE -> RIMINI) ore 18:58
 DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: TRANSITO
-  VELOCE\nChiusura sbarre stimata: 18:54:22 - 18:59:52\nTreni coinvolti nel
+  VELOCE\nChiusura sbarre stimata: 18:54:23 - 18:59:53\nTreni coinvolti nel
  la chiusura:\n  - REG 17561 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
  tica: Transito stimato senza fermata (91% tratta BELLARIA -> IGEA MARINA\;
@@ -253,8 +268,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17561--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T180630Z
 DTEND:20261229T181100Z
 SUMMARY:[FERMATA] REG 17561 (BOLOGNA CENTRALE -> RIMINI) ore 19:10
@@ -273,90 +288,83 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17567--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:0
-DTSTART:20261229T205422Z
-DTEND:20261229T205952Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:54 - 21:59 (primo: REG 17567)
-DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:54:22 - 21:59:52\nTreni c
- oinvolti nella chiusura:\n  - REG 17567 (BOLOGNA CENTRALE -> RIMINI) [Tran
- sito]\n  - REG 17567 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261229T225207Z
+SEQUENCE:1
+DTSTART:20261229T205423Z
+DTEND:20261229T205953Z
+SUMMARY:[TRANSITO VELOCE] REG 17567 (BOLOGNA CENTRALE -> RIMINI) ore 21:58
+DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 21:54:23 - 21:59:53\nTreni coinvolti nel
+ la chiusura:\n  - REG 17567 (BOLOGNA CENTRALE -> RIMINI) [Transito]\nRitar
+ do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
+ tica: Transito stimato senza fermata (91% tratta BELLARIA -> IGEA MARINA\;
+  pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI VISERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17567--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:0
+DTSTAMP:20261229T225207Z
+SEQUENCE:1
 DTSTART:20261229T210630Z
 DTEND:20261229T211100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:06 - 22:11 (primo: REG 17567)
-DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:06:30 - 22:11:00\nTreni c
- oinvolti nella chiusura:\n  - REG 17567 (BOLOGNA CENTRALE -> RIMINI)\n  - 
- REG 17567 (BOLOGNA CENTRALE -> RIMINI)\nRitardo massimo rilevato: 0 min\nA
- ffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2
-  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
- di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 17567 (BOLOGNA CENTRALE -> RIMINI) ore 22:10
+DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 22:06:30 - 22:11:00\nTreni coinvolti nella chius
+ ura:\n  - REG 17567 (BOLOGNA CENTRALE -> RIMINI)\nRitardo massimo rilevato
+ : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da
+  traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione RIMINI VISERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2477--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
-DTSTART:20261229T215811Z
-DTEND:20261229T220341Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:58 - 23:03 (primo: REG 2477) (+4 m
- in)
-DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:58:11 - 23:03:41\nTreni c
- oinvolti nella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m) [
- Transito]\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m) [Transito]\nRita
- rdo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
+DTSTART:20261229T215812Z
+DTEND:20261229T220342Z
+SUMMARY:[TRANSITO VELOCE] REG 2477 (MILANO CENTRALE -> RIMINI) ore 23:02 (+
+ 4 min)
+DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: TRANSITO
+  VELOCE\nChiusura sbarre stimata: 22:58:12 - 23:03:42\nTreni coinvolti nel
+ la chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m) [Transito]\nR
+ itardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (91% tratta BELLARIA -> IGEA MARI
+ NA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione RIMINI VISERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2477--20261228-S05820@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T221030Z
 DTEND:20261229T221500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:10 - 23:15 (primo: REG 2477) (+4 m
- in)
-DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: CHIUSURA
-  CONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:10:30 - 23:15:00\nTreni c
- oinvolti nella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m)\n
-   - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m)\nRitardo massimo rilevato: 
- 4 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura contin
- ua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia
-  minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2477 (MILANO CENTRALE -> RIMINI) ore 23:14 (+4 min)
+DESCRIPTION:Stazione/PL: RIMINI VISERBA (S05820)\nRegime chiusura: FERMATA\
+ nChiusura sbarre stimata: 23:10:30 - 23:15:00\nTreni coinvolti nella chius
+ ura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m)\nRitardo massimo rile
+ vato: 4 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e con ritardo propagato (+4 min)
 LOCATION:Passaggio a Livello / Stazione RIMINI VISERBA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

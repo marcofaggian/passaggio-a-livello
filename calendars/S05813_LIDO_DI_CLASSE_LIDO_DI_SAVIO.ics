@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:d6d55197906c3b7a424b8981b4072294c1219518cefb5e29178c0958d15e
- ae26
+X-CONTENT-HASH:989e6f063958beca5f49a83a4cb5722788a0611fa918a8b5527b50a10635
+ 791e
 BEGIN:VEVENT
 UID:train-2462--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:2
+DTSTAMP:20261229T225207Z
+SEQUENCE:3
 DTSTART:20261229T045030Z
 DTEND:20261229T045500Z
 SUMMARY:[FERMATA] REG 2462 (RIMINI -> MILANO CENTRALE) ore 05:54
@@ -32,32 +32,51 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-17543--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
-DTSTART:20261229T082730Z
-DTEND:20261229T083430Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:27 - 09:34 (primo: REG 17543) (+3 
- min)
+UID:train-8851--20261228-S05813@pl-tracker.local
+DTSTAMP:20261229T225207Z
+SEQUENCE:0
+DTSTART:20261229T051442Z
+DTEND:20261229T052012Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8851 (RAVENNA -> ROMA TERMINI) ore 06:18 (+
+ 4 min)
 DESCRIPTION:Stazione/PL: LIDO DI CLASSE-LIDO DI SAVIO (S05813)\nRegime chiu
- sura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:27:30 - 09:
- 34:30\nTreni coinvolti nella chiusura:\n  - REG 17543 (BOLOGNA CENTRALE ->
-  RIMINI) (+3m)\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+3m)\nRitardo 
- massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristic
- a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
- eriore alla soglia minima di sgombero stradale (120s)
+ sura: TRANSITO VELOCE\nChiusura sbarre stimata: 06:14:42 - 06:20:12\nTreni
+  coinvolti nella chiusura:\n  - TRENO 8851 (RAVENNA -> ROMA TERMINI) (+4m)
+  [Transito]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (20% tratta RAVENNA
+  -> RIMINI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LIDO DI CLASSE-LIDO DI SAVIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-17543--20261228-S05813@pl-tracker.local
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
+DTSTART:20261229T082730Z
+DTEND:20261229T083430Z
+SUMMARY:[FERMATA] REG 17543 (BOLOGNA CENTRALE -> RIMINI) ore 09:33 (+3 min)
+DESCRIPTION:Stazione/PL: LIDO DI CLASSE-LIDO DI SAVIO (S05813)\nRegime chiu
+ sura: FERMATA\nChiusura sbarre stimata: 09:27:30 - 09:34:30\nTreni coinvol
+ ti nella chiusura:\n  - REG 17543 (BOLOGNA CENTRALE -> RIMINI) (+3m)\nRita
+ rdo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euri
+ stica: Rilevamento reale da circuito di binario
+LOCATION:Passaggio a Livello / Stazione LIDO DI CLASSE-LIDO DI SAVIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17549--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T112530Z
 DTEND:20261229T113000Z
 SUMMARY:[FERMATA] REG 17549 (BOLOGNA CENTRALE -> RIMINI) ore 12:29
@@ -76,8 +95,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17551--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T122530Z
 DTEND:20261229T123000Z
 SUMMARY:[FERMATA] REG 17551 (BOLOGNA CENTRALE -> RIMINI) ore 13:29
@@ -96,14 +115,14 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17559--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:2
-DTSTART:20261229T161812Z
-DTEND:20261229T162342Z
+DTSTAMP:20261229T225207Z
+SEQUENCE:3
+DTSTART:20261229T161813Z
+DTEND:20261229T162343Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:18 - 17:23 (primo: REG 17559)
 DESCRIPTION:Stazione/PL: LIDO DI CLASSE-LIDO DI SAVIO (S05813)\nRegime chiu
- sura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:18:12 - 17:
- 23:42\nTreni coinvolti nella chiusura:\n  - REG 17559 (BOLOGNA CENTRALE ->
+ sura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:18:13 - 17:
+ 23:43\nTreni coinvolti nella chiusura:\n  - REG 17559 (BOLOGNA CENTRALE ->
   RIMINI) [Transito]\n  - REG 17559 (BOLOGNA CENTRALE -> RIMINI) [Transito]
  \nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normati
  va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
@@ -118,41 +137,40 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17558--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:0
+DTSTAMP:20261229T225207Z
+SEQUENCE:1
 DTSTART:20261229T162630Z
 DTEND:20261229T163430Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 17:26 - 17:34 (primo: REG 17558) (+3 
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:26 - 17:34 (primo: REG 17558) (+3 
  min)
 DESCRIPTION:Stazione/PL: LIDO DI CLASSE-LIDO DI SAVIO (S05813)\nRegime chiu
- sura: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 17:26:30 - 17:
+ sura: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:26:30 - 17:
  34:30\nTreni coinvolti nella chiusura:\n  - REG 17558 (RIMINI -> BOLOGNA C
- ENTRALE) (+2m)\n  - REG 17558 (RIMINI -> BOLOGNA CENTRALE) (+2m)\n  - REG 
- 17559 (BOLOGNA CENTRALE -> RIMINI) (+3m)\n  - REG 17559 (BOLOGNA CENTRALE 
- -> RIMINI) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 99
- %\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo uti
- le tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (
- 120s)
+ ENTRALE) (+2m)\n  - REG 17559 (BOLOGNA CENTRALE -> RIMINI) (+3m)\n  - REG 
+ 17559 (BOLOGNA CENTRALE -> RIMINI) (+3m)\nRitardo massimo rilevato: 3 min\
+ nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per
+  3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
+ a di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione LIDO DI CLASSE-LIDO DI SAVIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17561--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
-DTSTART:20261229T171549Z
-DTEND:20261229T172119Z
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
+DTSTART:20261229T171550Z
+DTEND:20261229T172120Z
 SUMMARY:[TRANSITO VELOCE] REG 17561 (BOLOGNA CENTRALE -> RIMINI) ore 18:20
 DESCRIPTION:Stazione/PL: LIDO DI CLASSE-LIDO DI SAVIO (S05813)\nRegime chiu
- sura: TRANSITO VELOCE\nChiusura sbarre stimata: 18:15:49 - 18:21:19\nTreni
+ sura: TRANSITO VELOCE\nChiusura sbarre stimata: 18:15:50 - 18:21:20\nTreni
   coinvolti nella chiusura:\n  - REG 17561 (BOLOGNA CENTRALE -> RIMINI) [Tr
  ansito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota n
- ormativa/euristica: Transito stimato senza fermata (61% tratta RAVENNA -> 
+ ormativa/euristica: Transito stimato senza fermata (62% tratta RAVENNA -> 
  CLASSE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione LIDO DI CLASSE-LIDO DI SAVIO
 STATUS:CONFIRMED
@@ -164,8 +182,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17561--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T172530Z
 DTEND:20261229T173000Z
 SUMMARY:[FERMATA] REG 17561 (BOLOGNA CENTRALE -> RIMINI) ore 18:29
@@ -184,45 +202,40 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-17567--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:0
+DTSTAMP:20261229T225207Z
+SEQUENCE:1
 DTSTART:20261229T202530Z
 DTEND:20261229T203000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:25 - 21:30 (primo: REG 17567)
+SUMMARY:[FERMATA] REG 17567 (BOLOGNA CENTRALE -> RIMINI) ore 21:29
 DESCRIPTION:Stazione/PL: LIDO DI CLASSE-LIDO DI SAVIO (S05813)\nRegime chiu
- sura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:25:30 - 21:
- 30:00\nTreni coinvolti nella chiusura:\n  - REG 17567 (BOLOGNA CENTRALE ->
-  RIMINI)\n  - REG 17567 (BOLOGNA CENTRALE -> RIMINI)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+ sura: FERMATA\nChiusura sbarre stimata: 21:25:30 - 21:30:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 17567 (BOLOGNA CENTRALE -> RIMINI)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione LIDO DI CLASSE-LIDO DI SAVIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2477--20261228-S05813@pl-tracker.local
-DTSTAMP:20261229T173430Z
-SEQUENCE:1
+DTSTAMP:20261229T225207Z
+SEQUENCE:2
 DTSTART:20261229T212830Z
 DTEND:20261229T213300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:28 - 22:33 (primo: REG 2477) (+4 m
- in)
+SUMMARY:[FERMATA] REG 2477 (MILANO CENTRALE -> RIMINI) ore 22:32 (+4 min)
 DESCRIPTION:Stazione/PL: LIDO DI CLASSE-LIDO DI SAVIO (S05813)\nRegime chiu
- sura: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:28:30 - 22:
- 33:00\nTreni coinvolti nella chiusura:\n  - REG 2477 (MILANO CENTRALE -> R
- IMINI) (+4m)\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m)\nRitardo mass
- imo rilevato: 4 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ sura: FERMATA\nChiusura sbarre stimata: 22:28:30 - 22:33:00\nTreni coinvol
+ ti nella chiusura:\n  - REG 2477 (MILANO CENTRALE -> RIMINI) (+4m)\nRitard
+ o massimo rilevato: 4 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Previsione con ritardo propagato (+4 min)
 LOCATION:Passaggio a Livello / Stazione LIDO DI CLASSE-LIDO DI SAVIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
