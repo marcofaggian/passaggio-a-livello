@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:fdb4f3f9452bf8e42e24975b2ab08a77a76dfcb2e6ec33013e8dc87bc516
- e2da
+X-CONTENT-HASH:83e0582c6be2d68a881426661d56c51adb22c3a67c12af1e1f41dd02be1a
+ 354d
 BEGIN:VEVENT
 UID:train-612--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T043130Z
 DTEND:20261229T043600Z
 SUMMARY:[FERMATA] REG 612 (ASSO -> MILANO CADORNA) ore 05:35
@@ -32,15 +32,39 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-618--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T053130Z
-DTEND:20261229T053600Z
-SUMMARY:[FERMATA] REG 618 (ASSO -> MILANO CADORNA) ore 06:35
+UID:train-618--20261228-S01099@pl-tracker.local-arr
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T053202Z
+DTEND:20261229T053933Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:32 - 06:39 (primo: REG 618) (+4 mi
+ n)
+DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: CHIUSURA CONTINUA
+  - 4 TRENI\nChiusura sbarre stimata: 06:32:02 - 06:39:33\nTreni coinvolti 
+ nella chiusura:\n  - REG 618 (ASSO -> MILANO CADORNA) (+4m) [Arrivo]\n  - 
+ REG 618 (ASSO -> MILANO CADORNA) (+4m) [Arrivo]\n  - REG 618 (ASSO -> MILA
+ NO CADORNA) (+4m) [Partenza]\n  - REG 618 (ASSO -> MILANO CADORNA) (+4m) [
+ Partenza]\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota
+  normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra 
+ i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CANZO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-635--20261228-S01099@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T112230Z
+DTEND:20261229T112700Z
+SUMMARY:[FERMATA] REG 635 (MILANO CADORNA -> ASSO) ore 12:26
 DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 06:31:30 - 06:36:00\nTreni coinvolti nella chiusura:\n  -
-  REG 618 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffida
+  sbarre stimata: 12:22:30 - 12:27:00\nTreni coinvolti nella chiusura:\n  -
+  REG 635 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffida
  bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
   regolare
 LOCATION:Passaggio a Livello / Stazione CANZO
@@ -52,53 +76,29 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-635--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T112230Z
-DTEND:20261229T112700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:22 - 12:27 (primo: REG 635)
-DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 12:22:30 - 12:27:00\nTreni coinvolti 
- nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO)\n  - REG 635 (MILANO
-  CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
-LOCATION:Passaggio a Livello / Stazione CANZO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-652--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T133130Z
 DTEND:20261229T133600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:31 - 14:36 (primo: REG 652)
-DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 14:31:30 - 14:36:00\nTreni coinvolti 
- nella chiusura:\n  - REG 652 (ASSO -> MILANO CADORNA)\n  - REG 652 (ASSO -
- > MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+SUMMARY:[FERMATA] REG 652 (ASSO -> MILANO CADORNA) ore 14:35
+DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 14:31:30 - 14:36:00\nTreni coinvolti nella chiusura:\n  -
+  REG 652 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
+  regolare
 LOCATION:Passaggio a Livello / Stazione CANZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-651--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T152230Z
 DTEND:20261229T152700Z
 SUMMARY:[FERMATA] REG 651 (MILANO CADORNA -> ASSO) ore 16:26
@@ -117,8 +117,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-657--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T162230Z
 DTEND:20261229T162700Z
 SUMMARY:[FERMATA] REG 657 (MILANO CADORNA -> ASSO) ore 17:26
@@ -137,52 +137,48 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-678--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T183130Z
 DTEND:20261229T183600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:31 - 19:36 (primo: REG 678)
-DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 19:31:30 - 19:36:00\nTreni coinvolti 
- nella chiusura:\n  - REG 678 (ASSO -> MILANO CADORNA)\n  - REG 678 (ASSO -
- > MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+SUMMARY:[FERMATA] REG 678 (ASSO -> MILANO CADORNA) ore 19:35
+DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 19:31:30 - 19:36:00\nTreni coinvolti nella chiusura:\n  -
+  REG 678 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
+  regolare
 LOCATION:Passaggio a Livello / Stazione CANZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-680--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T193130Z
 DTEND:20261229T193600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:31 - 20:36 (primo: REG 680)
-DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 20:31:30 - 20:36:00\nTreni coinvolti 
- nella chiusura:\n  - REG 680 (ASSO -> MILANO CADORNA)\n  - REG 680 (ASSO -
- > MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+SUMMARY:[FERMATA] REG 680 (ASSO -> MILANO CADORNA) ore 20:35
+DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 20:31:30 - 20:36:00\nTreni coinvolti nella chiusura:\n  -
+  REG 680 (ASSO -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
+  regolare
 LOCATION:Passaggio a Livello / Stazione CANZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-681--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T202230Z
 DTEND:20261229T202700Z
 SUMMARY:[FERMATA] REG 681 (MILANO CADORNA -> ASSO) ore 21:26
@@ -201,22 +197,20 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-685--20261228-S01099@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T212230Z
 DTEND:20261229T212700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:22 - 22:27 (primo: REG 685)
-DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 22:22:30 - 22:27:00\nTreni coinvolti 
- nella chiusura:\n  - REG 685 (MILANO CADORNA -> ASSO)\n  - REG 685 (MILANO
-  CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 9
- 0%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
- ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
- (120s)
+SUMMARY:[FERMATA] REG 685 (MILANO CADORNA -> ASSO) ore 22:26
+DESCRIPTION:Stazione/PL: CANZO (S01099)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 22:22:30 - 22:27:00\nTreni coinvolti nella chiusura:\n  -
+  REG 685 (MILANO CADORNA -> ASSO)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Previsione da traccia oraria
+  regolare
 LOCATION:Passaggio a Livello / Stazione CANZO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

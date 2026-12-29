@@ -9,32 +9,34 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:9cd0197e3e0a538c2f0d95b842e7bdabe827b4971e6b2f65068a6dceebdf
- 2197
+X-CONTENT-HASH:f93dc7e4091c4bd4b7c1b604482fefd69e69f0556fed196cce39cb88f364
+ 5526
 BEGIN:VEVENT
 UID:train-60--20261228-S01016@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T070515Z
-DTEND:20261229T071000Z
-SUMMARY:[FERMATA] EC 60 (MILANO CENTRALE -> DOMODOSSOLA) ore 08:09
-DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: FERMATA\nChiusur
- a sbarre stimata: 08:05:15 - 08:10:00\nTreni coinvolti nella chiusura:\n  
- - EC 60 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia
-  oraria regolare
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T070545Z
+DTEND:20261229T071230Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:05 - 08:12 (primo: EC 60) (+1 min)
+DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: CHIUSURA CONTINU
+ A - 2 TRENI\nChiusura sbarre stimata: 08:05:45 - 08:12:30\nTreni coinvolti
+  nella chiusura:\n  - EC 60 (MILANO CENTRALE -> DOMODOSSOLA) (+1m)\n  - EC
+  60 (MILANO CENTRALE -> DOMODOSSOLA) (+1m)\nRitardo massimo rilevato: 1 mi
+ n\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione STRESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2414--20261228-S01016@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T073230Z
 DTEND:20261229T073700Z
 SUMMARY:[FERMATA] REG 2414 (MILANO CENTRALE -> DOMODOSSOLA) ore 08:36
@@ -53,8 +55,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10216--20261228-S01016@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T080130Z
 DTEND:20261229T080600Z
 SUMMARY:[FERMATA] REG 10216 (MILANO PORTA GARIBALDI -> DOMODOSSOLA) ore 09:
@@ -74,8 +76,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-40--20261228-S01016@pl-tracker.local-arr
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T082145Z
 DTEND:20261229T083000Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:21 - 09:30 (primo: EC 40) (+18 min
@@ -99,30 +101,29 @@ X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10232--20261228-S01016@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T160130Z
 DTEND:20261229T160600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:01 - 17:06 (primo: REG 10232)
-DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 17:01:30 - 17:06:00\nTreni coinvolti
-  nella chiusura:\n  - REG 10232 (MILANO PORTA GARIBALDI -> DOMODOSSOLA)\n 
-  - REG 10232 (MILANO PORTA GARIBALDI -> DOMODOSSOLA)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 10232 (MILANO PORTA GARIBALDI -> DOMODOSSOLA) ore 17:
+ 05
+DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 17:01:30 - 17:06:00\nTreni coinvolti nella chiusura:\n  
+ - REG 10232 (MILANO PORTA GARIBALDI -> DOMODOSSOLA)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione
+  da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione STRESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2432--20261228-S01016@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T163230Z
 DTEND:20261229T163700Z
 SUMMARY:[FERMATA] REG 2432 (MILANO CENTRALE -> DOMODOSSOLA) ore 17:36
@@ -141,66 +142,61 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-46--20261228-S01016@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
-DTSTART:20261229T190941Z
-DTEND:20261229T191529Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:09 - 20:15 (primo: EC 46)
-DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 20:09:41 - 20:15:29\nTreni coinvolti
-  nella chiusura:\n  - EC 46 (VENEZIA S.LUCIA -> DOMODOSSOLA) [Transito]\n 
-  - EC 46 (VENEZIA S.LUCIA -> DOMODOSSOLA) [Transito]\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
- continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
- soglia minima di sgombero stradale (120s)
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
+DTSTART:20261229T191313Z
+DTEND:20261229T191743Z
+SUMMARY:[TRANSITO VELOCE] EC 46 (VENEZIA S.LUCIA -> DOMODOSSOLA) ore 20:16
+DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: TRANSITO VELOCE\
+ nChiusura sbarre stimata: 20:13:13 - 20:17:43\nTreni coinvolti nella chius
+ ura:\n  - EC 46 (VENEZIA S.LUCIA -> DOMODOSSOLA) [Transito]\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tr
+ ansito stimato senza fermata (75% tratta MILANO CENTRALE -> DOMODOSSOLA\; 
+ pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione STRESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:EC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2440--20261228-S01016@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T203230Z
 DTEND:20261229T203700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:32 - 21:37 (primo: REG 2440)
-DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 21:32:30 - 21:37:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2440 (MILANO CENTRALE -> DOMODOSSOLA)\n  - REG 2
- 440 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2440 (MILANO CENTRALE -> DOMODOSSOLA) ore 21:36
+DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 21:32:30 - 21:37:00\nTreni coinvolti nella chiusura:\n  
+ - REG 2440 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione STRESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2442--20261228-S01016@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T213230Z
 DTEND:20261229T213700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:32 - 22:37 (primo: REG 2442)
-DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: CHIUSURA CONTINU
- A - 2 TRENI\nChiusura sbarre stimata: 22:32:30 - 22:37:00\nTreni coinvolti
-  nella chiusura:\n  - REG 2442 (MILANO CENTRALE -> DOMODOSSOLA)\n  - REG 2
- 442 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 2442 (MILANO CENTRALE -> DOMODOSSOLA) ore 22:36
+DESCRIPTION:Stazione/PL: STRESA (S01016)\nRegime chiusura: FERMATA\nChiusur
+ a sbarre stimata: 22:32:30 - 22:37:00\nTreni coinvolti nella chiusura:\n  
+ - REG 2442 (MILANO CENTRALE -> DOMODOSSOLA)\nRitardo massimo rilevato: 0 m
+ in\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da trac
+ cia oraria regolare
 LOCATION:Passaggio a Livello / Stazione STRESA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG

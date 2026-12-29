@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:13b885d505046e1bf1b34044ef193ef90d54b8a82767f128daa4fce788e5
- 3b0d
+X-CONTENT-HASH:64bc2f78724ebb755f6c59d3f7e59d0a5885250956f9f17aa588e39652a0
+ f6d8
 BEGIN:VEVENT
 UID:train-16121--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T051230Z
 DTEND:20261229T051730Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:12 - 06:17 (primo: REG 16121) (+2 
@@ -36,8 +36,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16758--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T054530Z
 DTEND:20261229T055030Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:45 - 06:50 (primo: REG 16758) (+2 
@@ -58,33 +58,75 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-16764--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T064430Z
-DTEND:20261229T065518Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 07:44 - 07:55 (primo: REG 16764) (+1 
- min)
-DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 3 TRENI\nChiusura sbarre stimata: 07:44:30 - 07:55:18\nTreni coinvo
- lti nella chiusura:\n  - REG 16764 (VENEZIA S.LUCIA -> MONFALCONE) (+1m)\n
-   - REG 16764 (VENEZIA S.LUCIA -> MONFALCONE) (+1m)\n  - REG 3641 (SACILE 
- -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabil
- ità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+UID:train-16080--20261228-S02713@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T055941Z
+DTEND:20261229T060511Z
+SUMMARY:[TRANSITO VELOCE] REG 16080 (VENEZIA S.LUCIA -> BELLUNO) ore 07:03
+DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 06:59:41 - 07:05:11\nTreni coinvolti nella ch
+ iusura:\n  - REG 16080 (VENEZIA S.LUCIA -> BELLUNO) [Transito]\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica:
+  Transito stimato senza fermata (37% tratta PREGANZIOL -> TREVISO CENTRALE
+ \; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-16764--20261228-S02713@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T064430Z
+DTEND:20261229T065000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:44 - 07:50 (primo: REG 16764) (+1 
+ min)
+DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 07:44:30 - 07:50:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 16764 (VENEZIA S.LUCIA -> MONFALCONE) (+1m)\n
+   - REG 16764 (VENEZIA S.LUCIA -> MONFALCONE) (+1m)\nRitardo massimo rilev
+ ato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.TROVASO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3644--20261228-S02713@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T070032Z
+DTEND:20261229T070602Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:00 - 08:06 (primo: REG 3644)
+DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
+ INUA - 2 TRENI\nChiusura sbarre stimata: 08:00:32 - 08:06:02\nTreni coinvo
+ lti nella chiusura:\n  - REG 3644 (VENEZIA S.LUCIA -> SACILE) [Transito]\n
+   - REG 3644 (VENEZIA S.LUCIA -> SACILE) [Transito]\nRitardo massimo rilev
+ ato: -5 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione S.TROVASO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-33688--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T074530Z
 DTEND:20261229T075030Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:45 - 08:50 (primo: REG 33688) (+2 
@@ -106,79 +148,34 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-33659--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T100630Z
 DTEND:20261229T101100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:06 - 11:11 (primo: REG 33659)
-DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 11:06:30 - 11:11:00\nTreni coinvo
- lti nella chiusura:\n  - REG 33659 (TREVISO CENTRALE -> VENEZIA S.LUCIA)\n
-   - REG 33659 (TREVISO CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 33659 (TREVISO CENTRALE -> VENEZIA S.LUCIA) ore 11:10
+DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 11:06:30 - 11:11:00\nTreni coinvolti nella chiusura:\
+ n  - REG 33659 (TREVISO CENTRALE -> VENEZIA S.LUCIA)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16220--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T114130Z
 DTEND:20261229T114600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:41 - 12:46 (primo: REG 16220)
-DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 12:41:30 - 12:46:00\nTreni coinvo
- lti nella chiusura:\n  - REG 16220 (VENEZIA S.LUCIA -> UDINE)\n  - REG 162
- 20 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
-LOCATION:Passaggio a Livello / Stazione S.TROVASO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3653--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T134748Z
-DTEND:20261229T135318Z
-SUMMARY:[TRANSITO VELOCE] REG 3653 (SACILE -> VENEZIA S.LUCIA) ore 14:52
-DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 14:47:48 - 14:53:18\nTreni coinvolti nella ch
- iusura:\n  - REG 3653 (SACILE -> VENEZIA S.LUCIA) [Transito]\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
- ransito stimato senza fermata (63% tratta TREVISO CENTRALE -> PREGANZIOL\;
-  pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione S.TROVASO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-16793--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T140630Z
-DTEND:20261229T141100Z
-SUMMARY:[FERMATA] REG 16793 (UDINE -> VENEZIA S.LUCIA) ore 15:10
+SUMMARY:[FERMATA] REG 16220 (VENEZIA S.LUCIA -> UDINE) ore 12:45
 DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: FERMATA\nChiu
- sura sbarre stimata: 15:06:30 - 15:11:00\nTreni coinvolti nella chiusura:\
- n  - REG 16793 (UDINE -> VENEZIA S.LUCIA)\nRitardo massimo rilevato: 0 min
+ sura sbarre stimata: 12:41:30 - 12:46:00\nTreni coinvolti nella chiusura:\
+ n  - REG 16220 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min
  \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
  a oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
@@ -190,31 +187,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3657--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
-DTSTART:20261229T144948Z
-DTEND:20261229T145518Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:49 - 15:55 (primo: REG 3657)
+UID:train-16793--20261228-S02713@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T140830Z
+DTEND:20261229T141330Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:08 - 15:13 (primo: REG 16793) (+2 
+ min)
 DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 15:49:48 - 15:55:18\nTreni coinvo
- lti nella chiusura:\n  - REG 3657 (CONEGLIANO -> VENEZIA S.LUCIA) [Transit
- o]\n  - REG 3657 (CONEGLIANO -> VENEZIA S.LUCIA) [Transito]\nRitardo massi
- mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
- iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
- e alla soglia minima di sgombero stradale (120s)
+ INUA - 2 TRENI\nChiusura sbarre stimata: 15:08:30 - 15:13:30\nTreni coinvo
+ lti nella chiusura:\n  - REG 16793 (UDINE -> VENEZIA S.LUCIA) (+2m)\n  - R
+ EG 16793 (UDINE -> VENEZIA S.LUCIA) (+2m)\nRitardo massimo rilevato: 2 min
+ \nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16801--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T150830Z
 DTEND:20261229T151300Z
 SUMMARY:[FERMATA] REG 16801 (UDINE -> VENEZIA S.LUCIA) ore 16:12
@@ -233,38 +231,36 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16806--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T154130Z
 DTEND:20261229T154600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:41 - 16:46 (primo: REG 16806)
-DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 16:41:30 - 16:46:00\nTreni coinvo
- lti nella chiusura:\n  - REG 16806 (VENEZIA S.LUCIA -> UDINE)\n  - REG 168
- 06 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+SUMMARY:[FERMATA] REG 16806 (VENEZIA S.LUCIA -> UDINE) ore 16:45
+DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 16:41:30 - 16:46:00\nTreni coinvolti nella chiusura:\
+ n  - REG 16806 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3663--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T155148Z
-DTEND:20261229T155718Z
-SUMMARY:[TRANSITO VELOCE] REG 3663 (SACILE -> VENEZIA S.LUCIA) ore 16:56
+UID:train-3666--20261228-S02713@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T155741Z
+DTEND:20261229T160311Z
+SUMMARY:[TRANSITO VELOCE] REG 3666 (VENEZIA S.LUCIA -> SACILE) ore 17:01
 DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 16:51:48 - 16:57:18\nTreni coinvolti nella ch
- iusura:\n  - REG 3663 (SACILE -> VENEZIA S.LUCIA) [Transito]\nRitardo mass
+ CE\nChiusura sbarre stimata: 16:57:41 - 17:03:11\nTreni coinvolti nella ch
+ iusura:\n  - REG 3666 (VENEZIA S.LUCIA -> SACILE) [Transito]\nRitardo mass
  imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
- ransito stimato senza fermata (63% tratta TREVISO CENTRALE -> PREGANZIOL\;
+ ransito stimato senza fermata (37% tratta PREGANZIOL -> TREVISO CENTRALE\;
   pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED
@@ -276,38 +272,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16812--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
-DTSTART:20261229T164330Z
-DTEND:20261229T164800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:43 - 17:48 (primo: REG 16812)
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
+DTSTART:20261229T164430Z
+DTEND:20261229T165000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:44 - 17:50 (primo: REG 16812) (+1 
+ min)
 DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 17:43:30 - 17:48:00\nTreni coinvo
- lti nella chiusura:\n  - REG 16812 (VENEZIA S.LUCIA -> UDINE)\n  - REG 168
- 12 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+ INUA - 2 TRENI\nChiusura sbarre stimata: 17:44:30 - 17:50:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 16812 (VENEZIA S.LUCIA -> UDINE) (+1m)\n  - R
+ EG 16812 (VENEZIA S.LUCIA -> UDINE) (+1m)\nRitardo massimo rilevato: 1 min
+ \nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3515--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T194948Z
-DTEND:20261229T195518Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:49 - 20:55 (primo: REG 3515)
+UID:train-33664--20261228-S02713@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T194330Z
+DTEND:20261229T194800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:43 - 20:48 (primo: REG 33664)
 DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 20:49:48 - 20:55:18\nTreni coinvo
- lti nella chiusura:\n  - REG 3515 (SACILE -> VENEZIA S.LUCIA) [Transito]\n
-   - REG 3515 (SACILE -> VENEZIA S.LUCIA) [Transito]\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ INUA - 2 TRENI\nChiusura sbarre stimata: 20:43:30 - 20:48:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 33664 (VENEZIA S.LUCIA -> TREVISO CENTRALE)\n
+   - REG 33664 (VENEZIA S.LUCIA -> TREVISO CENTRALE)\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
  ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
  oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
@@ -315,65 +312,63 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16831--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T200630Z
 DTEND:20261229T201600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:06 - 21:16 (primo: REG 16831)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:06 - 21:16 (primo: REG 16831)
 DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 21:06:30 - 21:16:00\nTreni coinvo
+ INUA - 3 TRENI\nChiusura sbarre stimata: 21:06:30 - 21:16:00\nTreni coinvo
  lti nella chiusura:\n  - REG 16831 (UDINE -> VENEZIA S.LUCIA)\n  - REG 168
- 26 (VENEZIA S.LUCIA -> TREVISO CENTRALE)\nRitardo massimo rilevato: 0 min\
- nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
-  2 treni: intervallo utile tra i passaggi (30s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ 31 (UDINE -> VENEZIA S.LUCIA)\n  - REG 16826 (VENEZIA S.LUCIA -> TREVISO C
+ ENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota 
+ normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i
+  passaggi (30s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16830--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T204330Z
 DTEND:20261229T204800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:43 - 21:48 (primo: REG 16830)
-DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 21:43:30 - 21:48:00\nTreni coinvo
- lti nella chiusura:\n  - REG 16830 (VENEZIA S.LUCIA -> UDINE)\n  - REG 168
- 30 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+SUMMARY:[FERMATA] REG 16830 (VENEZIA S.LUCIA -> UDINE) ore 21:47
+DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: FERMATA\nChiu
+ sura sbarre stimata: 21:43:30 - 21:48:00\nTreni coinvolti nella chiusura:\
+ n  - REG 16830 (VENEZIA S.LUCIA -> UDINE)\nRitardo massimo rilevato: 0 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
+ a oraria regolare
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-16016--20261228-S02713@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
-DTSTART:20261229T212433Z
-DTEND:20261229T213003Z
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
+DTSTART:20261229T212419Z
+DTEND:20261229T212949Z
 SUMMARY:[TRANSITO VELOCE] REG 16016 (VENEZIA S.LUCIA -> UDINE) ore 22:28
 DESCRIPTION:Stazione/PL: S.TROVASO (S02713)\nRegime chiusura: TRANSITO VELO
- CE\nChiusura sbarre stimata: 22:24:33 - 22:30:03\nTreni coinvolti nella ch
+ CE\nChiusura sbarre stimata: 22:24:19 - 22:29:49\nTreni coinvolti nella ch
  iusura:\n  - REG 16016 (VENEZIA S.LUCIA -> UDINE) [Transito]\nRitardo mass
  imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
- ransito stimato senza fermata (40% tratta PREGANZIOL -> TREVISO CENTRALE\;
+ ransito stimato senza fermata (37% tratta PREGANZIOL -> TREVISO CENTRALE\;
   pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione S.TROVASO
 STATUS:CONFIRMED

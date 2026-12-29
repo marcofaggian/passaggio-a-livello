@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:0e5bf28680a2332cc6cca14ea524bb8a6fea2d2c59307940236cdbe52264
- 4d85
+X-CONTENT-HASH:208694f53e0b6d2c3855fed0e8835f27c512899be7fed26a009bdc6ac189
+ 0d39
 BEGIN:VEVENT
 UID:train-23736--20261228-S07213@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T045630Z
 DTEND:20261229T050330Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:56 - 06:03 (primo: REG 23736) (+1 
@@ -35,22 +35,71 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4156--20261228-S07213@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T170930Z
-DTEND:20261229T171400Z
-SUMMARY:[FERMATA] REG 4156 (ROMA TERMINI -> ANCONA) ore 18:13
-DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: FERMATA\nC
- hiusura sbarre stimata: 18:09:30 - 18:14:00\nTreni coinvolti nella chiusur
- a:\n  - REG 4156 (ROMA TERMINI -> ANCONA)\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracci
- a oraria regolare
+UID:train-23761--20261228-S07213@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T164629Z
+DTEND:20261229T165159Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:46 - 17:51 (primo: REG 23761)
+DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:46:29 - 17:51:59\nTreni coi
+ nvolti nella chiusura:\n  - REG 23761 (ANCONA -> FOLIGNO) [Transito]\n  - 
+ REG 23761 (ANCONA -> FOLIGNO) [Transito]\nRitardo massimo rilevato: -3 min
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOCERA UMBRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23761--20261228-S07213@pl-tracker.local-arr
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T170100Z
+DTEND:20261229T170530Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:01 - 18:05 (primo: REG 23761) (+5 
+ min)
+DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:01:00 - 18:05:30\nTreni coi
+ nvolti nella chiusura:\n  - REG 23761 (ANCONA -> FOLIGNO) (+5m) [Arrivo]\n
+   - REG 23761 (ANCONA -> FOLIGNO) (+5m) [Arrivo]\nRitardo massimo rilevato
+ : 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA UMBRA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4156--20261228-S07213@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T170930Z
+DTEND:20261229T171630Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 18:09 - 18:16 (primo: REG 4156) (+5 m
+ in)
+DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 3 TRENI\nChiusura sbarre stimata: 18:09:30 - 18:16:30\nTreni coi
+ nvolti nella chiusura:\n  - REG 4156 (ROMA TERMINI -> ANCONA)\n  - REG 237
+ 61 (ANCONA -> FOLIGNO) (+5m) [Partenza]\n  - REG 23761 (ANCONA -> FOLIGNO)
+  (+5m) [Partenza]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 9
+ 0%\nNota normativa/euristica: Chiusura continua per 3 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA UMBRA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT

@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:f1a4ff033f8f81d856fa5245292a11d6474721f8d8d0ab3a8587bd5b8484
- 2322
+X-CONTENT-HASH:f286a21d90ac81580651938a309470ebe613873d69e45157d7bdafb92920
+ 2243
 BEGIN:VEVENT
 UID:train-9612--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T040931Z
 DTEND:20261229T041501Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9612 (BATTIPAGLIA -> TORINO PORTA NUOVA) or
@@ -35,8 +35,8 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5212--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T052024Z
 DTEND:20261229T052554Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:20 - 06:25 (primo: REG 5212)
@@ -57,31 +57,79 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5212--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T053330Z
-DTEND:20261229T054030Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:33 - 06:40 (primo: REG 5212) (+2 m
+DTEND:20261229T054324Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:33 - 06:43 (primo: REG 5212) (+2 m
  in)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:33:30 - 06:40:30\n
+ HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:33:30 - 06:43:24\n
  Treni coinvolti nella chiusura:\n  - REG 5212 (SAPRI -> NAPOLI CENTRALE) (
- +2m)\n  - REG 5212 (SAPRI -> NAPOLI CENTRALE) (+2m)\nRitardo massimo rilev
- ato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ +2m)\n  - REG 5212 (SAPRI -> NAPOLI CENTRALE) (+2m)\n  - REG 5214 (SAPRI -
+ > NAPOLI CENTRALE) [Transito]\n  - REG 5214 (SAPRI -> NAPOLI CENTRALE) [Tr
+ ansito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
 X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5214--20261228-S11705@pl-tracker.local-arr
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T055200Z
+DTEND:20261229T060000Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:52 - 07:00 (primo: REG 5214) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
+ HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:52:00 - 07:00:00\n
+ Treni coinvolti nella chiusura:\n  - REG 5214 (SAPRI -> NAPOLI CENTRALE) (
+ +1m) [Arrivo]\n  - REG 5214 (SAPRI -> NAPOLI CENTRALE) (+1m) [Arrivo]\n  -
+  REG 5214 (SAPRI -> NAPOLI CENTRALE) (+1m) [Partenza]\n  - REG 5214 (SAPRI
+  -> NAPOLI CENTRALE) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAf
+ fidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5969--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T061509Z
+DTEND:20261229T062039Z
+SUMMARY:[TRANSITO VELOCE] REG 5969 (NAPOLI CENTRALE -> SAPRI) ore 07:19 (+5
+  min)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 07:15:09 - 07:20:39\nTreni coinvo
+ lti nella chiusura:\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) (+5m) [Transi
+ to]\nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (73% tratta BATTIPAGLIA -> 
+ CAPACCIO ROCCADASPIDE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5969--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T062930Z
 DTEND:20261229T063600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:29 - 07:36 (primo: REG 5969) (+10 
@@ -103,8 +151,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5345--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T071530Z
 DTEND:20261229T072000Z
 SUMMARY:[FERMATA] REG 5345 (NAPOLI CENTRALE -> PAOLA) ore 08:19
@@ -123,17 +171,17 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9635--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T072800Z
-DTEND:20261229T073330Z
-SUMMARY:[TRANSITO VELOCE] TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) ore 08:3
- 2
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T073927Z
+DTEND:20261229T074457Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) ore 08:4
+ 3
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 08:28:00 - 08:33:30\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 08:39:27 - 08:44:57\nTreni coinvo
  lti nella chiusura:\n  - TRENO 9635 (PAOLA -> TORINO PORTA NUOVA) [Transit
  o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (64% tratta SCALEA S.DOMENIC
+ iva/euristica: Transito stimato senza fermata (76% tratta SCALEA S.DOMENIC
  A TALAO -> SALERNO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
@@ -145,31 +193,30 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5211--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T075012Z
-DTEND:20261229T075542Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:50 - 08:55 (primo: REG 5211) (+1 m
- in)
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:50:12 - 08:55:42\n
- Treni coinvolti nella chiusura:\n  - REG 5211 (NAPOLI CENTRALE -> SAPRI) (
- +1m) [Transito]\n  - REG 5211 (NAPOLI CENTRALE -> SAPRI) (+1m) [Transito]\
- nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota normativa
- /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
-  (0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T075044Z
+DTEND:20261229T075614Z
+SUMMARY:[TRANSITO VELOCE] REG 5211 (NAPOLI CENTRALE -> SAPRI) ore 08:54 (+1
+  min)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 08:50:44 - 08:56:14\nTreni coinvo
+ lti nella chiusura:\n  - REG 5211 (NAPOLI CENTRALE -> SAPRI) (+1m) [Transi
+ to]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota norma
+ tiva/euristica: Transito stimato senza fermata (55% tratta CAPACCIO ROCCAD
+ ASPIDE -> PAESTUM\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5211--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T075930Z
 DTEND:20261229T080600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:59 - 09:06 (primo: REG 5211) (+2 m
@@ -191,56 +238,75 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8418--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T081445Z
-DTEND:20261229T082511Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:14 - 09:25 (primo: TRENO 8418)
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 09:14:45 - 09:25:11\n
- Treni coinvolti nella chiusura:\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRA
- LE -> VENEZIA S.LUCIA) [Transito]\n  - IC 550 (REGGIO DI CALABRIA CENTRALE
-  -> ROMA TERMINI) [Transito]\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> R
- OMA TERMINI) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T081051Z
+DTEND:20261229T081621Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZI
+ A S.LUCIA) ore 09:15
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 09:10:51 - 09:16:21\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 8418 (REGGIO DI CALABRIA CENTRALE -> VENEZI
+ A S.LUCIA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Transito stimato senza fermata (69% trat
+ ta PAOLA -> SALERNO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
+UID:train-550--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T082113Z
+DTEND:20261229T082543Z
+SUMMARY:[TRANSITO VELOCE] IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 09:24
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 09:21:13 - 09:25:43\nTreni coinvo
+ lti nella chiusura:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) [Transito]\nRitardo massimo rilevato: -5 min\nAffidabilità stima: 78%
+ \nNota normativa/euristica: Transito stimato senza fermata (76% tratta SAP
+ RI -> VALLO DELLA LUCANIA-CASTELNUOVO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-8333--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T083437Z
-DTEND:20261229T084716Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:34 - 09:47 (primo: TRENO 8333)
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T084022Z
+DTEND:20261229T084805Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:40 - 09:48 (primo: TRENO 8333)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 09:34:37 - 09:47:16\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:40:22 - 09:48:05\n
  Treni coinvolti nella chiusura:\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI
-  CALABRIA CENTRALE) [Transito]\n  - TRENO 8333 (ROMA TERMINI -> REGGIO DI 
- CALABRIA CENTRALE) [Transito]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE
-  -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffid
- abilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tre
- ni: intervallo utile tra i passaggi (98s) inferiore alla soglia minima di 
+  CALABRIA CENTRALE) [Transito]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRAL
+ E -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
  sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9584--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T090730Z
 DTEND:20261229T091200Z
 SUMMARY:[FERMATA] TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA N
@@ -260,17 +326,17 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-723--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T100007Z
-DTEND:20261229T100437Z
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T100310Z
+DTEND:20261229T100740Z
 SUMMARY:[TRANSITO VELOCE] IC 723 (ROMA TERMINI -> PALERMO CENTRALE) ore 11:
- 03
+ 06
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 11:00:07 - 11:04:37\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 11:03:10 - 11:07:40\nTreni coinvo
  lti nella chiusura:\n  - IC 723 (ROMA TERMINI -> PALERMO CENTRALE) [Transi
  to]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norma
- tiva/euristica: Transito stimato senza fermata (44% tratta SALERNO -> SAPR
+ tiva/euristica: Transito stimato senza fermata (48% tratta SALERNO -> SAPR
  I\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
@@ -282,156 +348,147 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5202--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T101030Z
 DTEND:20261229T101500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:10 - 11:15 (primo: REG 5202) (+2 m
- in)
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:10:30 - 11:15:00\n
- Treni coinvolti nella chiusura:\n  - REG 5202 (SAPRI -> NAPOLI CENTRALE) (
- +2m)\n  - REG 5202 (SAPRI -> NAPOLI CENTRALE) (+2m)\nRitardo massimo rilev
- ato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 5202 (SAPRI -> NAPOLI CENTRALE) ore 11:14 (+2 min)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 11:10:30 - 11:15:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 5202 (SAPRI -> NAPOLI CENTRALE) (+2m)\nRitardo massim
+ o rilevato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
+ visione con ritardo propagato (+2 min)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-700--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
 DTSTART:20261229T102710Z
 DTEND:20261229T103140Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:27 - 11:31 (primo: IC 700) (+5 min
- )
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:27:10 - 11:31:40\n
- Treni coinvolti nella chiusura:\n  - IC 700 (TARANTO -> ROMA TERMINI) (+5m
- ) [Transito]\n  - IC 700 (TARANTO -> ROMA TERMINI) (+5m) [Transito]\nRitar
- do massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
- inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] IC 700 (TARANTO -> ROMA TERMINI) ore 11:30 (+5 mi
+ n)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 11:27:10 - 11:31:40\nTreni coinvo
+ lti nella chiusura:\n  - IC 700 (TARANTO -> ROMA TERMINI) (+5m) [Transito]
+ \nRitardo massimo rilevato: 5 min\nAffidabilità stima: 78%\nNota normativ
+ a/euristica: Transito stimato senza fermata (35% tratta BATTIPAGLIA -> SAL
+ ERNO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-552--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T103415Z
 DTEND:20261229T103900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:34 - 11:39 (primo: IC 552) (+1 min
- )
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:34:15 - 11:39:00\n
- Treni coinvolti nella chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -
- > ROMA TERMINI) (+1m)\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TER
- MINI) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
+ 11:38 (+1 min)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 11:34:15 - 11:39:00\nTreni coinvolti nell
+ a chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) (+1m
+ )\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normati
+ va/euristica: Previsione con ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9642--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
-DTSTART:20261229T105552Z
-DTEND:20261229T110122Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:55 - 12:01 (primo: TRENO 9642)
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
+DTSTART:20261229T105451Z
+DTEND:20261229T110021Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:54 - 12:00 (primo: TRENO 9642) (+4
+  min)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:55:52 - 12:01:22\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:54:51 - 12:00:21\n
  Treni coinvolti nella chiusura:\n  - TRENO 9642 (REGGIO DI CALABRIA CENTRA
- LE -> TORINO PORTA NUOVA) [Transito]\n  - TRENO 9642 (REGGIO DI CALABRIA C
- ENTRALE -> TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min
- \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
- r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
- ma di sgombero stradale (120s)
+ LE -> TORINO PORTA NUOVA) (+4m) [Transito]\n  - TRENO 9642 (REGGIO DI CALA
+ BRIA CENTRALE -> TORINO PORTA NUOVA) (+4m) [Transito]\nRitardo massimo ril
+ evato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:4
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-551--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T114642Z
-DTEND:20261229T115112Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:46 - 12:51 (primo: IC 551) (+1 min
- )
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:46:42 - 12:51:12\n
- Treni coinvolti nella chiusura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CAL
- ABRIA CENTRALE) (+1m) [Transito]\n  - IC 551 (ROMA TERMINI -> REGGIO DI CA
- LABRIA CENTRALE) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffida
- bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T114805Z
+DTEND:20261229T115235Z
+SUMMARY:[TRANSITO VELOCE] IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
+ LE) ore 12:51 (+1 min)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 12:48:05 - 12:52:35\nTreni coinvo
+ lti nella chiusura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
+ LE) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima
+ : 78%\nNota normativa/euristica: Transito stimato senza fermata (76% tratt
+ a BATTIPAGLIA -> PAESTUM\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-551--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T115915Z
 DTEND:20261229T120400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:59 - 13:04 (primo: IC 551) (+1 min
- )
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:59:15 - 13:04:00\n
- Treni coinvolti nella chiusura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CAL
- ABRIA CENTRALE) (+1m)\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENT
- RALE) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
+ 13:03 (+1 min)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 12:59:15 - 13:04:00\nTreni coinvolti nell
+ a chiusura:\n  - IC 551 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) (+1m
+ )\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normati
+ va/euristica: Previsione con ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9588--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T121018Z
-DTEND:20261229T121548Z
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T120628Z
+DTEND:20261229T121158Z
 SUMMARY:[TRANSITO VELOCE] TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO
-  PORTA NUOVA) ore 13:14
+  PORTA NUOVA) ore 13:10
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 13:10:18 - 13:15:48\nTreni coinvo
+ RANSITO VELOCE\nChiusura sbarre stimata: 13:06:28 - 13:11:58\nTreni coinvo
  lti nella chiusura:\n  - TRENO 9588 (REGGIO DI CALABRIA CENTRALE -> TORINO
   PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità s
- tima: 78%\nNota normativa/euristica: Transito stimato senza fermata (72% t
+ tima: 78%\nNota normativa/euristica: Transito stimato senza fermata (69% t
  ratta PAOLA -> SALERNO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
@@ -443,143 +500,248 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-556--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T125115Z
 DTEND:20261229T125600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:51 - 13:56 (primo: IC 556) (+2 min
- )
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:51:15 - 13:56:00\n
- Treni coinvolti nella chiusura:\n  - IC 556 (REGGIO DI CALABRIA CENTRALE -
- > ROMA TERMINI) (+2m)\n  - IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TER
- MINI) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 90%\nNo
- ta normativa/euristica: Chiusura continua per 2 treni: intervallo utile tr
- a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
+ 13:55 (+2 min)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 13:51:15 - 13:56:00\nTreni coinvolti nell
+ a chiusura:\n  - IC 556 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) (+2m
+ )\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 90%\nNota normati
+ va/euristica: Previsione con ritardo propagato (+2 min)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5338--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
-DTSTART:20261229T133637Z
-DTEND:20261229T134207Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:36 - 14:42 (primo: REG 5338)
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
+DTSTART:20261229T135028Z
+DTEND:20261229T135837Z
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 14:50 - 14:58 (primo: REG 5338)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:36:37 - 14:42:07\n
+ HIUSURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 14:50:28 - 14:58:37\n
  Treni coinvolti nella chiusura:\n  - REG 5338 (PAOLA -> NAPOLI CENTRALE) [
- Transito]\n  - REG 5338 (PAOLA -> NAPOLI CENTRALE) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ Transito]\n  - REG 5338 (PAOLA -> NAPOLI CENTRALE) [Transito]\n  - IC 727 
+ (ROMA TERMINI -> PALERMO CENTRALE) [Transito]\n  - IC 727 (ROMA TERMINI ->
+  PALERMO CENTRALE) [Transito]\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRALE
+  -> MILANO CENTRALE) [Transito]\n  - TRENO 9658 (REGGIO DI CALABRIA CENTRA
+ LE -> MILANO CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 78%\nNota normativa/euristica: Chiusura continua per 6 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-727--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T135200Z
-DTEND:20261229T140000Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 14:52 - 15:00 (primo: IC 727)
+UID:train-5338--20261228-S11705@pl-tracker.local-arr
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T140330Z
+DTEND:20261229T141300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:03 - 15:13 (primo: REG 5338) (+1 m
+ in)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 14:52:00 - 15:00:00\n
- Treni coinvolti nella chiusura:\n  - IC 727 (ROMA TERMINI -> PALERMO CENTR
- ALE) [Transito]\n  - REG 5338 (PAOLA -> NAPOLI CENTRALE)\n  - REG 5338 (PA
- OLA -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+ HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 15:03:30 - 15:13:00\n
+ Treni coinvolti nella chiusura:\n  - REG 5338 (PAOLA -> NAPOLI CENTRALE) (
+ +1m) [Arrivo]\n  - REG 5338 (PAOLA -> NAPOLI CENTRALE) (+1m) [Arrivo]\n  -
+  REG 5338 (PAOLA -> NAPOLI CENTRALE) (+1m) [Partenza]\n  - REG 5338 (PAOLA
+  -> NAPOLI CENTRALE) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAf
+ fidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-553--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
+UID:train-5336--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
 SEQUENCE:0
-DTSTART:20261229T145021Z
-DTEND:20261229T145451Z
-SUMMARY:[TRANSITO VELOCE] IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
- LE) ore 15:53
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 15:50:21 - 15:54:51\nTreni coinvo
- lti nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRA
- LE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
- nNota normativa/euristica: Transito stimato senza fermata (66% tratta BATT
- IPAGLIA -> PAESTUM\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-553--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
-DTSTART:20261229T150415Z
-DTEND:20261229T150900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:04 - 16:09 (primo: IC 553)
+DTSTART:20261229T144311Z
+DTEND:20261229T144841Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:43 - 15:48 (primo: REG 5336) (+4 m
+ in)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:04:15 - 16:09:00\n
- Treni coinvolti nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CAL
- ABRIA CENTRALE)\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\
- nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:43:11 - 15:48:41\n
+ Treni coinvolti nella chiusura:\n  - REG 5336 (PAOLA -> NAPOLI CENTRALE) (
+ +4m) [Transito]\n  - REG 5336 (PAOLA -> NAPOLI CENTRALE) (+4m) [Transito]\
+ nRitardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa
  /euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi
   (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-553--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
+DTSTART:20261229T145312Z
+DTEND:20261229T151130Z
+SUMMARY:[CHIUSURA CONTINUA - 10 TRENI] 15:53 - 16:11 (primo: IC 553) (+1 mi
+ n)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
+ HIUSURA CONTINUA - 10 TRENI\nChiusura sbarre stimata: 15:53:12 - 16:11:30\
+ nTreni coinvolti nella chiusura:\n  - IC 553 (ROMA TERMINI -> REGGIO DI CA
+ LABRIA CENTRALE) [Transito]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRI
+ A CENTRALE) [Transito]\n  - REG 5336 (PAOLA -> NAPOLI CENTRALE) (+1m) [Arr
+ ivo]\n  - REG 5336 (PAOLA -> NAPOLI CENTRALE) (+1m) [Arrivo]\n  - REG 5336
+  (PAOLA -> NAPOLI CENTRALE) (+1m) [Partenza]\n  - REG 5336 (PAOLA -> NAPOL
+ I CENTRALE) (+1m) [Partenza]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABR
+ IA CENTRALE) (+1m) [Arrivo]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRI
+ A CENTRALE) (+1m) [Arrivo]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRIA
+  CENTRALE) (+1m) [Partenza]\n  - IC 553 (ROMA TERMINI -> REGGIO DI CALABRI
+ A CENTRALE) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 10 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
+LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 10 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-8419--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
+UID:train-8868--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
 SEQUENCE:0
-DTSTART:20261229T173743Z
-DTEND:20261229T174313Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:37 - 18:43 (primo: TRENO 8419)
+DTSTART:20261229T162906Z
+DTEND:20261229T163436Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:29 - 17:34 (primo: TRENO 8868) (+3
+  min)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:37:43 - 18:43:13\n
- Treni coinvolti nella chiusura:\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO
-  DI CALABRIA CENTRALE) [Transito]\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGG
- IO DI CALABRIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:29:06 - 17:34:36\n
+ Treni coinvolti nella chiusura:\n  - TRENO 8868 (REGGIO DI CALABRIA CENTRA
+ LE -> ROMA TERMINI) (+3m) [Transito]\n  - TRENO 8868 (REGGIO DI CALABRIA C
+ ENTRALE -> ROMA TERMINI) (+3m) [Transito]\nRitardo massimo rilevato: 3 min
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-724--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T165454Z
+DTEND:20261229T170053Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:54 - 18:00 (primo: IC 724) (+19 mi
+ n)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
+ HIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 17:54:54 - 18:00:53\n
+ Treni coinvolti nella chiusura:\n  - IC 724 (PALERMO CENTRALE -> ROMA TERM
+ INI) [Transito]\n  - IC 724 (PALERMO CENTRALE -> ROMA TERMINI) [Transito]\
+ n  - REG 5203 (SALERNO -> SAPRI) (+19m) [Transito]\nRitardo massimo rileva
+ to: 19 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:19
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5203--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:0
+DTSTART:20261229T171100Z
+DTEND:20261229T171830Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:11 - 18:18 (primo: REG 5203) (+17 
+ min)
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:11:00 - 18:18:30\n
+ Treni coinvolti nella chiusura:\n  - REG 5203 (SALERNO -> SAPRI) (+17m)\n 
+  - REG 5203 (SALERNO -> SAPRI) (+17m)\nRitardo massimo rilevato: 17 min\nA
+ ffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua per 2
+  treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima 
+ di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:17
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5337--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T173555Z
+DTEND:20261229T174125Z
+SUMMARY:[TRANSITO VELOCE] REG 5337 (NAPOLI CENTRALE -> SAPRI) ore 18:40
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 18:35:55 - 18:41:25\nTreni coinvo
+ lti nella chiusura:\n  - REG 5337 (NAPOLI CENTRALE -> SAPRI) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Transito stimato senza fermata (73% tratta BATTIPAGLIA -> CAPACC
+ IO ROCCADASPIDE\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-8419--20261228-S11705@pl-tracker.local
+DTSTAMP:20261229T173430Z
+SEQUENCE:1
+DTSTART:20261229T174403Z
+DTEND:20261229T174933Z
+SUMMARY:[TRANSITO VELOCE] TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA
+  CENTRALE) ore 18:48
+DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 18:44:03 - 18:49:33\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 8419 (VENEZIA S.LUCIA -> REGGIO DI CALABRIA
+  CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Transito stimato senza fermata (31% trat
+ ta SALERNO -> PAOLA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5337--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T175230Z
 DTEND:20261229T175700Z
 SUMMARY:[FERMATA] REG 5337 (NAPOLI CENTRALE -> SAPRI) ore 18:56
@@ -598,8 +760,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5586--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T181737Z
 DTEND:20261229T182307Z
 SUMMARY:[TRANSITO VELOCE] REG 5586 (SAPRI -> NAPOLI CENTRALE) ore 19:21
@@ -619,8 +781,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5586--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T183330Z
 DTEND:20261229T183800Z
 SUMMARY:[FERMATA] REG 5586 (SAPRI -> NAPOLI CENTRALE) ore 19:37
@@ -639,74 +801,54 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9639--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261229T184641Z
-DTEND:20261229T185211Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:46 - 19:52 (primo: TRENO 9639)
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261229T185449Z
+DTEND:20261229T190019Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:54 - 20:00 (primo: TRENO 9639) (+2
+  min)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:46:41 - 19:52:11\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:54:49 - 20:00:19\n
  Treni coinvolti nella chiusura:\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO
-  DI CALABRIA CENTRALE) [Transito]\n  - TRENO 9639 (MILANO CENTRALE -> REGG
- IO DI CALABRIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+  DI CALABRIA CENTRALE) (+2m) [Transito]\n  - TRENO 9639 (MILANO CENTRALE -
+ > REGGIO DI CALABRIA CENTRALE) (+2m) [Transito]\nRitardo massimo rilevato:
+  2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
+ nua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
+ a minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9641--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:0
-DTSTART:20261229T192000Z
-DTEND:20261229T192530Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:20 - 20:25 (primo: TRENO 9641)
-DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:20:00 - 20:25:30\n
- Treni coinvolti nella chiusura:\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAO
- LA) [Transito]\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-5247--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
+DTSTAMP:20261229T173430Z
 SEQUENCE:1
-DTSTART:20261229T203707Z
-DTEND:20261229T204237Z
-SUMMARY:[TRANSITO VELOCE] REG 5247 (NAPOLI CENTRALE -> SAPRI) ore 21:41
+DTSTART:20261229T192203Z
+DTEND:20261229T192733Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) ore 20:2
+ 6
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 21:37:07 - 21:42:37\nTreni coinvo
- lti nella chiusura:\n  - REG 5247 (NAPOLI CENTRALE -> SAPRI) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Transito stimato senza fermata (72% tratta BATTIPAGLIA -> CAPACC
- IO ROCCADASPIDE\; pedale annuncio fisso Vmax)
+ RANSITO VELOCE\nChiusura sbarre stimata: 20:22:03 - 20:27:33\nTreni coinvo
+ lti nella chiusura:\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (36% tratta SALERNO -> SCALE
+ A S.DOMENICA TALAO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5247--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T205430Z
 DTEND:20261229T205900Z
 SUMMARY:[FERMATA] REG 5247 (NAPOLI CENTRALE -> SAPRI) ore 21:58
@@ -725,54 +867,53 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1962--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261229T214015Z
 DTEND:20261229T214900Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 22:40 - 22:49 (primo: ICN 1962)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:40 - 22:49 (primo: ICN 1962)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 22:40:15 - 22:49:00\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:40:15 - 22:49:00\n
  Treni coinvolti nella chiusura:\n  - ICN 1962 (CATANIA CENTRALE -> MILANO 
- CENTRALE)\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE)\n  - REG 524
- 9 (NAPOLI CENTRALE -> SAPRI)\n  - REG 5249 (NAPOLI CENTRALE -> SAPRI)\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/eur
- istica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+ CENTRALE)\n  - REG 5249 (NAPOLI CENTRALE -> SAPRI)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura co
+ ntinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla so
+ glia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-795--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
-DTSTART:20261230T030634Z
-DTEND:20261230T031104Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 04:06 - 04:11 (primo: ICN 795)
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
+DTSTART:20261230T025639Z
+DTEND:20261230T030109Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 03:56 - 04:01 (primo: ICN 795)
 DESCRIPTION:Stazione/PL: AGROPOLI CASTELLABATE (S11705)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 04:06:34 - 04:11:04\n
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 03:56:39 - 04:01:09\n
  Treni coinvolti nella chiusura:\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO
   DI CALABRIA CENTRALE) [Transito]\n  - ICN 795 (TORINO PORTA NUOVA -> REGG
- IO DI CALABRIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ IO DI CALABRIA CENTRALE) [Transito]\nRitardo massimo rilevato: -13 min\nAf
+ fidabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione AGROPOLI CASTELLABATE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-13
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-1963--20261228-S11705@pl-tracker.local
-DTSTAMP:20261229T093943Z
-SEQUENCE:1
+DTSTAMP:20261229T173430Z
+SEQUENCE:2
 DTSTART:20261230T054415Z
 DTEND:20261230T054900Z
 SUMMARY:[FERMATA] ICN 1963 (MILANO CENTRALE -> CATANIA CENTRALE) ore 06:48
