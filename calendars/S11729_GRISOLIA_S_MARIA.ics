@@ -9,41 +9,67 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:151e600f5bcebc224e6bd91aeaaa119676a14069dd68e19463270958042b
- 4f5c
+X-CONTENT-HASH:1e965f12759ec30a3e41e92270ad739b60006e0e99764e42bcdb4ccad64d
+ 2d64
 BEGIN:VEVENT
-UID:train-5638--20261228-S11729@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:3
-DTSTART:20261229T075930Z
-DTEND:20261229T080400Z
-SUMMARY:[FERMATA] REG 5638 (LAMEZIA TERME CENTRALE -> SAPRI) ore 09:03
-DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 08:59:30 - 09:04:00\nTreni coinvolti nella chi
- usura:\n  - REG 5638 (LAMEZIA TERME CENTRALE -> SAPRI)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
+UID:train-550--20261229-S11729@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261230T071614Z
+DTEND:20261230T072044Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:16 - 08:20 (primo: IC 550) (+5 min
+ )
+DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:16:14 - 08:20:44\nTreni
+  coinvolti nella chiusura:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROM
+ A TERMINI) (+5m) [Transito]\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> RO
+ MA TERMINI) (+5m) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilit
+ à stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
+ o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GRISOLIA S.MARIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5638--20261229-S11729@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261230T075830Z
+DTEND:20261230T080300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:58 - 09:03 (primo: REG 5638)
+DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:58:30 - 09:03:00\nTreni
+  coinvolti nella chiusura:\n  - REG 5638 (LAMEZIA TERME CENTRALE -> SAPRI)
+ \n  - REG 5638 (LAMEZIA TERME CENTRALE -> SAPRI)\nRitardo massimo rilevato
+ : -1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GRISOLIA S.MARIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5345--20261228-S11729@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:3
-DTSTART:20261229T085945Z
-DTEND:20261229T090515Z
-SUMMARY:[TRANSITO VELOCE] REG 5345 (NAPOLI CENTRALE -> PAOLA) ore 10:04
+UID:train-5345--20261229-S11729@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261230T090356Z
+DTEND:20261230T090926Z
+SUMMARY:[TRANSITO VELOCE] REG 5345 (NAPOLI CENTRALE -> PAOLA) ore 10:08
 DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: TRANSI
- TO VELOCE\nChiusura sbarre stimata: 09:59:45 - 10:05:15\nTreni coinvolti n
+ TO VELOCE\nChiusura sbarre stimata: 10:03:56 - 10:09:26\nTreni coinvolti n
  ella chiusura:\n  - REG 5345 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitard
  o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (60% tratta SCALEA S.DOMENICA TALAO ->
-  DIAMANTE BUONVICINO\; pedale annuncio fisso Vmax)
+ ica: Transito stimato senza fermata (4% tratta DIAMANTE BUONVICINO -> BELV
+ EDERE MARITTIMO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione GRISOLIA S.MARIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -53,45 +79,92 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5338--20261228-S11729@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:2
-DTSTART:20261229T115958Z
-DTEND:20261229T120528Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:59 - 13:05 (primo: REG 5338)
+UID:train-552--20261229-S11729@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261230T091415Z
+DTEND:20261230T091845Z
+SUMMARY:[TRANSITO VELOCE] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 10:17
+DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 10:14:15 - 10:18:45\nTreni coinvolti n
+ ella chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [
+ Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (76% tratta PAOLA -> 
+ SCALEA S.DOMENICA TALAO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GRISOLIA S.MARIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-560--20261229-S11729@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261230T162212Z
+DTEND:20261230T162642Z
+SUMMARY:[TRANSITO VELOCE] IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMI
+ NI) ore 17:25
+DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: TRANSI
+ TO VELOCE\nChiusura sbarre stimata: 17:22:12 - 17:26:42\nTreni coinvolti n
+ ella chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) [
+ Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (76% tratta PAOLA -> 
+ SCALEA S.DOMENICA TALAO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione GRISOLIA S.MARIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-1962--20261229-S11729@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261230T200415Z
+DTEND:20261230T200845Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:04 - 21:08 (primo: ICN 1962)
 DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: CHIUSU
- RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:59:58 - 13:05:28\nTreni
-  coinvolti nella chiusura:\n  - REG 5338 (PAOLA -> NAPOLI CENTRALE) [Trans
- ito]\n  - REG 5338 (PAOLA -> NAPOLI CENTRALE) [Transito]\nRitardo massimo 
- rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
- ura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:04:15 - 21:08:45\nTreni
+  coinvolti nella chiusura:\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTR
+ ALE) [Transito]\n  - ICN 1962 (CATANIA CENTRALE -> MILANO CENTRALE) [Trans
+ ito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota norm
+ ativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GRISOLIA S.MARIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
+X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5593--20261228-S11729@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:3
-DTSTART:20261229T134530Z
-DTEND:20261229T135000Z
-SUMMARY:[FERMATA] REG 5593 (SAPRI -> LAMEZIA TERME CENTRALE) ore 14:49
-DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 14:45:30 - 14:50:00\nTreni coinvolti nella chi
- usura:\n  - REG 5593 (SAPRI -> LAMEZIA TERME CENTRALE)\nRitardo massimo ri
- levato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsi
- one da traccia oraria regolare
+UID:train-884--20261229-S11729@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261231T010119Z
+DTEND:20261231T010549Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 02:01 - 02:05 (primo: ICN 884)
+DESCRIPTION:Stazione/PL: GRISOLIA S.MARIA (S11729)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 02:01:19 - 02:05:49\nTreni
+  coinvolti nella chiusura:\n  - ICN 884 (REGGIO DI CALABRIA CENTRALE -> TO
+ RINO PORTA NUOVA) [Transito]\n  - ICN 884 (REGGIO DI CALABRIA CENTRALE -> 
+ TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GRISOLIA S.MARIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 END:VCALENDAR

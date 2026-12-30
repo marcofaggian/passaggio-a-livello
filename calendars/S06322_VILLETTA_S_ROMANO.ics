@@ -9,27 +9,50 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:b7da82764794233f1725d3511b55857542ee9f19c6d9ba3089b48c4648c0
- ec74
+X-CONTENT-HASH:e8a8798dd640cf350957071e6f5ce7fe46145f430b94ffc1fab248dae81a
+ f507
 BEGIN:VEVENT
-UID:train-19173--20261228-S06322@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T161830Z
-DTEND:20261229T162330Z
-SUMMARY:[FERMATA] REG 19173 (AULLA LUNIGIANA -> PISA CENTRALE) ore 17:22 (+
- 1 min)
-DESCRIPTION:Stazione/PL: VILLETTA S.ROMANO (S06322)\nRegime chiusura: FERMA
- TA\nChiusura sbarre stimata: 17:18:30 - 17:23:30\nTreni coinvolti nella ch
- iusura:\n  - REG 19173 (AULLA LUNIGIANA -> PISA CENTRALE) (+1m)\nRitardo m
- assimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica
- : Rilevamento reale da circuito di binario
+UID:train-19155--20261229-S06322@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261230T083632Z
+DTEND:20261230T084202Z
+SUMMARY:[TRANSITO VELOCE] REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) ore 
+ 09:40
+DESCRIPTION:Stazione/PL: VILLETTA S.ROMANO (S06322)\nRegime chiusura: TRANS
+ ITO VELOCE\nChiusura sbarre stimata: 09:36:32 - 09:42:02\nTreni coinvolti 
+ nella chiusura:\n  - REG 19155 (PISA CENTRALE -> AULLA LUNIGIANA) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (71% tratta CASTELNUOVO DI G
+ ARFAGNANA -> POGGIO-CAREGGINE-VAGLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLETTA S.ROMANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:1
-X-PL-CONFIDENCE:0.99
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-19165--20261229-S06322@pl-tracker.local
+DTSTAMP:20261230T110754Z
+SEQUENCE:0
+DTSTART:20261230T142000Z
+DTEND:20261230T142430Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:20 - 15:24 (primo: REG 19165)
+DESCRIPTION:Stazione/PL: VILLETTA S.ROMANO (S06322)\nRegime chiusura: CHIUS
+ URA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:20:00 - 15:24:30\nTren
+ i coinvolti nella chiusura:\n  - REG 19165 (PISA CENTRALE -> AULLA LUNIGIA
+ NA)\n  - REG 19165 (PISA CENTRALE -> AULLA LUNIGIANA)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLETTA S.ROMANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR
