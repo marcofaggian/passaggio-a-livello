@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:11f7ebe10efdf4d3720e9fc9d83ae308b965174cd9d168644a369fb5c212
- 3db4
+X-CONTENT-HASH:073368f4484b213913f5c9e598b4356328da9b14124111401992b216fa78
+ a6fe
 BEGIN:VEVENT
 UID:train-700--20261230-S11420@pl-tracker.local
-DTSTAMP:20261231T055345Z
-SEQUENCE:1
+DTSTAMP:20261231T140359Z
+SEQUENCE:2
 DTSTART:20261231T085015Z
 DTEND:20261231T085500Z
 SUMMARY:[FERMATA] IC 700 (TARANTO -> ROMA TERMINI) ore 09:54
@@ -32,29 +32,148 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-701--20261230-S11420@pl-tracker.local
-DTSTAMP:20261231T055345Z
-SEQUENCE:1
-DTSTART:20261231T095615Z
-DTEND:20261231T100100Z
-SUMMARY:[FERMATA] IC 701 (ROMA TERMINI -> TARANTO) ore 11:00
-DESCRIPTION:Stazione/PL: POTENZA CENTRALE (S11420)\nRegime chiusura: FERMAT
- A\nChiusura sbarre stimata: 10:56:15 - 11:01:00\nTreni coinvolti nella chi
- usura:\n  - IC 701 (ROMA TERMINI -> TARANTO)\nRitardo massimo rilevato: 0 
- min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tra
- ccia oraria regolare
+UID:train-701--20261230-S11420@pl-tracker.local-arr
+DTSTAMP:20261231T140359Z
+SEQUENCE:0
+DTSTART:20261231T095315Z
+DTEND:20261231T100330Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:53 - 11:03 (primo: IC 701) (+1 min
+ )
+DESCRIPTION:Stazione/PL: POTENZA CENTRALE (S11420)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:53:15 - 11:03:30\nTreni
+  coinvolti nella chiusura:\n  - IC 701 (ROMA TERMINI -> TARANTO) (+1m) [Ar
+ rivo]\n  - IC 701 (ROMA TERMINI -> TARANTO) (+1m) [Arrivo]\n  - IC 701 (RO
+ MA TERMINI -> TARANTO) (+1m) [Partenza]\n  - IC 701 (ROMA TERMINI -> TARAN
+ TO) (+1m) [Partenza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima
+ : 99%\nNota normativa/euristica: Chiusura continua per 4 treni: intervallo
+  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
+ le (120s)
 LOCATION:Passaggio a Livello / Stazione POTENZA CENTRALE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4297--20261230-S11420@pl-tracker.local
-DTSTAMP:20261231T055345Z
+UID:train-21106--20261230-S11420@pl-tracker.local
+DTSTAMP:20261231T140359Z
 SEQUENCE:0
+DTSTART:20261231T122330Z
+DTEND:20261231T122800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:23 - 13:28 (primo: REG 21106) (+2 
+ min)
+DESCRIPTION:Stazione/PL: POTENZA CENTRALE (S11420)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:23:30 - 13:28:00\nTreni
+  coinvolti nella chiusura:\n  - REG 21106 (POTENZA CENTRALE -> SALERNO) (+
+ 2m)\n  - REG 21106 (POTENZA CENTRALE -> SALERNO) (+2m)\nRitardo massimo ri
+ levato: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusur
+ a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POTENZA CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21109--20261230-S11420@pl-tracker.local
+DTSTAMP:20261231T140359Z
+SEQUENCE:0
+DTSTART:20261231T151216Z
+DTEND:20261231T151746Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:12 - 16:17 (primo: REG 21109) (+3 
+ min)
+DESCRIPTION:Stazione/PL: POTENZA CENTRALE (S11420)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:12:16 - 16:17:46\nTreni
+  coinvolti nella chiusura:\n  - REG 21109 (SALERNO -> POTENZA CENTRALE) (+
+ 3m) [Transito]\n  - REG 21109 (SALERNO -> POTENZA CENTRALE) (+3m) [Transit
+ o]\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Chiusura continua per 2 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POTENZA CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21109--20261230-S11420@pl-tracker.local
+DTSTAMP:20261231T140359Z
+SEQUENCE:0
+DTSTART:20261231T155830Z
+DTEND:20261231T160300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:58 - 17:03 (primo: REG 21109) (+3 
+ min)
+DESCRIPTION:Stazione/PL: POTENZA CENTRALE (S11420)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:58:30 - 17:03:00\nTreni
+  coinvolti nella chiusura:\n  - REG 21109 (SALERNO -> POTENZA CENTRALE) (+
+ 3m)\n  - REG 21109 (SALERNO -> POTENZA CENTRALE) (+3m)\nRitardo massimo ri
+ levato: 3 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusur
+ a continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore all
+ a soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POTENZA CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21111--20261230-S11420@pl-tracker.local
+DTSTAMP:20261231T140359Z
+SEQUENCE:0
+DTSTART:20261231T162046Z
+DTEND:20261231T162616Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:20 - 17:26 (primo: REG 21111)
+DESCRIPTION:Stazione/PL: POTENZA CENTRALE (S11420)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:20:46 - 17:26:16\nTreni
+  coinvolti nella chiusura:\n  - REG 21111 (SALERNO -> POTENZA CENTRALE) [T
+ ransito]\n  - REG 21111 (SALERNO -> POTENZA CENTRALE) [Transito]\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POTENZA CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21111--20261230-S11420@pl-tracker.local
+DTSTAMP:20261231T140359Z
+SEQUENCE:0
+DTSTART:20261231T170230Z
+DTEND:20261231T171346Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:02 - 18:13 (primo: REG 21111)
+DESCRIPTION:Stazione/PL: POTENZA CENTRALE (S11420)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:02:30 - 18:13:46\nTreni
+  coinvolti nella chiusura:\n  - REG 21111 (SALERNO -> POTENZA CENTRALE)\n 
+  - REG 21111 (SALERNO -> POTENZA CENTRALE)\n  - REG 4297 (NAPOLI CENTRALE 
+ -> TARANTO) [Transito]\n  - REG 4297 (NAPOLI CENTRALE -> TARANTO) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Chiusura continua per 4 treni: intervallo utile tra i passa
+ ggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POTENZA CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4297--20261230-S11420@pl-tracker.local
+DTSTAMP:20261231T140359Z
+SEQUENCE:1
 DTSTART:20261231T174230Z
 DTEND:20261231T174700Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:42 - 18:47 (primo: REG 4297)
@@ -75,8 +194,30 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21079--20261230-S11420@pl-tracker.local
-DTSTAMP:20261231T055345Z
-SEQUENCE:1
+DTSTAMP:20261231T140359Z
+SEQUENCE:2
+DTSTART:20261231T210646Z
+DTEND:20261231T211216Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:06 - 22:12 (primo: REG 21079)
+DESCRIPTION:Stazione/PL: POTENZA CENTRALE (S11420)\nRegime chiusura: CHIUSU
+ RA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:06:46 - 22:12:16\nTreni
+  coinvolti nella chiusura:\n  - REG 21079 (SALERNO -> POTENZA CENTRALE) [T
+ ransito]\n  - REG 21079 (SALERNO -> POTENZA CENTRALE) [Transito]\nRitardo 
+ massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
+ a: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inf
+ eriore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione POTENZA CENTRALE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-21079--20261230-S11420@pl-tracker.local
+DTSTAMP:20261231T140359Z
+SEQUENCE:2
 DTSTART:20261231T214130Z
 DTEND:20261231T214600Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:41 - 22:46 (primo: REG 21079)

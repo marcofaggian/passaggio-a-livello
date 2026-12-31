@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:12015600d902231ba27af8f23dcd91673f314dc739776928a67a4d011601
- 2d5a
+X-CONTENT-HASH:c83b22040001d886734b3f56c73692b677468e37f86d3e7236bd7ee60477
+ 3ccb
 BEGIN:VEVENT
 UID:train-4151--20261230-S07213@pl-tracker.local
-DTSTAMP:20261231T055345Z
-SEQUENCE:0
+DTSTAMP:20261231T140359Z
+SEQUENCE:1
 DTSTART:20261231T035718Z
 DTEND:20261231T040248Z
 SUMMARY:[TRANSITO VELOCE] REG 4151 (ANCONA -> ROMA TERMINI) ore 05:01
@@ -33,37 +33,86 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-23768--20261230-S07213@pl-tracker.local
-DTSTAMP:20261231T055345Z
-SEQUENCE:1
-DTSTART:20261231T133030Z
-DTEND:20261231T133500Z
-SUMMARY:[FERMATA] REG 23768 (FOLIGNO -> ANCONA) ore 14:34
-DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: FERMATA\nC
- hiusura sbarre stimata: 14:30:30 - 14:35:00\nTreni coinvolti nella chiusur
- a:\n  - REG 23768 (FOLIGNO -> ANCONA)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
- aria regolare
+UID:train-23736--20261230-S07213@pl-tracker.local-arr
+DTSTAMP:20261231T140359Z
+SEQUENCE:0
+DTSTART:20261231T045500Z
+DTEND:20261231T050400Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 05:55 - 06:04 (primo: REG 23736) (+1 
+ min)
+DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 4 TRENI\nChiusura sbarre stimata: 05:55:00 - 06:04:00\nTreni coi
+ nvolti nella chiusura:\n  - REG 23736 (FOLIGNO -> ANCONA) (+1m) [Arrivo]\n
+   - REG 23736 (FOLIGNO -> ANCONA) (+1m) [Arrivo]\n  - REG 23736 (FOLIGNO -
+ > ANCONA) (+1m) [Partenza]\n  - REG 23736 (FOLIGNO -> ANCONA) (+1m) [Parte
+ nza]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota norm
+ ativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i pas
+ saggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione NOCERA UMBRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-534--20261230-S07213@pl-tracker.local
+DTSTAMP:20261231T140359Z
+SEQUENCE:0
+DTSTART:20261231T084444Z
+DTEND:20261231T084914Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:44 - 09:49 (primo: IC 534)
+DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 09:44:44 - 09:49:14\nTreni coi
+ nvolti nella chiusura:\n  - IC 534 (ROMA TERMINI -> ANCONA) [Transito]\n  
+ - IC 534 (ROMA TERMINI -> ANCONA) [Transito]\nRitardo massimo rilevato: 0 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA UMBRA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-23768--20261230-S07213@pl-tracker.local
+DTSTAMP:20261231T140359Z
+SEQUENCE:2
+DTSTART:20261231T133000Z
+DTEND:20261231T133700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:30 - 14:37 (primo: REG 23768) (+1 
+ min)
+DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: CHIUSURA C
+ ONTINUA - 2 TRENI\nChiusura sbarre stimata: 14:30:00 - 14:37:00\nTreni coi
+ nvolti nella chiusura:\n  - REG 23768 (FOLIGNO -> ANCONA) (+1m)\n  - REG 2
+ 3768 (FOLIGNO -> ANCONA) (+1m)\nRitardo massimo rilevato: 1 min\nAffidabil
+ ità stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione NOCERA UMBRA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-540--20261230-S07213@pl-tracker.local
-DTSTAMP:20261231T055345Z
-SEQUENCE:1
-DTSTART:20261231T161440Z
-DTEND:20261231T161910Z
+DTSTAMP:20261231T140359Z
+SEQUENCE:2
+DTSTART:20261231T161526Z
+DTEND:20261231T161956Z
 SUMMARY:[TRANSITO VELOCE] IC 540 (ROMA TERMINI -> ANCONA) ore 17:18
 DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: TRANSITO V
- ELOCE\nChiusura sbarre stimata: 17:14:40 - 17:19:10\nTreni coinvolti nella
+ ELOCE\nChiusura sbarre stimata: 17:15:26 - 17:19:56\nTreni coinvolti nella
   chiusura:\n  - IC 540 (ROMA TERMINI -> ANCONA) [Transito]\nRitardo massim
  o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
- nsito stimato senza fermata (42% tratta FOLIGNO -> FOSSATO DI VICO GUBBIO\
+ nsito stimato senza fermata (44% tratta FOLIGNO -> FOSSATO DI VICO GUBBIO\
  ; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione NOCERA UMBRA
 STATUS:CONFIRMED
@@ -75,8 +124,8 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4156--20261230-S07213@pl-tracker.local
-DTSTAMP:20261231T055345Z
-SEQUENCE:1
+DTSTAMP:20261231T140359Z
+SEQUENCE:2
 DTSTART:20261231T170930Z
 DTEND:20261231T171400Z
 SUMMARY:[FERMATA] REG 4156 (ROMA TERMINI -> ANCONA) ore 18:13
@@ -95,22 +144,20 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-23779--20261230-S07213@pl-tracker.local
-DTSTAMP:20261231T055345Z
-SEQUENCE:0
+DTSTAMP:20261231T140359Z
+SEQUENCE:1
 DTSTART:20261231T220330Z
 DTEND:20261231T220800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:03 - 23:08 (primo: REG 23779)
-DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: CHIUSURA C
- ONTINUA - 2 TRENI\nChiusura sbarre stimata: 23:03:30 - 23:08:00\nTreni coi
- nvolti nella chiusura:\n  - REG 23779 (ANCONA -> FOLIGNO)\n  - REG 23779 (
- ANCONA -> FOLIGNO)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 
- 90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo u
- tile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale
-  (120s)
+SUMMARY:[FERMATA] REG 23779 (ANCONA -> FOLIGNO) ore 23:07
+DESCRIPTION:Stazione/PL: NOCERA UMBRA (S07213)\nRegime chiusura: FERMATA\nC
+ hiusura sbarre stimata: 23:03:30 - 23:08:00\nTreni coinvolti nella chiusur
+ a:\n  - REG 23779 (ANCONA -> FOLIGNO)\nRitardo massimo rilevato: 0 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia or
+ aria regolare
 LOCATION:Passaggio a Livello / Stazione NOCERA UMBRA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
