@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:2fb79fe17045e7a6309b9eb44acf828e0e0c5a163e12bba71707483f5a33
- b0cc
+X-CONTENT-HASH:b5a016afeb0a2051b576f3a35a44a897b42cfe60b1330c87810bf04ae5cc
+ da6d
 BEGIN:VEVENT
 UID:train-90943--20261231-S13166@pl-tracker.local
-DTSTAMP:20270101T174026Z
-SEQUENCE:2
+DTSTAMP:20270101T225456Z
+SEQUENCE:3
 DTSTART:20270101T101830Z
 DTEND:20270101T102300Z
 SUMMARY:[FERMATA] REG 90943 (LECCE -> GAGLIANO L.) ore 11:22
@@ -33,25 +33,45 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90893--20261231-S13166@pl-tracker.local
-DTSTAMP:20270101T174026Z
+DTSTAMP:20270101T225456Z
+SEQUENCE:1
+DTSTART:20270101T113453Z
+DTEND:20270101T114023Z
+SUMMARY:[TRANSITO VELOCE] REG 90893 (LECCE -> GALLIPOLI) ore 12:39 (+4 min)
+DESCRIPTION:Stazione/PL: STERNATIA (S13166)\nRegime chiusura: TRANSITO VELO
+ CE\nChiusura sbarre stimata: 12:34:53 - 12:40:23\nTreni coinvolti nella ch
+ iusura:\n  - REG 90893 (LECCE -> GALLIPOLI) (+4m) [Transito]\nRitardo mass
+ imo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: T
+ ransito stimato senza fermata (86% tratta LECCE -> ZOLLINO\; pedale annunc
+ io fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione STERNATIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90857--20270101-S13166@pl-tracker.local
+DTSTAMP:20270101T225456Z
 SEQUENCE:0
-DTSTART:20270101T113429Z
-DTEND:20270101T113959Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:34 - 12:39 (primo: REG 90893) (+4 
- min)
+DTSTART:20270102T162830Z
+DTEND:20270102T163300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:28 - 17:33 (primo: REG 90857)
 DESCRIPTION:Stazione/PL: STERNATIA (S13166)\nRegime chiusura: CHIUSURA CONT
- INUA - 2 TRENI\nChiusura sbarre stimata: 12:34:29 - 12:39:59\nTreni coinvo
- lti nella chiusura:\n  - REG 90893 (LECCE -> GALLIPOLI) (+4m) [Transito]\n
-   - REG 90893 (LECCE -> GALLIPOLI) (+4m) [Transito]\nRitardo massimo rilev
- ato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
- ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
- oglia minima di sgombero stradale (120s)
+ INUA - 2 TRENI\nChiusura sbarre stimata: 17:28:30 - 17:33:00\nTreni coinvo
+ lti nella chiusura:\n  - REG 90857 (LECCE -> GALLIPOLI)\n  - REG 90857 (LE
+ CCE -> GALLIPOLI)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 9
+ 0%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo ut
+ ile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale 
+ (120s)
 LOCATION:Passaggio a Livello / Stazione STERNATIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.78
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

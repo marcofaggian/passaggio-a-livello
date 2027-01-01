@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:2200c452c00be79eeb8ac330a648fc41bcf6de3d7e08f4ff5d7045e5ab91
- 1724
+X-CONTENT-HASH:dfcd6dda8316d52db408ccc4dc893aff253c823e77f9006d85d80fa243ad
+ 7de7
 BEGIN:VEVENT
 UID:train-90943--20261231-S11653@pl-tracker.local
-DTSTAMP:20270101T174026Z
-SEQUENCE:2
+DTSTAMP:20270101T225456Z
+SEQUENCE:3
 DTSTART:20270101T095430Z
 DTEND:20270101T095900Z
 SUMMARY:[FERMATA] REG 90943 (LECCE -> GAGLIANO L.) ore 10:58
@@ -33,25 +33,45 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-90893--20261231-S11653@pl-tracker.local
-DTSTAMP:20270101T174026Z
+DTSTAMP:20270101T225456Z
+SEQUENCE:1
+DTSTART:20270101T111732Z
+DTEND:20270101T112302Z
+SUMMARY:[TRANSITO VELOCE] REG 90893 (LECCE -> GALLIPOLI) ore 12:21 (+4 min)
+DESCRIPTION:Stazione/PL: S.CESARIO DI LECCE (S11653)\nRegime chiusura: TRAN
+ SITO VELOCE\nChiusura sbarre stimata: 12:17:32 - 12:23:02\nTreni coinvolti
+  nella chiusura:\n  - REG 90893 (LECCE -> GALLIPOLI) (+4m) [Transito]\nRit
+ ardo massimo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (21% tratta LECCE -> ZOLLINO\; peda
+ le annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione S.CESARIO DI LECCE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90857--20270101-S11653@pl-tracker.local
+DTSTAMP:20270101T225456Z
 SEQUENCE:0
-DTSTART:20270101T111726Z
-DTEND:20270101T112256Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:17 - 12:22 (primo: REG 90893) (+4 
- min)
+DTSTART:20270102T160430Z
+DTEND:20270102T160900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:04 - 17:09 (primo: REG 90857)
 DESCRIPTION:Stazione/PL: S.CESARIO DI LECCE (S11653)\nRegime chiusura: CHIU
- SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:17:26 - 12:22:56\nTre
- ni coinvolti nella chiusura:\n  - REG 90893 (LECCE -> GALLIPOLI) (+4m) [Tr
- ansito]\n  - REG 90893 (LECCE -> GALLIPOLI) (+4m) [Transito]\nRitardo mass
- imo rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ SURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:04:30 - 17:09:00\nTre
+ ni coinvolti nella chiusura:\n  - REG 90857 (LECCE -> GALLIPOLI)\n  - REG 
+ 90857 (LECCE -> GALLIPOLI)\nRitardo massimo rilevato: 0 min\nAffidabilità
+  stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione S.CESARIO DI LECCE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.78
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR
