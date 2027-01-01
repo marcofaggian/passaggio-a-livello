@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:0c65921f0f4e0626e4bcab77398a855c9ce2842c825cfc049909a75326a3
- 4182
+X-CONTENT-HASH:3f3e5f0818ffe23471e62017388b20a2fa57d3cc362d5b4217745aa2aaf0
+ 655a
 BEGIN:VEVENT
 UID:train-10610--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T050109Z
 DTEND:20270101T050639Z
 SUMMARY:[TRANSITO VELOCE] REG 10610 (SEVESO -> MILANO CADORNA) ore 06:05
@@ -34,28 +34,79 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-10610--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T051830Z
-DTEND:20270101T052300Z
-SUMMARY:[FERMATA] REG 10610 (SEVESO -> MILANO CADORNA) ore 06:22
+DTEND:20270101T052342Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 06:18 - 06:23 (primo: REG 10610)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: FERMATA\nChiusura sbarre stimata: 06:18:30 - 06:23:00\nTreni coinvolti
-  nella chiusura:\n  - REG 10610 (SEVESO -> MILANO CADORNA)\nRitardo massim
- o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
- visione da traccia oraria regolare
+ ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 06:18:30 - 06:23
+ :42\nTreni coinvolti nella chiusura:\n  - REG 10610 (SEVESO -> MILANO CADO
+ RNA)\n  - REG 4611 (MILANO CADORNA -> ASSO) [Transito]\n  - REG 4611 (MILA
+ NO CADORNA -> ASSO) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabil
+ ità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 treni: 
+ intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
+ ero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-712--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T053445Z
+DTEND:20270101T054057Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:34 - 06:40 (primo: REG 712) (+3 mi
+ n)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 06:34:45 - 06:40
+ :57\nTreni coinvolti nella chiusura:\n  - REG 712 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) [Transito]\n  - REG 712 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
+ ransito]\n  - REG 711 (MILANO CADORNA -> CAMNAGO-LENTATE) (+3m)\n  - REG 7
+ 11 (MILANO CADORNA -> CAMNAGO-LENTATE) (+3m)\nRitardo massimo rilevato: 3 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-712--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T055016Z
+DTEND:20270101T055628Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:50 - 06:56 (primo: REG 712) (+3 mi
+ n)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:50:16 - 06:56
+ :28\nTreni coinvolti nella chiusura:\n  - REG 712 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) (+3m)\n  - REG 712 (CAMNAGO-LENTATE -> MILANO CADORNA) (+3m)\n
+ Ritardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-716--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T060308Z
 DTEND:20270101T060925Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:03 - 07:09 (primo: REG 716) (+1 mi
@@ -78,34 +129,59 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-716--20261231-S01079@pl-tracker.local-arr
-DTSTAMP:20270101T092846Z
+UID:train-4615--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
 SEQUENCE:0
-DTSTART:20270101T062036Z
+DTSTART:20270101T061840Z
 DTEND:20270101T062828Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 07:20 - 07:28 (primo: REG 716) (+5 mi
- n)
+SUMMARY:[CHIUSURA CONTINUA - 6 TRENI] 07:18 - 07:28 (primo: REG 4615) (+5 m
+ in)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 07:20:36 - 07:28
- :28\nTreni coinvolti nella chiusura:\n  - REG 716 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) (+5m) [Arrivo]\n  - REG 716 (CAMNAGO-LENTATE -> MILANO CADORNA
- ) (+5m) [Arrivo]\n  - REG 716 (CAMNAGO-LENTATE -> MILANO CADORNA) (+5m) [P
- artenza]\n  - REG 716 (CAMNAGO-LENTATE -> MILANO CADORNA) (+5m) [Partenza]
- \nRitardo massimo rilevato: 5 min\nAffidabilità stima: 99%\nNota normativ
- a/euristica: Chiusura continua per 4 treni: intervallo utile tra i passagg
- i (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ra: CHIUSURA CONTINUA - 6 TRENI\nChiusura sbarre stimata: 07:18:40 - 07:28
+ :28\nTreni coinvolti nella chiusura:\n  - REG 4615 (MILANO CADORNA -> ASSO
+ ) [Transito]\n  - REG 4615 (MILANO CADORNA -> ASSO) [Transito]\n  - REG 71
+ 6 (CAMNAGO-LENTATE -> MILANO CADORNA) (+5m) [Arrivo]\n  - REG 716 (CAMNAGO
+ -LENTATE -> MILANO CADORNA) (+5m) [Arrivo]\n  - REG 716 (CAMNAGO-LENTATE -
+ > MILANO CADORNA) (+5m) [Partenza]\n  - REG 716 (CAMNAGO-LENTATE -> MILANO
+  CADORNA) (+5m) [Partenza]\nRitardo massimo rilevato: 5 min\nAffidabilità
+  stima: 78%\nNota normativa/euristica: Chiusura continua per 6 treni: inte
+ rvallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero 
+ stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 6 TRENI,FERROVIA
 X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-717--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T063215Z
+DTEND:20270101T063840Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:32 - 07:38 (primo: REG 717) (+1 mi
+ n)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:32:15 - 07:38
+ :40\nTreni coinvolti nella chiusura:\n  - REG 717 (MILANO CADORNA -> CAMNA
+ GO-LENTATE) (+1m)\n  - REG 717 (MILANO CADORNA -> CAMNAGO-LENTATE) (+1m)\n
+ Ritardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-719--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T070230Z
 DTEND:20270101T070700Z
 SUMMARY:[FERMATA] REG 719 (MILANO CADORNA -> CAMNAGO-LENTATE) ore 08:06
@@ -124,44 +200,42 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-732--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T090220Z
 DTEND:20270101T090750Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:02 - 10:07 (primo: REG 732) (+1 mi
- n)
+SUMMARY:[TRANSITO VELOCE] REG 732 (CAMNAGO-LENTATE -> MILANO CADORNA) ore 1
+ 0:06 (+1 min)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:02:20 - 10:07
- :50\nTreni coinvolti nella chiusura:\n  - REG 732 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) (+1m) [Transito]\n  - REG 732 (CAMNAGO-LENTATE -> MILANO CADOR
- NA) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima
- : 78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo
-  utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strada
- le (120s)
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 10:02:20 - 10:07:50\nTreni c
+ oinvolti nella chiusura:\n  - REG 732 (CAMNAGO-LENTATE -> MILANO CADORNA) 
+ (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78
+ %\nNota normativa/euristica: Transito stimato senza fermata (47% tratta CE
+ SANO MADERNO -> BOVISIO MASCIAGO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-631--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T091634Z
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T091821Z
 DTEND:20270101T092447Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:16 - 10:24 (primo: REG 631) (+2 mi
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 10:18 - 10:24 (primo: REG 631) (+2 mi
  n)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 10:16:34 - 10:24
+ ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 10:18:21 - 10:24
  :47\nTreni coinvolti nella chiusura:\n  - REG 631 (MILANO CADORNA -> ASSO)
-  [Transito]\n  - REG 732 (CAMNAGO-LENTATE -> MILANO CADORNA) (+2m)\n  - RE
- G 732 (CAMNAGO-LENTATE -> MILANO CADORNA) (+2m)\nRitardo massimo rilevato:
-  2 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura conti
- nua per 3 treni: intervallo utile tra i passaggi (0s) inferiore alla sogli
- a minima di sgombero stradale (120s)
+  [Transito]\n  - REG 631 (MILANO CADORNA -> ASSO) [Transito]\n  - REG 732 
+ (CAMNAGO-LENTATE -> MILANO CADORNA) (+2m)\nRitardo massimo rilevato: 2 min
+ \nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua pe
+ r 3 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -172,87 +246,82 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-734--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T093209Z
 DTEND:20270101T094400Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 10:32 - 10:44 (primo: REG 734) (+7 mi
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:32 - 10:44 (primo: REG 734) (+7 mi
  n)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 10:32:09 - 10:44
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:32:09 - 10:44
  :00\nTreni coinvolti nella chiusura:\n  - REG 734 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) (+1m) [Transito]\n  - REG 734 (CAMNAGO-LENTATE -> MILANO CADOR
- NA) (+1m) [Transito]\n  - REG 731 (MILANO CADORNA -> CAMNAGO-LENTATE) (+7m
- )\n  - REG 731 (MILANO CADORNA -> CAMNAGO-LENTATE) (+7m)\nRitardo massimo 
- rilevato: 7 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chius
- ura continua per 4 treni: intervallo utile tra i passaggi (0s) inferiore a
- lla soglia minima di sgombero stradale (120s)
+ NO CADORNA) (+1m) [Transito]\n  - REG 731 (MILANO CADORNA -> CAMNAGO-LENTA
+ TE) (+7m)\nRitardo massimo rilevato: 7 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra 
+ i passaggi (110s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-734--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T094930Z
 DTEND:20270101T095400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:49 - 10:54 (primo: REG 734) (+1 mi
- n)
+SUMMARY:[FERMATA] REG 734 (CAMNAGO-LENTATE -> MILANO CADORNA) ore 10:53 (+1
+  min)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:49:30 - 10:54
- :00\nTreni coinvolti nella chiusura:\n  - REG 734 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) (+1m)\n  - REG 734 (CAMNAGO-LENTATE -> MILANO CADORNA) (+1m)\n
- Ritardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/
- euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ra: FERMATA\nChiusura sbarre stimata: 10:49:30 - 10:54:00\nTreni coinvolti
+  nella chiusura:\n  - REG 734 (CAMNAGO-LENTATE -> MILANO CADORNA) (+1m)\nR
+ itardo massimo rilevato: 1 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Previsione con ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-736--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T100109Z
 DTEND:20270101T100700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 11:01 - 11:07 (primo: REG 736)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:01 - 11:07 (primo: REG 736)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 11:01:09 - 11:07
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:01:09 - 11:07
  :00\nTreni coinvolti nella chiusura:\n  - REG 736 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 736 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\n  - REG 733 (MILANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
- sura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore 
- alla soglia minima di sgombero stradale (120s)
+ NO CADORNA) [Transito]\n  - REG 733 (MILANO CADORNA -> CAMNAGO-LENTATE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-736--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T101830Z
+UID:train-635--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T101629Z
 DTEND:20270101T102300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:18 - 11:23 (primo: REG 736)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:16 - 11:23 (primo: REG 635)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:18:30 - 11:23
- :00\nTreni coinvolti nella chiusura:\n  - REG 736 (CAMNAGO-LENTATE -> MILA
- NO CADORNA)\n  - REG 736 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:16:29 - 11:23
+ :00\nTreni coinvolti nella chiusura:\n  - REG 635 (MILANO CADORNA -> ASSO)
+  [Transito]\n  - REG 736 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
  hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
  re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
@@ -260,65 +329,41 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-738--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T103109Z
 DTEND:20270101T103700Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 11:31 - 11:37 (primo: REG 738)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:31 - 11:37 (primo: REG 738)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 11:31:09 - 11:37
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:31:09 - 11:37
  :00\nTreni coinvolti nella chiusura:\n  - REG 738 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 738 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\n  - REG 735 (MILANO CADORNA -> CAMNAGO-LENTATE)\n  - REG 735 (MI
- LANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+ NO CADORNA) [Transito]\n  - REG 735 (MILANO CADORNA -> CAMNAGO-LENTATE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-738--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T104830Z
 DTEND:20270101T105300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:48 - 11:53 (primo: REG 738)
+SUMMARY:[FERMATA] REG 738 (CAMNAGO-LENTATE -> MILANO CADORNA) ore 11:52
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:48:30 - 11:53
- :00\nTreni coinvolti nella chiusura:\n  - REG 738 (CAMNAGO-LENTATE -> MILA
- NO CADORNA)\n  - REG 738 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-737--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T110230Z
-DTEND:20270101T110700Z
-SUMMARY:[FERMATA] REG 737 (MILANO CADORNA -> CAMNAGO-LENTATE) ore 12:06
-DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: FERMATA\nChiusura sbarre stimata: 12:02:30 - 12:07:00\nTreni coinvolti
-  nella chiusura:\n  - REG 737 (MILANO CADORNA -> CAMNAGO-LENTATE)\nRitardo
+ ra: FERMATA\nChiusura sbarre stimata: 11:48:30 - 11:53:00\nTreni coinvolti
+  nella chiusura:\n  - REG 738 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
  ca: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
@@ -330,19 +375,64 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-737--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T110432Z
+DTEND:20270101T111117Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:04 - 12:11 (primo: REG 737) (+3 mi
+ n)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:04:32 - 12:11
+ :17\nTreni coinvolti nella chiusura:\n  - REG 737 (MILANO CADORNA -> CAMNA
+ GO-LENTATE) (+3m)\n  - REG 737 (MILANO CADORNA -> CAMNAGO-LENTATE) (+3m)\n
+ Ritardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-752--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T140109Z
 DTEND:20270101T140639Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:01 - 15:06 (primo: REG 752)
+SUMMARY:[TRANSITO VELOCE] REG 752 (CAMNAGO-LENTATE -> MILANO CADORNA) ore 1
+ 5:05
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:01:09 - 15:06
- :39\nTreni coinvolti nella chiusura:\n  - REG 752 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 752 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
-  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ ra: TRANSITO VELOCE\nChiusura sbarre stimata: 15:01:09 - 15:06:39\nTreni c
+ oinvolti nella chiusura:\n  - REG 752 (CAMNAGO-LENTATE -> MILANO CADORNA) 
+ [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (47% tratta CESANO M
+ ADERNO -> BOVISIO MASCIAGO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-651--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T141629Z
+DTEND:20270101T142300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:16 - 15:23 (primo: REG 651)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:16:29 - 15:23
+ :00\nTreni coinvolti nella chiusura:\n  - REG 651 (MILANO CADORNA -> ASSO)
+  [Transito]\n  - REG 752 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -352,40 +442,17 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-651--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
+UID:train-755--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
 SEQUENCE:0
-DTSTART:20270101T141634Z
-DTEND:20270101T142300Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:16 - 15:23 (primo: REG 651)
+DTSTART:20270101T143230Z
+DTEND:20270101T143746Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:32 - 15:37 (primo: REG 755)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:16:34 - 15:23
- :00\nTreni coinvolti nella chiusura:\n  - REG 651 (MILANO CADORNA -> ASSO)
-  [Transito]\n  - REG 752 (CAMNAGO-LENTATE -> MILANO CADORNA)\n  - REG 752 
- (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-754--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T143109Z
-DTEND:20270101T143700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:31 - 15:37 (primo: REG 754)
-DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:31:09 - 15:37
- :00\nTreni coinvolti nella chiusura:\n  - REG 754 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 754 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\n  - REG 755 (MILANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo
+ ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 15:32:30 - 15:37
+ :46\nTreni coinvolti nella chiusura:\n  - REG 755 (MILANO CADORNA -> CAMNA
+ GO-LENTATE)\n  - REG 754 (CAMNAGO-LENTATE -> MILANO CADORNA) [Transito]\n 
+  - REG 754 (CAMNAGO-LENTATE -> MILANO CADORNA) [Transito]\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
  sura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore 
  alla soglia minima di sgombero stradale (120s)
@@ -399,16 +466,61 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-754--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T144830Z
-DTEND:20270101T145300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:48 - 15:53 (primo: REG 754)
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T144732Z
+DTEND:20270101T145347Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:47 - 15:53 (primo: REG 754) (+1 mi
+ n)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:48:30 - 15:53
- :00\nTreni coinvolti nella chiusura:\n  - REG 754 (CAMNAGO-LENTATE -> MILA
- NO CADORNA)\n  - REG 754 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 15:47:32 - 15:53
+ :47\nTreni coinvolti nella chiusura:\n  - REG 754 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) (+1m)\n  - REG 754 (CAMNAGO-LENTATE -> MILANO CADORNA) (+1m)\n
+ Ritardo massimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-756--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T150109Z
+DTEND:20270101T150700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:01 - 16:07 (primo: REG 756)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:01:09 - 16:07
+ :00\nTreni coinvolti nella chiusura:\n  - REG 756 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) [Transito]\n  - REG 757 (MILANO CADORNA -> CAMNAGO-LENTATE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-657--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T151629Z
+DTEND:20270101T152300Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:16 - 16:23 (primo: REG 657)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:16:29 - 16:23
+ :00\nTreni coinvolti nella chiusura:\n  - REG 657 (MILANO CADORNA -> ASSO)
+  [Transito]\n  - REG 756 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
  hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
  re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
@@ -416,48 +528,24 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-756--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T150109Z
-DTEND:20270101T150700Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:01 - 16:07 (primo: REG 756)
-DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:01:09 - 16:07
- :00\nTreni coinvolti nella chiusura:\n  - REG 756 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 756 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\n  - REG 757 (MILANO CADORNA -> CAMNAGO-LENTATE)\n  - REG 757 (MI
- LANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-657--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
+UID:train-759--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
 SEQUENCE:0
-DTSTART:20270101T151634Z
-DTEND:20270101T152300Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:16 - 16:23 (primo: REG 657)
+DTSTART:20270101T153230Z
+DTEND:20270101T153903Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:32 - 16:39 (primo: REG 759)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:16:34 - 16:23
- :00\nTreni coinvolti nella chiusura:\n  - REG 657 (MILANO CADORNA -> ASSO)
-  [Transito]\n  - REG 756 (CAMNAGO-LENTATE -> MILANO CADORNA)\n  - REG 756 
- (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo massimo rilevato: 0 min\nAffi
- dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 3 tr
- eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
- sgombero stradale (120s)
+ ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 16:32:30 - 16:39
+ :03\nTreni coinvolti nella chiusura:\n  - REG 759 (MILANO CADORNA -> CAMNA
+ GO-LENTATE)\n  - REG 758 (CAMNAGO-LENTATE -> MILANO CADORNA) [Transito]\n 
+  - REG 758 (CAMNAGO-LENTATE -> MILANO CADORNA) [Transito]\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
+ sura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore 
+ alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -468,54 +556,31 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-758--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T153109Z
-DTEND:20270101T153700Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 16:31 - 16:37 (primo: REG 758)
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T155008Z
+DTEND:20270101T155651Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:50 - 16:56 (primo: REG 758) (+4 mi
+ n)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 16:31:09 - 16:37
- :00\nTreni coinvolti nella chiusura:\n  - REG 758 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 758 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\n  - REG 759 (MILANO CADORNA -> CAMNAGO-LENTATE)\n  - REG 759 (MI
- LANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-758--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T154830Z
-DTEND:20270101T155300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:48 - 16:53 (primo: REG 758)
-DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:48:30 - 16:53
- :00\nTreni coinvolti nella chiusura:\n  - REG 758 (CAMNAGO-LENTATE -> MILA
- NO CADORNA)\n  - REG 758 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:50:08 - 16:56
+ :51\nTreni coinvolti nella chiusura:\n  - REG 758 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) (+4m)\n  - REG 758 (CAMNAGO-LENTATE -> MILANO CADORNA) (+4m)\n
+ Ritardo massimo rilevato: 4 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-761--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T160230Z
 DTEND:20270101T160700Z
 SUMMARY:[FERMATA] REG 761 (MILANO CADORNA -> CAMNAGO-LENTATE) ore 17:06
@@ -533,9 +598,170 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-778--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
+UID:train-768--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
 SEQUENCE:0
+DTSTART:20270101T170234Z
+DTEND:20270101T170804Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:02 - 18:08 (primo: REG 768)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:02:34 - 18:08
+ :04\nTreni coinvolti nella chiusura:\n  - REG 768 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) [Transito]\n  - REG 768 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
+ ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-768--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T171841Z
+DTEND:20270101T172454Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:18 - 18:24 (primo: REG 768) (+2 mi
+ n)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:18:41 - 18:24
+ :54\nTreni coinvolti nella chiusura:\n  - REG 768 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) (+2m)\n  - REG 768 (CAMNAGO-LENTATE -> MILANO CADORNA) (+2m)\n
+ Ritardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-770--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T173248Z
+DTEND:20270101T173922Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:32 - 18:39 (primo: REG 770) (+1 mi
+ n)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 18:32:48 - 18:39
+ :22\nTreni coinvolti nella chiusura:\n  - REG 770 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) [Transito]\n  - REG 770 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
+ ransito]\n  - REG 771 (MILANO CADORNA -> CAMNAGO-LENTATE) (+1m)\n  - REG 7
+ 71 (MILANO CADORNA -> CAMNAGO-LENTATE) (+1m)\nRitardo massimo rilevato: 1 
+ min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua
+  per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia m
+ inima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-770--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T174730Z
+DTEND:20270101T175200Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:47 - 18:52 (primo: REG 770)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:47:30 - 18:52
+ :00\nTreni coinvolti nella chiusura:\n  - REG 770 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA)\n  - REG 770 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
+ imo rilevato: -1 min\nAffidabilità stima: 90%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-772--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T180109Z
+DTEND:20270101T180700Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:01 - 19:07 (primo: REG 772)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:01:09 - 19:07
+ :00\nTreni coinvolti nella chiusura:\n  - REG 772 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) [Transito]\n  - REG 772 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
+ ransito]\n  - REG 775 (MILANO CADORNA -> CAMNAGO-LENTATE)\n  - REG 775 (MI
+ LANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo rilevato: 0 min\nAffidab
+ ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-677--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T181629Z
+DTEND:20270101T182300Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:16 - 19:23 (primo: REG 677)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 19:16:29 - 19:23
+ :00\nTreni coinvolti nella chiusura:\n  - REG 677 (MILANO CADORNA -> ASSO)
+  [Transito]\n  - REG 677 (MILANO CADORNA -> ASSO) [Transito]\n  - REG 772 
+ (CAMNAGO-LENTATE -> MILANO CADORNA)\n  - REG 772 (CAMNAGO-LENTATE -> MILAN
+ O CADORNA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Chiusura continua per 4 treni: intervallo utile tra
+  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-777--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T183230Z
+DTEND:20270101T183700Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:32 - 19:37 (primo: REG 777)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:32:30 - 19:37
+ :00\nTreni coinvolti nella chiusura:\n  - REG 777 (MILANO CADORNA -> CAMNA
+ GO-LENTATE)\n  - REG 777 (MILANO CADORNA -> CAMNAGO-LENTATE)\nRitardo mass
+ imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-778--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T190109Z
 DTEND:20270101T190639Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:01 - 20:06 (primo: REG 778)
@@ -556,8 +782,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-778--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T191830Z
 DTEND:20270101T192300Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:18 - 20:23 (primo: REG 778)
@@ -578,16 +804,58 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-780--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T193109Z
 DTEND:20270101T193700Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 20:31 - 20:37 (primo: REG 780)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:31 - 20:37 (primo: REG 780)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 20:31:09 - 20:37
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:31:09 - 20:37
  :00\nTreni coinvolti nella chiusura:\n  - REG 780 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 780 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\n  - REG 783 (MILANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo
+ NO CADORNA) [Transito]\n  - REG 783 (MILANO CADORNA -> CAMNAGO-LENTATE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-780--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T194830Z
+DTEND:20270101T195300Z
+SUMMARY:[FERMATA] REG 780 (CAMNAGO-LENTATE -> MILANO CADORNA) ore 20:52
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: FERMATA\nChiusura sbarre stimata: 20:48:30 - 20:53:00\nTreni coinvolti
+  nella chiusura:\n  - REG 780 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
+ ca: Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-782--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T200109Z
+DTEND:20270101T200700Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 21:01 - 21:07 (primo: REG 782)
+DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
+ ra: CHIUSURA CONTINUA - 3 TRENI\nChiusura sbarre stimata: 21:01:09 - 21:07
+ :00\nTreni coinvolti nella chiusura:\n  - REG 782 (CAMNAGO-LENTATE -> MILA
+ NO CADORNA) [Transito]\n  - REG 782 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
+ ransito]\n  - REG 785 (MILANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo
   rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiu
  sura continua per 3 treni: intervallo utile tra i passaggi (0s) inferiore 
  alla soglia minima di sgombero stradale (120s)
@@ -600,55 +868,9 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-780--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
+UID:train-782--20261231-S01079@pl-tracker.local
+DTSTAMP:20270101T174026Z
 SEQUENCE:1
-DTSTART:20270101T194830Z
-DTEND:20270101T195300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:48 - 20:53 (primo: REG 780)
-DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:48:30 - 20:53
- :00\nTreni coinvolti nella chiusura:\n  - REG 780 (CAMNAGO-LENTATE -> MILA
- NO CADORNA)\n  - REG 780 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-782--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T200109Z
-DTEND:20270101T200700Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:01 - 21:07 (primo: REG 782)
-DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:01:09 - 21:07
- :00\nTreni coinvolti nella chiusura:\n  - REG 782 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 782 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\n  - REG 785 (MILANO CADORNA -> CAMNAGO-LENTATE)\n  - REG 785 (MI
- LANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-782--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
 DTSTART:20270101T201830Z
 DTEND:20270101T202300Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:18 - 21:23 (primo: REG 782)
@@ -669,54 +891,50 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-784--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T203109Z
 DTEND:20270101T203700Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 21:31 - 21:37 (primo: REG 784)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:31 - 21:37 (primo: REG 784)
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 4 TRENI\nChiusura sbarre stimata: 21:31:09 - 21:37
+ ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:31:09 - 21:37
  :00\nTreni coinvolti nella chiusura:\n  - REG 784 (CAMNAGO-LENTATE -> MILA
- NO CADORNA) [Transito]\n  - REG 784 (CAMNAGO-LENTATE -> MILANO CADORNA) [T
- ransito]\n  - REG 787 (MILANO CADORNA -> CAMNAGO-LENTATE)\n  - REG 787 (MI
- LANO CADORNA -> CAMNAGO-LENTATE)\nRitardo massimo rilevato: 0 min\nAffidab
- ilità stima: 78%\nNota normativa/euristica: Chiusura continua per 4 treni
- : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
- mbero stradale (120s)
+ NO CADORNA) [Transito]\n  - REG 787 (MILANO CADORNA -> CAMNAGO-LENTATE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-784--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T204830Z
 DTEND:20270101T205300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:48 - 21:53 (primo: REG 784)
+SUMMARY:[FERMATA] REG 784 (CAMNAGO-LENTATE -> MILANO CADORNA) ore 21:52
 DESCRIPTION:Stazione/PL: MILANO BRUZZANO PARCO NORD (S01079)\nRegime chiusu
- ra: CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:48:30 - 21:53
- :00\nTreni coinvolti nella chiusura:\n  - REG 784 (CAMNAGO-LENTATE -> MILA
- NO CADORNA)\n  - REG 784 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo mass
- imo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ ra: FERMATA\nChiusura sbarre stimata: 21:48:30 - 21:53:00\nTreni coinvolti
+  nella chiusura:\n  - REG 784 (CAMNAGO-LENTATE -> MILANO CADORNA)\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
+ ca: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione MILANO BRUZZANO PARCO NORD
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-789--20261231-S01079@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T210230Z
 DTEND:20270101T210700Z
 SUMMARY:[FERMATA] REG 789 (MILANO CADORNA -> CAMNAGO-LENTATE) ore 22:06

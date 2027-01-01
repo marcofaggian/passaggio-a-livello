@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:e016f061701496f0b52ec43d8b67fde4a5b7d779e613db8816d67db26f1b
- 3077
+X-CONTENT-HASH:22bdd5f82fb5d7e3889e4979954c6655a8f92357c5d8550cd55897e013d4
+ c31a
 BEGIN:VEVENT
 UID:train-18250--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T035114Z
 DTEND:20270101T035644Z
 SUMMARY:[TRANSITO VELOCE] REG 18250 (PISA CENTRALE -> FIRENZE SANTA MARIA N
@@ -35,8 +35,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18250--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T040430Z
 DTEND:20270101T040900Z
 SUMMARY:[FERMATA] REG 18250 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) 
@@ -55,35 +55,85 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18267--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T060730Z
-DTEND:20270101T061200Z
-SUMMARY:[FERMATA] REG 18267 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) ore 0
- 7:11
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 07:07:30 - 07:12:00\nTreni coinvolti nella chiusura:\n  -
-  REG 18267 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO)\nRitardo massimo rile
- vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
- e da traccia oraria regolare
+UID:train-18355--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T051511Z
+DTEND:20270101T052041Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:15 - 06:20 (primo: REG 18355) (+5 
+ min)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 06:15:11 - 06:20:41\nTreni coinvolti 
+ nella chiusura:\n  - REG 18355 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
+ ENTRALE) (+5m) [Transito]\n  - REG 18355 (FIRENZE SANTA MARIA NOVELLA -> L
+ A SPEZIA CENTRALE) (+5m) [Transito]\nRitardo massimo rilevato: 5 min\nAffi
+ dabilità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 tr
+ eni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di 
+ sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18355--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T052630Z
+DTEND:20270101T053130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:26 - 06:31 (primo: REG 18355) (+4 
+ min)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 06:26:30 - 06:31:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 18355 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
+ ENTRALE) (+4m)\n  - REG 18355 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CE
+ NTRALE) (+4m)\nRitardo massimo rilevato: 4 min\nAffidabilità stima: 99%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18267--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T060930Z
+DTEND:20270101T061500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:09 - 07:15 (primo: REG 18267) (+2 
+ min)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 07:09:30 - 07:15:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18267 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) (
+ +2m)\n  - REG 18267 (FIRENZE SANTA MARIA NOVELLA -> GROSSETO) (+2m)\nRitar
+ do massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/euris
+ tica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) 
+ inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18273--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T062032Z
-DTEND:20270101T062602Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:20 - 07:26 (primo: REG 18273)
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T062029Z
+DTEND:20270101T062559Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:20 - 07:25 (primo: REG 18273)
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 07:20:32 - 07:26:02\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 07:20:29 - 07:25:59\nTreni coinvolti 
  nella chiusura:\n  - REG 18273 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI) [Tr
  ansito]\n  - REG 18273 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI) [Transito]\
  nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativ
@@ -99,8 +149,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18264--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T064330Z
 DTEND:20270101T064830Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:43 - 07:48 (primo: REG 18264) (+3 
@@ -122,8 +172,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18357--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T070730Z
 DTEND:20270101T071200Z
 SUMMARY:[FERMATA] REG 18357 (FIRENZE SANTA MARIA NOVELLA -> VIAREGGIO) ore 
@@ -143,40 +193,39 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18277--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T071930Z
-DTEND:20270101T072717Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 08:19 - 08:27 (primo: REG 18277)
+DTEND:20270101T072720Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:19 - 08:27 (primo: REG 18277)
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 08:19:30 - 08:27:17\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 08:19:30 - 08:27:20\nTreni coinvolti 
  nella chiusura:\n  - REG 18277 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
- LE)\n  - REG 4012 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transito
- ]\n  - REG 18203 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s) i
- nferiore alla soglia minima di sgombero stradale (120s)
+ LE)\n  - REG 18203 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
+  inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18203--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T073007Z
-DTEND:20270101T073537Z
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T073013Z
+DTEND:20270101T073543Z
 SUMMARY:[TRANSITO VELOCE] REG 18203 (FIRENZE SANTA MARIA NOVELLA -> SIENA) 
  ore 08:34
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 08:30:07 - 08:35:37\nTreni coinvolti nella chiusu
+ Chiusura sbarre stimata: 08:30:13 - 08:35:43\nTreni coinvolti nella chiusu
  ra:\n  - REG 18203 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Transito]\nRita
  rdo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Transito stimato senza fermata (39% tratta MONTELUPO CAPRAIA -> EM
+ istica: Transito stimato senza fermata (42% tratta MONTELUPO CAPRAIA -> EM
  POLI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
@@ -188,8 +237,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18274--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T074714Z
 DTEND:20270101T075244Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:47 - 08:52 (primo: REG 18274)
@@ -211,153 +260,123 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18274--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T080130Z
 DTEND:20270101T080930Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:01 - 09:09 (primo: REG 18274) (+3 
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 09:01 - 09:09 (primo: REG 18274) (+3 
  min)
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 09:01:30 - 09:09:30\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 09:01:30 - 09:09:30\nTreni coinvolti 
  nella chiusura:\n  - REG 18274 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NO
  VELLA) (+3m)\n  - REG 18274 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOVEL
  LA) (+3m)\n  - REG 18359 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRAL
- E) (+3m)\n  - REG 18359 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE
- ) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota n
- ormativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i 
- passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ E) (+3m)\nRitardo massimo rilevato: 3 min\nAffidabilità stima: 99%\nNota 
+ normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
 X-PL-DELAY-MIN:3
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18280--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T085727Z
-DTEND:20270101T090803Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 09:57 - 10:08 (primo: REG 18280) (+2 
- min)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 4 TRENI\nChiusura sbarre stimata: 09:57:27 - 10:08:03\nTreni coinvolti 
- nella chiusura:\n  - REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
- LA) (+2m) [Transito]\n  - REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA 
- NOVELLA) (+2m) [Transito]\n  - REG 18278 (GROSSETO -> FIRENZE SANTA MARIA 
- NOVELLA) [Transito]\n  - REG 18278 (GROSSETO -> FIRENZE SANTA MARIA NOVELL
- A) [Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 4 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T085726Z
+DTEND:20270101T090256Z
+SUMMARY:[TRANSITO VELOCE] REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA N
+ OVELLA) ore 10:01 (+2 min)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 09:57:26 - 10:02:56\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) (+2m) [T
+ ransito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Transito stimato senza fermata (58% tratta EMPOLI -> 
+ MONTELUPO CAPRAIA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18280--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T091030Z
 DTEND:20270101T091600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:10 - 10:16 (primo: REG 18280) (+6 
- min)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 10:10:30 - 10:16:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
- LA) (+6m)\n  - REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) (+
- 6m)\nRitardo massimo rilevato: 6 min\nAffidabilità stima: 99%\nNota norma
- tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
- aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) 
+ ore 10:15 (+6 min)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 10:10:30 - 10:16:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18280 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) (+6m)\nRitardo m
+ assimo rilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica
+ : Rilevamento reale da circuito di binario
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4024--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T093005Z
-DTEND:20270101T093535Z
-SUMMARY:[TRANSITO VELOCE] REG 4024 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA
-  NOVELLA) ore 10:34
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 10:30:05 - 10:35:35\nTreni coinvolti nella chiusu
- ra:\n  - REG 4024 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Trans
- ito]\nRitardo massimo rilevato: -1 min\nAffidabilità stima: 78%\nNota nor
- mativa/euristica: Transito stimato senza fermata (69% tratta LASTRA A SIGN
- A -> FIRENZE RIFREDI\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione SIGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:-1
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18365--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T100730Z
 DTEND:20270101T101200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:07 - 11:12 (primo: REG 18365)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 11:07:30 - 11:12:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
- ENTRALE)\n  - REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTR
+ ALE) ore 11:11
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 11:07:30 - 11:12:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18365 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18209--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T101852Z
-DTEND:20270101T102422Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:18 - 11:24 (primo: REG 18209)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 11:18:52 - 11:24:22\nTreni coinvolti 
- nella chiusura:\n  - REG 18209 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Tra
- nsito]\n  - REG 18209 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Transito]\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T101855Z
+DTEND:20270101T102425Z
+SUMMARY:[TRANSITO VELOCE] REG 18209 (FIRENZE SANTA MARIA NOVELLA -> SIENA) 
+ ore 11:23
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 11:18:55 - 11:24:25\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18209 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (55% tratta FIRENZE RIFREDI -> MONTE
+ LUPO CAPRAIA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18411--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T104230Z
-DTEND:20270101T104907Z
+DTEND:20270101T104903Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:42 - 11:49 (primo: REG 18411)
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 11:42:30 - 11:49:07\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 11:42:30 - 11:49:03\nTreni coinvolti 
  nella chiusura:\n  - REG 18411 (VIAREGGIO -> FIRENZE SANTA MARIA NOVELLA)\
  n  - REG 18289 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRALE) [Transito
  ]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normati
@@ -373,8 +392,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18289--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T105230Z
 DTEND:20270101T105700Z
 SUMMARY:[FERMATA] REG 18289 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRAL
@@ -393,19 +412,67 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4030--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
+UID:train-18377--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
 SEQUENCE:1
-DTSTART:20270101T110014Z
-DTEND:20270101T110544Z
-SUMMARY:[TRANSITO VELOCE] REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SANTA MAR
- IA NOVELLA) ore 12:04
+DTSTART:20270101T135739Z
+DTEND:20270101T140309Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:57 - 15:03 (primo: REG 18377)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 14:57:39 - 15:03:09\nTreni coinvolti 
+ nella chiusura:\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
+ ENTRALE) [Transito]\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZ
+ IA CENTRALE) [Transito]\nRitardo massimo rilevato: -2 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4037--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T140804Z
+DTEND:20270101T141430Z
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 15:08 - 15:14 (primo: REG 4037) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 3 TRENI\nChiusura sbarre stimata: 15:08:04 - 15:14:30\nTreni coinvolti 
+ nella chiusura:\n  - REG 4037 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENT
+ RALE) [Transito]\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA 
+ CENTRALE) (+2m)\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
+ ENTRALE) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Chiusura continua per 3 treni: intervallo utile
+  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18301--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T144333Z
+DTEND:20270101T144903Z
+SUMMARY:[TRANSITO VELOCE] REG 18301 (FIRENZE SANTA MARIA NOVELLA -> PISA CE
+ NTRALE) ore 15:47
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 12:00:14 - 12:05:44\nTreni coinvolti nella chiusu
- ra:\n  - REG 4030 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA NOVELLA) [Tra
- nsito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota no
- rmativa/euristica: Transito stimato senza fermata (58% tratta EMPOLI -> MO
- NTELUPO CAPRAIA\; pedale annuncio fisso Vmax)
+ Chiusura sbarre stimata: 15:43:33 - 15:49:03\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18301 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (69% tratta FIRENZE RIFREDI 
+ -> LE PIAGGE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -415,264 +482,105 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-18377--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T135756Z
-DTEND:20270101T140326Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:57 - 15:03 (primo: REG 18377)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 14:57:56 - 15:03:26\nTreni coinvolti 
- nella chiusura:\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
- ENTRALE) [Transito]\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZ
- IA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
-LOCATION:Passaggio a Livello / Stazione SIGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18377--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T140730Z
-DTEND:20270101T141200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:07 - 15:12 (primo: REG 18377)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 15:07:30 - 15:12:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
- ENTRALE)\n  - REG 18377 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SIGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-18301--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T144337Z
-DTEND:20270101T144907Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:43 - 15:49 (primo: REG 18301)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 15:43:37 - 15:49:07\nTreni coinvolti 
- nella chiusura:\n  - REG 18301 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
- LE) [Transito]\n  - REG 18301 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRAL
- E) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
-LOCATION:Passaggio a Livello / Stazione SIGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18301--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T145230Z
 DTEND:20270101T145700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:52 - 15:57 (primo: REG 18301)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 15:52:30 - 15:57:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18301 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
- LE)\n  - REG 18301 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18301 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) 
+ ore 15:56
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 15:52:30 - 15:57:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18301 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18383--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T150730Z
 DTEND:20270101T151200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:07 - 16:12 (primo: REG 18383)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 16:07:30 - 16:12:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18383 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
- ENTRALE)\n  - REG 18383 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18383 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTR
+ ALE) ore 16:11
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 16:07:30 - 16:12:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18383 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18415--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T154230Z
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T154330Z
 DTEND:20270101T155044Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:42 - 16:50 (primo: REG 18415)
+SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 16:43 - 16:50 (primo: REG 18415) (+1 
+ min)
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 16:42:30 - 16:50:44\nTreni coinvolti 
+  - 3 TRENI\nChiusura sbarre stimata: 16:43:30 - 16:50:44\nTreni coinvolti 
  nella chiusura:\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA 
- NOVELLA)\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVELLA
- )\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 3 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
+ NOVELLA) (+1m)\n  - REG 18415 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA N
+ OVELLA) (+1m)\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) [Tr
+ ansito]\nRitardo massimo rilevato: 1 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 3 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18308--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T155830Z
 DTEND:20270101T160300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:58 - 17:03 (primo: REG 18308)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 16:58:30 - 17:03:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\n
-   - REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo massimo r
- ilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusu
- ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
- la soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA) ore 1
+ 7:02
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 16:58:30 - 17:03:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18308 (GROSSETO -> FIRENZE SANTA MARIA NOVELLA)\nRitardo massimo rile
+ vato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prevision
+ e da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18385--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T160730Z
-DTEND:20270101T161200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:07 - 17:12 (primo: REG 18385)
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T160930Z
+DTEND:20270101T161500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:09 - 17:15 (primo: REG 18385) (+2 
+ min)
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 17:07:30 - 17:12:00\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 17:09:30 - 17:15:00\nTreni coinvolti 
  nella chiusura:\n  - REG 18385 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA C
- ENTRALE)\n  - REG 18385 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CENTRALE
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SIGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-4044--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T161718Z
-DTEND:20270101T162422Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:17 - 17:24 (primo: REG 4044)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 17:17:18 - 17:24:22\nTreni coinvolti 
- nella chiusura:\n  - REG 4044 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOV
- ELLA) [Transito]\n  - REG 18223 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Tr
- ansito]\n  - REG 18223 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SIGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18399--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T164230Z
-DTEND:20270101T164747Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 17:42 - 17:47 (primo: REG 18399)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 17:42:30 - 17:47:47\nTreni coinvolti 
- nella chiusura:\n  - REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA 
- NOVELLA)\n  - REG 4046 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [
- Transito]\n  - REG 4046 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOVELLA) 
- [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 3 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SIGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18401--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T174230Z
-DTEND:20270101T174700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:42 - 18:47 (primo: REG 18401)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 18:42:30 - 18:47:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA 
- NOVELLA)\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVELLA
- )\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normati
- va/euristica: Chiusura continua per 2 treni: intervallo utile tra i passag
- gi (0s) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione SIGNA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-18325--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T194337Z
-DTEND:20270101T194907Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:43 - 20:49 (primo: REG 18325)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 20:43:37 - 20:49:07\nTreni coinvolti 
- nella chiusura:\n  - REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
- LE) [Transito]\n  - REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRAL
- E) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
+ ENTRALE) (+2m)\n  - REG 18385 (FIRENZE SANTA MARIA NOVELLA -> LA SPEZIA CE
+ NTRALE) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\n
  Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
  s)
@@ -680,36 +588,239 @@ LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18223--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T161855Z
+DTEND:20270101T162425Z
+SUMMARY:[TRANSITO VELOCE] REG 18223 (FIRENZE SANTA MARIA NOVELLA -> SIENA) 
+ ore 17:23
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 17:18:55 - 17:24:25\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18223 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Transito]\nRita
+ rdo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euri
+ stica: Transito stimato senza fermata (55% tratta FIRENZE RIFREDI -> MONTE
+ LUPO CAPRAIA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18399--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T164230Z
+DTEND:20270101T164700Z
+SUMMARY:[FERMATA] REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVE
+ LLA) ore 17:46
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 17:42:30 - 17:47:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18399 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\nRitardo ma
+ ssimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica:
+  Previsione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18313--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T172039Z
+DTEND:20270101T172931Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:20 - 18:29 (primo: REG 18313) (+2 
+ min)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 4 TRENI\nChiusura sbarre stimata: 18:20:39 - 18:29:31\nTreni coinvolti 
+ nella chiusura:\n  - REG 18313 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
+ LE) [Transito]\n  - REG 18313 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRAL
+ E) [Transito]\n  - REG 18234 (SIENA -> FIRENZE SANTA MARIA NOVELLA) (+2m) 
+ [Transito]\n  - REG 18234 (SIENA -> FIRENZE SANTA MARIA NOVELLA) (+2m) [Tr
+ ansito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota n
+ ormativa/euristica: Chiusura continua per 4 treni: intervallo utile tra i 
+ passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18313--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T173230Z
+DTEND:20270101T173800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:32 - 18:38 (primo: REG 18313) (+2 
+ min)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 18:32:30 - 18:38:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18313 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
+ LE) (+2m)\n  - REG 18313 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) (+
+ 2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota norma
+ tiva/euristica: Chiusura continua per 2 treni: intervallo utile tra i pass
+ aggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18314--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T174326Z
+DTEND:20270101T174900Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:43 - 18:49 (primo: REG 18314) (+2 
+ min)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 4 TRENI\nChiusura sbarre stimata: 18:43:26 - 18:49:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18314 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
+ LA) [Transito]\n  - REG 18314 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELL
+ A) [Transito]\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NO
+ VELLA) (+2m)\n  - REG 18401 (LA SPEZIA CENTRALE -> FIRENZE SANTA MARIA NOV
+ ELLA) (+2m)\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Chiusura continua per 4 treni: intervallo utile tr
+ a i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18314--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T175630Z
+DTEND:20270101T180100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:56 - 19:01 (primo: REG 18314)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 18:56:30 - 19:01:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18314 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
+ LA)\n  - REG 18314 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\nRitardo
+  massimo rilevato: -2 min\nAffidabilità stima: 90%\nNota normativa/eurist
+ ica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) i
+ nferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18316--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T184247Z
+DTEND:20270101T184817Z
+SUMMARY:[TRANSITO VELOCE] REG 18316 (LIVORNO CENTRALE -> FIRENZE SANTA MARI
+ A NOVELLA) ore 19:47
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 19:42:47 - 19:48:17\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18316 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Tran
+ sito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota nor
+ mativa/euristica: Transito stimato senza fermata (44% tratta EMPOLI -> FIR
+ ENZE SANTA MARIA NOVELLA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18229--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T192933Z
+DTEND:20270101T193503Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:29 - 20:35 (primo: REG 18229)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 20:29:33 - 20:35:03\nTreni coinvolti 
+ nella chiusura:\n  - REG 18229 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Tra
+ nsito]\n  - REG 18229 (FIRENZE SANTA MARIA NOVELLA -> SIENA) [Transito]\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18325--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T195230Z
-DTEND:20270101T195700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:52 - 20:57 (primo: REG 18325)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 20:52:30 - 20:57:00\nTreni coinvolti 
- nella chiusura:\n  - REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRA
- LE)\n  - REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T194333Z
+DTEND:20270101T194903Z
+SUMMARY:[TRANSITO VELOCE] REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CE
+ NTRALE) ore 20:47
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 20:43:33 - 20:49:03\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) [Transit
+ o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
+ iva/euristica: Transito stimato senza fermata (69% tratta FIRENZE RIFREDI 
+ -> LE PIAGGE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-18325--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T195230Z
+DTEND:20270101T195700Z
+SUMMARY:[FERMATA] REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE) 
+ ore 20:56
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
+  sbarre stimata: 20:52:30 - 20:57:00\nTreni coinvolti nella chiusura:\n  -
+  REG 18325 (FIRENZE SANTA MARIA NOVELLA -> PISA CENTRALE)\nRitardo massimo
+  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
+ isione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione SIGNA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18329--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T200730Z
 DTEND:20270101T201200Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:07 - 21:12 (primo: REG 18329)
@@ -729,31 +840,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4060--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T202041Z
-DTEND:20270101T202707Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:20 - 21:27 (primo: REG 4060)
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 21:20:41 - 21:27:07\nTreni coinvolti 
- nella chiusura:\n  - REG 4060 (PIOMBINO MARITTIMA -> FIRENZE SANTA MARIA N
- OVELLA) [Transito]\n  - REG 18331 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI) 
- [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra
-  i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+UID:train-18331--20261231-S06513@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T202133Z
+DTEND:20270101T202703Z
+SUMMARY:[TRANSITO VELOCE] REG 18331 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI)
+  ore 21:25
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
+ Chiusura sbarre stimata: 21:21:33 - 21:27:03\nTreni coinvolti nella chiusu
+ ra:\n  - REG 18331 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI) [Transito]\nRit
+ ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
+ istica: Transito stimato senza fermata (69% tratta FIRENZE RIFREDI -> LE P
+ IAGGE\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18331--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T203030Z
 DTEND:20270101T203500Z
 SUMMARY:[FERMATA] REG 18331 (FIRENZE SANTA MARIA NOVELLA -> EMPOLI) ore 21:
@@ -773,56 +884,58 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18322--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T204514Z
 DTEND:20270101T205044Z
-SUMMARY:[TRANSITO VELOCE] REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA N
- OVELLA) ore 21:49
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: TRANSITO VELOCE\n
- Chiusura sbarre stimata: 21:45:14 - 21:50:44\nTreni coinvolti nella chiusu
- ra:\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transit
- o]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normat
- iva/euristica: Transito stimato senza fermata (58% tratta EMPOLI -> MONTEL
- UPO CAPRAIA\; pedale annuncio fisso Vmax)
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:45 - 21:50 (primo: REG 18322)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 21:45:14 - 21:50:44\nTreni coinvolti 
+ nella chiusura:\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
+ LA) [Transito]\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELL
+ A) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18322--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T205830Z
 DTEND:20270101T210300Z
-SUMMARY:[FERMATA] REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA) 
- ore 22:02
-DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: FERMATA\nChiusura
-  sbarre stimata: 21:58:30 - 22:03:00\nTreni coinvolti nella chiusura:\n  -
-  REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\nRitardo massimo
-  rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Prev
- isione da traccia oraria regolare
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:58 - 22:03 (primo: REG 18322)
+DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
+  - 2 TRENI\nChiusura sbarre stimata: 21:58:30 - 22:03:00\nTreni coinvolti 
+ nella chiusura:\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVEL
+ LA)\n  - REG 18322 (PISA CENTRALE -> FIRENZE SANTA MARIA NOVELLA)\nRitardo
+  massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
+ ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
+ feriore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18337--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T210537Z
-DTEND:20270101T211107Z
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T210533Z
+DTEND:20270101T211103Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:05 - 22:11 (primo: REG 18337)
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 2 TRENI\nChiusura sbarre stimata: 22:05:37 - 22:11:07\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 22:05:33 - 22:11:03\nTreni coinvolti 
  nella chiusura:\n  - REG 18337 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CEN
  TRALE) [Transito]\n  - REG 18337 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO C
  ENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
@@ -839,25 +952,24 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-18337--20261231-S06513@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T211430Z
-DTEND:20270101T212132Z
-SUMMARY:[CHIUSURA CONTINUA - 3 TRENI] 22:14 - 22:21 (primo: REG 18337)
+DTEND:20270101T211900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:14 - 22:19 (primo: REG 18337)
 DESCRIPTION:Stazione/PL: SIGNA (S06513)\nRegime chiusura: CHIUSURA CONTINUA
-  - 3 TRENI\nChiusura sbarre stimata: 22:14:30 - 22:21:32\nTreni coinvolti 
+  - 2 TRENI\nChiusura sbarre stimata: 22:14:30 - 22:19:00\nTreni coinvolti 
  nella chiusura:\n  - REG 18337 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CEN
- TRALE)\n  - REG 18337 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRALE)\n 
-  - REG 4062 (LIVORNO CENTRALE -> FIRENZE SANTA MARIA NOVELLA) [Transito]\n
- Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Chiusura continua per 3 treni: intervallo utile tra i passaggi 
- (0s) inferiore alla soglia minima di sgombero stradale (120s)
+ TRALE)\n  - REG 18337 (FIRENZE SANTA MARIA NOVELLA -> LIVORNO CENTRALE)\nR
+ itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione SIGNA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 3 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
+X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

@@ -9,21 +9,82 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:02ea7217536978e71c3063fa8d827eb70d4da079153ae2dc0154d99afeea
- 83aa
+X-CONTENT-HASH:50d5a99c52a6de525da7fcc08ff6a21b4a64018efa8ed1284927fa4665e1
+ 8484
 BEGIN:VEVENT
 UID:train-90892--20261231-S13167@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T092816Z
+DTEND:20270101T093346Z
+SUMMARY:[TRANSITO VELOCE] REG 90892 (GALLIPOLI -> LECCE) ore 10:32 (+4 min)
+DESCRIPTION:Stazione/PL: ZOLLINO (S13167)\nRegime chiusura: TRANSITO VELOCE
+ \nChiusura sbarre stimata: 10:28:16 - 10:33:46\nTreni coinvolti nella chiu
+ sura:\n  - REG 90892 (GALLIPOLI -> LECCE) (+4m) [Transito]\nRitardo massim
+ o rilevato: 4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Tra
+ nsito stimato senza fermata (90% tratta NARDO' CENTRALE -> GALATINA\; peda
+ le annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione ZOLLINO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90892--20261231-S13167@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T094130Z
 DTEND:20270101T094600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:41 - 10:46 (primo: REG 90892) (+4 
+SUMMARY:[FERMATA] REG 90892 (GALLIPOLI -> LECCE) ore 10:45 (+4 min)
+DESCRIPTION:Stazione/PL: ZOLLINO (S13167)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 10:41:30 - 10:46:00\nTreni coinvolti nella chiusura:\n 
+  - REG 90892 (GALLIPOLI -> LECCE) (+4m)\nRitardo massimo rilevato: 4 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione con ritardo
+  propagato (+4 min)
+LOCATION:Passaggio a Livello / Stazione ZOLLINO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:4
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90943--20261231-S13167@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T102430Z
+DTEND:20270101T102900Z
+SUMMARY:[FERMATA] REG 90943 (LECCE -> GAGLIANO L.) ore 11:28
+DESCRIPTION:Stazione/PL: ZOLLINO (S13167)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 11:24:30 - 11:29:00\nTreni coinvolti nella chiusura:\n 
+  - REG 90943 (LECCE -> GAGLIANO L.)\nRitardo massimo rilevato: 0 min\nAffi
+ dabilità stima: 90%\nNota normativa/euristica: Previsione da traccia orar
+ ia regolare
+LOCATION:Passaggio a Livello / Stazione ZOLLINO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-90893--20261231-S13167@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T113930Z
+DTEND:20270101T114600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:39 - 12:46 (primo: REG 90893) (+4 
  min)
 DESCRIPTION:Stazione/PL: ZOLLINO (S13167)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 10:41:30 - 10:46:00\nTreni coinvolt
- i nella chiusura:\n  - REG 90892 (GALLIPOLI -> LECCE) (+4m)\n  - REG 90892
-  (GALLIPOLI -> LECCE) (+4m)\nRitardo massimo rilevato: 4 min\nAffidabilit
- à stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: in
+ UA - 2 TRENI\nChiusura sbarre stimata: 12:39:30 - 12:46:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 90893 (LECCE -> GALLIPOLI) (+4m)\n  - REG 90893
+  (LECCE -> GALLIPOLI) (+4m)\nRitardo massimo rilevato: 4 min\nAffidabilit
+ à stima: 99%\nNota normativa/euristica: Chiusura continua per 2 treni: in
  tervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomber
  o stradale (120s)
 LOCATION:Passaggio a Livello / Stazione ZOLLINO
@@ -31,29 +92,7 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:4
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-90943--20261231-S13167@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T102430Z
-DTEND:20270101T102900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:24 - 11:29 (primo: REG 90943)
-DESCRIPTION:Stazione/PL: ZOLLINO (S13167)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 11:24:30 - 11:29:00\nTreni coinvolt
- i nella chiusura:\n  - REG 90943 (LECCE -> GAGLIANO L.)\n  - REG 90943 (LE
- CCE -> GAGLIANO L.)\nRitardo massimo rilevato: 0 min\nAffidabilità stima:
-  90%\nNota normativa/euristica: Chiusura continua per 2 treni: intervallo 
- utile tra i passaggi (0s) inferiore alla soglia minima di sgombero stradal
- e (120s)
-LOCATION:Passaggio a Livello / Stazione ZOLLINO
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR

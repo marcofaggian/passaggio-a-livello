@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:1fb0c877e4ac6b0cb8dcff3a3db9a87c324560ef0f1541fe59c9bcc5217c
- b585
+X-CONTENT-HASH:984206c719d3a15ccc45932bcc6b7089019088a9471cbceb8da63e3e65e7
+ bfad
 BEGIN:VEVENT
 UID:train-653--20261231-S04503@pl-tracker.local-arr
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T034815Z
 DTEND:20270101T035630Z
 SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 04:48 - 04:56 (primo: IC 653) (+2 min
@@ -37,9 +37,55 @@ X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3019--20261231-S04503@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T041130Z
+DTEND:20270101T041800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:11 - 05:18 (primo: REG 3019) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 05:11:30 - 05:18:00\nTreni coinv
+ olti nella chiusura:\n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m)\
+ n  - REG 3019 (VENTIMIGLIA -> MILANO CENTRALE) (+1m)\nRitardo massimo rile
+ vato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura 
+ continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla 
+ soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-505--20261231-S04503@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T054015Z
+DTEND:20270101T054800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:40 - 06:48 (primo: IC 505) (+3 min
+ )
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 06:40:15 - 06:48:00\nTreni coinv
+ olti nella chiusura:\n  - IC 505 (VENTIMIGLIA -> ROMA TERMINI) (+3m)\n  - 
+ IC 505 (VENTIMIGLIA -> ROMA TERMINI) (+3m)\nRitardo massimo rilevato: 3 mi
+ n\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua p
+ er 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia min
+ ima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3361--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T065930Z
 DTEND:20270101T070400Z
 SUMMARY:[FERMATA] REG 3361 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 08:03
@@ -57,9 +103,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-631--20261231-S04503@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T081328Z
+DTEND:20270101T081758Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:13 - 09:17 (primo: IC 631)
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 09:13:28 - 09:17:58\nTreni coinv
+ olti nella chiusura:\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) [Transit
+ o]\n  - IC 631 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo massim
+ o rilevato: -4 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
+ iusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferior
+ e alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-633--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T094615Z
 DTEND:20270101T095100Z
 SUMMARY:[FERMATA] IC 633 (MILANO CENTRALE -> VENTIMIGLIA) ore 10:50
@@ -78,51 +146,127 @@ X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-659--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T120915Z
-DTEND:20270101T121400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:09 - 13:14 (primo: IC 659) (+5 min
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T120415Z
+DTEND:20270101T121130Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:04 - 13:11 (primo: IC 659) (+1 min
  )
 DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 13:09:15 - 13:14:00\nTreni coinv
- olti nella chiusura:\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+5m)\n 
-  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+5m)\nRitardo massimo rilevato
- : 5 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura cont
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 13:04:15 - 13:11:30\nTreni coinv
+ olti nella chiusura:\n  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+1m)\n 
+  - IC 659 (MILANO CENTRALE -> VENTIMIGLIA) (+1m)\nRitardo massimo rilevato
+ : 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
  inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
  ia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BORDIGHERA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:5
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3368--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T125730Z
-DTEND:20270101T130200Z
-SUMMARY:[FERMATA] REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 14:01
-DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: FERMATA\nChi
- usura sbarre stimata: 13:57:30 - 14:02:00\nTreni coinvolti nella chiusura:
- \n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato:
-  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
- traccia oraria regolare
+UID:train-3368--20261231-S04503@pl-tracker.local-arr
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T125300Z
+DTEND:20270101T125730Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:53 - 13:57 (primo: REG 3368) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 13:53:00 - 13:57:30\nTreni coinv
+ olti nella chiusura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+2m) 
+ [Arrivo]\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+2m) [Arrivo]\nRi
+ tardo massimo rilevato: 2 min\nAffidabilità stima: 99%\nNota normativa/eu
+ ristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0
+ s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BORDIGHERA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-3368--20261231-S04503@pl-tracker.local-dep
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T130000Z
+DTEND:20270101T130700Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 14:00 - 14:07 (primo: REG 3368) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 4 TRENI\nChiusura sbarre stimata: 14:00:00 - 14:07:00\nTreni coinv
+ olti nella chiusura:\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+2m) 
+ [Partenza]\n  - REG 3368 (GENOVA BRIGNOLE -> VENTIMIGLIA) (+2m) [Partenza]
+ \n  - REG 3371 (VENTIMIGLIA -> GENOVA BRIGNOLE) (+2m)\n  - REG 3371 (VENTI
+ MIGLIA -> GENOVA BRIGNOLE) (+2m)\nRitardo massimo rilevato: 2 min\nAffidab
+ ilità stima: 99%\nNota normativa/euristica: Chiusura continua per 4 treni
+ : intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgo
+ mbero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3137--20261231-S04503@pl-tracker.local-arr
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T143100Z
+DTEND:20270101T143900Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 15:31 - 15:39 (primo: REG 3137) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 4 TRENI\nChiusura sbarre stimata: 15:31:00 - 15:39:00\nTreni coinv
+ olti nella chiusura:\n  - REG 3137 (VENTIMIGLIA -> TORINO PORTA NUOVA) (+1
+ m) [Arrivo]\n  - REG 3137 (VENTIMIGLIA -> TORINO PORTA NUOVA) (+1m) [Arriv
+ o]\n  - REG 3137 (VENTIMIGLIA -> TORINO PORTA NUOVA) (+1m) [Partenza]\n  -
+  REG 3137 (VENTIMIGLIA -> TORINO PORTA NUOVA) (+1m) [Partenza]\nRitardo ma
+ ssimo rilevato: 1 min\nAffidabilità stima: 99%\nNota normativa/euristica:
+  Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) infer
+ iore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-681--20261231-S04503@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T160115Z
+DTEND:20270101T160900Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:01 - 17:09 (primo: IC 681) (+1 min
+ )
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 17:01:15 - 17:09:00\nTreni coinv
+ olti nella chiusura:\n  - IC 681 (VENTIMIGLIA -> MILANO CENTRALE) (+1m)\n 
+  - IC 681 (VENTIMIGLIA -> MILANO CENTRALE) (+1m)\nRitardo massimo rilevato
+ : 1 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura cont
+ inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
+ ia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
 UID:train-3376--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T164930Z
 DTEND:20270101T165400Z
 SUMMARY:[FERMATA] REG 3376 (GENOVA BRIGNOLE -> VENTIMIGLIA) ore 17:53
@@ -141,15 +285,79 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-3379--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T165930Z
 DTEND:20270101T170400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:59 - 18:04 (primo: REG 3379)
+SUMMARY:[FERMATA] REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE) ore 18:03
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 17:59:30 - 18:04:00\nTreni coinvolti nella chiusura:
+ \n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato:
+  0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da 
+ traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-639--20261231-S04503@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T181042Z
+DTEND:20270101T181512Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:10 - 19:15 (primo: IC 639)
 DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 17:59:30 - 18:04:00\nTreni coinv
- olti nella chiusura:\n  - REG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\n  - R
- EG 3379 (VENTIMIGLIA -> GENOVA BRIGNOLE)\nRitardo massimo rilevato: 0 min\
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 19:10:42 - 19:15:12\nTreni coinv
+ olti nella chiusura:\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE) [Transit
+ o]\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chi
+ usura continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore
+  alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-675--20261231-S04503@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T194615Z
+DTEND:20270101T195100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:46 - 20:51 (primo: IC 675)
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 20:46:15 - 20:51:00\nTreni coinv
+ olti nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 
+ 675 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: -3 min\nAf
+ fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
+ treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
+ i sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BORDIGHERA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-3
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-3384--20261231-S04503@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T204930Z
+DTEND:20270101T205400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:49 - 21:54 (primo: REG 3384)
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
+ TINUA - 2 TRENI\nChiusura sbarre stimata: 21:49:30 - 21:54:00\nTreni coinv
+ olti nella chiusura:\n  - REG 3384 (GENOVA BRIGNOLE -> VENTIMIGLIA)\n  - R
+ EG 3384 (GENOVA BRIGNOLE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\
  nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per
   2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minim
  a di sgombero stradale (120s)
@@ -162,88 +370,41 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-639--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T181116Z
-DTEND:20270101T181546Z
-SUMMARY:[TRANSITO VELOCE] IC 639 (VENTIMIGLIA -> MILANO CENTRALE) ore 19:14
-DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: TRANSITO VEL
- OCE\nChiusura sbarre stimata: 19:11:16 - 19:15:46\nTreni coinvolti nella c
- hiusura:\n  - IC 639 (VENTIMIGLIA -> MILANO CENTRALE) [Transito]\nRitardo 
- massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristic
- a: Transito stimato senza fermata (43% tratta VENTIMIGLIA -> SANREMO\; ped
- ale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione BORDIGHERA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-675--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T194915Z
-DTEND:20270101T195400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:49 - 20:54 (primo: IC 675)
-DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 20:49:15 - 20:54:00\nTreni coinv
- olti nella chiusura:\n  - IC 675 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 
- 675 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BORDIGHERA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
 UID:train-518--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T223015Z
 DTEND:20270101T223500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:30 - 23:35 (primo: IC 518)
-DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 23:30:15 - 23:35:00\nTreni coinv
- olti nella chiusura:\n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA)\n  - IC 518
-  (ROMA TERMINI -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAffidabil
- ità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: 
- intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgomb
- ero stradale (120s)
+SUMMARY:[FERMATA] IC 518 (ROMA TERMINI -> VENTIMIGLIA) ore 23:34
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 23:30:15 - 23:35:00\nTreni coinvolti nella chiusura:
+ \n  - IC 518 (ROMA TERMINI -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BORDIGHERA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-689--20261231-S04503@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T224715Z
 DTEND:20270101T225200Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 23:47 - 23:52 (primo: IC 689)
-DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: CHIUSURA CON
- TINUA - 2 TRENI\nChiusura sbarre stimata: 23:47:15 - 23:52:00\nTreni coinv
- olti nella chiusura:\n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\n  - IC 
- 689 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0 min\nAff
- idabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 t
- reni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di
-  sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 689 (MILANO CENTRALE -> VENTIMIGLIA) ore 23:51
+DESCRIPTION:Stazione/PL: BORDIGHERA (S04503)\nRegime chiusura: FERMATA\nChi
+ usura sbarre stimata: 23:47:15 - 23:52:00\nTreni coinvolti nella chiusura:
+ \n  - IC 689 (MILANO CENTRALE -> VENTIMIGLIA)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BORDIGHERA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC

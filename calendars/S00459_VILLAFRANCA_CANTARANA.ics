@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:372f3ad442fc38c66ebfc5dec169529425559c3ee6d476d28de23165acd0
- b906
+X-CONTENT-HASH:58351a9468b6f30211f8d9d8051e55984d07904afe90f1c6d531ca59c693
+ 319a
 BEGIN:VEVENT
 UID:train-26655--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T061330Z
 DTEND:20270101T062100Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:13 - 07:21 (primo: REG 26655) (+1 
@@ -36,8 +36,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2116--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T065719Z
 DTEND:20270101T070249Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:57 - 08:02 (primo: REG 2116)
@@ -59,30 +59,32 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-500--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T071133Z
-DTEND:20270101T071603Z
-SUMMARY:[TRANSITO VELOCE] IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) or
- e 08:15
-DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 08:11:33 - 08:16:03\nTreni coinvo
- lti nella chiusura:\n  - IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) [T
- ransito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota 
- normativa/euristica: Transito stimato senza fermata (31% tratta ASTI -> TO
- RINO LINGOTTO\; pedale annuncio fisso Vmax)
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T072454Z
+DTEND:20270101T072924Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:24 - 08:29 (primo: IC 500) (+5 min
+ )
+DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: C
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:24:54 - 08:29:24\n
+ Treni coinvolti nella chiusura:\n  - IC 500 (GENOVA BRIGNOLE -> TORINO POR
+ TA NUOVA) (+5m) [Transito]\n  - IC 500 (GENOVA BRIGNOLE -> TORINO PORTA NU
+ OVA) (+5m) [Transito]\nRitardo massimo rilevato: 5 min\nAffidabilità stim
+ a: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: intervall
+ o utile tra i passaggi (0s) inferiore alla soglia minima di sgombero strad
+ ale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2118--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T075651Z
 DTEND:20270101T080221Z
 SUMMARY:[TRANSITO VELOCE] REG 2118 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
@@ -103,16 +105,38 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2122--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T095251Z
 DTEND:20270101T095821Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:52 - 10:58 (primo: REG 2122)
+SUMMARY:[TRANSITO VELOCE] REG 2122 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ ore 10:57
+DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 10:52:51 - 10:58:21\nTreni coinvo
+ lti nella chiusura:\n  - REG 2122 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ [Transito]\nRitardo massimo rilevato: -4 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (31% tratta ASTI ->
+  TORINO LINGOTTO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2124--20261231-S00459@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T105719Z
+DTEND:20270101T110249Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:57 - 12:02 (primo: REG 2124)
 DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:52:51 - 10:58:21\n
- Treni coinvolti nella chiusura:\n  - REG 2122 (GENOVA BRIGNOLE -> TORINO P
- ORTA NUOVA) [Transito]\n  - REG 2122 (GENOVA BRIGNOLE -> TORINO PORTA NUOV
- A) [Transito]\nRitardo massimo rilevato: -4 min\nAffidabilità stima: 78%\
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:57:19 - 12:02:49\n
+ Treni coinvolti nella chiusura:\n  - REG 2124 (GENOVA BRIGNOLE -> TORINO P
+ ORTA NUOVA) [Transito]\n  - REG 2124 (GENOVA BRIGNOLE -> TORINO PORTA NUOV
+ A) [Transito]\nRitardo massimo rilevato: -7 min\nAffidabilità stima: 78%\
  nNota normativa/euristica: Chiusura continua per 2 treni: intervallo utile
   tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
  0s)
@@ -120,58 +144,35 @@ LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:-4
+X-PL-DELAY-MIN:-7
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2124--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T105651Z
-DTEND:20270101T110221Z
-SUMMARY:[TRANSITO VELOCE] REG 2124 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
- ore 12:01
+UID:train-515--20261231-S00459@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T120748Z
+DTEND:20270101T121218Z
+SUMMARY:[TRANSITO VELOCE] IC 515 (SAVONA -> TORINO PORTA NUOVA) ore 13:11
 DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: T
- RANSITO VELOCE\nChiusura sbarre stimata: 11:56:51 - 12:02:21\nTreni coinvo
- lti nella chiusura:\n  - REG 2124 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
- [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
- a normativa/euristica: Transito stimato senza fermata (31% tratta ASTI -> 
- TORINO LINGOTTO\; pedale annuncio fisso Vmax)
+ RANSITO VELOCE\nChiusura sbarre stimata: 13:07:48 - 13:12:18\nTreni coinvo
+ lti nella chiusura:\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (31% tratta ASTI -> TORINO LING
+ OTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-515--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T120748Z
-DTEND:20270101T121218Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:07 - 13:12 (primo: IC 515)
-DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 13:07:48 - 13:12:18\n
- Treni coinvolti nella chiusura:\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA)
-  [Transito]\n  - IC 515 (SAVONA -> TORINO PORTA NUOVA) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8606--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T121751Z
 DTEND:20270101T122321Z
 SUMMARY:[TRANSITO VELOCE] TRENO 8606 (ROMA TERMINI -> TORINO PORTA NUOVA) o
@@ -192,98 +193,117 @@ X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-510--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T160211Z
 DTEND:20270101T160641Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:02 - 17:06 (primo: IC 510)
-DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:02:11 - 17:06:41\n
- Treni coinvolti nella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA
- ) [Transito]\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transito]\nRitar
- do massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normativa/euri
- stica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s)
-  inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] IC 510 (SALERNO -> TORINO PORTA NUOVA) ore 17:05
+DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 17:02:11 - 17:06:41\nTreni coinvo
+ lti nella chiusura:\n  - IC 510 (SALERNO -> TORINO PORTA NUOVA) [Transito]
+ \nRitardo massimo rilevato: -3 min\nAffidabilità stima: 78%\nNota normati
+ va/euristica: Transito stimato senza fermata (31% tratta ASTI -> TORINO LI
+ NGOTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:-3
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2136--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T165651Z
 DTEND:20270101T170221Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:56 - 18:02 (primo: REG 2136)
-DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:56:51 - 18:02:21\n
- Treni coinvolti nella chiusura:\n  - REG 2136 (GENOVA BRIGNOLE -> TORINO P
- ORTA NUOVA) [Transito]\n  - REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOV
- A) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+SUMMARY:[TRANSITO VELOCE] REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ ore 18:01
+DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 17:56:51 - 18:02:21\nTreni coinvo
+ lti nella chiusura:\n  - REG 2136 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (31% tratta ASTI -> 
+ TORINO LINGOTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-2144--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
+UID:train-2138--20261231-S00459@pl-tracker.local
+DTSTAMP:20270101T174026Z
 SEQUENCE:0
-DTSTART:20270101T205651Z
-DTEND:20270101T210221Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:56 - 22:02 (primo: REG 2144)
+DTSTART:20270101T175151Z
+DTEND:20270101T175721Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:51 - 18:57 (primo: REG 2138)
 DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 21:56:51 - 22:02:21\n
- Treni coinvolti nella chiusura:\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO P
- ORTA NUOVA) [Transito]\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOV
- A) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
+ HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:51:51 - 18:57:21\n
+ Treni coinvolti nella chiusura:\n  - REG 2138 (GENOVA BRIGNOLE -> TORINO P
+ ORTA NUOVA) [Transito]\n  - REG 2138 (GENOVA BRIGNOLE -> TORINO PORTA NUOV
+ A) [Transito]\nRitardo massimo rilevato: -5 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Chiusura continua per 2 treni: intervallo utile
+  tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (12
+ 0s)
 LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-5
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-2144--20261231-S00459@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T205651Z
+DTEND:20270101T210221Z
+SUMMARY:[TRANSITO VELOCE] REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ ore 22:01
+DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 21:56:51 - 22:02:21\nTreni coinvo
+ lti nella chiusura:\n  - REG 2144 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) 
+ [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNot
+ a normativa/euristica: Transito stimato senza fermata (31% tratta ASTI -> 
+ TORINO LINGOTTO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-2146--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T215930Z
 DTEND:20270101T220400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:59 - 23:04 (primo: REG 2146)
-DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 22:59:30 - 23:04:00\n
- Treni coinvolti nella chiusura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO P
- ORTA NUOVA)\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\nRitardo
+SUMMARY:[FERMATA] REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA) ore 23:0
+ 3
+DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: F
+ ERMATA\nChiusura sbarre stimata: 22:59:30 - 23:04:00\nTreni coinvolti nell
+ a chiusura:\n  - REG 2146 (GENOVA BRIGNOLE -> TORINO PORTA NUOVA)\nRitardo
   massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+ ca: Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-796--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270102T063023Z
 DTEND:20270102T063453Z
 SUMMARY:[TRANSITO VELOCE] ICN 796 (SALERNO -> TORINO PORTA NUOVA) ore 07:33
@@ -303,30 +323,29 @@ X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-754--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270102T075055Z
 DTEND:20270102T075525Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:50 - 08:55 (primo: ICN 754)
-DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: C
- HIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 08:50:55 - 08:55:25\n
- Treni coinvolti nella chiusura:\n  - ICN 754 (LECCE -> TORINO PORTA NUOVA)
-  [Transito]\n  - ICN 754 (LECCE -> TORINO PORTA NUOVA) [Transito]\nRitardo
-  massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristi
- ca: Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) in
- feriore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[TRANSITO VELOCE] ICN 754 (LECCE -> TORINO PORTA NUOVA) ore 08:54
+DESCRIPTION:Stazione/PL: VILLAFRANCA-CANTARANA (S00459)\nRegime chiusura: T
+ RANSITO VELOCE\nChiusura sbarre stimata: 08:50:55 - 08:55:25\nTreni coinvo
+ lti nella chiusura:\n  - ICN 754 (LECCE -> TORINO PORTA NUOVA) [Transito]\
+ nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa
+ /euristica: Transito stimato senza fermata (31% tratta ASTI -> TORINO LING
+ OTTO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLAFRANCA-CANTARANA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:ICN
 END:VEVENT
 BEGIN:VEVENT
 UID:train-884--20261231-S00459@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270102T140511Z
 DTEND:20270102T140941Z
 SUMMARY:[TRANSITO VELOCE] ICN 884 (REGGIO DI CALABRIA CENTRALE -> TORINO PO

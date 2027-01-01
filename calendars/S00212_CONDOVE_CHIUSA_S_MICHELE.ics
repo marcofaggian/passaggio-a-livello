@@ -9,12 +9,12 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:72c442824e095bebee4656ca97f617464a14c726dd1e46399e323b262fc9
- 7482
+X-CONTENT-HASH:bc2015a91130ab2a7e9c1f0a9324ada1a8afc98a3d59bfb4875cbc08483c
+ 03ec
 BEGIN:VEVENT
 UID:train-26354--20261231-S00212@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
 DTSTART:20270101T061830Z
 DTEND:20270101T062530Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:18 - 07:25 (primo: REG 26354) (+1 
@@ -36,106 +36,213 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26365--20261231-S00212@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:0
-DTSTART:20270101T093330Z
-DTEND:20270101T093800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:33 - 10:38 (primo: REG 26365) (+2 
- min)
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T091804Z
+DTEND:20270101T092334Z
+SUMMARY:[TRANSITO VELOCE] REG 26365 (SUSA -> TORINO PORTA NUOVA) ore 10:22 
+ (+2 min)
 DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 10:33:30 - 10:38:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 26365 (SUSA -> TORINO PORTA NU
- OVA) (+2m)\n  - REG 26365 (SUSA -> TORINO PORTA NUOVA) (+2m)\nRitardo mass
- imo rilevato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristica: C
- hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
- re alla soglia minima di sgombero stradale (120s)
+ : TRANSITO VELOCE\nChiusura sbarre stimata: 10:18:04 - 10:23:34\nTreni coi
+ nvolti nella chiusura:\n  - REG 26365 (SUSA -> TORINO PORTA NUOVA) (+2m) [
+ Transito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota
+  normativa/euristica: Transito stimato senza fermata (58% tratta BUSSOLENO
+  -> BRUZOLO DI SUSA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-26365--20261231-S00212@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:1
+DTSTART:20270101T093330Z
+DTEND:20270101T093800Z
+SUMMARY:[FERMATA] REG 26365 (SUSA -> TORINO PORTA NUOVA) ore 10:37 (+2 min)
+DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
+ : FERMATA\nChiusura sbarre stimata: 10:33:30 - 10:38:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 26365 (SUSA -> TORINO PORTA NUOVA) (+2m)\nRitardo 
+ massimo rilevato: 2 min\nAffidabilità stima: 90%\nNota normativa/euristic
+ a: Previsione con ritardo propagato (+2 min)
+LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26362--20261231-S00212@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T101930Z
 DTEND:20270101T102400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:19 - 11:24 (primo: REG 26362)
+SUMMARY:[FERMATA] REG 26362 (TORINO PORTA NUOVA -> SUSA) ore 11:23
 DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:19:30 - 11:24:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 26362 (TORINO PORTA NUOVA -> S
- USA)\n  - REG 26362 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato
- : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura cont
- inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
- ia minima di sgombero stradale (120s)
+ : FERMATA\nChiusura sbarre stimata: 11:19:30 - 11:24:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 26362 (TORINO PORTA NUOVA -> SUSA)\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
+ visione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26964--20261231-S00212@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T111530Z
-DTEND:20270101T112100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:15 - 12:21 (primo: REG 26964)
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T111601Z
+DTEND:20270101T112131Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 12:16 - 12:21 (primo: REG 26964) (+1 
+ min)
 DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:15:30 - 12:21:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 26964 (TORINO PORTA NUOVA -> B
- ARDONECCHIA) [Transito]\n  - REG 26964 (TORINO PORTA NUOVA -> BARDONECCHIA
- ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 12:16:01 - 12:21:3
+ 1\nTreni coinvolti nella chiusura:\n  - REG 26964 (TORINO PORTA NUOVA -> B
+ ARDONECCHIA) (+1m) [Transito]\n  - REG 26964 (TORINO PORTA NUOVA -> BARDON
+ ECCHIA) (+1m) [Transito]\nRitardo massimo rilevato: 1 min\nAffidabilità s
+ tima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: interv
+ allo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero st
+ radale (120s)
 LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26972--20261231-S00212@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
-DTSTART:20270101T151530Z
-DTEND:20270101T152100Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:15 - 16:21 (primo: REG 26972)
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
+DTSTART:20270101T151601Z
+DTEND:20270101T152131Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:16 - 16:21 (primo: REG 26972)
 DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:15:30 - 16:21:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 26972 (TORINO PORTA NUOVA -> B
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 16:16:01 - 16:21:3
+ 1\nTreni coinvolti nella chiusura:\n  - REG 26972 (TORINO PORTA NUOVA -> B
  ARDONECCHIA) [Transito]\n  - REG 26972 (TORINO PORTA NUOVA -> BARDONECCHIA
- ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
- ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
- ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
- )
+ ) [Transito]\nRitardo massimo rilevato: -2 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
 LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+X-PL-DELAY-MIN:-2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-26374--20261231-S00212@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T161930Z
 DTEND:20270101T162400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:19 - 17:24 (primo: REG 26374)
+SUMMARY:[FERMATA] REG 26374 (TORINO PORTA NUOVA -> SUSA) ore 17:23
 DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
- : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:19:30 - 17:24:0
- 0\nTreni coinvolti nella chiusura:\n  - REG 26374 (TORINO PORTA NUOVA -> S
- USA)\n  - REG 26374 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato
+ : FERMATA\nChiusura sbarre stimata: 17:19:30 - 17:24:00\nTreni coinvolti n
+ ella chiusura:\n  - REG 26374 (TORINO PORTA NUOVA -> SUSA)\nRitardo massim
+ o rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pre
+ visione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-26979--20261231-S00212@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T163220Z
+DTEND:20270101T163750Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:32 - 17:37 (primo: REG 26979)
+DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 17:32:20 - 17:37:5
+ 0\nTreni coinvolti nella chiusura:\n  - REG 26979 (BARDONECCHIA -> TORINO 
+ PORTA NUOVA) [Transito]\n  - REG 26979 (BARDONECCHIA -> TORINO PORTA NUOVA
+ ) [Transito]\nRitardo massimo rilevato: -4 min\nAffidabilità stima: 78%\n
+ Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
+ tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
+ s)
+LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-4
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-26381--20261231-S00212@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T171759Z
+DTEND:20270101T172329Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:17 - 18:23 (primo: REG 26381) (+2 
+ min)
+DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:17:59 - 18:23:2
+ 9\nTreni coinvolti nella chiusura:\n  - REG 26381 (SUSA -> TORINO PORTA NU
+ OVA) (+2m) [Transito]\n  - REG 26381 (SUSA -> TORINO PORTA NUOVA) (+2m) [T
+ ransito]\nRitardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota 
+ normativa/euristica: Chiusura continua per 2 treni: intervallo utile tra i
+  passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-26381--20261231-S00212@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T173300Z
+DTEND:20270101T173930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:33 - 18:39 (primo: REG 26381) (+3 
+ min)
+DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:33:00 - 18:39:3
+ 0\nTreni coinvolti nella chiusura:\n  - REG 26381 (SUSA -> TORINO PORTA NU
+ OVA) (+3m)\n  - REG 26381 (SUSA -> TORINO PORTA NUOVA) (+3m)\nRitardo mass
+ imo rilevato: 3 min\nAffidabilità stima: 99%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:3
+X-PL-CONFIDENCE:0.99
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-26378--20261231-S00212@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T181930Z
+DTEND:20270101T182400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:19 - 19:24 (primo: REG 26378)
+DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:19:30 - 19:24:0
+ 0\nTreni coinvolti nella chiusura:\n  - REG 26378 (TORINO PORTA NUOVA -> S
+ USA)\n  - REG 26378 (TORINO PORTA NUOVA -> SUSA)\nRitardo massimo rilevato
  : 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura cont
  inua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sogl
  ia minima di sgombero stradale (120s)
@@ -148,9 +255,32 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
+UID:train-26983--20261231-S00212@pl-tracker.local
+DTSTAMP:20270101T174026Z
+SEQUENCE:0
+DTSTART:20270101T183227Z
+DTEND:20270101T183757Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:32 - 19:37 (primo: REG 26983)
+DESCRIPTION:Stazione/PL: CONDOVE-CHIUSA S.MICHELE (S00212)\nRegime chiusura
+ : CHIUSURA CONTINUA - 2 TRENI\nChiusura sbarre stimata: 19:32:27 - 19:37:5
+ 7\nTreni coinvolti nella chiusura:\n  - REG 26983 (BARDONECCHIA -> TORINO 
+ PORTA NUOVA) [Transito]\n  - REG 26983 (BARDONECCHIA -> TORINO PORTA NUOVA
+ ) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nN
+ ota normativa/euristica: Chiusura continua per 2 treni: intervallo utile t
+ ra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120s
+ )
+LOCATION:Passaggio a Livello / Stazione CONDOVE-CHIUSA S.MICHELE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
 UID:train-26984--20261231-S00212@pl-tracker.local
-DTSTAMP:20270101T092846Z
-SEQUENCE:1
+DTSTAMP:20270101T174026Z
+SEQUENCE:2
 DTSTART:20270101T211530Z
 DTEND:20270101T212100Z
 SUMMARY:[TRANSITO VELOCE] REG 26984 (TORINO PORTA NUOVA -> BARDONECCHIA) or
