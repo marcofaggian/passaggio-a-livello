@@ -9,28 +9,47 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:16451cb968cc307466bcf5c6094db8c52b790d4bc513fae07fdc5ad3068e
- 2f08
+X-CONTENT-HASH:929e8252ca76755673c961c9b77170fc37a578db0bedd6bd6f34054fe2ee
+ cf9b
 BEGIN:VEVENT
 UID:train-5196--20261231-S09062@pl-tracker.local
-DTSTAMP:20270101T015029Z
-SEQUENCE:0
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
 DTSTART:20270101T174430Z
 DTEND:20270101T174900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:44 - 18:49 (primo: REG 5196)
-DESCRIPTION:Stazione/PL: SESTO CAMPANO (S09062)\nRegime chiusura: CHIUSURA 
- CONTINUA - 2 TRENI\nChiusura sbarre stimata: 18:44:30 - 18:49:00\nTreni co
- involti nella chiusura:\n  - REG 5196 (NAPOLI CENTRALE -> BOIANO)\n  - REG
-  5196 (NAPOLI CENTRALE -> BOIANO)\nRitardo massimo rilevato: 0 min\nAffida
- bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
- i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
- ombero stradale (120s)
+SUMMARY:[FERMATA] REG 5196 (NAPOLI CENTRALE -> BOIANO) ore 18:48
+DESCRIPTION:Stazione/PL: SESTO CAMPANO (S09062)\nRegime chiusura: FERMATA\n
+ Chiusura sbarre stimata: 18:44:30 - 18:49:00\nTreni coinvolti nella chiusu
+ ra:\n  - REG 5196 (NAPOLI CENTRALE -> BOIANO)\nRitardo massimo rilevato: 0
+  min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tr
+ accia oraria regolare
 LOCATION:Passaggio a Livello / Stazione SESTO CAMPANO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-704--20261231-S09062@pl-tracker.local
+DTSTAMP:20270101T092846Z
+SEQUENCE:0
+DTSTART:20270101T194250Z
+DTEND:20270101T194720Z
+SUMMARY:[TRANSITO VELOCE] IC 704 (BARI CENTRALE -> ROMA TERMINI) ore 20:46
+DESCRIPTION:Stazione/PL: SESTO CAMPANO (S09062)\nRegime chiusura: TRANSITO 
+ VELOCE\nChiusura sbarre stimata: 20:42:50 - 20:47:20\nTreni coinvolti nell
+ a chiusura:\n  - IC 704 (BARI CENTRALE -> ROMA TERMINI) [Transito]\nRitard
+ o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
+ ica: Transito stimato senza fermata (33% tratta VAIRANO-CAIANELLO -> CASSI
+ NO\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione SESTO CAMPANO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 END:VCALENDAR

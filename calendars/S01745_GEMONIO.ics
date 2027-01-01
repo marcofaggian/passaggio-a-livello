@@ -9,22 +9,22 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:61388e9e89b3c9115394b7c1815d91907a5f26692a475a8bda7acd601fa5
- 1da0
+X-CONTENT-HASH:69923ef80159ca6cd4e19eb89dbf34603b7f8f802d5521b3a7cebce7e4c2
+ 5287
 BEGIN:VEVENT
-UID:train-13--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
+UID:train-4032--20261231-S01745@pl-tracker.local
+DTSTAMP:20270101T092846Z
 SEQUENCE:0
-DTSTART:20270101T070830Z
-DTEND:20270101T071300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:08 - 08:13 (primo: REG 13)
+DTSTART:20270101T074530Z
+DTEND:20270101T075000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:45 - 08:50 (primo: REG 4032)
 DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 08:08:30 - 08:13:00\nTreni coinvolt
- i nella chiusura:\n  - REG 13 (MILANO CADORNA -> LAVENO MOMBELLO LAGO)\n  
- - REG 13 (MILANO CADORNA -> LAVENO MOMBELLO LAGO)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+ UA - 2 TRENI\nChiusura sbarre stimata: 08:45:30 - 08:50:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 4032 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\n
+   - REG 4032 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura
+  continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla
+  soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione GEMONIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -35,52 +35,70 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-36--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
-SEQUENCE:0
-DTSTART:20270101T084530Z
-DTEND:20270101T085000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:45 - 09:50 (primo: REG 36)
-DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 09:45:30 - 09:50:00\nTreni coinvolt
- i nella chiusura:\n  - REG 36 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\n  
- - REG 36 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
+DTSTART:20270101T084630Z
+DTEND:20270101T085100Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 36 (VARESE NORD -> MILANO CADORNA) ore 09
+ :50 (+1 min)
+DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 09:46:30 - 09:51:00\nTreni coinvolti nella chiusura:\n 
+  - REG 36 (VARESE NORD -> MILANO CADORNA) (+1m)\nRitardo massimo rilevato:
+  1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con
+  ritardo propagato (+1 min)
 LOCATION:Passaggio a Livello / Stazione GEMONIO
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-36--20261231-S01745@pl-tracker.local
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
+DTSTART:20270101T084630Z
+DTEND:20270101T085100Z
+SUMMARY:[SOPPRESSO] [FERMATA] REG 36 (VARESE NORD -> MILANO CADORNA) ore 09
+ :50 (+1 min)
+DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 09:46:30 - 09:51:00\nTreni coinvolti nella chiusura:\n 
+  - REG 36 (VARESE NORD -> MILANO CADORNA) (+1m)\nRitardo massimo rilevato:
+  1 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione con
+  ritardo propagato (+1 min)
+LOCATION:Passaggio a Livello / Stazione GEMONIO
+STATUS:CANCELLED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:1
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-40--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
-SEQUENCE:0
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
 DTSTART:20270101T094530Z
 DTEND:20270101T095000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:45 - 10:50 (primo: REG 40)
-DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 10:45:30 - 10:50:00\nTreni coinvolt
- i nella chiusura:\n  - REG 40 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\n  
- - REG 40 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 40 (LAVENO MOMBELLO LAGO -> MILANO CADORNA) ore 10:49
+DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 10:45:30 - 10:50:00\nTreni coinvolti nella chiusura:\n 
+  - REG 40 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione GEMONIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-4037--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
-SEQUENCE:0
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
 DTSTART:20270101T120930Z
 DTEND:20270101T121400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:09 - 13:14 (primo: REG 4037)
@@ -100,9 +118,31 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-4060--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
+UID:train-56--20261231-S01745@pl-tracker.local
+DTSTAMP:20270101T092846Z
 SEQUENCE:0
+DTSTART:20270101T134530Z
+DTEND:20270101T135000Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 14:45 - 14:50 (primo: REG 56)
+DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: CHIUSURA CONTIN
+ UA - 2 TRENI\nChiusura sbarre stimata: 14:45:30 - 14:50:00\nTreni coinvolt
+ i nella chiusura:\n  - REG 56 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\n  
+ - REG 56 (LAVENO MOMBELLO LAGO -> MILANO CADORNA)\nRitardo massimo rilevat
+ o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
+ tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione GEMONIO
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-4060--20261231-S01745@pl-tracker.local
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
 DTSTART:20270101T144530Z
 DTEND:20270101T145000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:45 - 15:50 (primo: REG 4060)
@@ -123,30 +163,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-55--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
-SEQUENCE:0
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
 DTSTART:20270101T160930Z
 DTEND:20270101T161400Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:09 - 17:14 (primo: REG 55)
-DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: CHIUSURA CONTIN
- UA - 2 TRENI\nChiusura sbarre stimata: 17:09:30 - 17:14:00\nTreni coinvolt
- i nella chiusura:\n  - REG 55 (MILANO CADORNA -> LAVENO MOMBELLO LAGO)\n  
- - REG 55 (MILANO CADORNA -> LAVENO MOMBELLO LAGO)\nRitardo massimo rilevat
- o: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura con
- tinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
- lia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 55 (MILANO CADORNA -> LAVENO MOMBELLO LAGO) ore 17:13
+DESCRIPTION:Stazione/PL: GEMONIO (S01745)\nRegime chiusura: FERMATA\nChiusu
+ ra sbarre stimata: 17:09:30 - 17:14:00\nTreni coinvolti nella chiusura:\n 
+  - REG 55 (MILANO CADORNA -> LAVENO MOMBELLO LAGO)\nRitardo massimo rileva
+ to: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione 
+ da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione GEMONIO
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-82--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
-SEQUENCE:0
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
 DTSTART:20270101T184530Z
 DTEND:20270101T185000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:45 - 19:50 (primo: REG 82)
@@ -167,8 +205,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-84--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
-SEQUENCE:0
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
 DTSTART:20270101T194530Z
 DTEND:20270101T195000Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:45 - 20:50 (primo: REG 84)
@@ -189,8 +227,8 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-83--20261231-S01745@pl-tracker.local
-DTSTAMP:20270101T015029Z
-SEQUENCE:0
+DTSTAMP:20270101T092846Z
+SEQUENCE:1
 DTSTART:20270101T210930Z
 DTEND:20270101T211400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 22:09 - 22:14 (primo: REG 83)
