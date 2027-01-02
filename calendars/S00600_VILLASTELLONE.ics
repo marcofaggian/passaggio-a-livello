@@ -9,22 +9,22 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:ec148c54b112683262e91968adcb9c1a9f25b9f2ff709322016c7d4149fe
- 449d
+X-CONTENT-HASH:439f0b80d687db7e2ae92fb81565bff054566c7a6217ca0be6595a3e2555
+ bd24
 BEGIN:VEVENT
-UID:train-3115--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T053739Z
-DTEND:20261229T054309Z
-SUMMARY:[TRANSITO VELOCE] REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) ore 
- 06:41
+UID:train-2110--20270101-S00600@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T041636Z
+DTEND:20270102T042206Z
+SUMMARY:[TRANSITO VELOCE] REG 2110 (ALESSANDRIA -> TORINO PORTA NUOVA) ore 
+ 05:20
 DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 06:37:39 - 06:43:09\nTreni coinvolti nell
- a chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) [Transito]\n
+ VELOCE\nChiusura sbarre stimata: 05:16:36 - 05:22:06\nTreni coinvolti nell
+ a chiusura:\n  - REG 2110 (ALESSANDRIA -> TORINO PORTA NUOVA) [Transito]\n
  Ritardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (71% tratta TORINO LINGOTTO -> C
- ARMAGNOLA\; pedale annuncio fisso Vmax)
+ euristica: Transito stimato senza fermata (17% tratta TROFARELLO -> MONCAL
+ IERI\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -34,81 +34,107 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-26755--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T060630Z
-DTEND:20261229T061200Z
-SUMMARY:[FERMATA] REG 26755 (TORINO PORTA NUOVA -> FOSSANO) ore 07:11 (+5 m
- in)
-DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: FERMATA\n
- Chiusura sbarre stimata: 07:06:30 - 07:12:00\nTreni coinvolti nella chiusu
- ra:\n  - REG 26755 (TORINO PORTA NUOVA -> FOSSANO) (+5m)\nRitardo massimo 
- rilevato: 5 min\nAffidabilità stima: 99%\nNota normativa/euristica: Rilev
- amento reale da circuito di binario
+UID:train-3115--20270101-S00600@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T055248Z
+DTEND:20270102T055818Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:52 - 06:58 (primo: REG 3115)
+DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 06:52:48 - 06:58:18\nTreni co
+ involti nella chiusura:\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) 
+ [Transito]\n  - REG 3115 (TORINO PORTA NUOVA -> VENTIMIGLIA) [Transito]\nR
+ itardo massimo rilevato: -2 min\nAffidabilità stima: 78%\nNota normativa/
+ euristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi 
+ (0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:FERMATA,FERROVIA
-X-PL-DELAY-MIN:5
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-2
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-26755--20270101-S00600@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T060730Z
+DTEND:20270102T061230Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:07 - 07:12 (primo: REG 26755) (+6 
+ min)
+DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:07:30 - 07:12:30\nTreni co
+ involti nella chiusura:\n  - REG 26755 (TORINO PORTA NUOVA -> FOSSANO) (+6
+ m)\n  - REG 26755 (TORINO PORTA NUOVA -> FOSSANO) (+6m)\nRitardo massimo r
+ ilevato: 6 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusu
+ ra continua per 2 treni: intervallo utile tra i passaggi (0s) inferiore al
+ la soglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:6
 X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3215--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T063737Z
-DTEND:20261229T064307Z
-SUMMARY:[TRANSITO VELOCE] REG 3215 (TORINO PORTA NUOVA -> CUNEO) ore 07:41 
- (+3 min)
-DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 07:37:37 - 07:43:07\nTreni coinvolti nell
- a chiusura:\n  - REG 3215 (TORINO PORTA NUOVA -> CUNEO) (+3m) [Transito]\n
- Ritardo massimo rilevato: 3 min\nAffidabilità stima: 78%\nNota normativa/
- euristica: Transito stimato senza fermata (71% tratta TORINO LINGOTTO -> C
- ARMAGNOLA\; pedale annuncio fisso Vmax)
+UID:train-3215--20270101-S00600@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T063418Z
+DTEND:20270102T063948Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:34 - 07:39 (primo: REG 3215)
+DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 07:34:18 - 07:39:48\nTreni co
+ involti nella chiusura:\n  - REG 3215 (TORINO PORTA NUOVA -> CUNEO) [Trans
+ ito]\n  - REG 3215 (TORINO PORTA NUOVA -> CUNEO) [Transito]\nRitardo massi
+ mo rilevato: -5 min\nAffidabilità stima: 78%\nNota normativa/euristica: C
+ hiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferio
+ re alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:3
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:-5
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3121--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T093739Z
-DTEND:20261229T094309Z
-SUMMARY:[TRANSITO VELOCE] REG 3121 (TORINO PORTA NUOVA -> SAVONA) ore 10:41
-DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 10:37:39 - 10:43:09\nTreni coinvolti nell
- a chiusura:\n  - REG 3121 (TORINO PORTA NUOVA -> SAVONA) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (71% tratta TORINO LINGOTTO -> CARMAG
- NOLA\; pedale annuncio fisso Vmax)
+UID:train-3223--20270101-S00600@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T104011Z
+DTEND:20270102T104541Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:40 - 11:45 (primo: REG 3223) (+2 m
+ in)
+DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 11:40:11 - 11:45:41\nTreni co
+ involti nella chiusura:\n  - REG 3223 (TORINO PORTA NUOVA -> CUNEO) (+2m) 
+ [Transito]\n  - REG 3223 (TORINO PORTA NUOVA -> CUNEO) (+2m) [Transito]\nR
+ itardo massimo rilevato: 2 min\nAffidabilità stima: 78%\nNota normativa/e
+ uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
+ 0s) inferiore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:2
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3231--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T143739Z
-DTEND:20261229T144309Z
-SUMMARY:[TRANSITO VELOCE] REG 3231 (TORINO PORTA NUOVA -> CUNEO) ore 15:41
+UID:train-3231--20270101-S00600@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T143811Z
+DTEND:20270102T144341Z
+SUMMARY:[TRANSITO VELOCE] REG 3231 (TORINO PORTA NUOVA -> CUNEO) ore 15:42
 DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 15:37:39 - 15:43:09\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 15:38:11 - 15:43:41\nTreni coinvolti nell
  a chiusura:\n  - REG 3231 (TORINO PORTA NUOVA -> CUNEO) [Transito]\nRitard
  o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (71% tratta TORINO LINGOTTO -> CARMAGN
+ ica: Transito stimato senza fermata (75% tratta TORINO LINGOTTO -> CARMAGN
  OLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
 STATUS:CONFIRMED
@@ -119,17 +145,17 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3133--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T153739Z
-DTEND:20261229T154309Z
-SUMMARY:[TRANSITO VELOCE] REG 3133 (TORINO PORTA NUOVA -> SAVONA) ore 16:41
+UID:train-3133--20270101-S00600@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T153811Z
+DTEND:20270102T154341Z
+SUMMARY:[TRANSITO VELOCE] REG 3133 (TORINO PORTA NUOVA -> SAVONA) ore 16:42
 DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 16:37:39 - 16:43:09\nTreni coinvolti nell
+ VELOCE\nChiusura sbarre stimata: 16:38:11 - 16:43:41\nTreni coinvolti nell
  a chiusura:\n  - REG 3133 (TORINO PORTA NUOVA -> SAVONA) [Transito]\nRitar
  do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (71% tratta TORINO LINGOTTO -> CARMAG
+ tica: Transito stimato senza fermata (75% tratta TORINO LINGOTTO -> CARMAG
  NOLA\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
 STATUS:CONFIRMED
@@ -140,64 +166,23 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-3107--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T180639Z
-DTEND:20261229T181209Z
-SUMMARY:[TRANSITO VELOCE] REG 3107 (TORINO PORTA NUOVA -> SAVONA) ore 19:10
-DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 19:06:39 - 19:12:09\nTreni coinvolti nell
- a chiusura:\n  - REG 3107 (TORINO PORTA NUOVA -> SAVONA) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (71% tratta TORINO LINGOTTO -> CARMAG
- NOLA\; pedale annuncio fisso Vmax)
+UID:train-3143--20270101-S00600@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T193811Z
+DTEND:20270102T194341Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:38 - 20:43 (primo: REG 3143)
+DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: CHIUSURA 
+ CONTINUA - 2 TRENI\nChiusura sbarre stimata: 20:38:11 - 20:43:41\nTreni co
+ involti nella chiusura:\n  - REG 3143 (TORINO PORTA NUOVA -> SAVONA) [Tran
+ sito]\n  - REG 3143 (TORINO PORTA NUOVA -> SAVONA) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) inferi
+ ore alla soglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3143--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T193739Z
-DTEND:20261229T194309Z
-SUMMARY:[TRANSITO VELOCE] REG 3143 (TORINO PORTA NUOVA -> SAVONA) ore 20:41
-DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 20:37:39 - 20:43:09\nTreni coinvolti nell
- a chiusura:\n  - REG 3143 (TORINO PORTA NUOVA -> SAVONA) [Transito]\nRitar
- do massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euris
- tica: Transito stimato senza fermata (71% tratta TORINO LINGOTTO -> CARMAG
- NOLA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-3243--20261228-S00600@pl-tracker.local
-DTSTAMP:20261229T225207Z
-SEQUENCE:1
-DTSTART:20261229T203739Z
-DTEND:20261229T204309Z
-SUMMARY:[TRANSITO VELOCE] REG 3243 (TORINO PORTA NUOVA -> CUNEO) ore 21:41
-DESCRIPTION:Stazione/PL: VILLASTELLONE (S00600)\nRegime chiusura: TRANSITO 
- VELOCE\nChiusura sbarre stimata: 21:37:39 - 21:43:09\nTreni coinvolti nell
- a chiusura:\n  - REG 3243 (TORINO PORTA NUOVA -> CUNEO) [Transito]\nRitard
- o massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eurist
- ica: Transito stimato senza fermata (71% tratta TORINO LINGOTTO -> CARMAGN
- OLA\; pedale annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione VILLASTELLONE
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG

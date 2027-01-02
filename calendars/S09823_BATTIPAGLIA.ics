@@ -9,20 +9,81 @@ X-WR-CALDESC:Stima chiusura sbarre e transiti ferroviari inferiti da dati p
 X-WR-TIMEZONE:Europe/Rome
 REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
-X-CONTENT-HASH:7712768d2573b6bc35c6f7f4aef90dd37a94c561e112b7cd6cbd45ca0bed
- 78fc
+X-CONTENT-HASH:dd8564c69ecc139285f57ba6c966e1f017d2429b605c354547a170495092
+ 21b5
 BEGIN:VEVENT
 UID:train-9612--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T040130Z
 DTEND:20270102T040600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 05:01 - 05:06 (primo: TRENO 9612)
+SUMMARY:[FERMATA] TRENO 9612 (BATTIPAGLIA -> TORINO PORTA NUOVA) ore 05:05
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 05:01:30 - 05:06:00\nTreni coinvolti nella chiusura
+ :\n  - TRENO 9612 (BATTIPAGLIA -> TORINO PORTA NUOVA)\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsio
+ ne da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5339--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T044351Z
+DTEND:20270102T044921Z
+SUMMARY:[TRANSITO VELOCE] REG 5339 (SALERNO -> PAOLA) ore 05:48
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 05:43:51 - 05:49:21\nTreni coinvolti nella 
+ chiusura:\n  - REG 5339 (SALERNO -> PAOLA) [Transito]\nRitardo massimo ril
+ evato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Transito
+  stimato senza fermata (73% tratta SALERNO -> PONTECAGNANO\; pedale annunc
+ io fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5339--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T050530Z
+DTEND:20270102T051000Z
+SUMMARY:[FERMATA] REG 5339 (SALERNO -> PAOLA) ore 06:09
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 06:05:30 - 06:10:00\nTreni coinvolti nella chiusura
+ :\n  - REG 5339 (SALERNO -> PAOLA)\nRitardo massimo rilevato: 0 min\nAffid
+ abilità stima: 90%\nNota normativa/euristica: Previsione da traccia orari
+ a regolare
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5969--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T054451Z
+DTEND:20270102T055021Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:44 - 06:50 (primo: REG 5969)
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 05:01:30 - 05:06:00\nTreni coin
- volti nella chiusura:\n  - TRENO 9612 (BATTIPAGLIA -> TORINO PORTA NUOVA)\
- n  - TRENO 9612 (BATTIPAGLIA -> TORINO PORTA NUOVA)\nRitardo massimo rilev
- ato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura c
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 06:44:51 - 06:50:21\nTreni coin
+ volti nella chiusura:\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) [Transito]\
+ n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) [Transito]\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
  ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
  oglia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
@@ -30,87 +91,45 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:TRENO
-END:VEVENT
-BEGIN:VEVENT
-UID:train-5339--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T050530Z
-DTEND:20270102T051000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 06:05 - 06:10 (primo: REG 5339)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 06:05:30 - 06:10:00\nTreni coin
- volti nella chiusura:\n  - REG 5339 (SALERNO -> PAOLA)\n  - REG 5339 (SALE
- RNO -> PAOLA)\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 90%\n
- Nota normativa/euristica: Chiusura continua per 2 treni: intervallo utile 
- tra i passaggi (0s) inferiore alla soglia minima di sgombero stradale (120
- s)
-LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
-UID:train-5969--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T053616Z
-DTEND:20270102T054146Z
-SUMMARY:[TRANSITO VELOCE] REG 5969 (NAPOLI CENTRALE -> SAPRI) ore 06:40
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: TRANSITO VE
- LOCE\nChiusura sbarre stimata: 06:36:16 - 06:41:46\nTreni coinvolti nella 
- chiusura:\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (69% tratta SALERNO -> PONTECAGNANO\; pedal
- e annuncio fisso Vmax)
-LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:TRANSITO VELOCE,FERROVIA
-X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5212--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T055530Z
-DTEND:20270102T060200Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:55 - 07:02 (primo: REG 5212)
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T055330Z
+DTEND:20270102T060430Z
+SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 06:53 - 07:04 (primo: REG 5212) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 4 TRENI\nChiusura sbarre stimata: 06:55:30 - 07:02:00\nTreni coin
+ NTINUA - 4 TRENI\nChiusura sbarre stimata: 06:53:30 - 07:04:30\nTreni coin
  volti nella chiusura:\n  - REG 5212 (SAPRI -> NAPOLI CENTRALE)\n  - REG 52
- 12 (SAPRI -> NAPOLI CENTRALE)\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI)\n  
- - REG 5969 (NAPOLI CENTRALE -> SAPRI)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 4 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+ 12 (SAPRI -> NAPOLI CENTRALE)\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) (+2
+ m)\n  - REG 5969 (NAPOLI CENTRALE -> SAPRI) (+2m)\nRitardo massimo rilevat
+ o: 2 min\nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura con
+ tinua per 4 treni: intervallo utile tra i passaggi (0s) inferiore alla sog
+ lia minima di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5577--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T063157Z
-DTEND:20270102T063727Z
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T063219Z
+DTEND:20270102T063749Z
 SUMMARY:[TRANSITO VELOCE] REG 5577 (NAPOLI CENTRALE -> PAOLA) ore 07:36
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: TRANSITO VE
- LOCE\nChiusura sbarre stimata: 07:31:57 - 07:37:27\nTreni coinvolti nella 
+ LOCE\nChiusura sbarre stimata: 07:32:19 - 07:37:49\nTreni coinvolti nella 
  chiusura:\n  - REG 5577 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo mas
  simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Transito stimato senza fermata (69% tratta SALERNO -> PONTECAGNANO\; pedal
+ Transito stimato senza fermata (73% tratta SALERNO -> PONTECAGNANO\; pedal
  e annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
@@ -122,185 +141,285 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5577--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T065130Z
 DTEND:20270102T065600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 07:51 - 07:56 (primo: REG 5577)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 07:51:30 - 07:56:00\nTreni coin
- volti nella chiusura:\n  - REG 5577 (NAPOLI CENTRALE -> PAOLA)\n  - REG 55
- 77 (NAPOLI CENTRALE -> PAOLA)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+SUMMARY:[FERMATA] REG 5577 (NAPOLI CENTRALE -> PAOLA) ore 07:55
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 07:51:30 - 07:56:00\nTreni coinvolti nella chiusura
+ :\n  - REG 5577 (NAPOLI CENTRALE -> PAOLA)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5347--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:1
-DTSTART:20270102T071230Z
-DTEND:20270102T071700Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:12 - 08:17 (primo: REG 5347)
+DTSTAMP:20270102T102846Z
+SEQUENCE:2
+DTSTART:20270102T071300Z
+DTEND:20270102T071930Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:13 - 08:19 (primo: REG 5347) (+2 m
+ in)
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:12:30 - 08:17:00\nTreni coin
- volti nella chiusura:\n  - REG 5347 (NAPOLI CENTRALE -> EBOLI)\n  - REG 53
- 47 (NAPOLI CENTRALE -> EBOLI)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:13:00 - 08:19:30\nTreni coin
+ volti nella chiusura:\n  - REG 5347 (NAPOLI CENTRALE -> EBOLI) (+2m)\n  - 
+ REG 5347 (NAPOLI CENTRALE -> EBOLI) (+2m)\nRitardo massimo rilevato: 2 min
+ \nAffidabilità stima: 99%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
+X-PL-DELAY-MIN:2
+X-PL-CONFIDENCE:0.99
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5215--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T075130Z
-DTEND:20270102T075600Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 08:51 - 08:56 (primo: REG 5215)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 08:51:30 - 08:56:00\nTreni coin
- volti nella chiusura:\n  - REG 5215 (NAPOLI CENTRALE -> SAPRI)\n  - REG 52
- 15 (NAPOLI CENTRALE -> SAPRI)\nRitardo massimo rilevato: 0 min\nAffidabili
- tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
- ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
- ro stradale (120s)
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T073135Z
+DTEND:20270102T073705Z
+SUMMARY:[TRANSITO VELOCE] REG 5215 (NAPOLI CENTRALE -> SAPRI) ore 08:35
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 08:31:35 - 08:37:05\nTreni coinvolti nella 
+ chiusura:\n  - REG 5215 (NAPOLI CENTRALE -> SAPRI) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (73% tratta SALERNO -> PONTECAGNANO\; pedal
+ e annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5215--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T075130Z
+DTEND:20270102T075600Z
+SUMMARY:[FERMATA] REG 5215 (NAPOLI CENTRALE -> SAPRI) ore 08:55
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 08:51:30 - 08:56:00\nTreni coinvolti nella chiusura
+ :\n  - REG 5215 (NAPOLI CENTRALE -> SAPRI)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-701--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T083515Z
 DTEND:20270102T084000Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 09:35 - 09:40 (primo: IC 701)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 09:35:15 - 09:40:00\nTreni coin
- volti nella chiusura:\n  - IC 701 (ROMA TERMINI -> TARANTO)\n  - IC 701 (R
- OMA TERMINI -> TARANTO)\nRitardo massimo rilevato: 0 min\nAffidabilità st
- ima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: interva
- llo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero str
- adale (120s)
+SUMMARY:[FERMATA] IC 701 (ROMA TERMINI -> TARANTO) ore 09:39
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 09:35:15 - 09:40:00\nTreni coinvolti nella chiusura
+ :\n  - IC 701 (ROMA TERMINI -> TARANTO)\nRitardo massimo rilevato: 0 min\n
+ Affidabilità stima: 90%\nNota normativa/euristica: Previsione da traccia 
+ oraria regolare
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-550--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T091015Z
 DTEND:20270102T091500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:10 - 10:15 (primo: IC 550)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 10:10:15 - 10:15:00\nTreni coin
- volti nella chiusura:\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TER
- MINI)\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
+ 10:14
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 10:10:15 - 10:15:00\nTreni coinvolti nella chiusura
+ :\n  - IC 550 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:IC
 END:VEVENT
 BEGIN:VEVENT
 UID:train-9584--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T092617Z
-DTEND:20270102T093147Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:26 - 10:31 (primo: TRENO 9584)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 10:26:17 - 10:31:47\nTreni coin
- volti nella chiusura:\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORI
- NO PORTA NUOVA) [Transito]\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE ->
-  TORINO PORTA NUOVA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabi
- lità stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni:
-  intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgom
- bero stradale (120s)
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T092550Z
+DTEND:20270102T093120Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO
+  PORTA NUOVA) ore 10:30
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 10:25:50 - 10:31:20\nTreni coinvolti nella 
+ chiusura:\n  - TRENO 9584 (REGGIO DI CALABRIA CENTRALE -> TORINO PORTA NUO
+ VA) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\
+ nNota normativa/euristica: Transito stimato senza fermata (52% tratta AGRO
+ POLI CASTELLABATE -> SALERNO\; pedale annuncio fisso Vmax)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
 UID:train-8863--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T095430Z
 DTEND:20270102T095900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 10:54 - 10:59 (primo: TRENO 8863)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 10:54:30 - 10:59:00\nTreni coin
- volti nella chiusura:\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA 
- CENTRALE)\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nR
- itardo massimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/e
- uristica: Chiusura continua per 2 treni: intervallo utile tra i passaggi (
- 0s) inferiore alla soglia minima di sgombero stradale (120s)
+SUMMARY:[FERMATA] TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) 
+ ore 10:58
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 10:54:30 - 10:59:00\nTreni coinvolti nella chiusura
+ :\n  - TRENO 8863 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo m
+ assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
+ : Previsione da traccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-552--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
+UID:train-5202--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
 SEQUENCE:0
+DTSTART:20270102T103630Z
+DTEND:20270102T104100Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:36 - 11:41 (primo: REG 5202) (+1 m
+ in)
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:36:30 - 11:41:00\nTreni coin
+ volti nella chiusura:\n  - REG 5202 (SAPRI -> NAPOLI CENTRALE) (+1m)\n  - 
+ REG 5202 (SAPRI -> NAPOLI CENTRALE) (+1m)\nRitardo massimo rilevato: 1 min
+ \nAffidabilità stima: 90%\nNota normativa/euristica: Chiusura continua pe
+ r 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mini
+ ma di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:1
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-552--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T105415Z
 DTEND:20270102T105900Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 11:54 - 11:59 (primo: IC 552)
+SUMMARY:[FERMATA] IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
+ 11:58
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 11:54:15 - 11:59:00\nTreni coinvolti nella chiusura
+ :\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5583--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T123219Z
+DTEND:20270102T123749Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:32 - 13:37 (primo: REG 5583)
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 11:54:15 - 11:59:00\nTreni coin
- volti nella chiusura:\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TER
- MINI)\n  - IC 552 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 13:32:19 - 13:37:49\nTreni coin
+ volti nella chiusura:\n  - REG 5583 (NAPOLI CENTRALE -> PAOLA) [Transito]\
+ n  - REG 5583 (NAPOLI CENTRALE -> PAOLA) [Transito]\nRitardo massimo rilev
+ ato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura c
+ ontinua per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla s
+ oglia minima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5583--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T125030Z
+DTEND:20270102T125500Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 13:50 - 13:55 (primo: REG 5583)
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 13:50:30 - 13:55:00\nTreni coin
+ volti nella chiusura:\n  - REG 5583 (NAPOLI CENTRALE -> PAOLA)\n  - REG 55
+ 83 (NAPOLI CENTRALE -> PAOLA)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5592--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T141727Z
+DTEND:20270102T142257Z
+SUMMARY:[TRANSITO VELOCE] REG 5592 (PAOLA -> NAPOLI CENTRALE) ore 15:21
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 15:17:27 - 15:22:57\nTreni coinvolti nella 
+ chiusura:\n  - REG 5592 (PAOLA -> NAPOLI CENTRALE) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (54% tratta PAESTUM -> CAPACCIO ROCCADASPID
+ E\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5592--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T143330Z
 DTEND:20270102T143800Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 15:33 - 15:38 (primo: REG 5592)
@@ -321,30 +440,28 @@ X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-21111--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T150330Z
 DTEND:20270102T150800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:03 - 16:08 (primo: REG 21111)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 16:03:30 - 16:08:00\nTreni coin
- volti nella chiusura:\n  - REG 21111 (SALERNO -> POTENZA CENTRALE)\n  - RE
- G 21111 (SALERNO -> POTENZA CENTRALE)\nRitardo massimo rilevato: 0 min\nAf
- fidabilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 
- treni: intervallo utile tra i passaggi (0s) inferiore alla soglia minima d
- i sgombero stradale (120s)
+SUMMARY:[FERMATA] REG 21111 (SALERNO -> POTENZA CENTRALE) ore 16:07
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 16:03:30 - 16:08:00\nTreni coinvolti nella chiusura
+ :\n  - REG 21111 (SALERNO -> POTENZA CENTRALE)\nRitardo massimo rilevato: 
+ 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da t
+ raccia oraria regolare
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+CATEGORIES:FERMATA,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5580--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T152930Z
 DTEND:20270102T153400Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 16:29 - 16:34 (primo: REG 5580)
@@ -364,40 +481,167 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-5337--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
+UID:train-4297--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
 SEQUENCE:0
-DTSTART:20270102T170057Z
-DTEND:20270102T171132Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 18:00 - 18:11 (primo: REG 5337)
+DTSTART:20270102T161130Z
+DTEND:20270102T161600Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:11 - 17:16 (primo: REG 4297)
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 4 TRENI\nChiusura sbarre stimata: 18:00:57 - 18:11:32\nTreni coin
- volti nella chiusura:\n  - REG 5337 (NAPOLI CENTRALE -> SAPRI) [Transito]\
- n  - REG 5337 (NAPOLI CENTRALE -> SAPRI) [Transito]\n  - TRENO 9535 (TORIN
- O PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) [Transito]\n  - TRENO 9535 (
- TORINO PORTA NUOVA -> REGGIO DI CALABRIA CENTRALE) [Transito]\nRitardo mas
- simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
- Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s) inferi
- ore alla soglia minima di sgombero stradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 17:11:30 - 17:16:00\nTreni coin
+ volti nella chiusura:\n  - REG 4297 (NAPOLI CENTRALE -> TARANTO)\n  - REG 
+ 4297 (NAPOLI CENTRALE -> TARANTO)\nRitardo massimo rilevato: 0 min\nAffida
+ bilità stima: 90%\nNota normativa/euristica: Chiusura continua per 2 tren
+ i: intervallo utile tra i passaggi (0s) inferiore alla soglia minima di sg
+ ombero stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9587--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T162310Z
+DTEND:20270102T162840Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 17:23 - 17:28 (primo: TRENO 9587) (+8
+  min)
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 17:23:10 - 17:28:40\nTreni coin
+ volti nella chiusura:\n  - TRENO 9587 (TORINO PORTA NUOVA -> REGGIO DI CAL
+ ABRIA CENTRALE) (+8m) [Transito]\n  - TRENO 9587 (TORINO PORTA NUOVA -> RE
+ GGIO DI CALABRIA CENTRALE) (+8m) [Transito]\nRitardo massimo rilevato: 8 m
+ in\nAffidabilità stima: 78%\nNota normativa/euristica: Chiusura continua 
+ per 2 treni: intervallo utile tra i passaggi (0s) inferiore alla soglia mi
+ nima di sgombero stradale (120s)
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
+X-PL-DELAY-MIN:8
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5337--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T170119Z
+DTEND:20270102T170649Z
+SUMMARY:[TRANSITO VELOCE] REG 5337 (NAPOLI CENTRALE -> SAPRI) ore 18:05
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 18:01:19 - 18:06:49\nTreni coinvolti nella 
+ chiusura:\n  - REG 5337 (NAPOLI CENTRALE -> SAPRI) [Transito]\nRitardo mas
+ simo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: 
+ Transito stimato senza fermata (73% tratta SALERNO -> PONTECAGNANO\; pedal
+ e annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
 X-PL-DELAY-MIN:0
 X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
 UID:train-5337--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
 DTSTART:20270102T172330Z
 DTEND:20270102T172800Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 18:23 - 18:28 (primo: REG 5337)
+SUMMARY:[FERMATA] REG 5337 (NAPOLI CENTRALE -> SAPRI) ore 18:27
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 18:23:30 - 18:28:00\nTreni coinvolti nella chiusura
+ :\n  - REG 5337 (NAPOLI CENTRALE -> SAPRI)\nRitardo massimo rilevato: 0 mi
+ n\nAffidabilità stima: 90%\nNota normativa/euristica: Previsione da tracc
+ ia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
+END:VEVENT
+BEGIN:VEVENT
+UID:train-560--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T180815Z
+DTEND:20270102T181300Z
+SUMMARY:[FERMATA] IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI) ore 
+ 19:12
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 19:08:15 - 19:13:00\nTreni coinvolti nella chiusura
+ :\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-9639--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:0
+DTSTART:20270102T183202Z
+DTEND:20270102T183732Z
+SUMMARY:[TRANSITO VELOCE] TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA
+  CENTRALE) ore 19:36
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: TRANSITO VE
+ LOCE\nChiusura sbarre stimata: 19:32:02 - 19:37:32\nTreni coinvolti nella 
+ chiusura:\n  - TRENO 9639 (MILANO CENTRALE -> REGGIO DI CALABRIA CENTRALE)
+  [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNo
+ ta normativa/euristica: Transito stimato senza fermata (14% tratta SALERNO
+  -> PAOLA\; pedale annuncio fisso Vmax)
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:TRANSITO VELOCE,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.78
+X-PL-TRAIN-CATEGORY:TRENO
+END:VEVENT
+BEGIN:VEVENT
+UID:train-579--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T185015Z
+DTEND:20270102T185500Z
+SUMMARY:[FERMATA] IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE) ore 
+ 19:54
+DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: FERMATA\nCh
+ iusura sbarre stimata: 19:50:15 - 19:55:00\nTreni coinvolti nella chiusura
+ :\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo massi
+ mo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica: Pr
+ evisione da traccia oraria regolare
+LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:FERMATA,FERROVIA
+X-PL-DELAY-MIN:0
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:IC
+END:VEVENT
+BEGIN:VEVENT
+UID:train-5586--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T185930Z
+DTEND:20270102T190400Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:59 - 20:04 (primo: REG 5586)
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 18:23:30 - 18:28:00\nTreni coin
- volti nella chiusura:\n  - REG 5337 (NAPOLI CENTRALE -> SAPRI)\n  - REG 53
- 37 (NAPOLI CENTRALE -> SAPRI)\nRitardo massimo rilevato: 0 min\nAffidabili
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 19:59:30 - 20:04:00\nTreni coin
+ volti nella chiusura:\n  - REG 5586 (SAPRI -> NAPOLI CENTRALE)\n  - REG 55
+ 86 (SAPRI -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabili
  tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
  ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
  ro stradale (120s)
@@ -410,81 +654,14 @@ X-PL-CONFIDENCE:0.90
 X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 BEGIN:VEVENT
-UID:train-560--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T180815Z
-DTEND:20270102T181300Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:08 - 19:13 (primo: IC 560)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 19:08:15 - 19:13:00\nTreni coin
- volti nella chiusura:\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TER
- MINI)\n  - IC 560 (REGGIO DI CALABRIA CENTRALE -> ROMA TERMINI)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-579--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T185015Z
-DTEND:20270102T185500Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 19:50 - 19:55 (primo: IC 579)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 19:50:15 - 19:55:00\nTreni coin
- volti nella chiusura:\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENT
- RALE)\n  - IC 579 (ROMA TERMINI -> REGGIO DI CALABRIA CENTRALE)\nRitardo m
- assimo rilevato: 0 min\nAffidabilità stima: 90%\nNota normativa/euristica
- : Chiusura continua per 2 treni: intervallo utile tra i passaggi (0s) infe
- riore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.90
-X-PL-TRAIN-CATEGORY:IC
-END:VEVENT
-BEGIN:VEVENT
-UID:train-5586--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T185930Z
-DTEND:20270102T190904Z
-SUMMARY:[CHIUSURA CONTINUA - 4 TRENI] 19:59 - 20:09 (primo: REG 5586)
-DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 4 TRENI\nChiusura sbarre stimata: 19:59:30 - 20:09:04\nTreni coin
- volti nella chiusura:\n  - REG 5586 (SAPRI -> NAPOLI CENTRALE)\n  - REG 55
- 86 (SAPRI -> NAPOLI CENTRALE)\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAOLA
- ) [Transito]\n  - TRENO 9641 (TORINO PORTA NUOVA -> PAOLA) [Transito]\nRit
- ardo massimo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/eur
- istica: Chiusura continua per 4 treni: intervallo utile tra i passaggi (0s
- ) inferiore alla soglia minima di sgombero stradale (120s)
-LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-CATEGORIES:CHIUSURA CONTINUA - 4 TRENI,FERROVIA
-X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:REG
-END:VEVENT
-BEGIN:VEVENT
 UID:train-9547--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
-SEQUENCE:0
-DTSTART:20270102T194731Z
-DTEND:20270102T195301Z
+DTSTAMP:20270102T102846Z
+SEQUENCE:1
+DTSTART:20270102T194753Z
+DTEND:20270102T195323Z
 SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 20:47 - 20:53 (primo: TRENO 9547)
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 20:47:31 - 20:53:01\nTreni coin
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 20:47:53 - 20:53:23\nTreni coin
  volti nella chiusura:\n  - TRENO 9547 (MILANO CENTRALE -> TARANTO) [Transi
  to]\n  - TRENO 9547 (MILANO CENTRALE -> TARANTO) [Transito]\nRitardo massi
  mo rilevato: 0 min\nAffidabilità stima: 78%\nNota normativa/euristica: Ch
@@ -499,26 +676,25 @@ X-PL-CONFIDENCE:0.78
 X-PL-TRAIN-CATEGORY:TRENO
 END:VEVENT
 BEGIN:VEVENT
-UID:train-795--20270101-S09823@pl-tracker.local
-DTSTAMP:20270102T031130Z
+UID:train-5208--20270101-S09823@pl-tracker.local
+DTSTAMP:20270102T102846Z
 SEQUENCE:0
-DTSTART:20270103T021400Z
-DTEND:20270103T021830Z
-SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 03:14 - 03:18 (primo: ICN 795)
+DTSTART:20270102T203330Z
+DTEND:20270102T203800Z
+SUMMARY:[CHIUSURA CONTINUA - 2 TRENI] 21:33 - 21:38 (primo: REG 5208)
 DESCRIPTION:Stazione/PL: BATTIPAGLIA (S09823)\nRegime chiusura: CHIUSURA CO
- NTINUA - 2 TRENI\nChiusura sbarre stimata: 03:14:00 - 03:18:30\nTreni coin
- volti nella chiusura:\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALABR
- IA CENTRALE) [Transito]\n  - ICN 795 (TORINO PORTA NUOVA -> REGGIO DI CALA
- BRIA CENTRALE) [Transito]\nRitardo massimo rilevato: 0 min\nAffidabilità 
- stima: 78%\nNota normativa/euristica: Chiusura continua per 2 treni: inter
- vallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombero s
- tradale (120s)
+ NTINUA - 2 TRENI\nChiusura sbarre stimata: 21:33:30 - 21:38:00\nTreni coin
+ volti nella chiusura:\n  - REG 5208 (SAPRI -> NAPOLI CENTRALE)\n  - REG 52
+ 08 (SAPRI -> NAPOLI CENTRALE)\nRitardo massimo rilevato: 0 min\nAffidabili
+ tà stima: 90%\nNota normativa/euristica: Chiusura continua per 2 treni: i
+ ntervallo utile tra i passaggi (0s) inferiore alla soglia minima di sgombe
+ ro stradale (120s)
 LOCATION:Passaggio a Livello / Stazione BATTIPAGLIA
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 CATEGORIES:CHIUSURA CONTINUA - 2 TRENI,FERROVIA
 X-PL-DELAY-MIN:0
-X-PL-CONFIDENCE:0.78
-X-PL-TRAIN-CATEGORY:ICN
+X-PL-CONFIDENCE:0.90
+X-PL-TRAIN-CATEGORY:REG
 END:VEVENT
 END:VCALENDAR
